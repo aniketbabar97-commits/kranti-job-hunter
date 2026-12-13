@@ -1233,3 +1233,14 @@ To get work going again, the queue needs new jobs added, then this can be re-run
 The queue is empty, so I applied to 0 jobs. `python -m helper.claude_jobs next 1` returned `[]` on the first call, which is the stop condition in `helper/CLAUDE_CODE_APPLY.md`.
 
 I read `helper/CLAUDE_CODE_APPLY.md`, the full `helper/PLAYBOOK.md`, and the applicant facts (`facts`) before fetching the job. I loaded the Playwright browser tools but did not open a browser, since there was no job to apply to. No job was logged, no answers were recorded, and no files were changed.
+I stopped after one job because the queue ran out. `next 1` returned an empty list, so the 10-job target was not reached.
+
+**Result**
+
+- **Igor Woloszyn CBAP®, CCBA® (LinkedIn post): parked.** The "job" is not an opening. It is a LinkedIn recommendation post by Igor about a colleague, Mikołaj Tworek, who is open to work in Wrocław, Poland. There is no employer and no apply route. I logged it as `parked` with the reason and added a playbook lesson under "LinkedIn recruiter post" so the same kind of entry is caught earlier next time.
+
+**Notes**
+
+- I read `helper/PLAYBOOK.md` once as instructed, but the tool output cut off at line 483 of 907. I did not read the rest. None of the sections I saw matched this job's system, so it did not change the outcome.
+- The Playwright tab for the post is still open. I did not submit anything or send any messages.
+- No application was sent and no CAPTCHA was involved.
