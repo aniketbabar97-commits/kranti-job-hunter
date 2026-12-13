@@ -19,6 +19,9 @@ rem same browser setup as the runs that worked (registered MCP server, Playwrigh
 call claude mcp remove playwright >nul 2>nul
 call claude mcp add playwright -- npx @playwright/mcp@latest --browser chrome --user-data-dir "%CD%\out\pw-profile" >> out\nightly_diag.log 2>&1
 for /L %%i in (1,1,5) do (
+  rem no jobs waiting -> do not start Claude at all (saves tokens)
+  for /f %%c in ('python -m helper.claude_jobs count') do set QUEUE=%%c
+  if "!QUEUE!"=="0" goto :parked
   call claude -p --model haiku --permission-mode acceptEdits "Read helper/CLAUDE_CODE_APPLY.md and follow it exactly. Apply to 10 jobs; stop early when 'next 1' returns an empty list." > out\batch.txt 2>&1 < nul
   set RC=!errorlevel!
   type out\batch.txt >> out\claude_runs.log

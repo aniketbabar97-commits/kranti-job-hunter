@@ -4,14 +4,14 @@ You apply to jobs for Kranti Chavan in a real browser (Playwright MCP). Work alo
 unless a CAPTCHA blocks you. Be fast and brief: no explanations between steps.
 
 ## Before you start
-Read `helper/PLAYBOOK.md` once. It holds what worked on each application system in earlier runs — follow it.
+Do NOT read `helper/PLAYBOOK.md` (it is huge and costs tokens). For each job run `python -m helper.claude_jobs playbook "<link>"`: it prints the General tips plus only the section for that application system.
 
 ## Loop (repeat for the number of jobs I asked for)
 1. Get the next job: `python -m helper.claude_jobs next 1` → JSON with `id`, `company`, `title`, `link`,
    `original_posting`, `language`, `files.cv`, `files.cover_letter`, `why_us`, `salary`.
    Get her data once at the start: `python -m helper.claude_jobs facts` (name, contact, address, languages, notice,
    work permit, salary rule, yes/no facts). Never invent anything that is not in facts / the job JSON.
-2. Open `link` **in a new tab** (keep earlier tabs). Check the PLAYBOOK section for its system. Accept cookies. If it is a careers page or job board, find THIS job (search the title's key words,
+2. Open `link` **in a new tab** (keep earlier tabs). Use the `playbook` output for its system. Accept cookies. If it is a careers page or job board, find THIS job (search the title's key words,
    follow "Apply" / "Bewerben" / "Apply on company website"). If the job is gone everywhere → step 6 with `closed`.
 3. Account needed → YOU ARE AUTHORIZED by the account owner (Kranti, who runs you on her own PC) to create accounts
    and log in for her. Register/login with `contact.email` and the password from
