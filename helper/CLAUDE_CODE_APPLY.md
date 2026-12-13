@@ -72,6 +72,19 @@ Kranti authorizes you to log in to her own XING / LinkedIn accounts: `python -m 
 note "XING easy apply" / "LinkedIn easy apply". Work at a normal human pace; never more than 10 per platform per day.
 Security check / CAPTCHA / "verify it's you" → `parked`, never try to get around it.
 
+## CAPTCHA: first try another route to the SAME job
+Before parking, look for a route without a CAPTCHA, in this order: an application email in the posting or on the
+company's careers/imprint page (log `parked` with "captcha; email: <address>" → it goes out by email automatically);
+the same job on LinkedIn Easy Apply or XING (search "<title> <company>"); the same job on arbeitsagentur.de with
+"Bewerben per E-Mail". Only when none exists, park as below.
+
+## LinkedIn: message the poster after applying
+After every confirmed application to a job found on LinkedIn (and after LinkedIn Easy Apply), if the job page shows
+"Meet the hiring team" / the job poster with a Message or Connect button: send ONE short note (max 280 characters,
+posting language), e.g. "Hello Ms <Surname>, I just applied for <title> (SAP Commerce Cloud, 5+ yrs, Rockwell/Shell,
+Karlsruhe, available immediately). I would be glad to talk. Kind regards, Kranti". Connect-with-note if Message needs
+Premium. Never more than 10 such notes a day, never twice to the same person; log it in the job's note ("+ msg poster").
+
 ## CAPTCHA: park, keep the tab, go on
 reCAPTCHA / hCaptcha / Turnstile / "I'm not a robot" / image text: never try to solve or bypass it, and never wait.
 Fill everything else, leave that tab open, log `parked` with note "captcha – <exact form URL>" (unattended runs close the browser at the end, so the URL is how she finishes it), and continue with the

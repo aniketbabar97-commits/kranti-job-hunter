@@ -40,7 +40,7 @@ Kurz zu mir:
 - Rockwell Automation: OCC-APIs für Headless-Storefronts, PIM-zu-Hybris-Datenpipelines (Profisee, Hotfolders, DataHub), Integrationen mit SAP ERP und MDM
 - Shell: Entwicklung und Support auf SAP Commerce Cloud, CCv2-Deployments
 - SAP Certified Commerce Cloud Developer
-- Wohnort Karlsruhe, gültige Arbeitserlaubnis (keine Sponsorship nötig), ab sofort verfügbar
+- Wohnort Karlsruhe, gültige Arbeitserlaubnis, ab sofort verfügbar
 - Remote, hybrid oder vor Ort; Deutsch B1, Englisch fließend
 - Gehaltsvorstellung: ca. 60.000 € brutto/Jahr
 
