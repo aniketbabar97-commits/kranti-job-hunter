@@ -29,6 +29,7 @@ RECRUITERS = {  # name: published address (source page in the comment)
     "Michael Page": "kontakt@michaelpage.de",          # michaelpage.de/impressum
     "Akkodis": "kontakt@akkodis.com",                  # akkodis.com/de-de/impressum
     "Hays": "info@hays.de",                            # hays.de/impressum
+    "Dürenhoff": "meinebewerbung@duerenhoff.de",        # duerenhoff.de SAP job page (English-speaking SAP Commerce in-house role, Mannheim); contact Finn Stumpp
 }
 SUBJECT = "SAP Commerce Cloud (Hybris) Developer – ab sofort verfügbar, Karlsruhe – Kranti Chavan"
 BODY = """Sehr geehrte Damen und Herren,
