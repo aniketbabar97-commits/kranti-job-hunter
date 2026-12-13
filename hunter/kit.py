@@ -266,6 +266,10 @@ BUZZ = re.compile(r"excited to apply|with great enthusiasm|mit großer begeister
                   r"dynamic team|begeistert|leidenschaftlich|gewinnbringend|maßgeblich|ideal(e|er|es)? (kandidat|fit)|perfect fit", re.I)
 
 
+NUMCLAIM = re.compile(r"\b\d+(?:[.,]\d+)?\s?(?:%|prozent|percent|x\b|-fach|times|mal\b|million\w*|mio\b|k\b|users|nutzer|kunden|customers|"
+                      r"shops|länder|countries|produkte|products|ms\b|sekunden|seconds)", re.I)
+
+
 def review(master, cl):
     """Second check before rendering: drop sentences naming tech the master CV lacks, or volunteering weaknesses."""
     cv = yaml.safe_dump(master).lower()
@@ -274,6 +278,11 @@ def review(master, cl):
         text = WEAK.sub("", text or "")
         for bad in [m.group(0) for m in BUZZ.finditer(text)]:  # AI-sounding filler: cut the whole sentence
             text = re.sub(r"[^.!?]*" + re.escape(bad) + r"[^.!?]*[.!?]\s*", "", text, flags=re.I)
+        mt = Path(__file__).resolve().parent.parent / "profile" / "metrics.yaml"
+        facts = cv + (mt.read_text(encoding="utf-8").lower() if mt.exists() else "")
+        for m in NUMCLAIM.finditer(text):  # a percentage / multiplier / big number she never gave us: cut the sentence
+            if m.group(0).lower().replace(" ", "") not in facts.replace(" ", ""):
+                text = re.sub(r"[^.!?]*" + re.escape(m.group(0)) + r"[^.!?]*[.!?]\s*", "", text, flags=re.I)
         for claim in ("workshop", "workshops"):  # claims she never made in her CV
             if claim not in cv and claim in text.lower():
                 text = re.sub(r"[^.!?]*" + claim + r"[^.!?]*[.!?]\s*", "", text, flags=re.I)
