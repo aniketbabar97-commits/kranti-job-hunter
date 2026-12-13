@@ -154,15 +154,22 @@ DRAFT:
 
 def critique(t, job, master):
     """Ask the model to review the draft like a hiring manager and return an improved version (truth-checked again)."""
+    from . import ats
+    score, miss = ats.check(job.get("description"), t)
+    log.info("ats %s: %s%% missing %s", job["title"][:40], score, miss)
+    hint = (f"\nATS CHECK: the draft covers only {score}% of the posting's hard keywords. Missing words: {', '.join(miss)}. "
+            "Add each one ONLY where she truly has the skill (master CV); otherwise leave it out.\n") if miss else ""
     try:
         better = _call(CRITIC.format(
             lang="German" if job.get("lang") == "de" else "English",
             master=yaml.safe_dump(master, allow_unicode=True, sort_keys=False), metrics=metrics_block(), title=job["title"],
             company=job["company"], location=job.get("location", ""), description=(job.get("description") or "")[:3000],
-            draft=json.dumps(t, ensure_ascii=False)))
+            draft=json.dumps(t, ensure_ascii=False) + hint))
         if better and all(k in better for k in ("headline", "summary", "cover_en")):
             log.info("critic %s: %s/10 %s", job["title"][:40], better.get("review_score"), better.get("review_notes"))
-            return validate(master, _normalize(better))
+            better = validate(master, _normalize(better))
+            better["ats_score"] = ats.check(job.get("description"), better)[0]
+            return better
     except Exception as ex:
         log.warning("critic skipped for %s: %s", job.get("title"), ex)
     return t
