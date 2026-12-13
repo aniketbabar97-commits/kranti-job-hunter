@@ -19,6 +19,12 @@ queries:
   - "SAP Commerce Architect"
   - "Backend Developer SAP Commerce"
   - "SAP Commerce remote"
+  - "SAP CX Developer"
+  - "SAP Customer Experience Developer"
+  - "Composable Storefront Developer"
+  - "Technical Consultant SAP Commerce"
+  - "E-Commerce Java Entwickler"
+  - "Java Backend Entwickler"
   - "Hybris remote"
   - "SAP Commerce Cloud Developer English"
   - "Java Backend Developer remote"
@@ -1029,6 +1035,10 @@ sources:
 # Google search inside career sites hosted on hiring systems (Personio, Workday, SuccessFactors, ...).
 # Covers thousands of company websites at once. Needs SERPER_API_KEY; runs once a day (first run) to save credits.
 career_site_queries:
+  - '(site:join.com OR site:softgarden.io OR site:dvinci-hr.com OR site:rexx-systems.com OR site:umantis.com OR site:bamboohr.com OR site:breezy.hr OR site:factorialhr.com OR site:concludis.de OR site:onlyfy.jobs) ("SAP Commerce" OR Hybris OR Spartacus)'
+  - '(site:taleo.net OR site:icims.com OR site:jobs.jobvite.com OR site:career.successfactors.eu) ("SAP Commerce" OR "Commerce Cloud" OR Hybris) Germany'
+  - '"Java" "Spring Boot" ("English-speaking" OR "working language is English" OR "no German required") (Karlsruhe OR Stuttgart OR Mannheim OR Frankfurt OR remote) -werkstudent'
+  - '("SAP CX Developer" OR "SAP Commerce Entwickler" OR "Composable Storefront" OR "Hybris Backend") (m/w/d OR "all genders")'
   - '(site:jobs.personio.de OR site:jobs.personio.com) ("SAP Commerce" OR Hybris)'
   - '(site:myworkdayjobs.com OR site:successfactors.eu OR site:successfactors.com OR site:sapsf.eu) ("SAP Commerce" OR Hybris) (Germany OR Deutschland)'
   - '(site:jobs.smartrecruiters.com OR site:join.com OR site:softgarden.io OR site:recruitee.com OR site:teamtailor.com) ("SAP Commerce" OR Hybris)'

@@ -88,10 +88,10 @@ def photo_tag(css_class="photo"):
 
 CV_TEXT = {
     "en": {"summary": "Professional Summary", "skills": "Key Skills", "exp": "Work Experience", "cert": "Certifications",
-           "edu": "Education", "lang": "Languages", "permit": "Valid German work permit – no sponsorship needed",
+           "edu": "Education", "lang": "Languages", "permit": "Valid German work permit",
            "start": "Available to start: {d}"},
     "de": {"summary": "Profil", "skills": "Kenntnisse", "exp": "Berufserfahrung", "cert": "Zertifizierungen",
-           "edu": "Ausbildung", "lang": "Sprachen", "permit": "Gültige Arbeitserlaubnis – keine Sponsorship nötig",
+           "edu": "Ausbildung", "lang": "Sprachen", "permit": "Gültige Arbeitserlaubnis",
            "start": "Verfügbar: {d}"},
 }
 
@@ -153,12 +153,12 @@ def render_cover(p, cl, job, lang, headline):
     if lang == "de":
         when = f"Karlsruhe, {today.day}. {GERMAN_MONTHS[today.month - 1]} {today.year}"
         sign, encl, enc_txt = "Mit freundlichen Grüßen", "Anlage", "Lebenslauf"
-        sub2 = "Ab sofort verfügbar · Karlsruhe · gültige Arbeitserlaubnis, keine Sponsorship nötig"
+        sub2 = "Ab sofort verfügbar · Karlsruhe · gültige Arbeitserlaubnis"
         tel, mail = "Tel.", "E-Mail"
     else:
         when = f"Karlsruhe, {today.day} {today.strftime('%B %Y')}"
         sign, encl, enc_txt = "Kind regards,", "Enclosure", "CV"
-        sub2 = "Available immediately · Karlsruhe · valid German work permit, no sponsorship needed"
+        sub2 = "Available immediately · Karlsruhe · valid German work permit"
         tel, mail = "Phone", "Email"
     recipient = [f"<b>{e(job['company'])}</b>"]
     if cl.get("contact"):

@@ -4,7 +4,7 @@ import logging
 import os
 import re
 import time
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 
 import requests
 
@@ -1338,3 +1338,50 @@ ATS_READERS = {
     "successfactors_rmk": successfactors_rmk, "oracle_orc": oracle_orc, "oracle": oracle_orc, "b-ite": bite,
     "job-shop": job_shop, "beesite": beesite, "json": json_feed, "sitemap": sitemap_feed, "mhm_erecruiter": career_page, "icims": career_page, "cornerstone": career_page,
 }
+
+
+# --- English-speaking / remote boards with free JSON APIs (added 13.12.2026) ---
+FIT_RX = re.compile(r"hybris|sap commerce|commerce cloud|spartacus|sap cx|\bjava\b", re.I)
+
+
+def _fit(title, text=""):
+    return bool(FIT_RX.search(title or "")) or (bool(re.search(r"hybris|sap commerce", text or "", re.I)))
+
+
+def arbeitnow(pages=5):
+    """arbeitnow.com: Germany, many English-speaking jobs."""
+    out = []
+    for p in range(1, pages + 1):
+        r = _get(f"https://www.arbeitnow.com/api/job-board-api?page={p}")
+        data = r.json().get("data", [])
+        if not data:
+            break
+        for d in data:
+            if _fit(d.get("title"), d.get("description")):
+                out.append(_job("Arbeitnow", d.get("title"), d.get("company_name"), d.get("location"), d.get("url"),
+                                datetime.fromtimestamp(d.get("created_at", 0)).date().isoformat() if d.get("created_at") else "",
+                                d.get("remote"), _strip_html(d.get("description", ""))))
+    return out
+
+
+def remotive():
+    """remotive.com: remote jobs (filter: Europe/Germany/worldwide)."""
+    out = []
+    for q in ("java", "hybris", "sap commerce"):
+        for d in _get(f"https://remotive.com/api/remote-jobs?search={q}").json().get("jobs", []):
+            loc = d.get("candidate_required_location", "")
+            if _fit(d.get("title"), d.get("description")) and re.search(r"europe|germany|emea|worldwide|anywhere|cet", loc, re.I):
+                out.append(_job("Remotive", d.get("title"), d.get("company_name"), loc or "Remote", d.get("url"),
+                                (d.get("publication_date") or "")[:10], True, _strip_html(d.get("description", ""))))
+    return out
+
+
+def jobicy():
+    """jobicy.com: remote jobs open to Germany / Europe."""
+    out = []
+    for geo in ("germany", "europe", "emea"):
+        for d in _get(f"https://jobicy.com/api/v2/remote-jobs?count=50&geo={geo}").json().get("jobs", []):
+            if _fit(d.get("jobTitle"), d.get("jobDescription")):
+                out.append(_job("Jobicy", d.get("jobTitle"), d.get("companyName"), d.get("jobGeo") or "Remote", d.get("url"),
+                                (d.get("pubDate") or "")[:10], True, _strip_html(d.get("jobDescription", ""))))
+    return out
