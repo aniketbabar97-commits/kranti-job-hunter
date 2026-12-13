@@ -272,7 +272,7 @@ def prepare(jobs, cfg, today=None):
         from hunter import fit
         if not fit.ok(job.get("title", "")):
             continue  # strict: only real-fit roles
-        if job["score"] < s["min_score"] or not applied.website_done(job, web) or not job.get("letters"):
+        if (job["score"] < s["min_score"] and not fit.core(job.get("title", ""))) or not applied.website_done(job, web) or not job.get("letters"):
             continue
         ck = _company_key(job)
         to = pick_email(job)

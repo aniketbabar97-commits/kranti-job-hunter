@@ -13,11 +13,20 @@ NEVER = re.compile(r"manager|product owner|\bpo\b|owner|head of|\blead\b|leiter|
                    r"|shopware|shopify|odoo|magento|pimcore|salesforce|wordpress|php|\.net|c#|frontend|front-end"
                    r"|werkstudent|praktik|intern\b|trainee|azubi|ausbildung|mitarbeiter|sachbearbeiter|marketing"
                    r"|business analyst|projektmanager|project manager|allrounder|sales|vertrieb", re.I)
-DAILY_MAX = 3  # ~15 a week: few, carefully tailored applications beat mass applying
+STUDENT = re.compile(r"werkstudent|praktik|intern\b|trainee|azubi|ausbildung|sales|vertrieb", re.I)
+DAILY_MAX = 20  # safety cap only; the strict role filter keeps quality. User 13.12.2026: never miss an SAP Commerce,
+# remote or English-language job that fits.
+
+
+def core(title):
+    """SAP Commerce / Hybris roles: always applied to, whatever the score."""
+    return bool(CORE.search(title or "")) and not STUDENT.search(title or "")
 
 
 def ok(title):
     t = title or ""
+    if core(t):
+        return True  # every SAP Commerce job: developer, consultant, senior, lead, architect
     if NEVER.search(t):
         return False
     return bool(CORE.search(t) or JAVA.search(t))
