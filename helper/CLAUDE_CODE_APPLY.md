@@ -83,7 +83,7 @@ After every confirmed application to a job found on LinkedIn (and after LinkedIn
 "Meet the hiring team" / the job poster with a Message or Connect button: send ONE short note (max 280 characters,
 posting language), e.g. "Hello Ms <Surname>, I just applied for <title> (SAP Commerce Cloud, 5+ yrs, Rockwell/Shell,
 Karlsruhe, available immediately). I would be glad to talk. Kind regards, Kranti". Connect-with-note if Message needs
-Premium. Never more than 10 such notes a day, never twice to the same person; log it in the job's note ("+ msg poster").
+Premium. Never more than 5 such notes a day (LinkedIn bans automated messaging; research 13.12.2026), never twice to the same person; log it in the job's note ("+ msg poster").
 
 ## CAPTCHA: park, keep the tab, go on
 reCAPTCHA / hCaptcha / Turnstile / "I'm not a robot" / image text: never try to solve or bypass it, and never wait.
