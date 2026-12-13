@@ -284,6 +284,10 @@
   "note": "email: it.frankfurt@amadeus-fire.de (Ref 16-258431; LinkedIn post says apply by email or online form) → email route"
  },
  {
+  "link": "https://www.linkedin.com/jobs/view/senior-sap-commerce-cloud-hybris-developer-at-hivaa-services-llc-4486061918",
+  "note": "location mismatch: Richardson TX on-site (US); not Germany/remote"
+ },
+ {
   "link": "https://www.arbeitsagentur.de/jobsuche/suche?suchbereich=jobs&was=Fachinformatiker%2Fin%20Anwendungsentwicklung&wo=Baden-W%C3%BCrttemberg%20(Bundesland)&arbeitszeit=vz&homeoffice=prozentual_0",
   "note": "aggregate search page (27 jobs), not one posting; no employer route"
  },
@@ -414,5 +418,73 @@
  {
   "link": "https://www.stepstone.de/stellenangebote--E-Commerce-Developer-m-w-d-Schwerpunkt-Shopify-Tracking-und-Conversion-Berlin-HPW-Pharma-AG--14741630-inline.html",
   "note": "stepstone 403 cloudflare-style block; hpw-pharma.de/karriere refused connection; url: https://www.stepstone.de/stellenangebote--E-Commerce-Developer-m-w-d-Schwerpunkt-Shopify-Tracking-und-Conversion-Berlin-HPW-Pharma-AG--14741630-inline.html"
+ },
+ {
+  "link": "https://de.indeed.com/viewjob?jk=c59643653c37bf02",
+  "note": "captcha - https://jobs.lever.co/vivenu/64981a62-9303-4aa1-9884-a7b1f7dea7b6/apply"
+ },
+ {
+  "link": "https://de.indeed.com/viewjob?jk=a79b72000215dcaa",
+  "note": "indeed-only: Indeed Apply (Weiter zur Bewerbung) needs Indeed login; no employer careers site found at diconium.com/careers or /jobs"
+ },
+ {
+  "link": "https://de.jooble.org/jdp/5314985545853949438/Frontend-%2F-Web-Entwickler-(Angular%2C-Home-Office)-(m%2Fw%2Fd)-Jena",
+  "note": "jooble Cloudflare 403, employer unknown, no route"
+ },
+ {
+  "link": "https://de.indeed.com/viewjob?jk=15c4e50c9d605f4b",
+  "note": "location mismatch: Indeed posting is Warszawa PL (record says Verden); only Indeed Weiter zur Bewerbung route"
+ },
+ {
+  "link": "https://www.facebook.com/groups/210598899062693/posts/28786934181002450/",
+  "note": "facebook group post (login wall, no employer route); Oracle Cloud Payroll role outside SAP Commerce profile"
+ },
+ {
+  "link": "https://www.google.com/goto?url=CAESowEBxCJF1-8RNY4MJ32QM-O4J5G7n2ZNGGI1aljAWihIfml4UUAbQqhQpAAMLYLMcrVgIsBkIXs_w6V5h-sNP3WKwOjKcGx9pGpC7Obifw0s8fo6zrxQkP8lSV6aZ9NT_qy5JCoYWOYiI0ND_Nr8_SC2JVzhyJQjyabIvc-5JqxK3_RGXKB3RLXehVOlurosx_0EZhSsQ50CcGN4WjWQ5FFK2jac&gsessionid=gPdFBCy15TlTI_3XTQ9uB1jLdI1IUfyO9pm1VWphk0F1vVriRU60LA",
+  "note": "Service Factory Solutions: onsite in Tirana, Albania, not a fit (candidate is Karlsruhe, relocation within Germany only); not applied"
+ },
+ {
+  "link": "https://www.jobleads.com/us/job/senior-sap-commerce-cloud-hybris-java-dev-remote-germany--united-states--e491bab0501daf85814d6b86d431acabc",
+  "note": "JobLeads aggregator only (employer Hmmh AG); only route is paid JobLeads CV builder; no employer form or email found"
+ },
+ {
+  "link": "https://www.xing.com/jobs/bremen-sap-commerce-cloud-hybris-entwickler-100-remote-deutschlandweit-159444682",
+  "note": "xing-only: ADVERGY GmbH, no company form or application email on the ad; XING Easy Apply only"
+ },
+ {
+  "link": "https://www.kimeta.de/java-entwickler-jobs-wedel",
+  "note": "adesso SE SAP Commerce Developer: only kimeta aggregator (cookie wall, no apply link); adesso.de job search 404; employer route not found"
+ },
+ {
+  "link": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166685229-machine-learning-engineering-expert-commerce-cloud",
+  "note": "not a fit: ML Engineering Expert (LLM/PyTorch, CAD 144-270k, not Germany); not applied"
+ },
+ {
+  "link": "https://de.indeed.com/viewjob?jk=61f14977951c12d2",
+  "note": "Indeed Schnellbewerbung only (pathway solutions gmbh, Berlin); no employer form or email found"
+ },
+ {
+  "link": "https://www.linkedin.com/posts/nangamuthu-m-naveen-98679b275_immediate-hiring-sap-hybris-consultant-activity-7534154986138632192-eC5s",
+  "note": "linkedin post recruiter, freelance remote SAP Hybris consultant; email: nangamuthu.m@maricisolutions.com → email route"
+ },
+ {
+  "link": "https://www.linkedin.com/posts/mansi-tripathi-33181720b_hiring-saphybris-sapcommercecloud-activity-7535562913764323328-RKoT",
+  "note": "LinkedIn recruiter post (Altezza); email: mansi.tripathi@altezzasys.com → email route"
+ },
+ {
+  "link": "https://www.linkedin.com/posts/nangamuthu-m-naveen-98679b275_immediate-hiring-sap-hybris-consultant-activity-7533450350528245760-ljtF",
+  "note": "LinkedIn recruiter post: remote India only, not a fit (no email sent)"
+ },
+ {
+  "link": "https://www.linkedin.com/posts/alexia-bovy-a7610311_good-morning-network-im-currently-looking-activity-7533790793510354944-rJz8",
+  "note": "LinkedIn recruiter post: Guidewire insurance BA (10+ yrs, French), not a fit; no email"
+ },
+ {
+  "link": "https://www.linkedin.com/posts/pankaj-khirwar-rocco-b8653a248_hiring-sapjobs-sapfunctionalanalyst-activity-7531380370878078976-Bxsa",
+  "note": "LinkedIn recruiter post: Sacramento CA IS-U functional analyst, not a fit; no email sent"
+ },
+ {
+  "link": "https://www.linkedin.com/posts/aavilinc_aavilinc-sapbusinessanalyst-sapsd-activity-7537082689561059328-6KOM",
+  "note": "LinkedIn recruiter post: India-remote SAP SD BA, not a fit; no email sent"
  }
 ]

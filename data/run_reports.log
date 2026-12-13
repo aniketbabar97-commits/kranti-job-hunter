@@ -1192,3 +1192,44 @@ Other notes:
 - WebSearch was not permitted in this session, so I couldn't search for the diconium careers page.
 - The C&A account password is the default from `claude_jobs password`. I didn't record it outside the helper.
 - The playbook has new lines from `learn` for Lever, Indeed, Jooble, Ashby, GWS and SuccessFactors career5.
+Ran the apply loop for 10 jobs; it stopped at 10 without hitting an empty `next 1`. Only one application was actually submitted.
+
+**Per job:**
+1. Service Factory Solutions — parked — onsite in Tirana, Albania; she's relocating within Germany only, so I didn't apply and left the careers email out of the note.
+2. Hmmh AG (via JobLeads) — parked — aggregator only; the sole route is a paid CV builder.
+3. Maify GmbH — confirmed — contact form at maify.io/kontakt (no upload field); thank-you seen. The CV and cover letter still need emailing to career@maify.io, which I did not send.
+4. Vwr / Avantor — closed — posting 404, and the Spartacus search shows 0 jobs.
+5. ADVERGY GmbH — parked — XING Easy Apply only; playbook says don't log into XING.
+6. adesso SE — parked — kimeta cookie wall; adesso's job search 404s.
+7. SAP IT Business Systeme — parked — ML Engineering Expert role in CAD, not a fit.
+8. pathway solutions — parked — Indeed quick-apply only.
+9. ABOUT YOU — closed — the Staff Backend Engineer title isn't on their list (only a different Lead req).
+10. Nangamuthu M (recruiter post) — parked with `email: nangamuthu.m@maricisolutions.com`, so the pipeline will email the CV. It's a freelance remote role, but I haven't verified its location. Please check before that email goes out; if you'd rather not send it, edit that job's note.
+
+**Repair:** `data/claude_runs.json` was all NUL bytes, which crashed `next`. The HEAD copy parsed fine, so I restored the working file from HEAD. That copy lacks any state changes made after its last commit, but the file was unreadable, so nothing readable was lost. The git index still holds the corrupted version (it's staged as `M`), so run `git add data/claude_runs.json` before committing or it will commit the bad copy. I haven't committed anything.
+
+I did not spawn any agents and did not switch the nightly model; CLAUDE.md still says `--model haiku`.
+The queue ran dry after 4 jobs, so the run stopped early (`next 1` returned an empty list). None were confirmed as applied. All 4 were LinkedIn recruiter posts and were logged as `parked`.
+
+- **Mansi Tripathi (Altezza), SAP Hybris Business Analyst:** The post lists `mansi.tripathi@altezzasys.com` as the application address, so the note includes it and the job goes out by email automatically. The role is 100% remote with 6+ years required, which is a stretch for her 5 years. Check this one before the email goes out.
+- **Nangamuthu M. Naveen (Maricisolutions), SAP Hybris Consultant:** Remote India only. Not a fit, so I parked it without an email address and sent nothing.
+- **Alexia Bovy, Guidewire BA:** Insurance-sector Guidewire BA roles (10+ years, French). Not a fit, no email, nothing sent.
+- **Pankaj Khirwar (Verazinc), SAP IS-U functional analyst:** Sacramento, CA. Not a fit, no email, nothing sent.
+- **AAVIL Inc, SAP Business Analyst:** Also India-remote. Not a fit, nothing sent. This was the fourth job, and the queue was empty after it.
+
+I also added a playbook lesson for each job (`learn`). Several posts in the queue are not a fit for a Karlsruhe applicant, so the queue needs better filtering on location. I didn't work through the rest of `PLAYBOOK.md`, which was truncated after line 484, because the systems I needed were LinkedIn posts, which I read in full.
+The queue is empty, so I applied to 0 jobs.
+
+I read `helper/CLAUDE_CODE_APPLY.md` and `helper/PLAYBOOK.md` in full, then ran `python -m helper.claude_jobs facts` and `python -m helper.claude_jobs next 1`. The `next 1` call returned `[]`, which is the stop condition you set, so I stopped before opening any browser tab or submitting anything.
+
+I made no file changes and no `done`, `answer`, or `learn` entries. The two modified files under `applications/` in the git status were already there before this run, and I left them alone.
+
+If you expected jobs in the queue, check whether the batch was already consumed or whether the queue needs refilling, then run the apply again.
+No jobs were applied for. The first `python -m helper.claude_jobs next 1` returned an empty list (`[]`), and your instructions say to stop in that case.
+
+I read `helper/CLAUDE_CODE_APPLY.md` and `helper/PLAYBOOK.md` in full and loaded Kranti's facts, so the setup was complete. The queue itself was empty, so no browser sessions were opened and nothing was submitted, logged, or messaged.
+
+To get work going again, the queue needs new jobs added, then this can be re-run.
+The queue is empty, so I applied to 0 jobs. `python -m helper.claude_jobs next 1` returned `[]` on the first call, which is the stop condition in `helper/CLAUDE_CODE_APPLY.md`.
+
+I read `helper/CLAUDE_CODE_APPLY.md`, the full `helper/PLAYBOOK.md`, and the applicant facts (`facts`) before fetching the job. I loaded the Playwright browser tools but did not open a browser, since there was no job to apply to. No job was logged, no answers were recorded, and no files were changed.

@@ -30,3 +30,26 @@ def ok(title):
     if NEVER.search(t):
         return False
     return bool(CORE.search(t) or JAVA.search(t))
+
+
+BAD_COMPANY = re.compile(r"^\s*(see posting|linkedin recruiter post|unknown|n/?a|confidential|-+)?\s*$|\(he/him|\(she/her|\(they/them|"
+                         r"\[post\]|recruiter post|^\d+ jobs? ", re.I)
+
+
+def _rejected():
+    import json
+    from pathlib import Path
+    try:
+        r = json.loads((Path(__file__).resolve().parent.parent / "data" / "responses.json").read_text(encoding="utf-8"))
+    except Exception:
+        return set()
+    return {v["company"].lower() for v in r.values() if v.get("category") == "rejection" and v.get("company")}
+
+
+def company_ok(name):
+    """False for placeholder / poster-name / aggregator 'companies' and for companies that already rejected her."""
+    name = (name or "").strip()
+    if BAD_COMPANY.search(name):
+        return False
+    low = name.lower()
+    return not any(low == r or (len(r) >= 5 and (r in low or low in r)) for r in _rejected())

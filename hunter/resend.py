@@ -22,7 +22,7 @@ FIX_BODY = """Sehr geehrte Damen und Herren,
 
 in meiner heutigen Initiativbewerbung als SAP Commerce Cloud (Hybris) Developer / Consultant enthielt das Anschreiben versehentlich einen falschen Firmennamen. Dafür bitte ich um Entschuldigung. Anbei sende ich Ihnen die korrigierten Unterlagen (Lebenslauf und Anschreiben) – bitte verwenden Sie diese Fassung.
 
-Ich bringe über fünf Jahre Erfahrung mit SAP Commerce Cloud (Hybris 2105/2211), Java und Spring bei Rockwell Automation und Shell mit und bin SAP Certified Commerce Cloud Developer. Ich lebe in Karlsruhe, habe eine gültige Arbeitserlaubnis und kann ab dem 16.12.2026 starten.
+Ich bringe über fünf Jahre Erfahrung mit SAP Commerce Cloud (Hybris 2105/2211), Java und Spring bei Rockwell Automation und Shell mit und bin SAP Certified Commerce Cloud Developer. Ich lebe in Karlsruhe, habe eine gültige Arbeitserlaubnis und bin ab sofort verfügbar.
 
 Über eine Einladung zu einem Gespräch freue ich mich sehr.
 

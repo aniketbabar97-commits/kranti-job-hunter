@@ -113,8 +113,8 @@ def next_jobs(n=1, peek=False):
         # finished ones never again; parked ones only in a later run (not again within 6 h)
         d = state.get(_id(kit), {})
         from hunter import fit
-        if not fit.ok(j["title"]):
-            continue  # strict: only real-fit roles
+        if not fit.ok(j["title"]) or not fit.company_ok(j.get("company")):
+            continue  # strict: only real-fit roles at real companies
         only = os.environ.get("APPLY_ONLY")  # e.g. "sap commerce|hybris|sap cx": focus run on these titles
         if only and not re.search(only, j["title"], re.I):
             continue
