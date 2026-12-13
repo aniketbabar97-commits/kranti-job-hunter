@@ -173,6 +173,11 @@ def main():
             followup.run()
         except (Exception, SystemExit) as ex:
             log.warning("follow-ups skipped: %s", ex)
+        try:  # one email with her CV to each specialist SAP/IT recruiter (once each)
+            from . import recruiters
+            recruiters.run()
+        except (Exception, SystemExit) as ex:
+            log.warning("recruiter emails skipped: %s", ex)
     if not os.getenv("DRY_RUN"):  # strong jobs from earlier digests that still have no application
         made += outreach.backfill(cfg)[0]
         try:  # a few more form-based jobs for the Windows helper each run
