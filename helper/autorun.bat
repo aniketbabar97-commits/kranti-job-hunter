@@ -8,7 +8,9 @@ rem a run is going (lock younger than 6 h) -> nothing to do
 if exist out\run.lock (
   powershell -NoProfile -Command "if(((Get-Date)-(Get-Item out\run.lock).LastWriteTime).TotalHours -lt 6){exit 1}else{exit 0}" || exit /b 0
 )
+call helper\gitfix.bat
 git -c gc.auto=0 pull -q --autostash >nul 2>nul
+call helper\gitfix.bat
 set MIN_SCORE=60
 for /f %%d in ('powershell -NoProfile -Command "(Get-Date).AddDays(-14).ToString('yyyy-MM-dd')"') do set APPLY_SINCE=%%d
 set N=0
