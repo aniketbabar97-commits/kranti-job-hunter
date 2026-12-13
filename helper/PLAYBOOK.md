@@ -40,6 +40,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 - Login mail comes from dm-jobs and contains a LINK that expires in ~5 min â†’ call `code dm-jobs` and open the link at once.
 
 ## XING / LinkedIn Easy Apply
+- ADVERGY-type XING ads: company site advergy.de has no matching posting and no email; park xing-only per playbook (no login).
 - Never log in. Park as xing-only / linkedin-only (they go out by email).
 
 ## JOIN (join.com)

@@ -1271,3 +1271,20 @@ The queue is empty, so I applied to 0 jobs. `python -m helper.claude_jobs next 1
 I read `helper/CLAUDE_CODE_APPLY.md`, loaded the applicant facts, and read the start of `helper/PLAYBOOK.md`. I didn't open any browser tabs or submit anything. Nothing was logged or changed.
 
 If you expected jobs to be queued, check that the job list was refreshed or exported for this run and try again.
+Stopped after 6 jobs because `next 1` returned an empty list. All 6 were parked, none submitted.
+
+- ADVERGY GmbH, SAP Commerce Cloud / Hybris Entwickler (XING, Bremen) — parked — "xing-only: Easy apply only, no company form or email (advergy.de has no matching posting)". I did not log in, per the playbook's "never log in" rule for XING/LinkedIn Easy Apply.
+- SAP IT Business Systeme, Machine Learning Engineering Expert (SmartRecruiters, Montreal) — parked — "not a fit: Montreal (Canada) hybrid role, no German route, no email".
+- pathway solutions gmbh, Senior Java Developer (Indeed, Berlin) — parked — "indeed-only: Mit Indeed bewerben only, no employer form or email on the page".
+- Alexia Bovy post (LinkedIn) — parked — "not a fit: Guidewire BA roles (not SAP Commerce), recruiter post, no email".
+- Pankaj Khirwar / Rocco post (LinkedIn) — parked — "not a fit: US (Sacramento) SAP IS-U functional role, not SAP Commerce; no email sent".
+- AAVIL Inc post (LinkedIn) — parked — "not a fit: India-only remote SAP SD role; email deliberately not used".
+- Igor Woloszyn post (LinkedIn) — parked, not opened — "third-party recommendation post about another candidate; no employer or apply route". I parked this one from the title and the playbook's note on recommendation posts, without opening it.
+
+Each parked job is logged with `helper.claude_jobs done`, and I added one playbook lesson (`learn`) for the XING case.
+
+Two judgment calls to check:
+- The XING job is the one place where the instructions and the playbook conflict. The task file allows XING login when she has Easy Apply left, but the playbook says never log in. I followed the playbook.
+- I did not send any emails from the LinkedIn posts, even though two listed application addresses, because both roles are outside her target (India-only, US-based).
+
+The job list is empty now, so there's nothing queued for the next run.
