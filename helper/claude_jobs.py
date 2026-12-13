@@ -203,6 +203,20 @@ def done(job_id, status, note=""):
     return {"logged": status}
 
 
+def playbook(hint=""):
+    """The PLAYBOOK is large; return only 'General' plus sections whose title shares a word/domain with the hint."""
+    text = (ROOT / "helper" / "PLAYBOOK.md").read_text(encoding="utf-8")
+    parts = re.split(r"(?m)^(?=## )", text)
+    host = re.sub(r"^https?://(www\.)?", "", hint.lower()).split("/")[0]
+    words = {w for w in re.split(r"[^a-z0-9]+", host) if len(w) >= 4 and w not in ("careers", "jobs", "karriere", "com", "myworkdayjobs")}
+    out = []
+    for part in parts[1:]:
+        title = part.split("\n", 1)[0].lower()
+        if title.startswith("## general") or any(w in title for w in words):
+            out.append(part.strip())
+    return "\n\n".join(out)[:6000] or "(no section for this system yet; add one with 'learn' after the job)"
+
+
 def main():
     load_env()
     cmd = sys.argv[1] if len(sys.argv) > 1 else "next"
@@ -210,6 +224,8 @@ def main():
         res = next_jobs(int(sys.argv[2]) if len(sys.argv) > 2 else 1)
     elif cmd == "count":  # how many jobs are waiting (autorun.bat starts Claude only if > 0)
         res = len(next_jobs(10 ** 6, peek=True))
+    elif cmd == "playbook":  # playbook <job link or system name>: General + only the matching sections (saves tokens)
+        res = {"playbook": playbook(sys.argv[2] if len(sys.argv) > 2 else "")}
     elif cmd == "facts":
         res = facts()
     elif cmd == "password":  # password [linkedin|xing] -> that platform's login, else the default account password
