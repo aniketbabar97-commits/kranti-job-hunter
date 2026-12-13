@@ -35,7 +35,7 @@ def main():
                 f"- **Link:** {j.get('direct_url') or j.get('apply_url') or j['url']}",
                 f"- **Original posting:** {j['url']}",
                 f"- **Files:** `{documents.file_name('cv', j, lang)}` + `{documents.file_name('cl', j, lang)}`",
-                f"- **Salary:** {sal[-1] if lang == 'de' else sal[0]} · **Start:** 16.12.2026 · **Location:** Karlsruhe",
+                f"- **Salary:** {sal[-1] if lang == 'de' else sal[0]} · **Start:** immediately · **Location:** Karlsruhe",
                 f"- **Why us:** {t.get('why_company', '').strip()}", ""]
     (ROOT / "helper" / "CLAUDE_CHROME_LIST.md").write_text("\n".join(out), encoding="utf-8")
     print(len(kits), "jobs")

@@ -149,7 +149,7 @@ def _facts_text(kit):
 Name: Kranti Chavan (Frau / Ms, female). Email: {env['CANDIDATE_EMAIL']}. Phone: {env['CANDIDATE_PHONE']}.
 Street: {env['CANDIDATE_STREET'] or '(not given: leave optional street fields empty)'}. Postcode: {env['CANDIDATE_POSTCODE'] or '76131'}.
 City: Karlsruhe, Germany. LinkedIn: https://www.linkedin.com/in/kranti-chavan-84a155191
-Salary expectation: {salary}. Earliest start 16.12.2026 (serving notice, last day 15.12.2026).
+Salary expectation: {salary}. Available immediately (left Rockwell Automation on 11.12.2026, no notice period); for a start-date field use today's date.
 German level: B1. English C2. Disability: no. Work permit: valid German residence + work permit, no sponsorship.
 How did you hear: Job board / LinkedIn. Posting language: {'German' if lang == 'de' else 'English'} — answer free text in it.
 Why this company (use for motivation / free-text questions, 2-4 selling sentences): {t.get('why_company', '')}

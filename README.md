@@ -64,7 +64,7 @@ For every job scoring 80+ (and every hard-to-fill role in the Monday summary) th
   for word). The AI may only *select and reorder* her real bullets and skills — the code rejects anything not in the
   master CV. Headline and summary mirror the job's keywords she truly has.
 - **Cover letter PDF in English**, plus **German** for German postings (her letter structure: hook, 4 matching
-  points, honest gap paragraph, notice period until 15.12.2026).
+  points, honest gap paragraph, available immediately).
 - **Kit note** in [`applications/`](applications/): ATS keyword match (covered / missing), copy-paste answers for
   application forms, "why us" and motivation texts, LinkedIn message, email draft.
 

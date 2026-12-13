@@ -10,7 +10,7 @@ Every item is checked off only when tested. Status lives in the final report.
 - [ ] Salary: upper part of a posted range, else 60.000 € brutto/Jahr verhandelbar.
 
 ## Facts (profile/facts.yaml) — never invent anything else
-- [ ] Frau, female; Karlsruhe; valid work permit, no sponsorship; notice: last day 15.12.2026, start 16.12.2026.
+- [ ] Frau, female; Karlsruhe; valid work permit, no sponsorship; left Rockwell 11.12.2026, available immediately.
 - [ ] English C2, German **B1 (never higher)**, Hindi + Marathi native; B.E. Pune 2020; 5+ years SAP Commerce/Java/Spring.
 - [ ] Driving licence **no**; travel yes up to 50 %; disability **no**; hybrid/remote/relocation yes.
 - [ ] Unknown question → answer from facts only; not covered → park and log the question once.

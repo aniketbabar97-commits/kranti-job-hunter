@@ -44,8 +44,8 @@ def letter(tpl, company):
     cl["contact"] = ""  # the template's contact person belongs to the template company
     cl["logistics"] = ("Die direkte Abstimmung mit Fachbereichen und Kunden gehört für mich selbstverständlich dazu, und in "
                        "internationalen, agilen Teams arbeite ich eigenständig und ergebnisorientiert – vor Ort, hybrid oder remote. "
-                       "Ich lebe in Karlsruhe, besitze eine gültige Arbeitserlaubnis und kann nach meiner Kündigungsfrist ab dem "
-                       f"16.12.2026 starten. Gern zeige ich Ihnen in einem persönlichen Gespräch, wie ich {company} technisch voranbringen kann.")
+                       "Ich lebe in Karlsruhe, besitze eine gültige Arbeitserlaubnis und kann "
+                       f"ab sofort starten. Gern zeige ich Ihnen in einem persönlichen Gespräch, wie ich {company} technisch voranbringen kann.")
     return cl
 
 
@@ -55,10 +55,10 @@ def tailoring(tpl, company):
     t["why_company"] = (f"{company} setzt auf SAP Commerce Cloud – genau dort liegt meine Stärke: über fünf Jahre Hybris "
                         "2105/2211, OCC-APIs und PIM-/ERP-Integrationen für Rockwell Automation und Shell, SAP Certified "
                         "Commerce Cloud Developer. Ich möchte diese Erfahrung als Developer oder Consultant bei Ihnen einbringen, "
-                        "von Karlsruhe aus vor Ort, hybrid oder remote, ab dem 16.12.2026.")
+                        "von Karlsruhe aus vor Ort, hybrid oder remote, ab sofort.")
     t["linkedin_message"] = (f"Guten Tag, {company} setzt auf SAP Commerce Cloud – ich bringe 5+ Jahre Hybris 2105/2211 "
                              "(Rockwell Automation, Shell), OCC-APIs und PIM-/ERP-Integrationen mit, SAP-zertifiziert. "
-                             "Start ab 16.12.2026, Karlsruhe. Gern kurz sprechen?")
+                             "Start ab sofort, Karlsruhe. Gern kurz sprechen?")
     return t
 
 

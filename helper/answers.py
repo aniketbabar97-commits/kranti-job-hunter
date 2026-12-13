@@ -38,6 +38,11 @@ def yes_no(value, lang):
     return ("Ja" if truthy else "Nein") if lang == "de" else ("Yes" if truthy else "No")
 
 
+def start_date():
+    """Available immediately: date fields get today's date."""
+    return datetime.now().strftime("%d.%m.%Y")
+
+
 def de_date(iso):
     try:
         return datetime.strptime(iso, "%Y-%m-%d").strftime("%d.%m.%Y")
@@ -100,9 +105,9 @@ RULES = [
     (r"degree|education|abschluss|ausbildung|studium|qualification|university|hochschule|graduat",
      lambda f, l: f"{f['education']['degree']}, {f['education']['university']} ({f['education']['year']})"),
     (r"salary|gehalt|vergütung|compensation|verdienst|einkommen", lambda f, l: str(f["salary"]["default_eur"])),
-    (r"notice|kündigungsfrist", lambda f, l: (f"Gekündigt, letzter Arbeitstag {de_date(f['notice']['last_day'])}" if l == "de"
-                                              else f"Serving notice, last working day {de_date(f['notice']['last_day'])}")),
-    (r"earliest|start|eintritt|verfügbar|available|availab|beginn|antritt", lambda f, l: de_date(f["notice"]["earliest_start"])),
+    (r"notice|kündigungsfrist", lambda f, l: ("Keine, ab sofort verfügbar" if l == "de"
+                                              else "None, available immediately")),
+    (r"earliest|start|eintritt|verfügbar|available|availab|beginn|antritt", lambda f, l: start_date()),
     (r"linkedin", lambda f, l: f["linkedin"]),
     (r"^(full.?)?name\b|^ihr name|vollständiger name|vor-? und nachname|^name\s*\*?", lambda f, l: f"{f['name']['first']} {f['name']['last']}"),
     (r"first.?name|vorname|given.?name|^first\b", lambda f, l: f["name"]["first"]),

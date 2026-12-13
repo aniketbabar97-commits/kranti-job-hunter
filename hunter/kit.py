@@ -48,7 +48,7 @@ TRUTH RULES (never break — selling is not inventing):
 - Keep her own verbs ("developed", "configured", "executed", "led database query refactoring" ...). Do not upgrade.
   Example: she EXECUTED CI/CD deployment cycles on CCv2 — never write that she set up / built / introduced CI/CD pipelines.
 - Never claim a skill, tool or role she does not have in the master CV.
-- She is SERVING NOTICE; last working day 15.12.2026, earliest start 16.12.2026. Never say "available immediately".
+- She left Rockwell Automation on 11.12.2026 (last working day) and lives in Karlsruhe, Germany. She is AVAILABLE IMMEDIATELY; no notice period.
 - Do not mention her German level in letters or messages (it is on the CV). Never claim more than B1 anywhere.
 - German letters: salutation "Sehr geehrte Damen und Herren," unless the posting names a contact person
   ("Sehr geehrte Frau <Nachname>," / "Sehr geehrter Herr <Nachname>," — surname only). English letters: "Dear Hiring Team,"
@@ -76,7 +76,7 @@ Return ONLY a JSON object:
    "hook": "2-3 sentences: why this company/role specifically + 5+ years SAP Commerce at Rockwell Automation and Shell",
    "bullets": [{{"label": "short bold label", "text": "1-2 sentences mapping her real experience to a job requirement"}} x4],
    "gap": "",
-   "logistics": "Karlsruhe, valid work permit, serving notice until 15 December 2026, invitation to talk",
+   "logistics": "Karlsruhe, valid work permit, available immediately, invitation to talk",
    "closing": ""}},
  "cover_de": {de_rule},
  "why_company": "answer for 'Why do you want to work for us?' in English, 300-500 characters, specific to this company",
@@ -133,10 +133,10 @@ def _normalize(obj):
 
 
 LOGISTICS = {
-    "en": "I live in Karlsruhe and hold a valid German residence and work permit. I am currently serving my notice "
-          "period; my last working day is 15 December 2026. I would welcome the opportunity to discuss the role with you.",
-    "de": "Ich lebe in Karlsruhe und habe eine gültige Aufenthalts- und Arbeitserlaubnis für Deutschland. Aktuell befinde "
-          "ich mich in der Kündigungsfrist, mein letzter Arbeitstag ist der 15.12.2026. Über ein persönliches Gespräch "
+    "en": "I live in Karlsruhe and hold a valid German residence and work permit. I am available to start "
+          "immediately. I would welcome the opportunity to discuss the role with you.",
+    "de": "Ich lebe in Karlsruhe und habe eine gültige Aufenthalts- und Arbeitserlaubnis für Deutschland. Ich bin ab sofort "
+          "verfügbar. Über ein persönliches Gespräch "
           "freue ich mich sehr.",
 }
 
@@ -239,8 +239,8 @@ def render_note(job, t, files, flags):
               "| Phone / Email | see the standard answers block in the digest email |",
               "| LinkedIn | https://linkedin.com/in/kranti-chavan-84a155191 |",
               "| Work permit for Germany | Yes — valid residence & work permit, no sponsorship required |",
-              "| Earliest start date | 16.12.2026 (serving notice, last working day 15.12.2026) |",
-              "| Notice period | Serving notice, last working day 15.12.2026 |",
+              "| Earliest start date | Immediately (left Rockwell on 11.12.2026) |",
+              "| Notice period | None (available immediately) |",
               "| Years of experience | 5+ years (SAP Commerce Cloud / Hybris since 2020) |",
               "| Languages | English C2, German B1 (improving), Hindi & Marathi native |",
               "| Willing to relocate / work mode | Remote, hybrid or on-site anywhere in Germany |",
@@ -303,7 +303,7 @@ def _make_one(job, master, today, force, made):
         company=job["company"], location=job["location"], lang="German" if german else "English",
         description=(job.get("description") or "")[:3000],
         de_rule=('the same structure as cover_en, written in professional German (Sie-Form), subject "Bewerbung als <Titel>", '
-                 'logistics mentions "letzter Arbeitstag 15.12.2026"' if german else '{}')))
+                 'logistics mentions "ab sofort verfügbar"' if german else '{}')))
     if not t:
         return 0
     t = validate(master, _normalize(t))

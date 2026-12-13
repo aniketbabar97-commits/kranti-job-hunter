@@ -130,9 +130,9 @@ def answers(kit, lang):
         (r"\bcountry\b|\bland\b", "Germany" if lang == "en" else "Deutschland"),
         (r"salary|gehalt|vergütung|compensation", sal_num),
         (r"earliest|start.?date|eintritt|verfügbar|available|availability|starttermin|ab wann|when can you start|"
-         r"frühest|(kannst|können|könnten) (du|sie) (bei uns )?(starten|anfangen|beginnen)", "16.12.2026"),
-        (r"notice|kündigungsfrist", "Serving notice, last working day 15.12.2026" if lang == "en"
-         else "Gekündigt, letzter Arbeitstag 15.12.2026"),
+         r"frühest|(kannst|können|könnten) (du|sie) (bei uns )?(starten|anfangen|beginnen)", __import__("helper.answers", fromlist=["x"]).start_date()),
+        (r"notice|kündigungsfrist", "None, available immediately" if lang == "en"
+         else "Keine, ab sofort verfügbar"),
         (r"how did you hear|wie (sind sie|bist du).*aufmerksam|aufmerksam geworden|quelle|source|herkunft\\b", "Job board / LinkedIn"),
         (r"work.?permit|arbeitserlaubnis|visa|sponsorship", "Valid German residence & work permit, no sponsorship needed"),
     ]
