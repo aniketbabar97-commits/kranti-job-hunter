@@ -1266,3 +1266,8 @@ I read `helper/CLAUDE_CODE_APPLY.md` and `helper/PLAYBOOK.md` in full and loaded
 The likely reason is that the queue has no pending jobs. The two modified application files in `git status` (`applications/2026-12-10-…` and `applications/2026-12-12-…`) were already in the working tree before this run. I didn't check whether they're related.
 
 To get jobs queued, the usual step is to run the job-collection or nightly step that populates the queue, then re-run this. I can do that if you tell me which command you use.
+The queue is empty, so I applied to 0 jobs. `python -m helper.claude_jobs next 1` returned `[]` on the first call, which is the stop condition you set.
+
+I read `helper/CLAUDE_CODE_APPLY.md`, loaded the applicant facts, and read the start of `helper/PLAYBOOK.md`. I didn't open any browser tabs or submit anything. Nothing was logged or changed.
+
+If you expected jobs to be queued, check that the job list was refreshed or exported for this run and try again.
