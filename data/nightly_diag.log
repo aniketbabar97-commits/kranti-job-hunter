@@ -2066,3 +2066,11 @@ I did not spawn any agents and did not switch the nightly model; CLAUDE.md still
 - **AAVIL Inc, SAP Business Analyst:** Also India-remote. Not a fit, nothing sent. This was the fourth job, and the queue was empty after it.
 
 I also added a playbook lesson for each job (`learn`). Several posts in the queue are not a fit for a Karlsruhe applicant, so the queue needs better filtering on location. I didn't work through the rest of `PLAYBOOK.md`, which was truncated after line 484, because the systems I needed were LinkedIn posts, which I read in full.
+[Sun 12/13/2026  6:25:07.30] batch 3 exit 0 
+The queue is empty, so I applied to 0 jobs.
+
+I read `helper/CLAUDE_CODE_APPLY.md` and `helper/PLAYBOOK.md` in full, then ran `python -m helper.claude_jobs facts` and `python -m helper.claude_jobs next 1`. The `next 1` call returned `[]`, which is the stop condition you set, so I stopped before opening any browser tab or submitting anything.
+
+I made no file changes and no `done`, `answer`, or `learn` entries. The two modified files under `applications/` in the git status were already there before this run, and I left them alone.
+
+If you expected jobs in the queue, check whether the batch was already consumed or whether the queue needs refilling, then run the apply again.
