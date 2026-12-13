@@ -95,6 +95,12 @@ def next_jobs(n=1, peek=False):
     from hunter.kit import salary_answer
     state = _state()
     out = []
+    from hunter import fit
+    today = time.strftime("%Y-%m-%d")
+    done_today = sum(1 for v in state.values() if v.get("status") == "confirmed" and v.get("ts", "").startswith(today))
+    if done_today >= fit.DAILY_MAX:
+        return out  # daily limit reached: quality over quantity
+    n = min(n, fit.DAILY_MAX - done_today)
     applied_keys = set()  # same company + title already applied via another portal -> skip the duplicate
     for kit in queue():
         if state.get(_id(kit), {}).get("status") == "confirmed":
@@ -106,6 +112,9 @@ def next_jobs(n=1, peek=False):
         j = kit["job"]
         # finished ones never again; parked ones only in a later run (not again within 6 h)
         d = state.get(_id(kit), {})
+        from hunter import fit
+        if not fit.ok(j["title"]):
+            continue  # strict: only real-fit roles
         only = os.environ.get("APPLY_ONLY")  # e.g. "sap commerce|hybris|sap cx": focus run on these titles
         if only and not re.search(only, j["title"], re.I):
             continue

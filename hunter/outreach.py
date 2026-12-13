@@ -269,6 +269,9 @@ def prepare(jobs, cfg, today=None):
         if left <= 0:
             break
         # website first, email after: HR must find the application in their system when the email arrives
+        from hunter import fit
+        if not fit.ok(job.get("title", "")):
+            continue  # strict: only real-fit roles
         if job["score"] < s["min_score"] or not applied.website_done(job, web) or not job.get("letters"):
             continue
         ck = _company_key(job)
