@@ -19,13 +19,15 @@ ROOT = Path(__file__).resolve().parent.parent
 FILE = ROOT / "data" / "responses.json"
 log = logging.getLogger(__name__)
 
-INTERVIEW = re.compile(r"vorstellungsgespräch|kennenlern|einladung|interview|termin(vorschlag|e)?\b|gespräch vereinbaren|"
-                       r"telefonat|video ?call|teams-|zoom|calendly|next steps?|nächste[nr]? schritt|availability|"
-                       r"verfügbarkeit|schedule a (call|chat)|meet you", re.I)
-REJECT = re.compile(r"leider|absage|nicht berücksichtig|nicht weiter berücksichtig|anderen? (kandidat|bewerber)|"
+INTERVIEW = re.compile(r"vorstellungsgespräch|kennenlerngespräch|einladung (zu|zum|für)|terminvorschlag|gespräch vereinbaren|"
+                       r"telefonat|video ?call|calendly|schedule a (call|chat)|invite you|invitation to|"
+                       r"interview (on|am|invitation|einladung)|lernen sie .{0,30}kennen|lernen dich .{0,30}kennen", re.I)
+REJECT = re.compile(r"leider|absage|rückmeldung zu|feedback zu|update zu ihrer bewerbung|nicht in die engere wahl|"
+                    r"kein(e)? interesse|nicht weiter verfolg|we have reviewed your application|not selected|"
+                    r"nicht berücksichtig|nicht weiter berücksichtig|anderen? (kandidat|bewerber)|"
                     r"entschieden,? (uns )?für|unfortunately|regret|not (to )?(move|proceed)|other candidates?|"
                     r"decided to (pursue|move forward with)|position has been filled|stelle (ist )?bereits besetzt", re.I)
-RECEIPT = re.compile(r"eingangsbestätigung|^(ihre|deine) bewerbung\b|^bewerbung bei|your application (at|to)\b|"
+RECEIPT = re.compile(r"eingangsbestätigung|^(ihre|deine) bewerbung(?![a-zäöüß])|^bewerbung bei|your application (at|to)\b|"
                      r"eingang deiner bewerbung|eingetroffen|automati(c|sche) (reply|antwort)|vielen dank für deine bewerbung|"
                      r"^[\w .-]+: (deine|ihre) bewerbung|(deine|ihre) bewerbung .{0,80}(erhalten|eingegangen)|bei uns eingegangen|eingang ihrer bewerbung|bewerbung erhalten|received your application|"
                      r"thank you for (your )?appl|vielen dank für ihre bewerbung|application (has been )?received", re.I)
@@ -38,6 +40,8 @@ ALERT = re.compile(r"\d+ strong · |new jobs — |jobs? matching your|saved sear
                    r"sign in and continue|ausbildungsplatz", re.I)
 SKIP_FROM = re.compile(r"linkedin\.com|indeed\.|xing\.com|stepstone|glassdoor|noreply@github|google\.com|"
                        r"arbeitsagentur|newsletter|marketing", re.I)
+JUNK_KEYS = {"senior", "junior", "sap", "see", "linkedin", "java", "software", "developer", "consultant", "digital", "global",
+             "german", "germany", "team", "group", "the", "business", "data", "cloud", "commerce", "online", "systems", "solutions"}
 LEGAL = re.compile(r"\b(gmbh|ag|se|kg|co|mbh|ltd|inc|llc|group|gruppe|deutschland|germany|holding|& co)\b", re.I)
 
 
@@ -64,9 +68,23 @@ def _companies():
     keys = {}
     for n in names:
         core = re.sub(r"[^a-z0-9äöüß ]", " ", LEGAL.sub(" ", n.lower())).split()
-        if core and len(core[0]) >= 4:
+        if core and len(core[0]) >= 4 and core[0] not in JUNK_KEYS and n.lower() not in ("see posting", "linkedin recruiter post"):
             keys[core[0]] = n
     return keys, domains
+
+
+def _bounce(body, subject=""):
+    """A delivery-failure mail names the address that bounced: mark that outreach entry so nobody waits for a reply."""
+    addrs = set(re.findall(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+", f"{subject}\n{body[:4000]}".lower()))
+    ledger = outreach.load()
+    hit = False
+    for v in ledger.values():
+        if v.get("to", "").lower() in addrs and v.get("status") in ("sent", "replied"):
+            v["status"], v["bounced"] = "bounced", date.today().isoformat()
+            hit = True
+    if hit:
+        outreach.save(ledger)
+    return hit
 
 
 def _text(msg):
@@ -87,7 +105,7 @@ def classify(subject, body):
     if ALERT.search(subject):
         return "alert"
     if RECEIPT.search(text) and not INVITE.search(text):  # receipts often say "next steps" / "Termin" in passing
-        return "rejection" if REJECT.search(text) and not RECEIPT.search(subject) else "received"
+        return "rejection" if REJECT.search(body[:3000]) else "received"
     if INTERVIEW.search(text) and not REJECT.search(text):
         return "interview"
     if REJECT.search(text):
@@ -120,9 +138,14 @@ def scan(days=60):
             if not mid or mid in known:
                 continue
             sender = parseaddr(h.get("From", ""))[1].lower()
+            subject = str(make_header(decode_header(h.get("Subject", ""))))
+            if re.match(r"(mailer-daemon|postmaster)@", sender or ""):  # delivery failure: mark the ledger entry
+                typ, full = imap.fetch(num, "(BODY.PEEK[])")
+                _bounce(_text(email.message_from_bytes(full[0][1])), subject)
+                known[mid] = {"date": date.today().isoformat(), "company": "", "category": "bounce", "subject": subject[:140]}
+                continue
             if not sender or SKIP_FROM.search(sender) or sender == user.lower():
                 continue
-            subject = str(make_header(decode_header(h.get("Subject", ""))))
             domain = sender.split("@")[-1]
             company = domains.get(domain) or next((n for k, n in keys.items() if k in domain), None)
             if not company:

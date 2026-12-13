@@ -58,6 +58,15 @@ def website_done(job, data):
     Jobs that can only be applied to by email (no web form anywhere) are always ready."""
     if job.get("channel") == "email":
         return True
+    try:  # the PC parked it because the page offers only an email address -> email is the channel
+        import json
+        runs = json.loads((ROOT / "data" / "claude_runs.json").read_text(encoding="utf-8"))
+        for u in (job.get("url"), job.get("direct_url")):
+            r = runs.get(u or "")
+            if r and r.get("status") == "parked" and re.search(r"email[- ]only|email route|apply by mail|by email", r.get("note", ""), re.I):
+                return True
+    except Exception:
+        pass
     return bool({_url(job.get("url")), _url(job.get("direct_url"))} & data["web"])
 
 

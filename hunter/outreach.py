@@ -37,7 +37,7 @@ BAD_DOMAIN = re.compile(r"(arbeitsagentur\.de|example\.(com|org|de)|sentry|wixpr
                         r"\.(png|jpe?g|gif|svg|webp)$)", re.I)
 FREEMAIL = re.compile(r"^(gmail|googlemail|outlook|hotmail|live|yahoo|gmx|web|t-online|icloud|aol|freenet|posteo)\.", re.I)
 GENERIC = re.compile(r"^(info|kontakt|contact|office|mail|hallo|hello|hi|team|welcome|zentrale)$", re.I)
-GOOD_LOCAL = re.compile(r"(bewerb|career|karriere|jobs?|recruit|talent|hr|personal|people|apply|application)", re.I)
+GOOD_LOCAL = re.compile(r"(bewerb|career|karriere|jobs?|recruit|talent|^hr|^personal|people|apply|application)", re.I)
 
 
 def _settings(cfg):
@@ -66,9 +66,22 @@ def save(ledger):
     LEDGER.write_text(json.dumps(ledger, indent=1, ensure_ascii=False, sort_keys=True), encoding="utf-8")
 
 
+def _parked_note(job):
+    """The PC parks jobs whose page only offers an email address and writes that address in the note."""
+    try:
+        runs = json.loads((LEDGER.parent / "claude_runs.json").read_text(encoding="utf-8"))
+    except Exception:
+        return ""
+    for u in (job.get("url"), job.get("direct_url")):
+        r = runs.get(u or "")
+        if r and r.get("status") == "parked" and re.search(r"mail", r.get("note", ""), re.I):
+            return r["note"]
+    return ""
+
+
 def pick_email(job):
     """Best application address named in the posting, or None."""
-    found = list(dict.fromkeys(EMAIL_RE.findall(f"{job.get('contact', '')} {job.get('description', '')}")))
+    found = list(dict.fromkeys(EMAIL_RE.findall(f"{job.get('contact', '')} {job.get('description', '')} {_parked_note(job)}")))
     ok = [e.strip(".").lower() for e in found
           if not BAD_LOCAL.match(e.split("@")[0]) and not BAD_DOMAIN.search(e.split("@")[1])]
     if not ok:
@@ -270,8 +283,8 @@ def prepare(jobs, cfg, today=None):
             break
         # website first, email after: HR must find the application in their system when the email arrives
         from hunter import fit
-        if not fit.ok(job.get("title", "")):
-            continue  # strict: only real-fit roles
+        if not fit.ok(job.get("title", "")) or not fit.company_ok(job.get("company")):
+            continue  # strict: only real-fit roles at real companies
         if (job["score"] < s["min_score"] and not fit.core(job.get("title", ""))) or not applied.website_done(job, web) or not job.get("letters"):
             continue
         ck = _company_key(job)
@@ -356,7 +369,9 @@ def sync():
                 imap.select(f'"{all_box}"', readonly=True)
                 domain = v["to"].split("@")[1]
                 who = v["to"] if FREEMAIL.search(domain) else domain  # gmail.com etc.: only that person
-                typ, data = imap.search(None, "X-GM-RAW", f'"from:{who} after:{since} -in:sent"')
+                typ, data = imap.search(None, "X-GM-RAW", f'"from:{who} after:{since} -in:sent -from:mailer-daemon -from:postmaster -from:noreply -from:no-reply '
+                                            f'-subject:\\"bewerbung erhalten\\" -subject:\\"received your application\\" '
+                                            f'-subject:\\"thank you for your application\\" -subject:\\"automatische antwort\\""')
                 if typ == "OK" and data and data[0].split():
                     v["status"], v["replied"] = "replied", date.today().isoformat()
         imap.logout()
