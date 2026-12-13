@@ -242,6 +242,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 - LinkedIn link has no apply URL: jobs.cegeka.de/vacancy/?search=<kw> lists jobs; accept cookies, form is inline iframe #JobCenter (Anrede, DOB, name, email, phone, note, CV browse, 'Weiteres Dokument' type Sonstiges = cover letter, consent). Datepicker popup clears DOB if you click a day: type TT.MM.JJJJ then Tab. Success 'Vielen Dank fÃ¼r Ihre Bewerbung!'.
 
 ## LinkedIn recruiter post
+- Scraped 'job' can be a third-party recommendation post about another candidate (open to work); no employer or apply route -> park, no email.
 - Alexia Bovy-style multi-role posts: Guidewire/insurance BA roles in the text, no application email; skip when the post is not SAP Commerce.
 - Check the location line before sending: India-only remote roles are not a fit for a Karlsruhe applicant; park without an email so nothing is sent.
 - Post text lists the application email; read it via regex on document.body.innerText and park with 'email: <addr>'. Post URL may redirect to a feed share URL; the content is the same.s
