@@ -2170,3 +2170,7 @@ Two judgment calls to check:
 - I did not send any emails from the LinkedIn posts, even though two listed application addresses, because both roles are outside her target (India-only, US-based).
 
 The job list is empty now, so there's nothing queued for the next run.
+[Sun 12/13/2026 12:45:10.74] batch 2 exit 0 
+I didn't apply to any jobs. The queue was empty on the first `next 1` call, so the run stopped there, as your instructions say.
+
+I loaded Kranti's facts with `python -m helper.claude_jobs facts` and loaded the Playwright browser tools, but no browser session was started because there was no job to work on. Nothing was submitted, logged, or changed. The three application JSON files that were already modified in the working tree at session start are untouched by this run.
