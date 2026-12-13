@@ -1,13 +1,13 @@
-# Job record — every job sent (3853)
+# Job record — every job sent (3858)
 
 _Updated 2026-12-13. Grouped like the email: language → fit score; newest first inside each group. Use Ctrl+F / ⌘F to search, or open [the raw CSV](data/jobs_log.csv) in Excel. Mark applications in [APPLIED.md](APPLIED.md)._
 
-- [🇬🇧 English-speaking jobs (2042)](#english)
-- [🇩🇪 German-speaking jobs (1811)](#german)
+- [🇬🇧 English-speaking jobs (2046)](#english)
+- [🇩🇪 German-speaking jobs (1812)](#german)
 
 <a id="english"></a>
 
-## 🇬🇧 English-speaking jobs (2042)
+## 🇬🇧 English-speaking jobs (2046)
 
 ### 🎯 Strong match (70)
 
@@ -364,7 +364,7 @@ _Updated 2026-12-13. Grouped like the email: language → fit score; newest firs
 | 60 | ⏳ open 64 days | [E-Commerce Webdeveloper Shopify](https://www.linkedin.com/jobs/view/4468994031) | Kijimea (SYNformulas GmbH) | Munich, Bavaria, Germany |  | Linkedin | 2026-10-10 |  | Shopify web development role on an adjacent e-commerce platform, though she specializes in Java/SAP Commerce. |
 | 60 | ⏳ open 64 days | [Product Owner:in Digitale Kundenlösungen (m/w/d)](https://de.indeed.com/viewjob?jk=5c1d1f0fe80eebb0) | HÖRMANN | Steinhagen, NW, Germany |  | Indeed | 2026-10-10 | ✅ Applied | Product Owner role for digital customer solutions matching her adjacent interests, but requires fluent German. |
 
-### 👀 Worth a look (1096)
+### 👀 Worth a look (1097)
 
 | Score | Age | Job | Company | Location | Remote | Source | Found | Status | Why |
 |---:|---|---|---|---|---|---|---|---|---|
@@ -391,6 +391,7 @@ _Updated 2026-12-13. Grouped like the email: language → fit score; newest firs
 | 35 | 2–3 days | [CRM Consultant / Groei door naar SAP CX Consultant bij Aiden](https://www.linkedin.com/jobs/view/4499687689) | Aiden | North Brabant, Netherlands |  | Linkedin | 2026-12-10 |  | SAP CX consultancy opportunity but located on-site in the Netherlands and outside candidate's primary market. |
 | 35 | 2–3 days | [QA Analyst - E-Commerce & Omnichannel H/F](https://www.linkedin.com/jobs/view/4500861290) | Christian Louboutin | Paris, Île-de-France, France |  | Linkedin | 2026-12-11 |  | E-commerce QA testing role located on-site in Paris. [capped: on-site outside Germany] |
 | 35 | 2–3 days | [E-commerce Consultant](https://www.linkedin.com/jobs/view/4498166079) | Solvisoft / Let IT work for you | Andelst, Gelderland, Netherlands |  | Linkedin | 2026-12-11 |  | E-commerce consultant role located in the Netherlands rather than Germany. [capped: on-site outside Germany] |
+| 35 | 2–3 days | [Senior IT Project Manager - Commercial Transformation & eCommerce (ERP Order-to-Cash) in Pharma](https://www.linkedin.com/jobs/view/4500814501) | Fusion Consulting | Warsaw, Mazowieckie, Poland |  | Linkedin | 2026-12-13 |  | IT project management role outside Germany focusing on high-level transformation and Order-to-Cash rather than hands-on technical development. [capped: on-site outside Germany] |
 | 30 | 2–3 days | [Ecommerce/marketplace manager](https://www.linkedin.com/jobs/view/4498770196) | husky | Prague, Czech Republic |  | Linkedin | 2026-12-10 |  | Marketplace manager position, no technical development required. |
 | 30 | 2–3 days | [HEAD OF E-COMMERCE & CRM](https://www.linkedin.com/jobs/view/4498726445) | GripGrab | Ballerup Municipality, Capital Region of Denmark, Denmark |  | Linkedin | 2026-12-10 |  | Head of e‑commerce & CRM is a senior business‑leadership role, not a developer role. |
 | 55 | 4–7 days | [Senior Product Manager, Rx eCommerce (m/f/d)](https://www.linkedin.com/jobs/view/4497977195) | Redcare Pharmacy | Berlin, Berlin, Germany |  | Linkedin | 2026-12-09 |  | Senior product manager role, limited technical match |
@@ -1465,16 +1466,18 @@ _Updated 2026-12-13. Grouped like the email: language → fit score; newest firs
 | 35 | ⏳ open 122 days | [SENIOR SAP COMMERCE CLOUD (HYBRIS) DEVELOPER - L3 CONSULTANT](https://jobs.smartrecruiters.com/BoschGroup/744000143404389) | Bosch | San Francisco, cr |  | Bosch careers | 2026-10-17 |  | Senior SAP Commerce Cloud developer role, but located in Costa Rica / San Francisco rather than Germany or remote. [capped: on-site outside Germany] |
 | 30 | ⏳ open 1524 days | [Stage E-commerce](https://jobs.smartrecruiters.com/coolblue/743999856780571) | Coolblue | Rotterdam, nl |  | Coolblue careers | 2026-10-25 |  | General e‑commerce internship, lacks technical depth matching candidate. |
 
-### 🗂 Low match (titles only) (601)
+### 🗂 Low match (titles only) (604)
 
 | Score | Age | Job | Company | Location | Remote | Source | Found | Status | Why |
 |---:|---|---|---|---|---|---|---|---|---|
+| 10 | 🆕 ≤1 day | [[Post] ... job as a Senior SAP Commerce (Hybris) Developer. With 12 years of professional softwar…](https://www.linkedin.com/posts/igor-woloszyn_miko%C5%82aj-is-a-fantastic-professional-and-a-activity-7536380185126969344-TInB) | Igor Woloszyn CBAP®, CCBA® |  |  | LinkedIn post | 2026-12-13 |  | LinkedIn post by an individual seeking a job rather than a concrete job vacancy. |
 | 0 | 🆕 ≤1 day | [[Post] The Herald: Online Review and Reputation Management / Spartacus spartacusbot.com ... looki…](https://www.linkedin.com/posts/spartacusbot_the-ranker-seo-and-answer-engine-rankings-activity-7535701404976439296-b99U) | LinkedIn recruiter post |  |  | LinkedIn post | 2026-12-12 |  | Promotional or bot post that does not contain a concrete job opening. |
 | 25 | 2–3 days | [Digital Performance Strategist - Clienti Ecommerce -  Full remote - Digital Agency](https://www.linkedin.com/jobs/view/4501506014) | LHH | Milan, Lombardy, Italy | 🏠 | Linkedin | 2026-12-11 |  | Non-technical digital performance and marketing role focused on e-commerce clients. |
 | 25 | 2–3 days | [Head of Ecommerce](https://www.linkedin.com/jobs/view/4501392007) | Honeybalm | Eindhoven, North Brabant, Netherlands |  | Linkedin | 2026-12-11 |  | Non-technical commercial e-commerce leadership role rather than backend development. |
 | 25 | 2–3 days | [[Post] We Are Hiring / Salesforce Commerce Cloud (SFCC) B2C Developer Experience: 5+ Years ⏳ Noti…](https://www.linkedin.com/posts/macronix-services-private-limited_hiring-sfcc-salesforcecommercecloud-activity-7535585712792924160-e_hM) | MACRONIX |  |  | LinkedIn post | 2026-12-11 |  | This is a LinkedIn post for a Bangalore-based SFCC developer requiring an immediate notice period. [capped: outside Europe] |
 | 20 | 2–3 days | [Coördinator eCommerce](https://www.linkedin.com/jobs/view/4501344937) | Dixon & Company | Antwerp, Flemish Region, Belgium |  | Linkedin | 2026-12-12 |  | Non-technical eCommerce coordinator role located outside Germany in Belgium. |
 | 20 | 2–3 days | [Responsable e-commerce](https://www.linkedin.com/jobs/view/4500127293) | JOB-STAGING | Vannes, Brittany, France |  | Linkedin | 2026-12-13 |  | Non-technical e-commerce management role located on-site in France, unrelated to SAP Commerce development. |
+| 20 | 2–3 days | [Ecommerce Manager](https://www.linkedin.com/jobs/view/4501367562) | Almanac Hotels | Prague, Czech Republic |  | Linkedin | 2026-12-13 |  | Non-technical hotel e-commerce operational role located on-site in Prague. |
 | 10 | 2–3 days | [Arkatare Administrative — Viva Fresh Store](https://www.talenta.jobs/jobs/arkatare-administrative-J508ZCXt) | see posting |  |  | Career site (company site) | 2026-12-11 |  | The position is located on-site in Albania with no option for remote employment in Germany. |
 | 10 | 2–3 days | [[Post] SAP Commerce Cloud Hiring Trends and 2027 Readiness](https://www.linkedin.com/posts/gaurangkotecha_i-spent-an-hour-this-morning-reading-sap-activity-7536093616918695936-gLld) | LinkedIn recruiter post |  |  | LinkedIn post | 2026-12-11 |  | This is an informational industry post discussing hiring trends rather than a concrete job vacancy. |
 | 10 | 2–3 days | [Alternance Webmaster e-commerce -](https://www.linkedin.com/jobs/view/4501502165) | OpenClassrooms | Ploeren, Brittany, France |  | Linkedin | 2026-12-12 |  | Apprenticeship webmaster position in France, not relevant to an experienced SAP backend engineer. |
@@ -1503,6 +1506,7 @@ _Updated 2026-12-13. Grouped like the email: language → fit score; newest firs
 | 10 | 4–7 days | [Lead AI Engineer (m/w/d)](https://de.indeed.com/viewjob?jk=697e5619bb7998e7) | camPoint AG | Seligenstadt, HE, Germany |  | Indeed | 2026-12-08 |  | Lead AI Engineer role is unrelated to e‑commerce or SAP Commerce. |
 | 10 | 4–7 days | [[Post] SFCC Lead - Salesforce Commerce Cloud Knoxville TN](https://www.linkedin.com/posts/rajendrasai-k-529413161_hiring-sfcc-salesforcecommercecloud-activity-7533659268319817728-kww9) | LinkedIn recruiter post |  |  | LinkedIn post | 2026-12-08 |  | SFCC lead role located in the US, outside candidate’s preferred geography. |
 | 25 | 4–7 days | [Application Support Specialist - SAP CPQ (f/m/d)](https://www.linkedin.com/jobs/view/4499411077) | Hexagon AB | Greater Barcelona Metropolitan Area |  | Linkedin | 2026-12-08 |  | It focuses on SAP CPQ support, not SAP Commerce Cloud, and is based in Barcelona, outside the candidate’s preferred location. |
+| 25 | 4–7 days | [E-commerce Project Coordinator](https://www.linkedin.com/jobs/view/4491512194) | ONLY BRAND HOUSE | Brande, Central Denmark Region, Denmark |  | Linkedin | 2026-12-13 |  | Non-technical e-commerce project coordination role located on-site in Denmark. |
 | 20 | 4–7 days | [[Post] Hiring: Senior SFCC Full-Stack Developer Knoxville, TN Experience: 10+ Years We are lookin…](https://www.linkedin.com/posts/shashank-jaiswal-ba3820178_c2c-w2-sfcc-activity-7534268345827725312-3f-b) | Shashank Jaiswal |  |  | LinkedIn post | 2026-12-07 |  | Senior SFCC developer role located in the United States, outside her target region. |
 | 15 | 4–7 days | [Quality Engineer, Aggregates Ecommerce & Digital Channel Operations](https://www.linkedin.com/jobs/view/4497150261) | Metso | Espoo, Uusimaa, Finland |  | Linkedin | 2026-12-11 |  | On-site quality engineering position located in Finland, outside target location. |
 | 10 | 4–7 days | [Jr. Credit Analyst - Kreditsachbearbeiter:in (m/f/d) FR/NL](https://de.indeed.com/viewjob?jk=bce7a8d31a0dbf5b) | YouLend | Berlin, BE, Germany |  | Indeed | 2026-12-08 |  | Junior credit‑analysis position in fintech, unrelated to e‑commerce development. |
@@ -2073,13 +2077,13 @@ _Updated 2026-12-13. Grouped like the email: language → fit score; newest firs
 
 <a id="german"></a>
 
-## 🇩🇪 German-speaking jobs (1811)
+## 🇩🇪 German-speaking jobs (1812)
 
 ### 🎯 Strong match (99)
 
 | Score | Age | Job | Company | Location | Remote | Source | Found | Status | Why |
 |---:|---|---|---|---|---|---|---|---|---|
-| 85 | 🆕 ≤1 day | [Senior SAP Commerce Cloud/Hybris Developer (all genders)](https://www.google.com/goto?url=CAESfwHEIkXXxzM2txmAki9iYwOEatUcYwlmsWuQK6f-Z4gjKdoRGWVikXxLsjs-DgCyLMEQ2dzbUbroo4nBiJre5FV1ZyXIdMEzg9Idjf_SGp556rQVSx2pIGCrqNWUoWQQdYmadQXEpt_5TnRQ8qpUNIoLFx1gyLUJRcQFM-lQ5pQ&gsessionid=gPdFBCy15TlTI_3XTQ9uB1jLdI1IUfyO9pm1VWphk0F1vVriRU60LA) | see posting |  | 🏠 | Career site (company site) | 2026-12-13 |  | Strong match for a Senior SAP Commerce Cloud developer offering 100% remote work in Germany, with German-language requirements. |
+| 85 | 🆕 ≤1 day | [Senior SAP Commerce Cloud/Hybris Developer (all genders)](https://www.google.com/goto?url=CAESfwHEIkXXxzM2txmAki9iYwOEatUcYwlmsWuQK6f-Z4gjKdoRGWVikXxLsjs-DgCyLMEQ2dzbUbroo4nBiJre5FV1ZyXIdMEzg9Idjf_SGp556rQVSx2pIGCrqNWUoWQQdYmadQXEpt_5TnRQ8qpUNIoLFx1gyLUJRcQFM-lQ5pQ&gsessionid=gPdFBCy15TlTI_3XTQ9uB1jLdI1IUfyO9pm1VWphk0F1vVriRU60LA) | see posting |  | 🏠 | Career site (company site) | 2026-12-13 | ✅ Applied | Strong match for a Senior SAP Commerce Cloud developer offering 100% remote work in Germany, with German-language requirements. |
 | 85 | 4–7 days | [Jobs Spring Ostwestfalen-Lippe - job.nw.de](https://job.nw.de/jobs/spring-in-ostwestfalen-lippe) | see posting |  |  | Career site (company site) | 2026-12-07 |  | SAP Commerce Cloud developer position in Germany, German language required. |
 | 85 | 7+ days | [302 Jobs für E-Commerce in Baden-Württemberg (Bundesland)](https://www.arbeitsagentur.de/jobsuche/suche?suchbereich=jobs&was=E-Commerce&wo=Baden-W%C3%BCrttemberg%20(Bundesland)) | see posting |  |  | Career site (company site) | 2026-12-05 |  | Senior SAP Commerce Cloud/Hybris developer role in Baden‑Württemberg, but German language is required. |
 | 95 | 7+ days | [3097+ Ai First Tech Lead Mwd Plattform Engineering Karlsruhe ...](https://karlsruhe.de.expertini.com/jobs/in/ai-first-tech-lead-mwd-plattform-engineering-karlsruhe-jacob-elektronik-gmbh/) | see posting |  |  | Career site (company site) | 2026-12-03 |  | Hybris developer role in Karlsruhe directly matches the candidate’s location and skill set. |
@@ -2278,7 +2282,7 @@ _Updated 2026-12-13. Grouped like the email: language → fit score; newest firs
 | 60 | ⏳ open 70 days | [Shopware Developer (m/w/d)](https://www.stepstone.de/stellenangebote--Shopware-Developer-m-w-d-Cologne-Webmatch-GmbH--11993092-inline.html) | Webmatch GmbH | Cologne |  | StepStone | 2026-10-18 |  | Shopware development is an adjacent e-commerce technology she could learn, though it centers on PHP rather than Java. |
 | 60 | ⏳ open 290 days | [Digital Business Consultant eCommerce (m/w/d)](https://brandung.jobs.personio.de/job/2546562) | brandung | Berlin |  | brandung careers | 2026-10-17 | ✅ Applied | Digital e‑commerce consultant role fits her expertise, yet German fluency is required. |
 
-### 👀 Worth a look (650)
+### 👀 Worth a look (651)
 
 | Score | Age | Job | Company | Location | Remote | Source | Found | Status | Why |
 |---:|---|---|---|---|---|---|---|---|---|
@@ -2931,6 +2935,7 @@ _Updated 2026-12-13. Grouped like the email: language → fit score; newest firs
 | 40 | ⏳ open 167 days | [Produktmanager (m/w/d) Search / Suche im E-Commerce (m/w/d)](https://karriere.hugendubel.de/jobposting/74450772af80c4abafabd3e0471017ece170ed440) | Hugendubel |  |  | Hugendubel careers | 2026-10-18 |  | Product manager search role in e-commerce, non-technical and outside her core engineering background. |
 | 50 | ⏳ open 639 days | [(Senior) Manager SAP CX Sales Portfolio (all genders)](https://jobs.porsche.com/index.php?ac=jobad&id=14340) | Porsche | Ludwigsburg, Düsseldorf, Frankfurt am Main, München, Wolfsburg, Berlin, Nürnberg, Dresden, Hamburg |  | Porsche careers | 2026-10-18 |  | Manager SAP CX Sales Portfolio role in Germany requiring business-level German. |
 | 50 | ⏳ open 639 days | [(Senior) Manager SAP CX Sales Portfolio (all genders)](https://jobs.porsche.com/index.php?ac=jobad&id=14340) | MHP (Ludwigsburg) | Ludwigsburg, Düsseldorf, Frankfurt am Main, München, Wolfsburg, Berlin, Nürnberg, Dresden, Hamburg |  | MHP (Ludwigsburg) careers | 2026-10-18 |  | Manager SAP CX Sales Portfolio role at MHP requiring fluent German. |
+| 35 | ⏳ open 2043 days | [PHP Developer Magento (w/m/d)](https://germantechjobs.de/job/brandung-GmbH--Co-KG-PHP-Developer-Magento-wmd) | brandung GmbH & Co. KG | Köln (office, German) |  | GermanTechJobs | 2026-12-13 |  | PHP/Magento development role rather than SAP/Java, requiring on-site presence in Cologne and German language. |
 | 35 | date unknown | [Senior SAP CX Consultant (all genders)](https://jobs.adesso-group.com/job-invite/7845/?locale=de_DE) | adesso | 51.2741473, 6.7683316 |  | adesso careers | 2026-11-17 |  | Senior SAP CX consulting role; technical but more advisory than pure development and likely needs fluent German. [capped: on-site outside Germany] |
 
 ### 🗂 Low match (titles only) (968)
