@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DIR = ROOT / "applications"          # kit notes (no personal contact data) — committed
 OUT = ROOT / "out"                   # PDFs with contact data/photo — git-ignored, emailed
 MIN_SCORE = 60   # we apply; rejecting is the hiring team's job
-MAX_PER_RUN = 15
+MAX_PER_RUN = 40  # never miss a fitting job
 log = logging.getLogger(__name__)
 
 # Technologies worth flagging if a letter mentions them but her CV doesn't.
@@ -117,6 +117,43 @@ def _call(prompt):
             except Exception as ex:
                 log.warning("kit via %s failed: %s", name, ex)
     return None
+
+
+CRITIC = """You are a strict German hiring manager for SAP Commerce Cloud teams AND an ATS keyword screener.
+Below is a DRAFT application (JSON) for the job. Score it 1-10 for: keyword match with the posting, concrete
+evidence (real projects, real tools), relevance of the first sentence, plain human tone (no AI buzzwords, no flattery),
+length, correct {lang}. Then REWRITE it so it would score 9-10: mirror the posting's exact keywords she truly has,
+open with the strongest match to the posting's main requirement, one concrete project detail per bullet, cut filler.
+TRUTH RULES stay absolute: use ONLY facts in the master CV; never add tools, numbers, employers or certificates;
+keep her own verbs; she is available immediately, lives in Karlsruhe, valid work permit; never mention her German level.
+Return the SAME JSON structure with every key kept, plus "review_score" (your score of the FINAL version) and
+"review_notes" (max 3 short points you fixed). JSON only.
+
+MASTER CV (YAML):
+{master}
+
+JOB: {title} at {company} ({location})
+POSTING:
+{description}
+
+DRAFT:
+{draft}"""
+
+
+def critique(t, job, master):
+    """Ask the model to review the draft like a hiring manager and return an improved version (truth-checked again)."""
+    try:
+        better = _call(CRITIC.format(
+            lang="German" if job.get("lang") == "de" else "English",
+            master=yaml.safe_dump(master, allow_unicode=True, sort_keys=False), title=job["title"],
+            company=job["company"], location=job.get("location", ""), description=(job.get("description") or "")[:3000],
+            draft=json.dumps(t, ensure_ascii=False)))
+        if better and all(k in better for k in ("headline", "summary", "cover_en")):
+            log.info("critic %s: %s/10 %s", job["title"][:40], better.get("review_score"), better.get("review_notes"))
+            return validate(master, _normalize(better))
+    except Exception as ex:
+        log.warning("critic skipped for %s: %s", job.get("title"), ex)
+    return t
 
 
 def _slug(text):
@@ -295,7 +332,9 @@ def make_kits(jobs, cv_text=None, today=None, force=False):
 
 def _make_one(job, master, today, force, made):
     """Create one kit; returns 1 if a new kit was made, else 0."""
-    if job["score"] < MIN_SCORE or job.get("applied") == "applied" or made >= MAX_PER_RUN:
+    from . import fit
+    if (job["score"] < MIN_SCORE and not fit.core(job.get("title", ""))) or job.get("applied") == "applied" \
+            or made >= MAX_PER_RUN:
         return 0
     slug = f"{today}-{_slug(job['company'])}-{_slug(job['title'])}"
     existing = sorted(DIR.glob(f"*-{_slug(job['company'])}-{_slug(job['title'])}.md"))
@@ -312,6 +351,7 @@ def _make_one(job, master, today, force, made):
     if not t:
         return 0
     t = validate(master, _normalize(t))
+    t = critique(t, job, master)  # second pass: strict hiring-manager review and rewrite
     out = OUT / slug
     out.mkdir(parents=True, exist_ok=True)
     htmls = [out / "Kranti_Chavan_CV.html"]
