@@ -1,0 +1,46 @@
+- generic [active] [ref=f26e1]:
+  - generic:
+    - alert
+    - alert
+  - generic [ref=f26e3]:
+    - generic [ref=f26e4]:
+      - banner [ref=f26e5]:
+        - generic:
+          - link "Zum Hauptinhalt":
+            - /url: "#skipContent"
+        - text: 
+        - navigation "Header" [ref=f26e6]:
+          - generic [ref=f26e8]:
+            - link [ref=f26e11] [cursor=pointer]:
+              - /url: https://www.orbis.de/
+              - img "ORBIS Group" [ref=f26e12]
+            - list [ref=f26e18]:
+              - listitem [ref=f26e19]:
+                - link "Unternehmen" [ref=f26e20] [cursor=pointer]:
+                  - /url: https://www.orbis.de/unternehmen/
+              - listitem [ref=f26e21]:
+                - link "SAP by ORBIS" [ref=f26e22] [cursor=pointer]:
+                  - /url: https://www.orbis.de/sap/
+              - listitem [ref=f26e23]:
+                - link "Microsoft by ORBIS" [ref=f26e24] [cursor=pointer]:
+                  - /url: https://www.orbis.de/microsoft/
+              - listitem [ref=f26e25]:
+                - link "Karriere" [ref=f26e26] [cursor=pointer]:
+                  - /url: https://www.orbis.de/karriere/
+          - generic [ref=f26e34]:
+            - generic:
+              - list:
+                - listitem
+      - main [ref=f26e36]:
+        - generic [ref=f26e37]:
+          - region "Zum Hauptinhalt"
+          - region "Stellenbewerbungsformular" [ref=f26e40]:
+            - generic [ref=f26e318]: Ihre Bewerbung wurde abgeschickt. Vielen Dank!
+            - generic [ref=f26e319]:
+              - button "Zurück zu den Stellenauflistungen" [ref=f26e320] [cursor=pointer]
+              - button "Profil anzeigen" [ref=f26e321] [cursor=pointer]
+    - contentinfo [ref=f26e123]:
+      - generic [ref=f26e124]:
+        - generic:
+          - generic:
+            - list

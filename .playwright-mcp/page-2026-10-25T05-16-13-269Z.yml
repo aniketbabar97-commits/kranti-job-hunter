@@ -1,0 +1,192 @@
+- generic [ref=f7e1]:
+  - generic [ref=f7e2]:
+    - banner [ref=f7e3]:
+      - link "Phoenix Contact" [ref=f7e4] [cursor=pointer]:
+        - /url: /de-de/
+        - img "Phoenix Contact"
+      - generic [ref=f7e5]:
+        - text:  
+        - list "Secondary Navigation" [ref=f7e6]:
+          - listitem [ref=f7e7]:
+            - generic [ref=f7e9]:
+              - textbox "Suchen" [ref=f7e10]
+              - button "Suchen" [ref=f7e11] [cursor=pointer]
+          - listitem [ref=f7e14]:
+            - generic "Deutschland" [ref=f7e17] [cursor=pointer]: 
+          - listitem [ref=f7e19]:
+            - link " Anmelden" [ref=f7e21] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=f7e22]: 
+              - strong [ref=f7e23]: Anmelden
+          - listitem [ref=f7e24]:
+            - link [ref=f7e25] [cursor=pointer]:
+              - /url: /product/comparison?_realm=de&_locale=de-DE
+              - generic [ref=f7e26]:
+                - generic [aria-hidden] [ref=f7e27]: "0"
+                - tooltip "Keine Produkte im Produktvergleich"
+          - listitem [ref=f7e31]:
+            - link "Keine Produkte im Warenkorb" [ref=f7e33] [cursor=pointer]:
+              - /url: /de-de/warenkorb
+              - generic [ref=f7e34]:
+                - generic [aria-hidden] [ref=f7e35]: "0"
+                - tooltip "Keine Produkte im Warenkorb"
+      - navigation [ref=f7e40]:
+        - list "Main Navigation" [ref=f7e41]:
+          - listitem [ref=f7e42]:
+            - generic [ref=f7e43]:
+              - link "Produkte" [ref=f7e44] [cursor=pointer]:
+                - /url: "#"
+              - text: 
+          - listitem [ref=f7e45]:
+            - generic [aria-hidden] [ref=f7e46]:
+              - link [ref=f7e47] [cursor=pointer]:
+                - /url: /de-de/industrien
+                - text: Industrien & Applikationen
+              - text: 
+          - listitem [ref=f7e48]:
+            - generic [aria-hidden] [ref=f7e49]:
+              - link [ref=f7e50] [cursor=pointer]:
+                - /url: /de-de/unternehmen
+                - text: Unternehmen
+              - text: 
+          - listitem [ref=f7e51]:
+            - generic [aria-hidden] [ref=f7e52]:
+              - link [ref=f7e53] [cursor=pointer]:
+                - /url: /de-de/karriere
+                - text: Karriere
+              - text: 
+          - listitem [ref=f7e54]:
+            - generic [aria-hidden] [ref=f7e55]:
+              - link [ref=f7e56] [cursor=pointer]:
+                - /url: /de-de/events-und-news
+                - text: Events & News
+              - text: 
+          - listitem [ref=f7e57]:
+            - generic [aria-hidden] [ref=f7e58]:
+              - link [ref=f7e59] [cursor=pointer]:
+                - /url: /de-de/service-und-support
+                - text: Service & Support
+              - text: 
+          - listitem [ref=f7e60]:
+            - generic [ref=f7e61]:
+              - link "Mein Phoenix Contact" [ref=f7e62] [cursor=pointer]:
+                - /url: /de-de/mein-phoenix-contact
+              - text: 
+    - generic [ref=f7e63]:
+      - generic [ref=f7e64]: 
+      - paragraph [ref=f7e67]:
+        - text: Die Inhalte, die Sie sich ansehen, sind maßgeschneidert für Deutschland.
+        - link "Inhalte für Indien ansehen" [ref=f7e68] [cursor=pointer]:
+          - /url: https://www.phoenixcontact.com/en-in/
+        - text: "|"
+        - link "Anderes Land auswählen" [ref=f7e69] [cursor=pointer]:
+          - /url: https://www.phoenixcontact.com/de-de/sprach-und-landerauswahl
+      - link "" [ref=f7e70] [cursor=pointer]:
+        - /url: "#"
+  - main [ref=f7e72]:
+    - list [ref=f7e75]:
+      - listitem [ref=f7e76]:
+        - link "Startseite" [ref=f7e77] [cursor=pointer]:
+          - /url: /de-de/
+      - listitem [ref=f7e78]:
+        - link " Unternehmen" [ref=f7e79] [cursor=pointer]:
+          - /url: /de-de/unternehmen
+      - listitem [ref=f7e80]:
+        - link " Karriere" [ref=f7e81] [cursor=pointer]:
+          - /url: /de-de/unternehmen/karriere
+      - listitem [ref=f7e82]:  Unsere aktuellen Jobs
+    - generic [ref=f7e83]:
+      - heading "Unsere aktuellen Jobs" [level=1] [ref=f7e85]
+      - paragraph [ref=f7e89]:
+        - text: Jetzt in
+        - strong [ref=f7e90]: 3 Minuten
+        - text: direkt bewerben.
+  - contentinfo [ref=f7e91]:
+    - complementary [ref=f7e92]:
+      - generic [ref=f7e93]:
+        - generic [ref=f7e94]: PHOENIX CONTACT Deutschland GmbH (Vertrieb)Phoenix Contact GmbH & Co. KG (Unternehmenszentrale)
+        - generic [ref=f7e95]: Flachsmarktstraße 8, D-32825 Blomberg
+        - generic [ref=f7e96]:
+          - link " Eine Frage stellen" [ref=f7e97] [cursor=pointer]:
+            - /url: /customer/askquestion?&_locale=de-DE&_realm=de
+            - generic [ref=f7e98]: 
+            - text: Eine Frage stellen
+          - link " +49 5235 3-12000" [ref=f7e99] [cursor=pointer]:
+            - /url: tel:+49 5235 3-12000
+            - generic [ref=f7e100]: 
+            - text: +49 5235 3-12000
+          - link " info@phoenixcontact.de" [ref=f7e101] [cursor=pointer]:
+            - /url: mailto:info@phoenixcontact.de
+            - generic [ref=f7e102]: 
+            - text: info@phoenixcontact.de
+    - generic [aria-hidden] [ref=f7e104]:
+      - generic [ref=f7e105]:
+        - link [ref=f7e106] [cursor=pointer]:
+          - /url: /de-de/
+          - text: © 2026 Phoenix Contact
+        - link [ref=f7e107] [cursor=pointer]:
+          - /url: /de-de/impressum
+          - text: Impressum
+        - link [ref=f7e108] [cursor=pointer]:
+          - /url: /de-de/rechtliche-hinweise
+          - text: Rechtliche Hinweise
+        - link [ref=f7e109] [cursor=pointer]:
+          - /url: /de-de/rechtliche-hinweise/datenschutz
+          - text: Datenschutz
+        - link [ref=f7e110] [cursor=pointer]:
+          - /url: /de-de/hinweisgebersystem
+          - text: Hinweisgebersystem
+        - link [ref=f7e111] [cursor=pointer]:
+          - /url: /de-de/digital-services-act
+          - text: Digital Services Act
+        - link [ref=f7e112] [cursor=pointer]:
+          - /url: "#"
+          - text: Privatsphäre Einstellungen
+      - button [ref=f7e116] [cursor=pointer]: Sagen Sie uns, was Sie denken
+  - generic [active]:
+    - generic:
+      - generic:
+        - button "Öffnen Privatsphäre-Einstellungen" [ref=f7e117] [cursor=pointer]
+        - dialog [ref=f7e124]:
+          - generic [ref=f7e128]:
+            - generic [ref=f7e130]:
+              - generic [ref=f7e131]:
+                - img "Phoenix Contact GmbH" [ref=f7e133]
+                - button "Sprache auswählen" [ref=f7e136] [cursor=pointer]
+              - heading "Phoenix Contact zum Thema Privatsphäre" [level=1] [ref=f7e143]
+              - generic [ref=f7e145]:
+                - paragraph [ref=f7e149]: Auf unserer Website und unseren Portalen setzen wir Cookies ein. Abhängig von ihrer Funktion und ihrem Einsatzzweck kann für den Einsatz bestimmter Technologien eine Einwilligung des Nutzers erforderlich sein. Wir setzen diese Technologien nur ein, wenn Sie zuvor Ihre Einwilligung hierzu erteilt haben. Informationen dazu können Sie den Detailinformationen entnehmen. Durch den Schieberegler und Informations-Button können Sie die Einstellungen ändern und/oder die jeweilige Datenverarbeitung ablehnen. Unbedingt erforderliche Cookies können Sie in den Datenschutzeinstellungen unserer Website nicht deaktivieren. Sie können diese Cookies aber jederzeit allgemein in Ihrem Browser deaktivieren.
+                - generic:
+                  - paragraph
+              - generic [ref=f7e150]:
+                - generic [ref=f7e151]:
+                  - link "Datenschutzhinweise" [ref=f7e152] [cursor=pointer]:
+                    - /url: https://www.phoenixcontact.com/corporate-data-protection
+                  - link "Impressum" [ref=f7e153] [cursor=pointer]:
+                    - /url: https://www.phoenixcontact.com/site-notice
+                - button "Detailinformationen" [ref=f7e155] [cursor=pointer]
+            - generic [ref=f7e158]:
+              - generic [ref=f7e161]:
+                - generic [ref=f7e162] [cursor=pointer]: Marketing
+                - switch "Marketing" [ref=f7e163] [cursor=pointer]
+              - generic [ref=f7e173]:
+                - generic [ref=f7e174] [cursor=pointer]: Statistiken
+                - switch "Statistiken" [ref=f7e175] [cursor=pointer]
+              - generic [ref=f7e185]:
+                - generic [ref=f7e186] [cursor=pointer]: Essenziell
+                - switch "Essenziell" [checked] [disabled] [ref=f7e187] [cursor=pointer]
+          - generic [ref=f7e196]:
+            - generic [ref=f7e198]:
+              - button "Auswahl zulassen" [ref=f7e199] [cursor=pointer]
+              - button "Nur Notwendiges" [ref=f7e200] [cursor=pointer]
+              - button "Alles erlauben" [ref=f7e201] [cursor=pointer]
+            - link "Powered by Usercentrics Consent Management" [ref=f7e203] [cursor=pointer]:
+              - /url: https://usercentrics.com/de/consent-management-platform-powered-by-usercentrics/?utm_source=banner_uc&utm_medium=referral&utm_content=v2
+  - generic:
+    - generic:
+      - region "Chat window":
+        - status [ref=f7e204]
+        - generic:
+          - status [ref=f7e205]
+          - button "Open chat" [ref=f7e206] [cursor=pointer]
+  - text: 

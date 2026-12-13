@@ -1,0 +1,44 @@
+- generic [ref=f8e2]:
+  - list [ref=f8e4]:
+    - listitem [ref=f8e5]:
+      - link [ref=f8e6] [cursor=pointer]:
+        - /url: https://choco.com
+        - img "Choco" [ref=f8e7]
+    - listitem [ref=f8e8]:
+      - link "Back to Choco’s Job Listings" [ref=f8e9] [cursor=pointer]:
+        - /url: /choco
+    - listitem
+  - generic [ref=f8e12]:
+    - heading "Senior Product Manager (E-Commerce)" [level=1] [ref=f8e14]
+    - generic [ref=f8e15]:
+      - generic [ref=f8e16]:
+        - generic [ref=f8e17]:
+          - heading "Location" [level=2] [ref=f8e18]
+          - paragraph [ref=f8e19]: Berlin
+        - generic [ref=f8e20]:
+          - heading "Employment Type" [level=2] [ref=f8e21]
+          - paragraph [ref=f8e22]: Full time
+        - generic [ref=f8e23]:
+          - heading "Location Type" [level=2] [ref=f8e24]
+          - paragraph [ref=f8e25]: Hybrid
+        - generic [ref=f8e26]:
+          - heading "Department" [level=2] [ref=f8e27]
+          - paragraph [ref=f8e28]: Product
+      - generic [ref=f8e29]:
+        - tablist [ref=f8e30]:
+          - tab "Overview" [ref=f8e31] [cursor=pointer]
+          - tab "Application" [selected] [ref=f8e32] [cursor=pointer]
+        - tabpanel "Application" [ref=f8e34]:
+          - paragraph [ref=f8e42]: Fetching application form
+  - contentinfo [ref=f8e43]:
+    - link "Learn more about Ashby" [ref=f8e44] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=f8e45]: Powered by
+      - img "Ashby" [ref=f8e46]
+    - paragraph [ref=f8e52]:
+      - link "Privacy Policy" [ref=f8e53] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=f8e54] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=f8e55] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

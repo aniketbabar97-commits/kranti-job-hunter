@@ -1,0 +1,415 @@
+- generic [ref=f3e1]:
+  - region "skip navigation":
+    - link "Skip to main content" [ref=f3e2] [cursor=pointer]:
+      - /url: "#main"
+    - link "Skip to footer" [ref=f3e3] [cursor=pointer]:
+      - /url: "#footer"
+  - generic [ref=f3e4]:
+    - banner [ref=f3e6]:
+      - navigation "global" [ref=f3e12]:
+        - text: 
+        - link "Accenture Home" [ref=f3e14] [cursor=pointer]:
+          - /url: /de-de
+          - img "Accenture" [ref=f3e15]
+        - toolbar [ref=f3e17]:
+          - text: 
+          - list [ref=f3e18]:
+            - listitem [ref=f3e19]:
+              - button "Unsere Kompetenzen" [ref=f3e20] [cursor=pointer]:
+                - generic [ref=f3e22]: 
+            - listitem [ref=f3e23]:
+              - link "Was wir denken" [ref=f3e24] [cursor=pointer]:
+                - /url: /de-de/insights-index
+            - listitem [ref=f3e26]:
+              - button "Über Accenture" [ref=f3e27] [cursor=pointer]:
+                - generic [ref=f3e29]: 
+            - listitem [ref=f3e30]:
+              - button "Karriere" [ref=f3e31] [cursor=pointer]:
+                - generic [ref=f3e33]: 
+          - text:   
+        - generic [ref=f3e34]:
+          - link "Search" [ref=f3e36] [cursor=pointer]:
+            - /url: /de-de/search
+            - generic [aria-hidden] [ref=f3e38]: 
+          - 'button "Country and language selector. Current Country: Germany" [ref=f3e40]':
+            - text: 
+            - generic [ref=f3e41]: Germany
+            - generic [ref=f3e42]: 
+    - main [ref=f3e43]:
+      - generic [ref=f3e44]:
+        - generic [ref=f3e50]:
+          - link "Karriere" [ref=f3e52] [cursor=pointer]:
+            - /url: /de-de/careers
+          - generic [ref=f3e53]:
+            - navigation "Page" [ref=f3e54]:
+              - link "Nach Jobs suchen" [ref=f3e55] [cursor=pointer]:
+                - /url: /de-de/careers/jobsearch
+              - link "Gespeicherte Jobs" [ref=f3e57] [cursor=pointer]:
+                - /url: /de-de/careers/saved-jobs
+              - link "Deine Bewerbung öffnen" [ref=f3e59] [cursor=pointer]:
+                - /url: https://accenture.wd103.myworkdayjobs.com/AccentureCareers/userHome
+            - text: 
+        - generic [ref=f3e62]:
+          - generic:
+            - generic:
+              - heading "Search jobs at Accenture" [level=1]
+        - generic [ref=f3e64]:
+          - generic [ref=f3e65]:
+            - generic [ref=f3e66]: 60 Ergebnisse des Standortfilters durchsuchen.
+            - generic [ref=f3e68]:
+              - text:  
+              - generic [ref=f3e69]:
+                - text: 
+                - generic [ref=f3e70] [cursor=pointer]: hybris
+                - button "Clear Search." [ref=f3e71] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f3e73]: 
+          - generic [ref=f3e74]:
+            - text:  ()
+            - generic [ref=f3e76]:
+              - generic [ref=f3e77]:
+                - heading "Gefilterte Ergebnisse" [level=3] [ref=f3e78]: Gefilterte Ergebnisse ()
+                - button "Alles löschen" [disabled]:
+                  - generic [aria-hidden]: 
+              - text:  
+              - generic [ref=f3e79]:
+                - button "Standorte" [expanded] [ref=f3e80]: Standorte ()
+                - generic [ref=f3e83]:
+                  - text: 
+                  - generic [ref=f3e84]:
+                    - text:  
+                    - generic [ref=f3e85]:
+                      - generic [ref=f3e86]:
+                        - generic [ref=f3e87]: Standorte suchen
+                        - generic [ref=f3e88]:
+                          - combobox "Standorte suchen" [ref=f3e89]
+                          - generic [ref=f3e90]:
+                            - generic: 
+                            - text: 
+                      - text:               
+                    - text: ()
+              - generic [ref=f3e91]:
+                - button "Fachgebiete" [expanded] [ref=f3e92]: Fachgebiete ()
+                - list "Nutze die Eingabetaste oder die Leertaste, um Filter auszuwählen und anzuwenden" [ref=f3e96]:
+                  - listitem [ref=f3e97]:
+                    - checkbox " Artificial Intelligence (AI) & Data Science 5 jobs" [ref=f3e98]
+                    - generic [ref=f3e99]:
+                      - generic [ref=f3e100]: 
+                      - generic [ref=f3e102]: Artificial Intelligence (AI) & Data Science
+                      - generic [ref=f3e103]: "5"
+                      - generic [ref=f3e104]: jobs
+                  - listitem [ref=f3e105]:
+                    - checkbox " Cloud 5 jobs" [ref=f3e106]
+                    - generic [ref=f3e107]:
+                      - generic [ref=f3e108]: 
+                      - generic [ref=f3e110]: Cloud
+                      - generic [ref=f3e111]: "5"
+                      - generic [ref=f3e112]: jobs
+                  - listitem [ref=f3e113]:
+                    - checkbox " Consulting 15 jobs" [ref=f3e114]
+                    - generic [ref=f3e115]:
+                      - generic [ref=f3e116]: 
+                      - generic [ref=f3e118]: Consulting
+                      - generic [ref=f3e119]: "15"
+                      - generic [ref=f3e120]: jobs
+                  - listitem [ref=f3e121]:
+                    - checkbox " Emerging Technology 3 jobs" [ref=f3e122]
+                    - generic [ref=f3e123]:
+                      - generic [ref=f3e124]: 
+                      - generic [ref=f3e126]: Emerging Technology
+                      - generic [ref=f3e127]: "3"
+                      - generic [ref=f3e128]: jobs
+                  - listitem [ref=f3e129]:
+                    - checkbox " Engineering & Manufacturing 9 jobs" [ref=f3e130]
+                    - generic [ref=f3e131]:
+                      - generic [ref=f3e132]: 
+                      - generic [ref=f3e134]: Engineering & Manufacturing
+                      - generic [ref=f3e135]: "9"
+                      - generic [ref=f3e136]: jobs
+                  - listitem [ref=f3e137]:
+                    - checkbox " Marketing & Communication 1 jobs" [ref=f3e138]
+                    - generic [ref=f3e139]:
+                      - generic [ref=f3e140]: 
+                      - generic [ref=f3e142]: Marketing & Communication
+                      - generic [ref=f3e143]: "1"
+                      - generic [ref=f3e144]: jobs
+                  - listitem [ref=f3e145]:
+                    - checkbox " Operations & Delivery 2 jobs" [ref=f3e146]
+                    - generic [ref=f3e147]:
+                      - generic [ref=f3e148]: 
+                      - generic [ref=f3e150]: Operations & Delivery
+                      - generic [ref=f3e151]: "2"
+                      - generic [ref=f3e152]: jobs
+                  - listitem [ref=f3e153]:
+                    - checkbox " Programming Languages 2 jobs" [ref=f3e154]
+                    - generic [ref=f3e155]:
+                      - generic [ref=f3e156]: 
+                      - generic [ref=f3e158]: Programming Languages
+                      - generic [ref=f3e159]: "2"
+                      - generic [ref=f3e160]: jobs
+                  - listitem [ref=f3e161]:
+                    - checkbox " Sales & Account Management 1 jobs" [ref=f3e162]
+                    - generic [ref=f3e163]:
+                      - generic [ref=f3e164]: 
+                      - generic [ref=f3e166]: Sales & Account Management
+                      - generic [ref=f3e167]: "1"
+                      - generic [ref=f3e168]: jobs
+                  - listitem [ref=f3e169]:
+                    - checkbox " Software Engineering 11 jobs" [ref=f3e170]
+                    - generic [ref=f3e171]:
+                      - generic [ref=f3e172]: 
+                      - generic [ref=f3e174]: Software Engineering
+                      - generic [ref=f3e175]: "11"
+                      - generic [ref=f3e176]: jobs
+                  - listitem [ref=f3e177]:
+                    - checkbox " Strategy 1 jobs" [ref=f3e178]
+                    - generic [ref=f3e179]:
+                      - generic [ref=f3e180]: 
+                      - generic [ref=f3e182]: Strategy
+                      - generic [ref=f3e183]: "1"
+                      - generic [ref=f3e184]: jobs
+                  - listitem [ref=f3e185]:
+                    - checkbox " Technology 32 jobs" [ref=f3e186]
+                    - generic [ref=f3e187]:
+                      - generic [ref=f3e188]: 
+                      - generic [ref=f3e190]: Technology
+                      - generic [ref=f3e191]: "32"
+                      - generic [ref=f3e192]: jobs
+                  - listitem [ref=f3e193]:
+                    - checkbox " Technology Platforms 7 jobs" [ref=f3e194]
+                    - generic [ref=f3e195]:
+                      - generic [ref=f3e196]: 
+                      - generic [ref=f3e198]: Technology Platforms
+                      - generic [ref=f3e199]: "7"
+                      - generic [ref=f3e200]: jobs
+              - generic [ref=f3e201]:
+                - button "Jobart" [expanded] [ref=f3e202]: Jobart ()
+                - list "Nutze die Eingabetaste oder die Leertaste, um Filter auszuwählen und anzuwenden" [ref=f3e206]:
+                  - listitem [ref=f3e207]:
+                    - checkbox " Apprenticeship 2 jobs" [ref=f3e208]
+                    - generic [ref=f3e209]:
+                      - generic [ref=f3e210]: 
+                      - generic [ref=f3e212]: Apprenticeship
+                      - generic [ref=f3e213]: "2"
+                      - generic [ref=f3e214]: jobs
+                  - listitem [ref=f3e215]:
+                    - checkbox " Full-time 58 jobs" [ref=f3e216]
+                    - generic [ref=f3e217]:
+                      - generic [ref=f3e218]: 
+                      - generic [ref=f3e220]: Full-time
+                      - generic [ref=f3e221]: "58"
+                      - generic [ref=f3e222]: jobs
+              - generic [ref=f3e223]:
+                - button "Einstiegslevel" [expanded] [ref=f3e224]: Einstiegslevel ()
+                - list "Nutze die Eingabetaste oder die Leertaste, um Filter auszuwählen und anzuwenden" [ref=f3e228]:
+                  - listitem [ref=f3e229]:
+                    - checkbox " Early Career 9 jobs" [ref=f3e230]
+                    - generic [ref=f3e231]:
+                      - generic [ref=f3e232]: 
+                      - generic [ref=f3e234]: Early Career
+                      - generic [ref=f3e235]: "9"
+                      - generic [ref=f3e236]: jobs
+                  - listitem [ref=f3e237]:
+                    - checkbox " Mid-Level 30 jobs" [ref=f3e238]
+                    - generic [ref=f3e239]:
+                      - generic [ref=f3e240]: 
+                      - generic [ref=f3e242]: Mid-Level
+                      - generic [ref=f3e243]: "30"
+                      - generic [ref=f3e244]: jobs
+                  - listitem [ref=f3e245]:
+                    - checkbox " Senior Level 21 jobs" [ref=f3e246]
+                    - generic [ref=f3e247]:
+                      - generic [ref=f3e248]: 
+                      - generic [ref=f3e250]: Senior Level
+                      - generic [ref=f3e251]: "21"
+                      - generic [ref=f3e252]: jobs
+            - generic [ref=f3e253]:
+              - generic [ref=f3e254]:
+                - generic [ref=f3e255]:
+                  - generic [ref=f3e256]: 60 Ergebnisse
+                  - generic [ref=f3e257]:
+                    - 'button "Sortieren nach: Relevanz" [ref=f3e258] [cursor=pointer]':
+                      - generic [aria-hidden] [ref=f3e260]: 
+                    - list:
+                      - listitem [ref=f3e261]
+                      - listitem [ref=f3e262]
+                - generic [ref=f3e263]:
+                  - generic [ref=f3e265] [cursor=pointer]:
+                    - heading "Backend Developer (all genders)" [level=3] [ref=f3e266]
+                    - button "Backend Developer (all genders)":
+                      - generic: Expand job details
+                    - generic [ref=f3e267]:
+                      - generic [ref=f3e268]: Kaiserslautern|
+                      - generic [ref=f3e269]: Full time|
+                      - generic [ref=f3e270]: Early Career
+                  - generic [ref=f3e272] [cursor=pointer]:
+                    - heading "SAP Integration Consultant (all genders)" [level=3] [ref=f3e273]
+                    - button "SAP Integration Consultant (all genders)":
+                      - generic: Expand job details
+                    - generic [ref=f3e274]:
+                      - generic [ref=f3e275]: Various locations|
+                      - generic [ref=f3e276]: Full time|
+                      - generic [ref=f3e277]: Mid-Level
+                  - generic [ref=f3e279] [cursor=pointer]:
+                    - heading "SAP EWM Developer (all genders)" [level=3] [ref=f3e280]
+                    - button "SAP EWM Developer (all genders)":
+                      - generic: Expand job details
+                    - generic [ref=f3e281]:
+                      - generic [ref=f3e282]: Various locations|
+                      - generic [ref=f3e283]: Full time|
+                      - generic [ref=f3e284]: Mid-Level
+                  - generic [ref=f3e286] [cursor=pointer]:
+                    - heading "Java Full Stack Entwickler (all genders)" [level=3] [ref=f3e287]
+                    - button "Java Full Stack Entwickler (all genders)":
+                      - generic: Expand job details
+                    - generic [ref=f3e288]:
+                      - generic [ref=f3e289]: Various locations|
+                      - generic [ref=f3e290]: Full time|
+                      - generic [ref=f3e291]: Mid-Level
+                  - generic [ref=f3e293] [cursor=pointer]:
+                    - heading "SAP CX / CRM Consultant (all genders)" [level=3] [ref=f3e294]
+                    - button "SAP CX / CRM Consultant (all genders)":
+                      - generic: Expand job details
+                    - generic [ref=f3e295]:
+                      - generic [ref=f3e296]: Various locations|
+                      - generic [ref=f3e297]: Full time|
+                      - generic [ref=f3e298]: Senior Level
+                  - generic [ref=f3e300] [cursor=pointer]:
+                    - heading "Full Stack Entwickler - AI Integration (all genders)" [level=3] [ref=f3e301]
+                    - button "Full Stack Entwickler - AI Integration (all genders)":
+                      - generic: Expand job details
+                    - generic [ref=f3e302]:
+                      - generic [ref=f3e303]: Various locations|
+                      - generic [ref=f3e304]: Full time|
+                      - generic [ref=f3e305]: Mid-Level
+                  - generic [ref=f3e307] [cursor=pointer]:
+                    - heading "SAP Business Data Cloud & Datasphere Consultant (all genders)" [level=3] [ref=f3e308]
+                    - button "SAP Business Data Cloud & Datasphere Consultant (all genders)":
+                      - generic: Expand job details
+                    - generic [ref=f3e309]:
+                      - generic [ref=f3e310]: Various locations|
+                      - generic [ref=f3e311]: Full time|
+                      - generic [ref=f3e312]: Mid-Level
+                  - generic [ref=f3e314] [cursor=pointer]:
+                    - heading "SAP EWM Solution Architect (all genders)" [level=3] [ref=f3e315]
+                    - button "SAP EWM Solution Architect (all genders)":
+                      - generic: Expand job details
+                    - generic [ref=f3e316]:
+                      - generic [ref=f3e317]: Various locations|
+                      - generic [ref=f3e318]: Full time|
+                      - generic [ref=f3e319]: Senior Level
+                  - generic [ref=f3e321] [cursor=pointer]:
+                    - heading "SAP S/4HANA Utilities Consultant Energiedatenmanagement (EDM) (all genders)" [level=3] [ref=f3e322]
+                    - button "SAP S/4HANA Utilities Consultant Energiedatenmanagement (EDM) (all genders)":
+                      - generic: Expand job details
+                    - generic [ref=f3e323]:
+                      - generic [ref=f3e324]: Various locations|
+                      - generic [ref=f3e325]: Full time|
+                      - generic [ref=f3e326]: Mid-Level
+                  - generic [ref=f3e328] [cursor=pointer]:
+                    - heading "SAP Technology Delivery Lead (all genders)" [level=3] [ref=f3e329]
+                    - button "SAP Technology Delivery Lead (all genders)":
+                      - generic: Expand job details
+                    - generic [ref=f3e330]:
+                      - generic [ref=f3e331]: Various locations|
+                      - generic [ref=f3e332]: Full time|
+                      - generic [ref=f3e333]: Senior Level
+                  - generic [ref=f3e335] [cursor=pointer]:
+                    - heading "SAP Data Migration Expert (all genders)" [level=3] [ref=f3e336]
+                    - button "SAP Data Migration Expert (all genders)":
+                      - generic: Expand job details
+                    - generic [ref=f3e337]:
+                      - generic [ref=f3e338]: Various locations|
+                      - generic [ref=f3e339]: Full time|
+                      - generic [ref=f3e340]: Mid-Level
+                  - generic [ref=f3e342] [cursor=pointer]:
+                    - heading "SAP Utilities Consultant Gerätemanagement (all genders)" [level=3] [ref=f3e343]
+                    - button "SAP Utilities Consultant Gerätemanagement (all genders)":
+                      - generic: Expand job details
+                    - generic [ref=f3e344]:
+                      - generic [ref=f3e345]: Various locations|
+                      - generic [ref=f3e346]: Full time|
+                      - generic [ref=f3e347]: Mid-Level
+                - text: 
+              - generic [ref=f3e348]:
+                - button "Previous" [disabled]:
+                  - generic [aria-hidden]: 
+                - text: 
+                - generic [ref=f3e349]:
+                  - button "Page 1" [ref=f3e350]:
+                    - generic [ref=f3e351]: Page
+                    - generic [ref=f3e352]: "1"
+                  - button "Page 2" [ref=f3e353]:
+                    - generic [ref=f3e354]: Page
+                    - generic [ref=f3e355]: "2"
+                  - button "Page 3" [ref=f3e356]:
+                    - generic [ref=f3e357]: Page
+                    - generic [ref=f3e358]: "3"
+                  - button "Page 4" [ref=f3e359]:
+                    - generic [ref=f3e360]: Page
+                    - generic [ref=f3e361]: "4"
+                  - button "Page 5" [ref=f3e362]:
+                    - generic [ref=f3e363]: Page
+                    - generic [ref=f3e364]: "5"
+                - button "Next" [ref=f3e365] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f3e367]: 
+              - generic [ref=f3e368]:
+                - paragraph [ref=f3e369]: Statement zur Chancengleichheit
+                - paragraph [ref=f3e370]: "Wir suchen Menschen mit eigenem Lebensentwurf und ungewöhnlichem Lebenslauf. Individuell statt uniform. Vielfalt statt Norm. Diversität ist unsere Stärke und eine wesentliche Komponente der Unternehmenskultur von Accenture. Wir fördern ein integratives und offenes Arbeitsumfeld, in dem sich alle so zeigen können, wie sie sind. Bei Accenture sind alle Bewerbenden willkommen: unabhängig von Herkunft, Nationalität, Glaube, Behinderung, Alter, Familienstand, Partnerschaftsstatus, sexueller Orientierung, Geschlecht und anderen gesetzlich geschützten Gründen."
+          - text: 
+    - contentinfo [ref=f3e371]:
+      - generic [ref=f3e378]:
+        - list [ref=f3e380]:
+          - listitem [ref=f3e381]:
+            - link [ref=f3e382] [cursor=pointer]:
+              - /url: /de-de/careers
+              - img "Accenture Logo" [ref=f3e384]
+        - list [ref=f3e386]:
+          - listitem [ref=f3e387]:
+            - link "Unternehmen" [ref=f3e388] [cursor=pointer]:
+              - /url: /de-de/about/company-index
+          - listitem [ref=f3e389]:
+            - link "Kontakt" [ref=f3e390] [cursor=pointer]:
+              - /url: /de-de/about/contact-us
+          - listitem [ref=f3e391]:
+            - link "Impressum" [ref=f3e392] [cursor=pointer]:
+              - /url: /de-de/support/company-impressum
+          - listitem [ref=f3e393]:
+            - link "Datenschutz" [ref=f3e394] [cursor=pointer]:
+              - /url: /de-de/support/privacy-policy
+          - listitem [ref=f3e395]:
+            - link "Datenschutz im Recruiting" [ref=f3e396] [cursor=pointer]:
+              - /url: /de-de/careers/support/privacy-statement
+          - listitem [ref=f3e397]:
+            - link "Nutzungsbedingungen" [ref=f3e398] [cursor=pointer]:
+              - /url: /de-de/support/terms-of-use
+          - listitem [ref=f3e399]:
+            - link "Cookie-Richtlinie" [ref=f3e400] [cursor=pointer]:
+              - /url: /de-de/support/company-cookies-similar-technology
+          - listitem [ref=f3e401]:
+            - link "Erklärung zur Barrierefreiheit" [ref=f3e402] [cursor=pointer]:
+              - /url: /de-de/support/accessibility-statement
+          - listitem [ref=f3e403]:
+            - link "Site Map" [ref=f3e404] [cursor=pointer]:
+              - /url: /de-de/support/site-map
+          - listitem [ref=f3e405]:
+            - link "Globale Meritokratie" [ref=f3e406] [cursor=pointer]:
+              - /url: /us-en/support/global-meritocracy
+        - paragraph [ref=f3e407]: © 2026 Accenture. Alle Rechte vorbehalten
+  - region "Cookie-Banner" [active] [ref=f3e408]:
+    - dialog "Datenschutz" [ref=f3e409]:
+      - generic [ref=f3e411]:
+        - generic [ref=f3e414]:
+          - text: Willkommen auf accenture.com. Auf unserer Website verwenden wir Cookies, um bestimmte Funktionen zu ermöglichen, relevantere Informationen für Sie bereitzustellen und um Ihre Erfahrung auf unserer Website zu optimieren. Mithilfe von Cookies können wir ermitteln, welche Artikel für Sie am interessantesten sind. Außerdem können Sie mithilfe von Cookies Artikel ganz einfach in sozialen Medien teilen und es uns ermöglichen, Ihnen Inhalte, Stellenangebote und Werbung passend zu Ihren Interessen und Ihrem Standort zu präsentieren. Darüber hinaus bietet die Verwendung von Cookies weitere Vorteile für das Surf-Erlebnis auf unserer Website. Klicken Sie auf "Akzeptieren“, um Ihre Einstellungen zu speichern (Sie können Ihre Einstellungen jederzeit ändern). Weitere Informationen finden Sie in unserer
+          - link "Cookie-Richtlinie" [ref=f3e415] [cursor=pointer]:
+            - /url: https://www.accenture.com/de-de/support/company-cookies-similar-technology
+          - text: sowie in unserer
+          - link "Datenschutzerklärung." [ref=f3e416] [cursor=pointer]:
+            - /url: https://www.accenture.com/de-de/support/privacy-policy
+          - text: Pflichtangaben finden Sie im
+          - link "Rechtliche Informationen, wird in neuer registerkarte geöffnet" [ref=f3e417] [cursor=pointer]:
+            - /url: https://www.accenture.com/de-de/support/company-impressum
+            - text: Impressum.
+        - generic [ref=f3e419]:
+          - button "Cookie-Einstellungen, Öffnet das Einstellungscenter-Dialogfeld" [ref=f3e420] [cursor=pointer]: Cookie-Einstellungen
+          - button "Alle ablehnen" [ref=f3e421] [cursor=pointer]
+          - button "Alle Cookies zulassen" [ref=f3e422] [cursor=pointer]

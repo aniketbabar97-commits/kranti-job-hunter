@@ -1,0 +1,85 @@
+- generic [ref=f22e2]:
+  - generic [ref=f22e4]:
+    - link "Douglas" [ref=f22e5] [cursor=pointer]:
+      - /url: /de
+    - navigation:
+      - link "350 Jobs" [ref=f22e10] [cursor=pointer]:
+        - /url: /de/jobs/
+    - button "Change language" [ref=f22e12] [cursor=pointer]: DE
+    - button "Main menu button" [ref=f22e13] [cursor=pointer]
+    - generic:
+      - navigation:
+        - paragraph: CHOOSE YOUR PATH
+        - generic:
+          - generic: Komm näher. Hier bewegt deine Arbeit die Welt der Beauty.
+          - heading "THE PEOPLE" [level=2]
+          - heading "BEHIND BEAUTY" [level=2]
+        - generic:
+          - link "Offene Stellen entdeckenJobs":
+            - /url: /de/jobs/
+        - generic:
+          - search "Search":
+            - generic: Suche nach Keywords
+  - main [ref=f22e15]:
+    - generic [ref=f22e16]:
+      - generic [ref=f22e18]:
+        - img "Zwei ausdrucksstarke Frauen mit Wet-Look-Frisuren und auffälligem Beauty-Make-up, die zusammen lachen und flüstern." [ref=f22e20]
+        - img "DOUGLAS Beauty Advisor arrangiert Premium-Haarpflegeprodukte in beleuchteten Verkaufsregalen unter einem Olaplex-Schild." [ref=f22e22]
+        - img "Vier diverse Teammitglieder des DOUGLAS HQ lächeln und plaudern zusammen bei einem Kaffee an einem modernen Büro-Tresen." [ref=f22e24]
+        - generic [ref=f22e25]:
+          - heading "HIER" [level=1] [ref=f22e26]
+          - heading "GEHÖRST" [level=1] [ref=f22e27]
+          - heading "DU HIN." [level=1] [ref=f22e28]
+      - generic [ref=f22e29]:
+        - generic [ref=f22e31] [cursor=pointer]:
+          - link [ref=f22e33]:
+            - /url: /de/jobs/
+            - paragraph [ref=f22e34]: All positions
+          - link [ref=f22e36]:
+            - /url: /de/jobs/#Stores
+            - paragraph [ref=f22e37]: Stores / Retail
+          - link [ref=f22e39]:
+            - /url: /de/jobs/#Headquarter
+            - paragraph [ref=f22e40]: Headquarter / Office
+        - generic [ref=f22e41]:
+          - generic [ref=f22e42]:
+            - heading "Standort" [level=3] [ref=f22e43] [cursor=pointer]
+            - generic:
+              - generic:
+                - generic:
+                  - textbox "Suche nach Standort ..."
+                - generic:
+                  - button "Standort teilen"
+                  - button "reduce": "-"
+                  - spinbutton "Maximum Distance": "30"
+                  - button "increase": +
+                  - text: km
+          - generic [ref=f22e44] [cursor=pointer]: Filter
+          - heading "Sortieren" [level=3] [ref=f22e46] [cursor=pointer]
+      - generic [ref=f22e47]: 3 Jobs
+      - generic [ref=f22e48]:
+        - generic [ref=f22e49]:
+          - link "Full Stack Developer (f/m/x) - fixed-term 12 months Düsseldorf, DE Vollzeit" [ref=f22e51] [cursor=pointer]:
+            - /url: /de/jobs/D%C3%BCsseldorf-Full-Stack-Developer-%28fmx%29-fixed-term-12-months/1367544555/
+            - generic: Full Stack Developer (f/m/x) - fixed-term 12 months
+            - strong [ref=f22e53]:
+              - text: Düsseldorf, DE
+              - generic [ref=f22e54]: Vollzeit
+          - link "Full Stack Developer (w/m/x) - befristet auf 12 Monate Düsseldorf, DE Vollzeit" [ref=f22e56] [cursor=pointer]:
+            - /url: /de/jobs/D%C3%BCsseldorf-Full-Stack-Developer-%28wmx%29-befristet-auf-12-Monate/1367544455/
+            - generic: Full Stack Developer (w/m/x) - befristet auf 12 Monate
+            - strong [ref=f22e58]:
+              - text: Düsseldorf, DE
+              - generic [ref=f22e59]: Vollzeit
+          - link "Senior Developer Shopify (w/m/x) Hamburg, DE Vollzeit" [ref=f22e61] [cursor=pointer]:
+            - /url: /de/jobs/Hamburg-Senior-Developer-Shopify-%28wmx%29/1367315855/
+            - generic: Senior Developer Shopify (w/m/x)
+            - strong [ref=f22e63]:
+              - text: Hamburg, DE
+              - generic [ref=f22e64]: Vollzeit
+        - link "Scroll to top":
+          - /url: "#"
+        - link "Scroll to top" [ref=f22e65] [cursor=pointer]:
+          - /url: "#"
+  - link "Candidate Login" [ref=f22e74] [cursor=pointer]:
+    - /url: https://career55.sapsf.eu/career?career_company=DOUGLAS&lang=en_US&company=DOUGLAS&site=&loginFlowRequired=true

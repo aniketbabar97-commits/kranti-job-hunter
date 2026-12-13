@@ -1,0 +1,287 @@
+- generic [active] [ref=f16e1]:
+  - generic:
+    - generic "Datei auswählen..." [ref=f16e3] [cursor=pointer]:
+      - button "Datei hochladen" [ref=f16e4]
+      - text: Hochladen
+    - generic [ref=f16e5]:
+      - generic:
+        - generic "Datei auswählen..." [ref=f16e6] [cursor=pointer]:
+          - button "Datei hochladen" [ref=f16e7]
+          - text: Hochladen
+        - generic "Datei entfernen" [ref=f16e8] [cursor=pointer]: Entfernen
+    - generic [ref=f16e9]:
+      - generic:
+        - generic "Datei auswählen..." [ref=f16e10] [cursor=pointer]:
+          - button "Datei hochladen" [ref=f16e11]
+          - text: Hochladen
+        - generic "Datei entfernen" [ref=f16e12] [cursor=pointer]: Entfernen
+    - generic "Datei auswählen..." [ref=f16e14] [cursor=pointer]:
+      - button "Datei hochladen" [ref=f16e15]
+      - text: Hochladen
+  - generic [ref=f16e16]:
+    - banner [ref=f16e17]:
+      - link [ref=f16e20] [cursor=pointer]:
+        - /url: https://gws-karriereportal.mein-check-in.de/list
+        - img "GWS" [ref=f16e21]
+    - generic [ref=f16e22]:
+      - generic [ref=f16e25]:
+        - generic [ref=f16e26]: "Ihre Bewerbung im Überblick:"
+        - list [ref=f16e27]:
+          - listitem [ref=f16e28] [cursor=pointer]:
+            - generic [ref=f16e29]: Bewerbung
+      - generic [ref=f16e32]:
+        - heading "Liebe Bewerberin, lieber Bewerber," [level=1] [ref=f16e33]
+        - paragraph [ref=f16e34]
+        - paragraph [ref=f16e35]: wir freuen uns, dass Du dich bewerben möchtest! Der folgende Fragebogen dient zur Erfassung deiner Kontaktdaten und einiger weiterer Informationen.
+        - paragraph [ref=f16e36]: Verfügst du über ein XING Profil, hast du hier die Möglichkeit deine hinterlegten Stammdaten über einen Klick auf das Logo direkt in das Bewerbungsformular einzuspielen.
+        - generic [ref=f16e37]: XING
+        - paragraph [ref=f16e40]
+        - heading "Adresse und Kontaktdaten" [level=1] [ref=f16e41]
+        - paragraph [ref=f16e42]
+        - paragraph [ref=f16e43]: Bitte gebe deinen Namen, deine aktuelle Anschrift sowie deine Telefonnummer und E-Mail-Adresse an.
+        - paragraph [ref=f16e44]
+        - table [ref=f16e46]:
+          - rowgroup [ref=f16e47]:
+            - row [ref=f16e48]:
+              - cell "Anrede *" [ref=f16e49]
+              - cell [ref=f16e51]:
+                - combobox "Anrede *" [ref=f16e55]:
+                  - option "Bitte wählen"
+                  - option "Frau" [selected]
+                  - option "Herr"
+                  - option "Neutrale Anrede"
+        - table [ref=f16e57]:
+          - rowgroup [ref=f16e58]:
+            - row [ref=f16e59]:
+              - cell "Vorname *" [ref=f16e60]
+              - cell [ref=f16e62]:
+                - textbox "Vorname *" [ref=f16e66]: Kranti
+        - table [ref=f16e68]:
+          - rowgroup [ref=f16e69]:
+            - row [ref=f16e70]:
+              - cell "Nachname *" [ref=f16e71]
+              - cell [ref=f16e73]:
+                - textbox "Nachname *" [ref=f16e77]: Chavan
+        - table [ref=f16e79]:
+          - rowgroup [ref=f16e80]:
+            - row [ref=f16e81]:
+              - cell "Geburtstag (TT.MM.JJJJ)" [ref=f16e82]
+              - cell [ref=f16e84]:
+                - textbox "Geburtstag (TT.MM.JJJJ)" [ref=f16e88]: 14.10.1997
+        - table [ref=f16e90]:
+          - rowgroup [ref=f16e91]:
+            - row [ref=f16e92]:
+              - cell "Straße, Hausnummer *" [ref=f16e93]
+              - cell [ref=f16e95]:
+                - textbox "Straße, Hausnummer *" [ref=f16e99]: Blücherstraße 6
+        - table [ref=f16e101]:
+          - rowgroup [ref=f16e102]:
+            - row [ref=f16e103]:
+              - cell "PLZ *" [ref=f16e104]
+              - cell [ref=f16e106]:
+                - textbox "PLZ *" [ref=f16e110]: "76185"
+        - table [ref=f16e112]:
+          - rowgroup [ref=f16e113]:
+            - row [ref=f16e114]:
+              - cell "Ort *" [ref=f16e115]
+              - cell [ref=f16e117]:
+                - textbox "Ort *" [ref=f16e121]: Karlsruhe
+        - table [ref=f16e123]:
+          - rowgroup [ref=f16e124]:
+            - row [ref=f16e125]:
+              - cell "Bundesland" [ref=f16e126]
+              - cell [ref=f16e128]:
+                - combobox "Bundesland" [ref=f16e132]:
+                  - option "Bitte wählen"
+                  - option "Baden-Württemberg" [selected]
+                  - option "Bayern"
+                  - option "Berlin"
+                  - option "Brandenburg"
+                  - option "Bremen"
+                  - option "Hamburg"
+                  - option "Hessen"
+                  - option "Mecklenburg-Vorpommern"
+                  - option "Niedersachsen"
+                  - option "Nordrhein-Westfalen"
+                  - option "Rheinland-Pfalz"
+                  - option "Saarland"
+                  - option "Sachsen"
+                  - option "Sachsen-Anhalt"
+                  - option "Schleswig-Holstein"
+                  - option "Thüringen"
+                  - option "Außerhalb Deutschlands"
+        - table [ref=f16e134]:
+          - rowgroup [ref=f16e135]:
+            - row [ref=f16e136]:
+              - cell "E-Mail *" [ref=f16e137]
+              - cell [ref=f16e139]:
+                - textbox "E-Mail *" [ref=f16e143]: krantichavan198@gmail.com
+        - table [ref=f16e145]:
+          - rowgroup [ref=f16e146]:
+            - row [ref=f16e147]:
+              - cell "Telefon *" [ref=f16e148]
+              - cell [ref=f16e150]:
+                - textbox "Telefon *" [ref=f16e154]: "+4915750174177"
+        - heading "Weitere Angaben" [level=1] [ref=f16e155]
+        - paragraph [ref=f16e156]
+        - paragraph [ref=f16e157]: Bitte gebe hier an, ab wann du frühestens verfügbar bist und welches Gehalt (Euro/Brutto/Jahr) du dir wünschst.
+        - paragraph [ref=f16e158]: "Hinweis: Bitte gebe in das Feld für das Gehalt nur ganze Zahlen ohne Währungs- und Tausendertrennzeichen ein."
+        - paragraph [ref=f16e159]: Bitte teile uns mit, ob du eine Schwerbehinderung oder eine einer Schwerbehinderung gleichgestellten Behinderung geltend machen möchtest.
+        - paragraph [ref=f16e160]: Teile uns bitte außerdem mit, wie du auf uns aufmerksam geworden bist.
+        - paragraph [ref=f16e161]: Wenn du dich auf Empfehlung einer Mitarbeiterin oder eines Mitarbeiters der GWS bewirbst, kannst du diese/n hier nennen.
+        - paragraph [ref=f16e162]
+        - table [ref=f16e164]:
+          - rowgroup [ref=f16e165]:
+            - row [ref=f16e166]:
+              - cell "Datum der Verfügbarkeit (TT.MM.JJJJ) *" [ref=f16e167]
+              - cell [ref=f16e169]:
+                - textbox "Datum der Verfügbarkeit (TT.MM.JJJJ) *" [ref=f16e173]: 16.12.2026
+        - table [ref=f16e175]:
+          - rowgroup [ref=f16e176]:
+            - row [ref=f16e177]:
+              - cell "Gehaltsvorstellung (Brutto/Jahr) *" [ref=f16e178]
+              - cell [ref=f16e180]:
+                - textbox "Gehaltsvorstellung (Brutto/Jahr) *" [ref=f16e184]: "60000"
+        - table [ref=f16e186]:
+          - rowgroup [ref=f16e187]:
+            - row [ref=f16e188]:
+              - cell "Schwerbehinderung *" [ref=f16e189]
+              - cell [ref=f16e191]:
+                - combobox "Schwerbehinderung *" [ref=f16e195]:
+                  - option "Bitte wählen"
+                  - option "Nein" [selected]
+                  - option "Ja"
+        - table [ref=f16e197]:
+          - rowgroup [ref=f16e198]:
+            - row [ref=f16e199]:
+              - cell "Wie bist du auf uns aufmerksam geworden? *" [ref=f16e200]
+              - cell [ref=f16e202]:
+                - combobox "Wie bist du auf uns aufmerksam geworden? *" [ref=f16e206]:
+                  - option "Bitte wählen"
+                  - option "Anzeige auf unserer Homepage"
+                  - option "Anzeige in der Tageszeitung"
+                  - option "Bundesagentur für Arbeit / IHK"
+                  - option "Hinweis von Freunden / Bekannten"
+                  - option "Mitarbeiter/-in unseres Hauses"
+                  - option "Online-Stellenbörse" [selected]
+                  - option "Plakate / Flyer"
+                  - option "Praktikum"
+                  - option "Social Media (XING, Facebook, etc.)"
+                  - option "Sonstiges"
+            - row [ref=f16e207]:
+              - cell "Wie bist du auf uns aufmerksam geworden? *" [ref=f16e208]
+              - cell [ref=f16e210]:
+                - textbox "Wie sind Sie auf uns aufmerksam geworden?" [ref=f16e214]
+        - heading "Erweiterte Datenspeicherung" [level=1] [ref=f16e215]
+        - paragraph [ref=f16e216]
+        - paragraph [ref=f16e217]: Ich willige ein, dass die GWS die von mir übermittelten Daten und Dateien sowohl bei einer Zusage als auch bei einer Absage für zukünftige Stellenausschreibungen für einen Zeitraum von 2 Jahren (beginnend mit dem auf die endgültige Stellenbesetzung folgenden Jahresende) speichert, um diese für weitere Bewerbungsverfahren nutzen zu können.
+        - paragraph [ref=f16e218]
+        - table [ref=f16e220]:
+          - rowgroup [ref=f16e221]:
+            - row [ref=f16e222]:
+              - cell "Ich bin mit der längerfristigen Speicherung meiner Bewerberdaten einverstanden" [ref=f16e223]
+              - cell [ref=f16e225]:
+                - checkbox "Ich bin mit der längerfristigen Speicherung meiner Bewerberdaten einverstanden" [checked] [ref=f16e229]
+        - heading "Dokumente" [level=1] [ref=f16e230]
+        - paragraph [ref=f16e231]
+        - paragraph [ref=f16e232]: Um deine Bewerbungsunterlagen aussagekräftiger zu gestalten, kannst du an dieser Stelle dein Bewerbungsfoto (als JPG oder PNG) und weitere Dokumente (als PDF) hochladen.
+        - paragraph [ref=f16e233]: Der Schritt des Fotouploads ist für dich freiwillig.
+        - paragraph [ref=f16e234]: Um eine Datei hochzuladen, klicken auf "Hochladen". In jedem Bereich kann nur eine Datei hochgeladen werden - bestehen deine Unterlagen aus mehreren Dateien, müssen sie vorher zusammengefügt werden. Die Maximalgröße jedes Uploads ist 10 MB. Abhängig von der Größe Ihrer Dateien kann die Übermittlung an uns etwas dauern.
+        - paragraph [ref=f16e235]:
+          - text: "Hinweis: Auf der folgenden Seite kannst du deine Dokumente in PDFs umwandeln und mehrere PDFs zusammenfügen:"
+          - link "https://media-tools.perbility.de" [ref=f16e236] [cursor=pointer]:
+            - /url: https://media-tools.perbility.de
+        - paragraph [ref=f16e237]
+        - table [ref=f16e238]:
+          - rowgroup [ref=f16e239]:
+            - row [ref=f16e240]:
+              - cell "Bewerbungsfoto (JPG/PNG, max. 3 MB)" [ref=f16e241]
+              - cell [ref=f16e242]:
+                - textbox "Hochgeladene Datei" [ref=f16e246]
+        - generic [ref=f16e248]:
+          - table [ref=f16e250]:
+            - rowgroup [ref=f16e251]:
+              - row [ref=f16e252]:
+                - cell "Anschreiben" [ref=f16e253]
+                - cell [ref=f16e254]:
+                  - textbox "Hochgeladene Datei" [ref=f16e257]: Kranti_Chavan_Anschreiben_GWS_Backend-Developer-Service-Integration.pdf
+          - table [ref=f16e260]:
+            - rowgroup [ref=f16e261]:
+              - row [ref=f16e262]:
+                - cell "Lebenslauf *" [ref=f16e263]
+                - cell [ref=f16e264]:
+                  - textbox "Hochgeladene Datei" [ref=f16e267]: Kranti_Chavan_Lebenslauf_GWS_Backend-Developer-Service-Integration.pdf
+          - table [ref=f16e270]:
+            - rowgroup [ref=f16e271]:
+              - row [ref=f16e272]:
+                - cell "Zeugnisse" [ref=f16e273]
+                - cell [ref=f16e274]:
+                  - textbox "Hochgeladene Datei" [ref=f16e277]
+        - button "Weiteres Dokument hochladen" [ref=f16e280] [cursor=pointer]
+        - generic [ref=f16e281]:
+          - heading "Vorstellungsvideo" [level=2] [ref=f16e282]
+          - paragraph [ref=f16e283]: Du kannst Deine Bewerbungsunterlagen auch um ein kurzes Vorstellungsvideo ergänzen. Füge hierzu unten bei „Videobotschaft“ einen Link zum Video ein.
+          - paragraph [ref=f16e284]:
+            - text: "Hinweis: Über"
+            - link "https://media-tools.perbility.de/record" [ref=f16e285] [cursor=pointer]:
+              - /url: https://media-tools.perbility.de/record
+            - text: kannst Du in wenigen Schritten ein Video erstellen oder ein bereits bestehendes Video hochladen. Es wird automatisch ein Link erstellt, den Du hier einfügen kannst. Außerdem kannst Du Videos über Vimeo- und YouTube-Links einfügen.
+        - table [ref=f16e287]:
+          - rowgroup [ref=f16e288]:
+            - row [ref=f16e289]:
+              - cell "Videobotschaft" [ref=f16e290]
+              - cell [ref=f16e292]:
+                - textbox "Videobotschaft" [ref=f16e296]
+        - heading "Sonstiges" [level=1] [ref=f16e297]
+        - paragraph [ref=f16e298]
+        - paragraph [ref=f16e299]:
+          - text: Wenn du noch
+          - strong [ref=f16e300]: Angaben zu deiner Person
+          - text: machen möchtest, die in keiner Frage Erwähnung fanden, dann hast du dafür im folgenden Feld Raum.
+        - paragraph [ref=f16e301]
+        - table [ref=f16e303]:
+          - rowgroup [ref=f16e304]:
+            - row [ref=f16e305]:
+              - cell [ref=f16e306]:
+                - textbox "Sonstige Angaben" [ref=f16e310]
+        - generic [ref=f16e311]: Fragebogen ist unvollständig/fehlerhaft! Bitte befüllen Sie die fehlenden/fehlerhaften Seiten des Fragebogens.
+        - paragraph [ref=f16e312]:
+          - text: "Hinweis: Datenschutz ist uns ein wichtiges Anliegen. Deshalb informieren wir Sie zur Eingabe Ihrer Daten über unsere"
+          - link "Datenschutzhinweise" [ref=f16e313] [cursor=pointer]:
+            - /url: /gws/privacy
+          - text: . Bitte nehmen Sie diese zur Kenntnis.
+        - paragraph [ref=f16e314]:
+          - button "Vorschau" [ref=f16e315] [cursor=pointer]
+          - button "Unterbrechen" [ref=f16e316] [cursor=pointer]
+          - button "Abschicken" [ref=f16e317] [cursor=pointer]
+    - generic [ref=f16e319]:
+      - heading "Fragen erwünscht!" [level=2] [ref=f16e320]
+      - img "Gruppenbild der Ansprechpartner" [ref=f16e322]
+      - generic [ref=f16e323]:
+        - paragraph [ref=f16e324]: Du hast Fragen oder wünschst dir weitere Informationen zu uns und deinen Möglichkeiten? Dann kontaktiere uns! Unser HR-Team steht dir gerne für weitere Auskünfte zur Verfügung.
+        - list [ref=f16e325]:
+          - listitem [ref=f16e326]:
+            - strong [ref=f16e327]: Kathrin Aulich
+            - text: "Tel.:"
+            - link "+49 251 7000-6554" [ref=f16e328] [cursor=pointer]:
+              - /url: tel:+4925170006554
+            - link "kathrin.aulich@gws.ms" [ref=f16e329] [cursor=pointer]:
+              - /url: mailto:kathrin.aulich@gws.ms
+          - listitem [ref=f16e330]:
+            - strong [ref=f16e331]: Matthias Reis
+            - text: "Tel.:"
+            - link "+49 251 7000-6531" [ref=f16e332] [cursor=pointer]:
+              - /url: tel:+4925170006531
+            - link "matthias.reis@gws.ms" [ref=f16e333] [cursor=pointer]:
+              - /url: mailto:matthias.reis@gws.ms
+    - contentinfo [ref=f16e334]:
+      - list [ref=f16e336]:
+        - listitem [ref=f16e337]:
+          - link "Impressum" [ref=f16e338] [cursor=pointer]:
+            - /url: /gws/imprint
+        - listitem [ref=f16e339]:
+          - link "Datenschutz" [ref=f16e340] [cursor=pointer]:
+            - /url: /gws/privacy
+        - listitem [ref=f16e341]:
+          - link "Barrierefreiheitserklärung" [ref=f16e342] [cursor=pointer]:
+            - /url: /gws/accessibility

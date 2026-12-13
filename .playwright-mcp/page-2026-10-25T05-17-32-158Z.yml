@@ -1,0 +1,68 @@
+- generic [ref=f10e3]:
+  - generic [ref=f10e4]:
+    - banner [ref=f10e5]:
+      - generic:
+        - link "Zum Hauptinhalt":
+          - /url: "#skipContent"
+      - text: 
+      - navigation "Header" [ref=f10e6]:
+        - generic [ref=f10e8]:
+          - link [ref=f10e11] [cursor=pointer]:
+            - /url: https://www.orbis.de/
+            - img "ORBIS Group" [ref=f10e12]
+          - list [ref=f10e18]:
+            - listitem [ref=f10e19]:
+              - link "Unternehmen" [ref=f10e20] [cursor=pointer]:
+                - /url: https://www.orbis.de/unternehmen/
+            - listitem [ref=f10e21]:
+              - link "SAP by ORBIS" [ref=f10e22] [cursor=pointer]:
+                - /url: https://www.orbis.de/sap/
+            - listitem [ref=f10e23]:
+              - link "Microsoft by ORBIS" [ref=f10e24] [cursor=pointer]:
+                - /url: https://www.orbis.de/microsoft/
+            - listitem [ref=f10e25]:
+              - link "Karriere" [ref=f10e26] [cursor=pointer]:
+                - /url: https://www.orbis.de/karriere/
+        - generic [ref=f10e34]:
+          - generic:
+            - list:
+              - listitem
+    - main [ref=f10e36]:
+      - generic [ref=f10e37]:
+        - region "Zum Hauptinhalt"
+        - generic [ref=f10e39]:
+          - alert [ref=f10e41]:
+            - generic [ref=f10e42]: E-Mail-Adresse oder Kennwort ungültig. Bitte geben Sie Ihre Anmeldedaten erneut ein.
+            - generic [ref=f10e45]:
+              - definition [ref=f10e46]: 
+              - definition [ref=f10e47]:
+                - strong [ref=f10e49]: E-Mail-Adresse oder Kennwort ungültig. Bitte geben Sie Ihre Anmeldedaten erneut ein.
+          - region "Karrierechancen:Anmelden" [ref=f10e52]:
+            - generic [ref=f10e54]:
+              - 'heading "Karrierechancen: Anmelden" [level=1] [ref=f10e56]'
+              - generic [ref=f10e59]:
+                - generic [ref=f10e60]:
+                  - heading "Hast Du schon ein Konto?" [level=2] [ref=f10e61]
+                  - paragraph [ref=f10e62]: Gib Deine E-Mail und Dein Passwort ein (beide unterscheiden Groß- und Kleinschreibung).
+                  - generic [ref=f10e63]: "*weist auf ein erforderliches Feld hin."
+                - generic "Erforderlich" [ref=f10e64]: E-Mail-Adresse:*
+                - textbox "E-Mail-Adresse:" [ref=f10e65]
+                - generic "Erforderlich" [ref=f10e66]: Kennwort:*
+                - generic [ref=f10e67]:
+                  - textbox "Kennwort:" [ref=f10e68]
+                  - button "Anzeigen" [ref=f10e69] [cursor=pointer]
+                - button "Anmelden" [ref=f10e72] [cursor=pointer]
+                - link "Hast Du Dein Kennwort vergessen?" [ref=f10e74] [cursor=pointer]:
+                  - /url: /career?company=orbisag&site=&lang=de_DE&requestParams=5j3w8nUbvHLTg9LRB%2boCOIsSlG542m1R3UqCQRCd%2fElNKSXorleQ1Miki5LMEgqCqJsuvsb9Jt3Y%0d%0adj93xzSCnqgeInqCuuwFooveodWCPqmFXZZzzsycs%2fvwCWlnoXSFN1geslTlA3T9I4zSmben55WL%0d%0alyQk2rCgDIZtFGxsB3Lct%2bT6RoXjaHsHJqswyvqz6HeeIeUk09DC8vnhtKtC3SufsJW6t%2fX4evb%2b%0d%0asXq3nwAYR14%2bxwAMWaEkae6EwwHcQ%2fIbz16ZrquOqMtQEmiJbOCRwNIgkDPCVLWxvsmQd0ZIVM0o%0d%0aUrdxOn2JypHnffWxjEhJTXF%2bviUtCWZYFMZaUsjS6GDWS6FSa9Sr9Y1Grb5W8UrpOprJalSnjux%2f%0d%0a0zLCXEeof50kPGZsVzrsxW%2b5n2jaxbssTZKiTyLF1I4POXnFmUEhBa09hqL%2fiVFTkeVdS8gU%2fnUz%0d%0a%2fgKpIYmm&login_ns=forgot_pwd&career_ns=job%5fapplication&career_job_req_id=2948&jobPipeline=Direct&clientId=jobs2web&navBarLevel=JOB%5fSEARCH&_s.crb=bB37BcShm0RGy021itVbuh1LQzu1h1Ut1%2fNhgaOk0ok%3d
+                - paragraph
+                - heading "Hast Du Dich noch nicht als Benutzer angemeldet?" [level=2] [ref=f10e75]
+                - generic [ref=f10e76]:
+                  - link "Richte Dir ein Benutzerkonto ein," [ref=f10e77] [cursor=pointer]:
+                    - /url: /career?company=orbisag&site=&lang=de_DE&requestParams=5j3w8nUbvHLTg9LRB%2boCOIsSlG542m1R3UqCQRCd%2fElNKSXorleQ1Miki5LMEgqCqJsuvsb9Jt3Y%0d%0adj93xzSCnqgeInqCuuwFooveodWCPqmFXZZzzsycs%2fvwCWlnoXSFN1geslTlA3T9I4zSmben55WL%0d%0alyQk2rCgDIZtFGxsB3Lct%2bT6RoXjaHsHJqswyvqz6HeeIeUk09DC8vnhtKtC3SufsJW6t%2fX4evb%2b%0d%0asXq3nwAYR14%2bxwAMWaEkae6EwwHcQ%2fIbz16ZrquOqMtQEmiJbOCRwNIgkDPCVLWxvsmQd0ZIVM0o%0d%0aUrdxOn2JypHnffWxjEhJTXF%2bviUtCWZYFMZaUsjS6GDWS6FSa9Sr9Y1Grb5W8UrpOprJalSnjux%2f%0d%0a0zLCXEeof50kPGZsVzrsxW%2b5n2jaxbssTZKiTyLF1I4POXnFmUEhBa09hqL%2fiVFTkeVdS8gU%2fnUz%0d%0a%2fgKpIYmm&login_ns=register&career_ns=job%5fapplication&career_job_req_id=2948&jobPipeline=Direct&clientId=jobs2web&navBarLevel=JOB%5fSEARCH&_s.crb=bB37BcShm0RGy021itVbuh1LQzu1h1Ut1%2fNhgaOk0ok%3d
+                  - text: um Dich auf unsere Stellenangebote zu bewerben.
+                  - paragraph
+  - contentinfo [ref=f10e80]:
+    - generic [ref=f10e81]:
+      - generic:
+        - generic:
+          - list

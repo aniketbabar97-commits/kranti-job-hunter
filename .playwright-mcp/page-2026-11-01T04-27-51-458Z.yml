@@ -1,0 +1,572 @@
+- generic [active] [ref=e1]:
+  - banner "Top bar menu" [ref=e2]:
+    - generic:
+      - link "Skip to main content" [ref=e3] [cursor=pointer]:
+        - /url: "#start-content"
+      - link [ref=e6] [cursor=pointer]:
+        - /url: https://www.cgi.com/en
+        - img "CGI official logo" [ref=e7]
+      - button "Access to main navigation" [ref=e14] [cursor=pointer]
+  - generic [ref=e17]:
+    - banner [ref=e18]:
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - heading "Suche" [level=1] [ref=e21]
+          - heading "Stellenangebote durchsuchen" [level=2] [ref=e22]
+        - img "Careers" [ref=e24]
+    - region "Main content" [ref=e27]:
+      - generic [ref=e36]:
+        - list [ref=e38]:
+          - listitem [ref=e39]:
+            - link "Profil anlegen | Anmelden" [ref=e40] [cursor=pointer]:
+              - /url: xweb.asp?NTKN=c&clid=21001&page=login
+          - listitem [ref=e41]:
+            - link "Karriere-Newsletter aktivieren" [ref=e42] [cursor=pointer]:
+              - /url: xweb.asp?NTKN=c&clid=21001&page=JobMatchSubscription
+        - generic [ref=e46]:
+          - heading "Aktuelle Stellenangebote" [level=3] [ref=e47]
+          - generic [ref=e50]:
+            - generic [ref=e53]:
+              - generic [ref=e54]:
+                - text: Suchbegriffe
+                - textbox "Suchbegriffe" [ref=e55]
+              - generic [ref=e56]:
+                - text: Standort
+                - textbox "Standort" [ref=e57]
+              - button [ref=e59] [cursor=pointer]:
+                - link "Weitere Suchkriterien " [ref=e60]:
+                  - /url: "#"
+              - button "Suche" [ref=e61] [cursor=pointer]
+            - generic [ref=e62]:
+              - generic [ref=e63]: Suchergebnisse (2963)
+              - table [ref=e65]:
+                - rowgroup [ref=e66]:
+                  - row [ref=e67]:
+                    - columnheader [ref=e68]:
+                      - link "Stellen ID" [ref=e69] [cursor=pointer]:
+                        - /url: javascript:sortby('jobid ')
+                    - columnheader [ref=e70]:
+                      - link "Title" [ref=e71] [cursor=pointer]:
+                        - /url: javascript:sortby('title ')
+                    - columnheader [ref=e72]:
+                      - link "Kategorie" [ref=e73] [cursor=pointer]:
+                        - /url: javascript:sortby('categoryname ')
+                    - columnheader [ref=e74]:
+                      - link "Standort" [ref=e75] [cursor=pointer]:
+                        - /url: javascript:sortby('cityname ')
+                    - columnheader [ref=e76]:
+                      - link "Land" [ref=e77] [cursor=pointer]:
+                        - /url: javascript:sortby('CountryName ')
+                - rowgroup [ref=e78]:
+                  - row [ref=e79]:
+                    - cell [ref=e80]:
+                      - link "J0926-2235" [ref=e81] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-2235&BRID=1336642&lang=4
+                    - cell "Data Center Migration Consultant - Local to Pittsburgh, Dallas, Cleveland, or Denver" [ref=e82]
+                    - cell "Infrastruktur/Cloud" [ref=e83]
+                    - cell "Pittsburgh, Cleveland, Dallas, Denver" [ref=e84]
+                    - cell "United States" [ref=e85]
+                  - row [ref=e86]:
+                    - cell [ref=e87]:
+                      - link "J0926-2234" [ref=e88] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-2234&BRID=1336664&lang=4
+                    - cell "Data Center Project Coordinator / BA - Local to Pittsburgh, Dallas, Cleveland, or Denver" [ref=e89]
+                    - cell "Infrastruktur/Cloud" [ref=e90]
+                    - cell "Pittsburgh, Cleveland, Dallas, Denever" [ref=e91]
+                    - cell "United States" [ref=e92]
+                  - row [ref=e93]:
+                    - cell [ref=e94]:
+                      - link "J0926-2582" [ref=e95] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-2582&BRID=1345450&lang=4
+                    - cell "ServiceNow Scrum Master" [ref=e96]
+                    - cell "Projektmanagement" [ref=e97]
+                    - cell "Hyderabad" [ref=e98]
+                    - cell "Indien" [ref=e99]
+                  - row [ref=e100]:
+                    - cell [ref=e101]:
+                      - link "J1026-2929" [ref=e102] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2929&BRID=1345432&lang=4
+                    - cell "Gestionnaire de projets TI sénior – ERP" [ref=e103]
+                    - cell "Projektmanagement" [ref=e104]
+                    - cell "Québec" [ref=e105]
+                    - cell "Kanada" [ref=e106]
+                  - row [ref=e107]:
+                    - cell [ref=e108]:
+                      - link "J0926-2583" [ref=e109] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-2583&BRID=1345430&lang=4
+                    - cell "ServiceNow Business Analyst" [ref=e110]
+                    - cell "Business Analyse (funktional und technisch)" [ref=e111]
+                    - cell "Hyderabad" [ref=e112]
+                    - cell "Indien" [ref=e113]
+                  - row [ref=e114]:
+                    - cell [ref=e115]:
+                      - link "J0926-2584" [ref=e116] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-2584&BRID=1345429&lang=4
+                    - cell "ServiceNow Business Analyst" [ref=e117]
+                    - cell "Business Analyse (funktional und technisch)" [ref=e118]
+                    - cell "Hyderabad" [ref=e119]
+                    - cell "Indien" [ref=e120]
+                  - row [ref=e121]:
+                    - cell [ref=e122]:
+                      - link "J0926-2280" [ref=e123] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-2280&BRID=1338642&lang=4
+                    - cell "ServiceNow Tester" [ref=e124]
+                    - cell "Test/Qualitätssicherung" [ref=e125]
+                    - cell "Hyderabad" [ref=e126]
+                    - cell "Indien" [ref=e127]
+                  - row [ref=e128]:
+                    - cell [ref=e129]:
+                      - link "J0926-2590" [ref=e130] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-2590&BRID=1345427&lang=4
+                    - cell "ServiceNow Tester" [ref=e131]
+                    - cell "Test/Qualitätssicherung" [ref=e132]
+                    - cell "Hyderabad" [ref=e133]
+                    - cell "Indien" [ref=e134]
+                  - row [ref=e135]:
+                    - cell [ref=e136]:
+                      - link "J0926-2589" [ref=e137] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-2589&BRID=1345428&lang=4
+                    - cell "ServiceNow Tester" [ref=e138]
+                    - cell "Test/Qualitätssicherung" [ref=e139]
+                    - cell "Hyderabad" [ref=e140]
+                    - cell "Indien" [ref=e141]
+                  - row [ref=e142]:
+                    - cell [ref=e143]:
+                      - link "J1026-2943" [ref=e144] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2943&BRID=1345412&lang=4
+                    - cell "SAP Condition Contract Management Consultant (For Pooling)" [ref=e145]
+                    - cell "ERP/CRM/Tools" [ref=e146]
+                    - cell "Taguig" [ref=e147]
+                    - cell "Philippinen" [ref=e148]
+                  - row [ref=e149]:
+                    - cell [ref=e150]:
+                      - link "J1026-2942" [ref=e151] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2942&BRID=1345397&lang=4
+                    - cell "Infor M3 Finance Consultant (For Pooling)" [ref=e152]
+                    - cell "ERP/CRM/Tools" [ref=e153]
+                    - cell "Taguig" [ref=e154]
+                    - cell "Philippinen" [ref=e155]
+                  - row [ref=e156]:
+                    - cell [ref=e157]:
+                      - link "J1026-2823" [ref=e158] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2823&BRID=1345396&lang=4
+                    - cell "IT PMO & Financial Analyst" [ref=e159]
+                    - cell "Projektmanagement" [ref=e160]
+                    - cell "Winchester" [ref=e161]
+                    - cell "United States" [ref=e162]
+                  - row [ref=e163]:
+                    - cell [ref=e164]:
+                      - link "J1026-2799" [ref=e165] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2799&BRID=1345374&lang=4
+                    - cell "Développeur Java/Spring intermédiaire" [ref=e166]
+                    - cell "Softwareentwicklung / Programmierung" [ref=e167]
+                    - cell "Montréal" [ref=e168]
+                    - cell "Kanada" [ref=e169]
+                  - row [ref=e170]:
+                    - cell [ref=e171]:
+                      - link "J1026-2607" [ref=e172] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2607&BRID=1345357&lang=4
+                    - cell "Full Stack Developer" [ref=e173]
+                    - cell "Softwareentwicklung / Programmierung" [ref=e174]
+                    - cell "Vancouver" [ref=e175]
+                    - cell "Kanada" [ref=e176]
+                  - row [ref=e177]:
+                    - cell [ref=e178]:
+                      - link "J1026-2802" [ref=e179] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2802&BRID=1345343&lang=4
+                    - cell "Concepteur(trice) senior en solutions d’intelligence artificielle" [ref=e180]
+                    - cell "Analytics and Emerging Digital Technologies" [ref=e181]
+                    - cell "Québec" [ref=e182]
+                    - cell "Kanada" [ref=e183]
+                  - row [ref=e184]:
+                    - cell [ref=e185]:
+                      - link "J1026-2796" [ref=e186] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2796&BRID=1345341&lang=4
+                    - cell "Indirect Tax Specialist" [ref=e187]
+                    - cell "Finanzwesen" [ref=e188]
+                    - cell "Fairfax" [ref=e189]
+                    - cell "United States" [ref=e190]
+                  - row [ref=e191]:
+                    - cell [ref=e192]:
+                      - link "J0926-0903" [ref=e193] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-0903&BRID=1332024&lang=4
+                    - cell "Senior UX Designer" [ref=e194]
+                    - cell "Digital Customer Experience" [ref=e195]
+                    - cell "Halifax, Moncton" [ref=e196]
+                    - cell "Kanada" [ref=e197]
+                  - row [ref=e198]:
+                    - cell [ref=e199]:
+                      - link "J1026-2732" [ref=e200] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2732&BRID=1345319&lang=4
+                    - cell "Concepteur(trice) de solutions – Modern Workplace / Microsoft Intune" [ref=e201]
+                    - cell "Architektur" [ref=e202]
+                    - cell "Montréal" [ref=e203]
+                    - cell "Kanada" [ref=e204]
+                  - row [ref=e205]:
+                    - cell [ref=e206]:
+                      - link "J1026-2762" [ref=e207] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2762&BRID=1345311&lang=4
+                    - 'cell "Stage coopératif - Hiver 2027: Stagiaire en analyse d''affaires" [ref=e208]'
+                    - cell "Business Analyse (funktional und technisch)" [ref=e209]
+                    - cell "Saguenay" [ref=e210]
+                    - cell "Kanada" [ref=e211]
+                  - row [ref=e212]:
+                    - cell [ref=e213]:
+                      - link "J1026-2919" [ref=e214] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2919&BRID=1345305&lang=4
+                    - cell "Conseiller(ère) en analyse d’affaires Retail" [ref=e215]
+                    - cell "Business Analyse (funktional und technisch)" [ref=e216]
+                    - cell "montreal" [ref=e217]
+                    - cell "Kanada" [ref=e218]
+                  - row [ref=e219]:
+                    - cell [ref=e220]:
+                      - link "J1026-2918" [ref=e221] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2918&BRID=1345292&lang=4
+                    - cell "Architecte de solution Microsoft Dynamics CE / Power Platform" [ref=e222]
+                    - cell "Architektur" [ref=e223]
+                    - cell "Montréal" [ref=e224]
+                    - cell "Kanada" [ref=e225]
+                  - row [ref=e226]:
+                    - cell [ref=e227]:
+                      - link "J1026-2917" [ref=e228] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2917&BRID=1345275&lang=4
+                    - 'cell "Stage Conseil : Consultant(e) Risques, Contrôle & Audit Interne F/H" [ref=e229]'
+                    - cell "Geschäftsprozessberatung, Strategie und Digitale Transformation" [ref=e230]
+                    - cell "Paris" [ref=e231]
+                    - cell "Frankreich" [ref=e232]
+                  - row [ref=e233]:
+                    - cell [ref=e234]:
+                      - link "J0926-1290" [ref=e235] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-1290&BRID=1333407&lang=4
+                    - cell "GCP Cloud Engineer" [ref=e236]
+                    - cell "Infrastruktur/Cloud" [ref=e237]
+                    - cell "Bangalore" [ref=e238]
+                    - cell "Indien" [ref=e239]
+                  - row [ref=e240]:
+                    - cell [ref=e241]:
+                      - link "J1026-2916" [ref=e242] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2916&BRID=1345274&lang=4
+                    - cell "Analyste fonctionnel Microsoft Dynamics CE / Power Platform" [ref=e243]
+                    - cell "Business Analyse (funktional und technisch)" [ref=e244]
+                    - cell "Montréal" [ref=e245]
+                    - cell "Kanada" [ref=e246]
+                  - row [ref=e247]:
+                    - cell [ref=e248]:
+                      - link "J1026-1270" [ref=e249] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1270&BRID=1342459&lang=4
+                    - cell "Founding AI Engineering (Forward Deployed)" [ref=e250]
+                    - cell "Softwareentwicklung / Programmierung" [ref=e251]
+                    - cell "Toronto" [ref=e252]
+                    - cell "Kanada" [ref=e253]
+                  - row [ref=e254]:
+                    - cell [ref=e255]:
+                      - link "J1026-2914" [ref=e256] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2914&BRID=1345272&lang=4
+                    - 'cell "Stage Conseil : Consultant(e) CFO Advisory F/H" [ref=e257]'
+                    - cell "Geschäftsprozessberatung, Strategie und Digitale Transformation" [ref=e258]
+                    - cell "Paris" [ref=e259]
+                    - cell "Frankreich" [ref=e260]
+                  - row [ref=e261]:
+                    - cell [ref=e262]:
+                      - link "J1026-2915" [ref=e263] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2915&BRID=1345271&lang=4
+                    - cell "Développeur Microsoft Dynamics 365 CE / Power Platform" [ref=e264]
+                    - cell "Softwareentwicklung / Programmierung" [ref=e265]
+                    - cell "Montréal" [ref=e266]
+                    - cell "Kanada" [ref=e267]
+                  - row [ref=e268]:
+                    - cell [ref=e269]:
+                      - link "J1026-2805" [ref=e270] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2805&BRID=1345268&lang=4
+                    - cell "Senior Full Stack GenAI Engineer *" [ref=e271]
+                    - cell "Softwareentwicklung / Programmierung" [ref=e272]
+                    - cell "Lafayette" [ref=e273]
+                    - cell "United States" [ref=e274]
+                  - row [ref=e275]:
+                    - cell [ref=e276]:
+                      - link "J1026-2734" [ref=e277] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2734&BRID=1344979&lang=4
+                    - cell "Bilingual Dayforce Core HR & WFM Implementation Consultant" [ref=e278]
+                    - cell "Softwareentwicklung / Programmierung" [ref=e279]
+                    - cell "Ottawa" [ref=e280]
+                    - cell "Kanada" [ref=e281]
+                  - row [ref=e282]:
+                    - cell [ref=e283]:
+                      - link "J1026-2809" [ref=e284] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2809&BRID=1345267&lang=4
+                    - cell "Test Engineer (Manual) -- Junior" [ref=e285]
+                    - cell "Test/Qualitätssicherung" [ref=e286]
+                    - cell "Fairfax, Knoxville, Lafayette" [ref=e287]
+                    - cell "United States" [ref=e288]
+                  - row [ref=e289]:
+                    - cell [ref=e290]:
+                      - link "J0926-0892" [ref=e291] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-0892&BRID=1332802&lang=4
+                    - cell "Data Architect" [ref=e292]
+                    - cell "Geschäftsprozessberatung, Strategie und Digitale Transformation" [ref=e293]
+                    - cell "N/A" [ref=e294]
+                    - cell "Großbritannien" [ref=e295]
+                  - row [ref=e296]:
+                    - cell [ref=e297]:
+                      - link "J1026-2905" [ref=e298] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2905&BRID=1345266&lang=4
+                    - cell "Chef(fe) de projet - SAP F/H" [ref=e299]
+                    - cell "ERP/CRM/Tools" [ref=e300]
+                    - cell "Amiens" [ref=e301]
+                    - cell "Frankreich" [ref=e302]
+                  - row [ref=e303]:
+                    - cell [ref=e304]:
+                      - link "J1026-2904" [ref=e305] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2904&BRID=1345265&lang=4
+                    - cell "Consultant(e) technique SAP FIORI/ABAP F/H" [ref=e306]
+                    - cell "ERP/CRM/Tools" [ref=e307]
+                    - cell "Amiens" [ref=e308]
+                    - cell "Frankreich" [ref=e309]
+                  - row [ref=e310]:
+                    - cell [ref=e311]:
+                      - link "J1026-2903" [ref=e312] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2903&BRID=1345264&lang=4
+                    - cell "Consultant(e) SAP BC F/H" [ref=e313]
+                    - cell "ERP/CRM/Tools" [ref=e314]
+                    - cell "Paris" [ref=e315]
+                    - cell "Frankreich" [ref=e316]
+                  - row [ref=e317]:
+                    - cell [ref=e318]:
+                      - link "J1026-2902" [ref=e319] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2902&BRID=1345263&lang=4
+                    - cell "Consultant(e) Technico-fonctionnel(le) SAP FI/CO F/H" [ref=e320]
+                    - cell "ERP/CRM/Tools" [ref=e321]
+                    - cell "Amiens" [ref=e322]
+                    - cell "Frankreich" [ref=e323]
+                  - row [ref=e324]:
+                    - cell [ref=e325]:
+                      - link "J1026-2864" [ref=e326] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2864&BRID=1345262&lang=4
+                    - cell "Business Analyst HR & Payroll" [ref=e327]
+                    - cell "ERP/CRM/Tools" [ref=e328]
+                    - cell "Krakow" [ref=e329]
+                    - cell "Poland" [ref=e330]
+                  - row [ref=e331]:
+                    - cell [ref=e332]:
+                      - link "J1026-2901" [ref=e333] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2901&BRID=1345261&lang=4
+                    - cell "Architecte applicatif JAVA/J2EE Secteur Public - F/H" [ref=e334]
+                    - cell "Architektur" [ref=e335]
+                    - cell "Paris" [ref=e336]
+                    - cell "Frankreich" [ref=e337]
+                  - row [ref=e338]:
+                    - cell [ref=e339]:
+                      - link "J1026-2378" [ref=e340] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2378&BRID=1345260&lang=4
+                    - cell "Senior Databricks Data Engineer" [ref=e341]
+                    - cell "Softwareentwicklung / Programmierung" [ref=e342]
+                    - cell "Miami" [ref=e343]
+                    - cell "United States" [ref=e344]
+                  - row [ref=e345]:
+                    - cell [ref=e346]:
+                      - link "J1026-2632" [ref=e347] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2632&BRID=1345258&lang=4
+                    - cell "API/Backend Engineer" [ref=e348]
+                    - cell "Softwareentwicklung / Programmierung" [ref=e349]
+                    - cell "Dallas, Cary" [ref=e350]
+                    - cell "United States" [ref=e351]
+                  - row [ref=e352]:
+                    - cell [ref=e353]:
+                      - link "J0926-2074" [ref=e354] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-2074&BRID=1335766&lang=4
+                    - cell "Senior Python Developer – NumPy & Performance Optimization (m/f/d)" [ref=e355]
+                    - cell "Softwareentwicklung / Programmierung" [ref=e356]
+                    - cell "Sofia" [ref=e357]
+                    - cell "Bulgaria" [ref=e358]
+                  - row [ref=e359]:
+                    - cell [ref=e360]:
+                      - link "J0926-1744" [ref=e361] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-1744&BRID=1337695&lang=4
+                    - cell "Front End Software Engineer" [ref=e362]
+                    - cell "Softwareentwicklung / Programmierung" [ref=e363]
+                    - cell "N/A" [ref=e364]
+                    - cell "Großbritannien" [ref=e365]
+                  - row [ref=e366]:
+                    - cell [ref=e367]:
+                      - link "J1026-2889" [ref=e368] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2889&BRID=1345255&lang=4
+                    - cell "Ingénieur(e) I.A F/H" [ref=e369]
+                    - cell "Analytics and Emerging Digital Technologies" [ref=e370]
+                    - cell "Bordeaux" [ref=e371]
+                    - cell "Frankreich" [ref=e372]
+                  - row [ref=e373]:
+                    - cell [ref=e374]:
+                      - link "J1026-2822" [ref=e375] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2822&BRID=1345253&lang=4
+                    - cell "Housing Compliance Specialist" [ref=e376]
+                    - cell "Verwaltung" [ref=e377]
+                    - cell "Nashville" [ref=e378]
+                    - cell "United States" [ref=e379]
+                  - row [ref=e380]:
+                    - cell [ref=e381]:
+                      - link "J1026-2825" [ref=e382] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2825&BRID=1345252&lang=4
+                    - cell "Director, Consulting Services" [ref=e383]
+                    - cell "Management und Leadership Positionen" [ref=e384]
+                    - cell "Fairfax" [ref=e385]
+                    - cell "United States" [ref=e386]
+                  - row [ref=e387]:
+                    - cell [ref=e388]:
+                      - link "J1026-2888" [ref=e389] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2888&BRID=1345250&lang=4
+                    - cell "Senior Data Engineer – Databricks & AWS" [ref=e390]
+                    - cell "Datenbankadministration" [ref=e391]
+                    - cell "Brussels" [ref=e392]
+                    - cell "Belgien" [ref=e393]
+                  - row [ref=e394]:
+                    - cell [ref=e395]:
+                      - link "J1026-2887" [ref=e396] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2887&BRID=1345249&lang=4
+                    - cell "Senior Legal Counsel" [ref=e397]
+                    - cell "Rechtsabteilung" [ref=e398]
+                    - cell "Prague" [ref=e399]
+                    - cell "Tschechische Republik" [ref=e400]
+                  - row [ref=e401]:
+                    - cell [ref=e402]:
+                      - link "J1026-2418" [ref=e403] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2418&BRID=1345247&lang=4
+                    - cell "Desktop Technician" [ref=e404]
+                    - cell "Service Desk / End User Services" [ref=e405]
+                    - cell "Red Deer" [ref=e406]
+                    - cell "Kanada" [ref=e407]
+                  - row [ref=e408]:
+                    - cell [ref=e409]:
+                      - link "J1026-2886" [ref=e410] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2886&BRID=1345246&lang=4
+                    - cell "Ingénieur(e) JAVA/Angular F/H" [ref=e411]
+                    - cell "Softwareentwicklung / Programmierung" [ref=e412]
+                    - cell "Six Fours" [ref=e413]
+                    - cell "Frankreich" [ref=e414]
+                  - row [ref=e415]:
+                    - cell [ref=e416]:
+                      - link "J1026-2884" [ref=e417] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2884&BRID=1345245&lang=4
+                    - cell "Consultant(e) fonctionnel(le) – Secteur public" [ref=e418]
+                    - cell "Business Analyse (funktional und technisch)" [ref=e419]
+                    - cell "Bertrange" [ref=e420]
+                    - cell "Luxembourg" [ref=e421]
+                  - row [ref=e422]:
+                    - cell [ref=e423]:
+                      - link "J0926-2183" [ref=e424] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-2183&BRID=1336191&lang=4
+                    - cell "Assistant(e) de gestion F/H" [ref=e425]
+                    - cell "Verwaltung" [ref=e426]
+                    - cell "Strasbourg" [ref=e427]
+                    - cell "Frankreich" [ref=e428]
+              - generic [ref=e429]:
+                - text: Seite 1 von 60
+                - link "Weitere Job-Vorschläge" [ref=e430] [cursor=pointer]:
+                  - /url: javascript:gotopage(2)
+    - contentinfo [ref=e431]:
+      - generic [ref=e433]:
+        - generic [ref=e436]:
+          - heading "Fragen? Gerne helfen wir weiter." [level=2] [ref=e437]
+          - link "Kontakt" [ref=e439] [cursor=pointer]:
+            - /url: https://www.cgi.com/de/de/kontakt
+        - generic [ref=e442]:
+          - generic [ref=e444]:
+            - img "CGI official logo" [ref=e446]
+            - heading "Insights you can act on" [level=2] [ref=e452]
+            - paragraph [ref=e453]: CGI wurde 1976 gegründet und gehört zu den größten Unternehmen für IT und Business Consulting weltweit. Wir kennen Ihre Branche, handeln ergebnisorientiert und helfen Ihnen so, den ROI zu steigern.
+            - paragraph [ref=e454]: © 2026 CGI Inc.
+          - generic [ref=e455]:
+            - heading "Unternehmen" [level=2] [ref=e456]
+            - navigation [ref=e458]:
+              - heading "Useful links GERMANY" [level=2] [ref=e459]
+              - list [ref=e460]:
+                - listitem [ref=e461]:
+                  - link "Über uns" [ref=e462] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/unternehmen
+                - listitem [ref=e463]:
+                  - link "Verantwortung" [ref=e464] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/verantwortung
+                - listitem [ref=e465]:
+                  - link "Management" [ref=e466] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/management-team-deutschland
+                - listitem [ref=e467]:
+                  - link "Standorte" [ref=e468] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/Lokationen
+                - listitem [ref=e469]:
+                  - link "Allianzen" [ref=e470] [cursor=pointer]:
+                    - /url: https://www.cgi.com/en/alliances
+                - listitem [ref=e471]:
+                  - link "Merger" [ref=e472] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/merger
+          - generic [ref=e473]:
+            - heading "Mediathek" [level=2] [ref=e474]
+            - navigation [ref=e476]:
+              - heading "Library Links GERMANY" [level=2] [ref=e477]
+              - list [ref=e478]:
+                - listitem [ref=e479]:
+                  - link "Aktuelles" [ref=e480] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter
+                - listitem [ref=e481]:
+                  - link "Artikel" [ref=e482] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/articles
+                - listitem [ref=e483]:
+                  - link "Blogs" [ref=e484] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/blogs
+                - listitem [ref=e485]:
+                  - link "Events" [ref=e486] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/events
+                - listitem [ref=e487]:
+                  - link "Podcasts" [ref=e488] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/podcasts
+                - listitem [ref=e489]:
+                  - link "Presse" [ref=e490] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/press-releases
+                - listitem [ref=e491]:
+                  - link "Standpunkt" [ref=e492] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/standpunkte
+          - generic [ref=e493]:
+            - heading "Rechtliches" [level=2] [ref=e494]
+            - navigation [ref=e496]:
+              - heading "Legal GERMANY" [level=2] [ref=e497]
+              - list [ref=e498]:
+                - listitem [ref=e499]:
+                  - link "Beschwerden/Hinweise" [ref=e500] [cursor=pointer]:
+                    - /url: https://app.convercent.com/de-de/Anonymous/IssueIntake/LandingPage/c430ea19-76ad-e911-a96a-000d3ab9f062?_=1571951870663
+                - listitem [ref=e501]:
+                  - link "Compliance" [ref=e502] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/verantwortung/unternehmensfuehrung
+                - listitem [ref=e503]:
+                  - link "Datenschutz" [ref=e504] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/datenschutz
+                - listitem [ref=e505]:
+                  - link "Impressum" [ref=e506] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/impressum
+                - listitem [ref=e507]:
+                  - link "Cookie-Einstellungen" [ref=e508] [cursor=pointer]
+          - generic [ref=e509]:
+            - generic [ref=e513]:
+              - heading "CGI abonnieren" [level=2] [ref=e514]
+              - heading "Wir informieren Sie" [level=3] [ref=e515]
+              - link "Abonnieren" [ref=e516] [cursor=pointer]:
+                - /url: https://www.cgi.com/de/de/content-subscription
+            - generic [ref=e517]:
+              - heading "Folgen Sie uns" [level=2] [ref=e518]
+              - navigation [ref=e520]:
+                - heading "Social Media GERMANY" [level=2] [ref=e521]
+                - generic [ref=e522]:
+                  - list:
+                    - listitem [ref=e523]:
+                      - link " Xing" [ref=e524] [cursor=pointer]:
+                        - /url: https://www.xing.com/companies/cgi
+                    - listitem [ref=e525]:
+                      - link " LinkedIn" [ref=e526] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/cgi/?originalSubdomain=de
+                    - listitem [ref=e527]:
+                      - link " Twitter" [ref=e528] [cursor=pointer]:
+                        - /url: https://twitter.com/cgi_de?lang=de
+                    - listitem [ref=e529]:
+                      - link " Facebook" [ref=e530] [cursor=pointer]:
+                        - /url: https://www.facebook.com/CGIDeutschland/
+                    - listitem [ref=e531]:
+                      - link " Youtube" [ref=e532] [cursor=pointer]:
+                        - /url: https://www.youtube.com/channel/UCGQHK_7t782ivIcar8PIsTw
+  - text: 

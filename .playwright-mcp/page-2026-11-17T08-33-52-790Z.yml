@@ -1,0 +1,236 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - dialog "Datenschutz" [ref=e5]:
+        - generic [ref=e7]:
+          - generic [ref=e10]:
+            - text: Wir verwenden Cookies, um Inhalte und Anzeigen zu personalisieren, den Traffic zu analysieren sowie um unsere Dienstleistungen zu verbessern. Darüber hinaus verwenden wir notwendige Cookies, um Arbeitgeber darüber zu informieren, wie viele Klicks ihre Stellenanzeigen erhalten haben. Sie erkennen an, dass Ihre Nutzung von Indeed unseren
+            - link "Richtlinien zur Verwendung von Cookies" [ref=e11] [cursor=pointer]:
+              - /url: https://hrtechprivacy.com/de/brands/about-indeed
+            - text: unterliegt und empfehlen Ihnen, diese zu lesen.
+          - generic [ref=e13]:
+            - button "Cookie-Einstellungen, Öffnet das Einstellungscenter-Dialogfeld" [ref=e14] [cursor=pointer]: Cookie-Einstellungen
+            - button "Alle ablehnen" [ref=e15] [cursor=pointer]
+            - button "Alle Cookies akzeptieren" [ref=e16] [cursor=pointer]
+      - navigation "Primär" [ref=e17]:
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - generic [ref=e21]:
+              - button "Weiter zur Übersicht" [ref=e22] [cursor=pointer]
+              - link "Indeed-Startseite" [ref=e24] [cursor=pointer]:
+                - /url: /?from=gnav-viewjob
+              - list [ref=e28]:
+                - listitem [ref=e29]:
+                  - link "Startseite" [ref=e31] [cursor=pointer]:
+                    - /url: https://de.indeed.com/
+                - listitem [ref=e32]:
+                  - link "Unternehmensbewertungen" [ref=e34] [cursor=pointer]:
+                    - /url: https://de.indeed.com/companies
+                - listitem [ref=e35]:
+                  - link "Gehälter finden" [ref=e37] [cursor=pointer]:
+                    - /url: https://de.indeed.com/career/salaries
+            - generic [ref=e38]:
+              - list [ref=e39]:
+                - listitem [ref=e40]:
+                  - link "Anmelden" [ref=e43] [cursor=pointer]:
+                    - /url: https://secure.indeed.com/auth?hl=de_DE&co=DE&continue=https%3A%2F%2Fde.indeed.com%2Fviewjob%3Fjk%3D861717d56db9fb8a&tmpl=desktop&from=gnav-util-viewjob&jsContinue=https%3A%2F%2Fde.indeed.com%2Fonboarding%3Fhl%3Dde_DE%26co%3DDE%26from%3Dgnav-viewjob&empContinue=https%3A%2F%2Faccount.indeed.com%2Fmyaccess
+                - listitem [ref=e44]:
+                  - link "Deutschland (Deutsch)" [ref=e48] [cursor=pointer]:
+                    - /url: https://de.indeed.com/countries
+                    - generic [aria-hidden] [ref=e49]: 🇩🇪
+                    - text: Land und Sprache
+              - link "Arbeitgeber/Jobschaltung" [ref=e54] [cursor=pointer]:
+                - /url: https://de.indeed.com/hire?co=DE&hl=de
+          - generic [ref=e55]: Beginn des Hauptinhalts
+    - generic [ref=e65]:
+      - generic [ref=e69]:
+        - textbox "Was" [ref=e73]:
+          - /placeholder: Jobtitel, Keywords oder Unternehmen
+        - textbox "Wo" [ref=e78]:
+          - /placeholder: Ort, Bundesland, PLZ oder „Homeoffice“
+        - button "Suchen" [ref=e80] [cursor=pointer]
+      - generic [ref=e87]:
+        - heading "Senior Technical Product Manager (all genders) - Storefront Hosting" [level=5] [ref=e89]
+        - generic [ref=e91]:
+          - link "SCAYLE (Wird in einem neuen Tab geöffnet)" [ref=e93] [cursor=pointer]:
+            - /url: https://de.indeed.com/cmp/About-You-Se-&-Co.-Kg-1?campaignid=mobvjcmp&from=mobviewjob&tk=1k7ka85amhn6s808&fromjk=861717d56db9fb8a
+            - text: SCAYLE
+          - generic [ref=e97]: Hamburg
+          - generic [ref=e98]: Hybrides Arbeiten
+        - generic [ref=e100]:
+          - generic [ref=e101]: 70.000 € – 85.000 € pro Jahr
+          - generic [aria-hidden] [ref=e102]: "-"
+          - generic [ref=e103]: Vollzeit
+        - generic [ref=e104]:
+          - link "Schnellbewerbung" [ref=e107] [cursor=pointer]:
+            - /url: https://smartapply.indeed.com/beta/indeedapply/applybyapplyablejobid?indeedApplyableJobId=2b0ec187-d30d-4ecb-b1f9-112b8bb83bc4-ZnJhcHJvZDE&iaUid=1k7ka85bshabn800&pingbackUrl=https%3A%2F%2Fgdc.indeed.com%2Fconv%2ForgIndApp%3Fco%3DDE%26vjtk%3D1k7ka85amhn6s808%26jk%3D861717d56db9fb8a%26mvj%3D0%26asub%3Dmob-norsvp-noapply%26astse%3Dc3d60c90b7238edd%26assa%3D85&spn=0
+          - button "Job speichern" [ref=e112] [cursor=pointer]
+          - button "Job teilen" [ref=e115] [cursor=pointer]
+      - generic [ref=e118]:
+        - generic [ref=e119]:
+          - heading "Stellenbeschreibung" [level=4] [ref=e120]
+          - generic [ref=e126]:
+            - generic "70.000 € – 85.000 € pro Jahr" [ref=e128]
+            - generic [ref=e130]: Weiterbildungsprogramme
+          - generic [ref=e132]: Vollzeit
+          - generic [ref=e140]: Hybrides Arbeiten in Hamburg
+        - generic [ref=e150]:
+          - heading "Vollständige Stellenbeschreibung" [level=4] [ref=e151]
+          - generic [ref=e153]:
+            - text: Unternehmensbeschreibung
+            - paragraph [ref=e154]:
+              - generic [ref=e155]: SCAYLE
+              - text: ist eine der am schnellsten wachsenden E-Commerce-Plattformen für Unternehmen weltweit und ermöglicht es Marken und Einzelhändlern, ihre D2C-Ziele zu verwirklichen. SCAYLE steht für Innovation, internationale Zusammenarbeit und einen starken Fokus auf Daten. Wir sind davon überzeugt, dass es für die berufliche und persönliche Weiterentwicklung entscheidend ist, unsere Komfortzone zu verlassen und mutige Entscheidungen zu treffen. Anstatt Probleme als Hindernisse zu betrachten, sehen wir sie als Chancen, bessere Lösungen zu finden. Wir arbeiten in einem Umfeld, das Flexibilität, Kreativität und kontinuierliche Weiterentwicklung fördert. Was uns antreibt, ist die gemeinsame Motivation, etwas zu bewirken und die Zukunft des E-Commerce aktiv mitzugestalten.
+            - generic [ref=e156]: Stellenbeschreibung
+            - paragraph [ref=e157]: Verantworte die Plattform, die Enterprise-Storefronts für Millionen von Shoppern schnell, sicher und zuverlässig live hält – selbst bei extremen Traffic-Spitzen wie dem Black Friday.
+            - paragraph [ref=e158]: Bei SCAYLE entwickeln wir eine der weltweit am schnellsten wachsenden Enterprise-Commerce-Plattformen. Als Senior Technical Product Manager (all genders) für Storefront Hosting übernimmst du die End-to-End-Verantwortung für unser mandantenfähiges (Multi-Tenant) Managed-Hosting-Produkt. Vom Code-Commit bis zur fertigen, sicheren und überwachbaren Storefront deckst du den gesamten Lebenszyklus ab und definierst, wie sich unsere Plattform weiterentwickelt – und warum. Dabei schlägst du die Brücke zwischen tiefgreifendem Infrastruktur-Engineering und den Anforderungen im Enterprise-E-Commerce, um eine Developer Experience auf dem Niveau führender Cloud-Plattformen zu schaffen.
+            - list [ref=e159]:
+              - listitem [ref=e160]: "End-to-End Product Ownership: Verantworte Vision, Strategie, Roadmap und Backlog für SCAYLE Storefront Hosting über alle Phasen hinweg – von Build und Deployment über Runtime und Delivery bis hin zum laufenden Betrieb."
+              - listitem [ref=e161]: "Technische Spezifikation & Architektur-Abstimmung: Verfasse klare, eigenständige Produkt- und Technikkonzepte und definiere gemeinsam mit unserem Platform-Engineering-Team APIs, Integrationsverträge, Limits, Quotas sowie nicht-funktionale Anforderungen (Verfügbarkeit, Performance, Kosten)."
+              - listitem [ref=e162]: "Self-Service & Developer Experience: Baue Self-Service-Funktionen aus, damit Entwicklerteams Storefronts eigenständig und ohne tiefgreifende Infrastrukturkenntnisse konfigurieren, deployen und Fehler beheben können."
+              - listitem [ref=e163]: "Prototyping & UI: Erstelle (mithilfe von KI-Tools) schnell klickbare UI-Prototypen für das Kunden-Control-Panel, um Konzepte frühzeitig mit Engineers und Nutzern zu validieren."
+              - listitem [ref=e164]: "Enterprise Security & Compliance: Treibe Sicherheits- und Compliance-Features voran (z. B. PCI DSS, mehrstufige Netzwerk-Setups, automatisiertes Traffic-Handling), auf die Enterprise-Marken für ihre Audits angewiesen sind."
+              - listitem [ref=e165]: "Observability & datengestützte Entscheidungen: Gestalte mit, wie Kunden die Performance ihrer Storefronts überwachen, analysieren und optimieren, und übersetze Nutzungs- sowie Telemetriedaten der Plattform in Roadmap-Prioritäten."
+              - listitem [ref=e166]: "Agile Delivery & Dokumentation: Steuere Scrum in zweiwöchigen Sprints gemeinsam mit dem Lead Developer und verantworte die kundenorientierte Dokumentation sowie die Release Notes."
+            - text: Qualifikationen
+            - list [ref=e167]:
+              - listitem [ref=e168]: "Produkt- & Plattformerfahrung: Mehr als 6 Jahre Berufserfahrung, davon mindestens 3 Jahre im technischen Produktmanagement. Du bringst praktische Erfahrung mit Hosting- oder Entwicklerplattformen mit – entweder als Product Owner/Manager oder aus Anwendersicht (z. B. als Developer, DevOps- oder Solutions Engineer)."
+              - listitem [ref=e169]: "Web-Delivery- & Cloud-Grundlagen: Fundiertes Verständnis von DNS, TLS, HTTP-Caching, CDN-/Edge-Netzwerken und Server-Side Rendering (SSR) sowie von Public-Cloud-Infrastrukturen, Container-Orchestrierung, Autoscaling und Git-basierten CI/CD-Workflows."
+              - listitem [ref=e170]: "Security & Observability: Vertrautheit mit den Grundlagen der Web-Sicherheit, Compliance-Frameworks (wie PCI DSS) sowie Observability-Konzepten (Logs, Metriken, Traces) unter Einsatz von Tools wie Datadog."
+              - listitem [ref=e171]: "Hands-on technisches Verständnis: Sicherer Umgang mit APIs, CLIs und Konfigurationsdateien (z. B. YAML). Du begegnest Platform Engineers in technischen Diskussionen auf Augenhöhe und verfasst Spezifikationen, die nicht neu geschrieben werden müssen."
+              - listitem [ref=e172]: "AI-Native Workflow: Du integrierst KI-Tools und -Agenten in deinen Arbeitsalltag – von der schnellen Erstellung von UI-Prototypen bis hin zur Abfrage von Monitoring-Daten oder dem Entwerfen von Dokumentationen über MCP-Integrationen."
+              - listitem [ref=e173]: "Kommunikation & Eigenverantwortung: Verhandlungssichere Englischkenntnisse (in Wort und Schrift). Du kommunizierst direkt, übersetzt mühelos zwischen Engineering und kommerziellen Stakeholdern (Sales, Solutions) und priorisierst auf Basis von Daten und Business-Impact statt nach der lautesten Anfrage."
+            - paragraph [ref=e174]: Nice to Have
+            - list [ref=e175]:
+              - listitem [ref=e176]: Hintergrund als Software-, DevOps-, Site Reliability (SRE)- oder Solutions Engineer bei einem Cloud-, CDN- oder Hosting-Anbieter.
+              - listitem [ref=e177]: Erfahrung im E-Commerce oder Headless Commerce, idealerweise mit modernen JavaScript-Frontend-Frameworks.
+              - listitem [ref=e178]: Nachweisliche Erfolge bei der Positionierung technischer Produkte gegenüber größeren, generischen Wettbewerbern sowie Erfahrung mit Enterprise-Sicherheitsaudits (ISO 27001, SOC 2, PCI DSS).
+              - listitem [ref=e179]: Deutschkenntnisse.
+            - text: Zusätzliche Informationen
+            - paragraph [ref=e180]: "Deine Vorteile bei uns auf einen Blick: Besuche unsere Benefits-Seite.Bewirb dich einfach online über unsere Karriereseite - wir melden uns schnellstmöglich mit einem Feedback bei dir!Ein Ort, an dem Du Du sein kannst. Wir sehen es als unsere Verantwortung, ein Umfeld zu schaffen, in dem sich alle so willkommen fühlen können, wie sie sind. Unterschiedliche Hintergründe und Perspektiven machen uns stärker und prägen unsere Kultur. Wofür wir intern stehen, dafür stehen wir auch als Marke: Akzeptanz, Inklusion und Fairness."
+      - generic [ref=e183]:
+        - generic [ref=e185]:
+          - button [ref=e186] [cursor=pointer]:
+            - heading "Fügen Sie Gehaltsangaben hinzu" [level=3] [ref=e187]
+          - generic [ref=e192]:
+            - link [ref=e194] [cursor=pointer]:
+              - /url: /cmp/About-You-Se-&-Co.-Kg-1/salaries
+              - text: Gehaltslink für SCAYLE
+            - link [ref=e196] [cursor=pointer]:
+              - /url: /cmp/About-You-Se-&-Co.-Kg-1/salaries?location=DE%2FHH%2FHamburg
+              - text: Salaries for SCAYLE, Hamburg, HH
+            - link [ref=e198] [cursor=pointer]:
+              - /url: /cmp/About-You-Se-&-Co.-Kg-1/salaries/Senior+Produktmanager
+              - text: Salaries for Senior Produktmanager at SCAYLE
+            - link [ref=e200] [cursor=pointer]:
+              - /url: /cmp/About-You-Se-&-Co.-Kg-1/salaries/Senior+Produktmanager/Hamburg%2C+HH
+              - text: Salaries for Senior Produktmanager at SCAYLE, Hamburg, HH
+            - link [ref=e202] [cursor=pointer]:
+              - /url: /career/senior-produktmanager/salaries
+              - text: Gehaltslink für Senior Produktmanager
+            - link [ref=e204] [cursor=pointer]:
+              - /url: /career/senior-produktmanager/salaries/Hamburg--HH
+              - text: Salaries for Senior Produktmanager, Hamburg, HH
+        - generic [ref=e206]:
+          - button [ref=e207] [cursor=pointer]:
+            - heading "Ähnliche Jobkategorien" [level=3] [ref=e208]
+          - generic [ref=e213]:
+            - link [ref=e215] [cursor=pointer]:
+              - /url: /karrierechancen/hohes-gehalt-buchhaltung-hamburg,-hh
+              - text: Gut Bezahlte Jobs Im Buchhaltung In Hamburg, HH jobs
+            - link [ref=e217] [cursor=pointer]:
+              - /url: /karrierechancen/hohes-gehalt-it-support-hamburg,-hh
+              - text: Gut Bezahlte Jobs Im IT-support In Hamburg, HH jobs
+        - generic [ref=e219]:
+          - button [ref=e220] [cursor=pointer]:
+            - heading "Karriere-Guide-Artikel" [level=3] [ref=e221]
+          - generic [ref=e226]:
+            - link [ref=e228] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/projektassistenz-aufgaben?from=viewjob
+              - text: "Aufgaben als Projektassistenz: Was erwartet Sie?"
+            - link [ref=e230] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/bwl-berufe-mit-zukunft?from=viewjob
+              - text: "BWL-Berufe mit Zukunft: Aussichten und Jobs"
+            - link [ref=e232] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/ohne-bewerbung-zu-neuen-karrierechancen?from=viewjob
+              - text: "Gefunden werden, statt zu suchen: Ohne Bewerbung zu neuen Karrierechancen"
+            - link [ref=e234] [cursor=pointer]:
+              - /url: /career-advice/gehalt/head-of-communications-gehalt?from=viewjob
+              - text: "Gehalt als Head of Communications (m/w/d): Einflussfaktoren"
+            - link [ref=e236] [cursor=pointer]:
+              - /url: /career-advice/gehalt/head-finance-gehalt?from=viewjob
+              - text: "Gehalt als Head of Finance (m/w/d): Einflussfaktoren und Perspektiven"
+            - link [ref=e238] [cursor=pointer]:
+              - /url: /career-advice/vorstellungsgespraech/vorstellungsgespraech-controller?from=viewjob
+              - text: "Vorstellungsgespräch als Controller (m/w/d): Fragen und Antworten"
+            - link [ref=e240] [cursor=pointer]:
+              - /url: /career-advice/vorstellungsgespraech/vorstellungsgespraech-einkaeufer?from=viewjob
+              - text: "Vorstellungsgespräch als Einkäufer (m/w/d): Fragen und Antworten"
+            - link [ref=e242] [cursor=pointer]:
+              - /url: /career-advice/vorstellungsgespraech/vorstellungsgespraech-einkauf?from=viewjob
+              - text: "Vorstellungsgespräch im Einkauf: Vorbereitung und Tipps"
+            - link [ref=e244] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/was-ist-indeed-career-scout?from=viewjob
+              - text: Was ist Indeed Career Scout?
+            - link [ref=e246] [cursor=pointer]:
+              - /url: /career-advice/bewerbung/lebenslauf-fuer-bewerbermanagementsysteme?from=viewjob
+              - text: Wie Sie Ihren Lebenslauf für Bewerbermanagementsysteme (ATS) optimieren
+      - button "Diesen Job melden" [ref=e251] [cursor=pointer]
+  - contentinfo [ref=e259]:
+    - generic [ref=e260]:
+      - list [ref=e261]:
+        - listitem [ref=e262]:
+          - link "Hiring Lab" [ref=e264] [cursor=pointer]:
+            - /url: https://www.hiringlab.org/de/
+        - listitem [ref=e265]:
+          - link "Karriere-Guide" [ref=e267] [cursor=pointer]:
+            - /url: https://de.indeed.com/karriere-guide
+        - listitem [ref=e268]:
+          - link "Jobs finden" [ref=e270] [cursor=pointer]:
+            - /url: https://de.indeed.com/browsejobs
+        - listitem [ref=e271]:
+          - link "Unternehmen suchen" [ref=e273] [cursor=pointer]:
+            - /url: https://de.indeed.com/companies/browse-companies
+        - listitem [ref=e274]:
+          - link "Gehalt" [ref=e276] [cursor=pointer]:
+            - /url: https://de.indeed.com/career/salaries
+        - listitem [ref=e277]:
+          - link "Indeed Events" [ref=e279] [cursor=pointer]:
+            - /url: https://www.indeedevents.com/de-de/
+        - listitem [ref=e280]:
+          - link "Karriere bei Indeed" [ref=e282] [cursor=pointer]:
+            - /url: https://de.indeed.com/cmp/Indeed/about
+        - listitem [ref=e283]:
+          - link "Länder" [ref=e285] [cursor=pointer]:
+            - /url: https://de.indeed.com/countries
+        - listitem [ref=e286]:
+          - link "Über uns" [ref=e288] [cursor=pointer]:
+            - /url: https://de.indeed.com/about
+        - listitem [ref=e289]:
+          - link "Hilfe" [ref=e291] [cursor=pointer]:
+            - /url: https://de.indeed.com/help/job-seekers?hl=de&co=de
+      - list [ref=e292]:
+        - listitem [ref=e293]: © 2026 Indeed
+        - listitem [ref=e294]:
+          - link "Impressum" [ref=e296] [cursor=pointer]:
+            - /url: https://de.indeed.com/about/our-company
+        - listitem [ref=e297]:
+          - link "Barrierefreiheit bei Indeed" [ref=e299] [cursor=pointer]:
+            - /url: https://de.indeed.com/esg/accessibility?hl=de
+        - listitem [ref=e300]:
+          - link "Datenschutzzentrum und Ad Choices" [ref=e302] [cursor=pointer]:
+            - /url: https://hrtechprivacy.com/de/brands/about-indeed#privacypolicy
+        - listitem [ref=e303]:
+          - link "Meldung gemäß dem Gesetz über digitale Dienste" [ref=e305] [cursor=pointer]:
+            - /url: https://dsa-reporting-and-appeals.indeed.com/
+        - listitem [ref=e306]:
+          - link "Seite zur Online-Sicherheit" [ref=e308] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal/online-safety-page
+        - listitem [ref=e309]:
+          - link "Cookies" [ref=e311] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal/cookies?hl=de&showOneTrustModal=true
+        - listitem [ref=e312]:
+          - link "Nutzungsbedingungen" [ref=e314] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal?hl=de
+      - list:
+        - listitem

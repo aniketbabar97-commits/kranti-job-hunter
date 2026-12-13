@@ -1,0 +1,102 @@
+- generic [active] [ref=f3e1]:
+  - banner [ref=f3e2]:
+    - generic [ref=f3e6]:
+      - navigation "Language selector" [ref=f3e7]:
+        - menu [ref=f3e8]:
+          - button "EN" [ref=f3e9] [cursor=pointer]
+      - navigation "Main navigation" [ref=f3e14]:
+        - link "Go to homepage" [ref=f3e16] [cursor=pointer]:
+          - /url: /en
+          - img "Reply Logo" [ref=f3e17]
+        - menubar [ref=f3e26]:
+          - menuitem "Services" [ref=f3e27] [cursor=pointer]
+          - menuitem "Industries" [ref=f3e29] [cursor=pointer]
+          - menuitem "Insights & Labs" [ref=f3e31] [cursor=pointer]
+          - menuitem "ROSE" [ref=f3e33] [cursor=pointer]
+          - menuitem "We care" [ref=f3e35] [cursor=pointer]
+          - menuitem "We are" [ref=f3e37] [cursor=pointer]
+          - menuitem "Join us" [ref=f3e39] [cursor=pointer]
+        - button "Toggle search" [ref=f3e41] [cursor=pointer]
+        - button [aria-hidden]
+  - main [ref=f3e44]:
+    - generic [ref=f3e52]:
+      - heading "404" [level=1] [ref=f3e53]
+      - paragraph [ref=f3e54]: The page you're looking for doesn't exist
+  - contentinfo [ref=f3e55]:
+    - navigation "Footer navigation" [ref=f3e59]:
+      - link "Go to homepage" [ref=f3e60] [cursor=pointer]:
+        - /url: /
+        - img "Reply Logo" [ref=f3e61]
+      - list [ref=f3e68]:
+        - listitem [ref=f3e69]:
+          - button "We are" [expanded] [ref=f3e70] [cursor=pointer]
+          - list "We are" [ref=f3e72]:
+            - listitem [ref=f3e73]:
+              - button "Company Profile" [ref=f3e74] [cursor=pointer]
+            - listitem [ref=f3e75]:
+              - button "Offices" [ref=f3e76] [cursor=pointer]
+            - listitem [ref=f3e77]:
+              - button "Investors" [ref=f3e78] [cursor=pointer]
+            - listitem [ref=f3e79]:
+              - button "Newsroom" [ref=f3e80] [cursor=pointer]
+        - listitem [ref=f3e81]:
+          - button "Privacy & legal" [expanded] [ref=f3e82] [cursor=pointer]
+          - list "Privacy & legal" [ref=f3e84]:
+            - listitem [ref=f3e85]:
+              - button "Privacy & Cookie Policy" [ref=f3e86] [cursor=pointer]
+            - listitem [ref=f3e87]:
+              - button "Privacy Notice (Candidate)" [ref=f3e88] [cursor=pointer]
+            - listitem [ref=f3e89]:
+              - button "Privacy Notice (Client)" [ref=f3e90] [cursor=pointer]
+            - listitem [ref=f3e91]:
+              - button "Privacy Notice (Supplier)" [ref=f3e92] [cursor=pointer]
+            - listitem [ref=f3e93]:
+              - button "Privacy Notice (Marketing)" [ref=f3e94] [cursor=pointer]
+            - listitem [ref=f3e95]:
+              - button "CCPA Privacy Notice" [ref=f3e96] [cursor=pointer]
+            - listitem [ref=f3e97]:
+              - button "Modern Slavery Act Transparency Policy (UK & IR)" [ref=f3e98] [cursor=pointer]: Modern Slavery Act TransparencyPolicy (UK & IR)
+            - listitem [ref=f3e99]:
+              - button "Declaration of Principles - LKSG (Germany)" [ref=f3e100] [cursor=pointer]
+            - listitem [ref=f3e101]:
+              - button "Approach to UK Taxation" [ref=f3e102] [cursor=pointer]
+            - listitem [ref=f3e103]:
+              - button "Accessibility Statement" [ref=f3e104] [cursor=pointer]
+            - listitem [ref=f3e105]:
+              - button "Do Not Sell/Share My Personal Information" [ref=f3e106] [cursor=pointer]
+        - listitem [ref=f3e107]:
+          - list [ref=f3e108]:
+            - listitem [ref=f3e109]:
+              - button "Careers" [ref=f3e110] [cursor=pointer]
+            - listitem [ref=f3e115]:
+              - button "Contacts" [ref=f3e116] [cursor=pointer]
+            - listitem [ref=f3e121]:
+              - list [ref=f3e122]:
+                - listitem [ref=f3e123]:
+                  - button "Facebook" [ref=f3e124] [cursor=pointer]
+                - listitem [ref=f3e126]:
+                  - button "Twitter" [ref=f3e127] [cursor=pointer]
+                - listitem [ref=f3e129]:
+                  - button "LinkedIn" [ref=f3e130] [cursor=pointer]
+                - listitem [ref=f3e132]:
+                  - button "Xing" [ref=f3e133] [cursor=pointer]
+  - contentinfo [ref=f3e135]:
+    - generic [ref=f3e140]:
+      - generic [ref=f3e141]:
+        - generic [ref=f3e142]: Reply © 2026
+        - generic [ref=f3e143]: "-"
+        - button "Company information" [ref=f3e144] [cursor=pointer]
+      - button "Open cookie settings" [ref=f3e145] [cursor=pointer]:
+        - generic [ref=f3e146]: Cookie settings
+  - region "Cookie banner" [ref=f3e147]:
+    - dialog "Privacy" [ref=f3e148]:
+      - generic [ref=f3e150]:
+        - generic [ref=f3e153]:
+          - text: This website uses technical cookies to make its services simple and effective. Additionally, after explicit consent, it makes use of third-party cookies and tracking technologies for retargeting purposes on third-party platforms. This website does not use non-technical first-party cookies. By selecting “Accept all cookies” you agree to the use of third-party cookies and tracking technologies. At any time, you can manage your cookie preferences by clicking "Cookies Settings". By clicking on the X at the top right of this banner, your navigation will continue and you don't allow the use of third-party cookies and tracking technologies. For more information about the processing and the opt-out option you may read our
+          - link "More information about your privacy, opens in a new tab" [ref=f3e154] [cursor=pointer]:
+            - /url: https://www.reply.com/en/privacy-policy
+            - text: Privacy & Cookie Policy
+        - generic [ref=f3e156]:
+          - button "Cookies Settings" [ref=f3e157] [cursor=pointer]
+          - button "Accept All Cookies" [ref=f3e158] [cursor=pointer]
+      - button "Close" [ref=f3e160] [cursor=pointer]

@@ -1,0 +1,170 @@
+- generic [ref=f60e2]:
+  - banner [ref=f60e3]:
+    - button "Menu öffnen/schließen" [ref=f60e7] [cursor=pointer]
+    - generic [ref=f60e12]:
+      - link "" [ref=f60e14] [cursor=pointer]:
+        - /url: /deine-arbeit
+      - link "" [ref=f60e17] [cursor=pointer]:
+        - /url: /erfolgreich
+    - link [ref=f60e19] [cursor=pointer]:
+      - /url: https://www.megapart.de/
+      - img "Logo" [ref=f60e21]
+      - img "Logo" [ref=f60e22]
+  - main [ref=f60e23]:
+    - complementary [ref=f60e24]:
+      - generic [ref=f60e29]:
+        - figure "Aufnahme des MegaPart Büros" [ref=f60e35]:
+          - img "MegaPart Büro" [ref=f60e38]
+        - generic [ref=f60e42]:
+          - heading "Jobs & Projekte" [level=1] [ref=f60e43]
+          - heading "be part of IT" [level=3] [ref=f60e44]
+    - generic [ref=f60e51]:
+      - generic [ref=f60e53]:
+        - generic [ref=f60e54]:
+          - combobox [ref=f60e55] [cursor=pointer]:
+            - option "Beschäftigungsart" [selected]
+          - generic [ref=f60e56]: 
+        - generic [ref=f60e57]:
+          - combobox [ref=f60e58] [cursor=pointer]:
+            - option "Gebiet" [selected]
+          - generic [ref=f60e59]: 
+        - generic [ref=f60e60]:
+          - combobox [ref=f60e61] [cursor=pointer]:
+            - option "Projektsprache" [selected]
+          - generic [ref=f60e62]: 
+      - generic [ref=f60e64]:
+        - generic [ref=f60e68]:
+          - textbox "Nach Berufsbezeichnung suchen" [ref=f60e69]
+          - generic [ref=f60e70]: 
+        - generic [ref=f60e71]: Filter zurücksetzen
+      - generic [ref=f60e74]:
+        - generic [ref=f60e76]:
+          - heading "0 Treffer" [level=2] [ref=f60e77]
+          - heading "Aktuelle Angebote" [level=3] [ref=f60e78]
+        - list [ref=f60e80]:
+          - text: 
+          - listitem [ref=f60e81]: Seite 1 / 0
+          - listitem [ref=f60e82] [cursor=pointer]:
+            - generic [ref=f60e83]: 
+        - list [ref=f60e86]:
+          - text: 
+          - listitem [ref=f60e87]: Seite 1 / 0
+          - listitem [ref=f60e88] [cursor=pointer]:
+            - generic [ref=f60e89]: 
+  - complementary:
+    - link "" [ref=f60e92] [cursor=pointer]:
+      - /url: /kontakt
+    - text:  
+    - button "" [ref=f60e95] [cursor=pointer]
+  - contentinfo [ref=f60e97]:
+    - generic [ref=f60e101]:
+      - generic [ref=f60e104]:
+        - heading "MegaPart - be part of IT" [level=6] [ref=f60e107]
+        - paragraph [ref=f60e109]: MegaPart ist ein angesehenes inhabergeführtes Unternehmen mit treuem Kundenstamm aus den Bereichen IT, System- und Software-Engineering. Mit tiefgehendem Menschen- und Sachverstand sind wir seit 1999 zu einem Partner für Personal und Projekte in Süddeutschland, insbesondere in der TechnologieRegion Karlsruhe gewachsen.
+      - generic [ref=f60e112]:
+        - banner [ref=f60e114]:
+          - heading "Fokussiert und nachhaltig" [level=6] [ref=f60e115]
+        - paragraph [ref=f60e117]: Wir bieten Perspektiven in den Branchen Informationstechnik, Fahrzeugtechnik, Elektrotechnik, Medizintechnik, Luft- und Raumfahrttechnik und unterstützen Projekte und Jobs, die unsere Welt ein Stück besser machen.
+    - navigation [ref=f60e121]:
+      - list [ref=f60e122]:
+        - listitem [ref=f60e123]:
+          - link "Für Kandidat*innen" [ref=f60e124] [cursor=pointer]:
+            - /url: /deine-arbeit
+          - list [ref=f60e125]:
+            - listitem [ref=f60e126]:
+              - link "So kommen wir zusammen" [ref=f60e127] [cursor=pointer]:
+                - /url: /kandidaten/deine-moeglichkeiten
+            - listitem [ref=f60e128]:
+              - link "Freiberuflich mit MegaPart" [ref=f60e129] [cursor=pointer]:
+                - /url: /kandidaten/freiberuflich-mit-megapart
+            - listitem [ref=f60e130]:
+              - link "Du in unserem Team" [ref=f60e131] [cursor=pointer]:
+                - /url: /kandidaten/du-in-unserem-team
+            - listitem [ref=f60e132]:
+              - link "Direktvermittlung" [ref=f60e133] [cursor=pointer]:
+                - /url: /kandidaten/unsere-passion
+            - listitem [ref=f60e134]:
+              - link "Initiativbewerbung" [ref=f60e135] [cursor=pointer]:
+                - /url: /kandidaten/initiativbewerbung
+        - listitem [ref=f60e136]:
+          - link "Für Unternehmen" [ref=f60e137] [cursor=pointer]:
+            - /url: /erfolgreich
+          - list [ref=f60e138]:
+            - listitem [ref=f60e139]:
+              - link "Personaleinsatz" [ref=f60e140] [cursor=pointer]:
+                - /url: /unternehmen/projekteinsatz
+            - listitem [ref=f60e141]:
+              - link "Professional Services" [ref=f60e142] [cursor=pointer]:
+                - /url: /unternehmen/professional-services
+            - listitem [ref=f60e143]:
+              - link "Executive Search" [ref=f60e144] [cursor=pointer]:
+                - /url: /unternehmen/executive-search
+            - listitem [ref=f60e145]:
+              - link "Personal anfragen" [ref=f60e146] [cursor=pointer]:
+                - /url: /unternehmen/personal-anfragen
+            - listitem [ref=f60e147]:
+              - link "Aktuelle Top-Kandidat*innen" [ref=f60e148] [cursor=pointer]:
+                - /url: /erfolgreich/topkandidaten
+        - listitem [ref=f60e149]:
+          - link "Über uns" [ref=f60e150] [cursor=pointer]:
+            - /url: /ueber-uns
+          - list [ref=f60e151]:
+            - listitem [ref=f60e152]:
+              - link "IT & Engineering" [ref=f60e153] [cursor=pointer]:
+                - /url: /ueber-uns/it-engineering
+            - listitem [ref=f60e154]:
+              - link "Unternehmensleitbild" [ref=f60e155] [cursor=pointer]:
+                - /url: /ueber-uns/unternehmensleitbild
+            - listitem [ref=f60e156]:
+              - link "Mitarbeiter*innen" [ref=f60e157] [cursor=pointer]:
+                - /url: /ueber-uns/mitarbeiterinnen
+            - listitem [ref=f60e158]:
+              - link "Historie" [ref=f60e159] [cursor=pointer]:
+                - /url: /ueber-uns/historie
+        - listitem [ref=f60e160]:
+          - link "Jobs & Projekte" [ref=f60e161] [cursor=pointer]:
+            - /url: /jobs
+        - listitem [ref=f60e162]:
+          - link "Blog" [ref=f60e163] [cursor=pointer]:
+            - /url: /blog
+        - listitem [ref=f60e164]:
+          - link "Kontakt" [ref=f60e165] [cursor=pointer]:
+            - /url: /kontakt
+        - generic [ref=f60e167]:
+          - link "" [ref=f60e168] [cursor=pointer]:
+            - /url: https://www.facebook.com/megapartgmbh
+          - link "" [ref=f60e170] [cursor=pointer]:
+            - /url: https://www.instagram.com/megapartgmbh/
+          - link "" [ref=f60e172] [cursor=pointer]:
+            - /url: https://www.xing.com/companies/megapartgmbh
+          - link "" [ref=f60e174] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/megapart-gmbh
+    - generic [ref=f60e180]:
+      - paragraph [ref=f60e183]: Zertifiziert nach
+      - figure [ref=f60e188]:
+        - link [ref=f60e190] [cursor=pointer]:
+          - /url: /fileadmin/content/00_Startseite/Zertifikate.pdf
+    - generic [ref=f60e195]:
+      - text:    
+      - generic [ref=f60e196]:
+        - generic [ref=f60e197]: © 2026 MegaPart, Karlsruhe, Deutschland
+        - navigation [ref=f60e200]:
+          - list [ref=f60e201]:
+            - listitem [ref=f60e202]:
+              - link "Impressum" [ref=f60e203] [cursor=pointer]:
+                - /url: /impressum
+            - listitem [ref=f60e204]:
+              - link "Datenschutz" [ref=f60e205] [cursor=pointer]:
+                - /url: /datenschutz
+            - listitem [ref=f60e206]:
+              - link "Streitbeilegung" [ref=f60e207] [cursor=pointer]:
+                - /url: /meta-unten/streitbeilegung
+            - listitem [ref=f60e208]:
+              - link "Haftungsausschluss" [ref=f60e209] [cursor=pointer]:
+                - /url: /haftungsausschluss
+            - listitem [ref=f60e210]:
+              - link "Copyright" [ref=f60e211] [cursor=pointer]:
+                - /url: /copyright
+            - listitem [ref=f60e212]:
+              - link "Sitemap" [ref=f60e213] [cursor=pointer]:
+                - /url: /sitemap

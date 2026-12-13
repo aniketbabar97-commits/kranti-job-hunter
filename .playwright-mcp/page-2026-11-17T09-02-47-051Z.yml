@@ -1,0 +1,152 @@
+- generic [ref=f23e4]:
+  - banner [ref=f23e5]:
+    - generic:
+      - link "Skip to main content":
+        - /url: "#skipContent"
+    - text: 
+    - navigation "Header" [ref=f23e749]:
+      - generic [ref=f23e12]:
+        - generic:
+          - list:
+            - listitem
+      - img "C & A" [ref=f23e750]
+      - list [ref=f23e30]:
+        - listitem [ref=f23e31]:
+          - link "ABOUT C&A" [ref=f23e751] [cursor=pointer]:
+            - /url: https://www.c-and-a.com/uk/en/corporate/company/about-ca/
+        - listitem [ref=f23e33]:
+          - link "SUSTAINABILITY" [ref=f23e752] [cursor=pointer]:
+            - /url: https://www.c-and-a.com/uk/en/corporate/company/sustainability/
+        - listitem [ref=f23e35]:
+          - link "NEWSROOM" [ref=f23e753] [cursor=pointer]:
+            - /url: https://www.c-and-a.com/uk/en/corporate/company/newsroom/
+        - listitem [ref=f23e37]:
+          - link "CAREERS" [ref=f23e754] [cursor=pointer]:
+            - /url: https://www.c-and-a.com/uk/en/corporate/company/careers/start/
+        - listitem [ref=f23e39]:
+          - link "CONTACT" [ref=f23e755] [cursor=pointer]:
+            - /url: https://www.c-and-a.com/uk/en/corporate/company/contact/
+  - main [ref=f23e42]:
+    - generic [ref=f23e43]:
+      - region "Skip to Main Content"
+      - generic [ref=f23e45]:
+        - list [ref=f23e47]:
+          - listitem [ref=f23e48] [cursor=pointer]:
+            - combobox "English US ‎(English US)‎" [ref=f23e756]:
+              - text: English US ‎(English US)‎
+              - button ""
+        - generic [ref=f23e54]:
+          - 'heading "Career Opportunities: SAP Source-to-Pay & Operations Practice Lead - w/m/d (61591)" [level=1] [ref=f23e757]'
+          - generic [ref=f23e57]:
+            - text: Already a registered user?
+            - link "Please sign in" [ref=f23e758] [cursor=pointer]:
+              - /url: javascript:void(0);
+          - separator [ref=f23e60]
+          - alert [ref=f23e62]
+          - generic [ref=f23e63]: "Accepted file types: DOCX, PDF, Image and Text (MSG, PPT and XLS file types are not accepted for resume or cover letters)"
+          - group [ref=f23e67]:
+            - generic [ref=f23e74]:
+              - generic [ref=f23e75]:
+                - generic [aria-hidden] [ref=f23e76]: "*"
+                - text: Resume/CV
+              - generic [ref=f23e80] [cursor=pointer]:
+                - text: 
+                - tooltip [aria-hidden] [ref=f23e221]: "Download document Kranti_Chavan_CV_C-A_SAP-Source-to-Pay-Operations-Practice-Lead-w-m-d.pdf. Last Modified: 11/17/2026 Required"
+                - button [aria-hidden]:
+                  - text: Kranti_Chavan_CV_C-A_SAP-Source-to-Pay-Operations-Practice-Lead-w-m-d.pdf
+                  - generic: (11/17/2026)
+                - generic [ref=f23e83]:
+                  - button "Resume/CV Edit document Kranti_Chavan_CV_C-A_SAP-Source-to-Pay-Operations-Practice-Lead-w-m-d.pdf" [ref=f23e759]: ✏
+                  - tooltip "Edit document Kranti_Chavan_CV_C-A_SAP-Source-to-Pay-Operations-Practice-Lead-w-m-d.pdf" [ref=f23e760]
+          - separator [ref=f23e90]
+          - generic "Required" [ref=f23e761]: "Email Address: *"
+          - 'textbox "Email Address: *" [ref=f23e762]': krantichavan198@gmail.com
+          - generic "Required" [ref=f23e763]: "Retype Email Address: *"
+          - 'textbox "Retype Email Address: *" [ref=f23e764]': krantichavan198@gmail.com
+          - generic "Required" [ref=f23e765]: "Choose Password: *"
+          - generic [ref=f23e96]:
+            - 'textbox "Choose Password: *" [ref=f23e766]': Kranti97h@
+            - button "Show" [ref=f23e767] [cursor=pointer]
+          - generic [ref=f23e224]:
+            - text: 
+            - generic [ref=f23e225]: Password accepted
+          - list [ref=f23e184]:
+            - listitem [ref=f23e185]: Password must be at least 8 characters long.
+            - listitem [ref=f23e186]: Password must not be longer than 18 characters.
+            - listitem [ref=f23e187]: Password must contain at least one upper case and one lower case letter.
+            - listitem [ref=f23e188]: Password must contain at least one number or punctuation character.
+            - listitem [ref=f23e189]: Password must not contain space or unicode characters.
+          - generic "Required" [ref=f23e768]: "Retype Password: *"
+          - generic [ref=f23e101]:
+            - 'textbox "Retype Password: *" [ref=f23e769]': Kranti97h@
+            - button "Show" [ref=f23e770] [cursor=pointer]
+          - generic [ref=f23e226]:
+            - generic [ref=f23e227]: 
+            - generic [ref=f23e228]: Password matches
+          - generic "Required" [ref=f23e771]: "First Name: *"
+          - 'textbox "First Name: *" [ref=f23e772]': Kranti
+          - generic "Required" [ref=f23e773]: "Last Name: *"
+          - 'textbox "Last Name: *" [ref=f23e774]': Chavan
+          - text: LinkedIn Profile Link
+          - textbox "LinkedIn Profile Link" [ref=f23e775]: https://www.linkedin.com/in/kranti-chavan-84a155191
+          - generic "Required" [ref=f23e776]: Country:*
+          - generic [ref=f23e112]:
+            - status [ref=f23e114]: One or more results available. Press Up or Down Arrow Keys to navigate the selection list. Press Alt + Arrow keys to resize the selection list.
+            - combobox "Country:" [ref=f23e777]: Germany
+            - button "Country:" [ref=f23e778] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f23e117]: 
+          - generic "Required" [ref=f23e779]: Have you previously worked for C&A?*
+          - generic [ref=f23e121]:
+            - status [ref=f23e123]: One or more results available. Press Up or Down Arrow Keys to navigate the selection list. Press Alt + Arrow keys to resize the selection list.
+            - combobox "Have you previously worked for C&A?" [ref=f23e780]: "No"
+            - button "Have you previously worked for C&A?" [ref=f23e781] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f23e126]: 
+          - text: How did you find out about this position?
+          - generic [ref=f23e129]:
+            - status [ref=f23e131]: One or more results available. Press Up or Down Arrow Keys to navigate the selection list. Press Alt + Arrow keys to resize the selection list.
+            - combobox "How did you find out about this position?" [ref=f23e782]: Indeed
+            - button "How did you find out about this position?" [ref=f23e783] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f23e134]: 
+          - heading "Questions" [level=3] [ref=f23e784]
+          - generic [ref=f23e136]:
+            - text: What is your annual gross salary expectation
+            - generic [ref=f23e137]:
+              - text: Answer size should be 200 characters or less.
+              - textbox "What is your annual gross salary expectation" [ref=f23e785]: "60000"
+          - generic [ref=f23e139]:
+            - text: What is your notice period?
+            - radiogroup "What is your notice period?" [ref=f23e786]:
+              - generic [ref=f23e143]:
+                - radio "immediate" [ref=f23e787]
+                - generic [ref=f23e145]: immediate
+              - generic [ref=f23e146]:
+                - radio "2 week" [ref=f23e788]
+                - generic [ref=f23e148]: 2 week
+              - generic [ref=f23e149]:
+                - radio "1 month" [checked] [ref=f23e789]
+                - generic [ref=f23e151]: 1 month
+              - generic [ref=f23e152]:
+                - radio "3 months" [ref=f23e790]
+                - generic [ref=f23e154]: 3 months
+              - generic [ref=f23e155]:
+                - radio "6 moths" [ref=f23e791]
+                - generic [ref=f23e157]: 6 moths
+              - generic [ref=f23e158]:
+                - radio "other" [ref=f23e792]
+                - generic [ref=f23e160]: other
+          - text: "Notification:"
+          - generic [ref=f23e162]:
+            - checkbox "Notification:" [checked] [ref=f23e793]
+            - generic [ref=f23e164]: Receive new job posting notifications
+          - generic [ref=f23e165]: Terms of Use:*
+          - button "Terms of Use Read and accept the data privacy statement. Required" [ref=f23e794] [cursor=pointer]: Read and accept the data privacy statement.
+          - status [active] [ref=f23e795]: Data privacy statement has been accepted.
+          - button "Apply" [ref=f23e796] [cursor=pointer]
+  - contentinfo [ref=f23e173]:
+    - list [ref=f23e177]:
+      - listitem [ref=f23e178]:
+        - link "Imprint" [ref=f23e797] [cursor=pointer]:
+          - /url: https://www.c-and-a.com/uk/en/corporate/imprint/
+      - listitem [ref=f23e180]:
+        - link "Data Protection" [ref=f23e798] [cursor=pointer]:
+          - /url: https://www.c-and-a.com/uk/en/corporate/data-protection/

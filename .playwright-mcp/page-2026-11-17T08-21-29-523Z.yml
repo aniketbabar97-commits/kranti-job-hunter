@@ -1,0 +1,88 @@
+- generic [ref=f50e4]:
+  - link "Zum Hauptinhalt springen" [ref=f50e5] [cursor=pointer]:
+    - /url: ""
+  - generic "Diese Webseite sammelt Cookies, um die Benutzerfreundlichkeit zu verbessern. Du kannst die Cookies akzeptieren, indem Du auf „Cookies akzeptieren“ klickst. Für weitere Informationen lese bitte unsere Datenschutzerklärung." [ref=f50e9]:
+    - paragraph [ref=f50e11]:
+      - generic [ref=f50e12]: Diese Webseite sammelt Cookies, um die Benutzerfreundlichkeit zu verbessern. Du kannst die Cookies akzeptieren, indem Du auf „Cookies akzeptieren“ klickst. Für weitere Informationen lese bitte unsere
+      - generic [ref=f50e13]:
+        - link "Datenschutzerklärung" [ref=f50e14] [cursor=pointer]:
+          - /url: https://www.cgm.com/corp_de/karriere/datenschutzerklaerung-bewerberportal-wd.html
+        - text: .
+    - generic [ref=f50e15]:
+      - button "Ablehnen" [ref=f50e18] [cursor=pointer]
+      - button "Cookies akzeptieren" [ref=f50e22] [cursor=pointer]
+  - banner [ref=f50e25]:
+    - generic [ref=f50e27]:
+      - link [ref=f50e30] [cursor=pointer]:
+        - /url: https://www.cgm.com/corp_en
+        - img "Karriere - Home" [ref=f50e31]
+      - heading "CGM Career" [level=1] [ref=f50e33]
+      - generic [ref=f50e35]:
+        - generic [ref=f50e36]:
+          - button "Deutsch (‏Deutschland)" [ref=f50e38] [cursor=pointer]
+          - button "Anmelden" [ref=f50e44] [cursor=pointer]
+        - navigation [ref=f50e50]:
+          - button "Homepage" [ref=f50e51] [cursor=pointer]
+          - button "Stellen suchen" [ref=f50e52] [cursor=pointer]
+          - button "Initiativbewerbung" [ref=f50e53] [cursor=pointer]
+  - generic [ref=f50e58]:
+    - generic [ref=f50e59]:
+      - search [ref=f50e60]:
+        - generic [ref=f50e61]:
+          - generic [ref=f50e62]:
+            - textbox "Suchen" [ref=f50e67]:
+              - /placeholder: Stellen oder Schlüsselwörter suchen
+              - text: Product+Owner+SAP+Commerce
+            - button "Reset Search Input" [ref=f50e68] [cursor=pointer]
+          - status [ref=f50e72]
+        - button "Suchen" [ref=f50e75] [cursor=pointer]
+      - group "Filters" [ref=f50e76]:
+        - button "Entfernung oder Standort" [ref=f50e79] [cursor=pointer]
+        - button "Voll-/Teilzeit" [ref=f50e84] [cursor=pointer]
+        - button "Tätigkeitsfamilie" [ref=f50e89] [cursor=pointer]
+        - button "Mehr" [ref=f50e94] [cursor=pointer]
+      - group "Filters Applied" [ref=f50e99]:
+        - list [ref=f50e101]:
+          - listitem [ref=f50e102]:
+            - 'button "Suche: \"Product+Owner+SAP+Commerce\" clear filter" [ref=f50e103]': "Suche: \"Product+Owner+SAP+Commerce\""
+          - listitem [ref=f50e107]:
+            - button "Auswahl aufheben (1)" [ref=f50e109] [cursor=pointer]
+    - generic [ref=f50e111]:
+      - alert [ref=f50e112]: Stellen suchen page is loaded
+      - region "Search Results" [ref=f50e113]:
+        - paragraph [ref=f50e114]: 1 STELLE GEFUNDEN
+        - list "Page 1 of 1" [ref=f50e115]:
+          - listitem [ref=f50e116]:
+            - heading [level=3] [ref=f50e120]:
+              - link "Product Owner – SAP Commerce Cloud (m/w/d)" [ref=f50e121] [cursor=pointer]:
+                - /url: /de-DE/cgm/job/Koblenz/Product-Owner---SAP-Commerce-Cloud--m-w-d-_JR107019?q=Product+Owner+SAP+Commerce
+            - generic [ref=f50e130]:
+              - term [ref=f50e131]: locations
+              - definition [ref=f50e132]: Koblenz
+            - list [ref=f50e133]:
+              - listitem [ref=f50e134]: JR107019
+              - listitem [ref=f50e135]: ⋅ CGM SE & Co. KGaA
+        - generic [ref=f50e136]:
+          - navigation "pagination" [ref=f50e137]:
+            - list [ref=f50e140]:
+              - listitem [ref=f50e141]:
+                - button "page 1" [ref=f50e142] [cursor=pointer]: "1"
+          - paragraph [ref=f50e144]: 1 - 1 von 1 Stellen
+      - generic [ref=f50e149]:
+        - heading "Über uns" [level=3] [ref=f50e150]
+        - generic [ref=f50e152]:
+          - generic [aria-hidden] [ref=f50e154]:
+            - paragraph [ref=f50e155]: We create the future of e-health.
+            - list [aria-hidden] [ref=f50e156]:
+              - listitem [ref=f50e157]:
+                - paragraph [ref=f50e158]: CGM is one of the leading e-health companies in the world with more than 8.700 highly qualified employees
+              - listitem [aria-hidden] [ref=f50e159]:
+                - paragraph [aria-hidden] [ref=f50e160]: Sustainable solutions for constantly growing demands in healthcare
+              - listitem [aria-hidden] [ref=f50e161]:
+                - paragraph [aria-hidden] [ref=f50e162]: Locations in 19 countries and products in 60 countries worldwide
+          - generic [ref=f50e163] [cursor=pointer]
+          - button "Mehr" [ref=f50e165] [cursor=pointer]
+  - generic [ref=f50e170]:
+    - link "CGM Datenschutzerklärung" [ref=f50e172] [cursor=pointer]:
+      - /url: https://www.cgm.com/corp_en/career/data-protection-declaration-cgm-applicant-portal-wd.html
+    - generic [ref=f50e173]: © 2026 Workday, Inc. Alle Rechte vorbehalten.

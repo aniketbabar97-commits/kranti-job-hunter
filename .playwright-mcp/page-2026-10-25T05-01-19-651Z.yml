@@ -1,0 +1,130 @@
+- generic [active] [ref=f4e1]:
+  - main [ref=f4e2]:
+    - navigation [ref=f4e3]:
+      - generic [ref=f4e4]:
+        - link [ref=f4e5] [cursor=pointer]:
+          - /url: /karriere
+          - img "Neusta-Logo" [ref=f4e6]
+        - list [ref=f4e8]:
+          - listitem [ref=f4e9]:
+            - link "Offene Stellen" [ref=f4e10] [cursor=pointer]:
+              - /url: /karriere/offene-stellen
+          - listitem [ref=f4e11]:
+            - link "Teams" [ref=f4e12] [cursor=pointer]:
+              - /url: /karriere/teams
+          - listitem [ref=f4e13]:
+            - link "team neusta" [ref=f4e14] [cursor=pointer]:
+              - /url: https://www.team-neusta.de/
+    - generic [ref=f4e15]:
+      - generic [ref=f4e16]:
+        - generic [ref=f4e18]: 
+        - generic [ref=f4e19]: 
+      - generic [ref=f4e20]:
+        - link [ref=f4e21] [cursor=pointer]:
+          - /url: https://www.kununu.com/de/team-neusta1
+          - img "Kununu" [ref=f4e22]
+        - link [ref=f4e23] [cursor=pointer]:
+          - /url: https://www.kununu.com/de/team-neusta1
+          - img "Kununu" [ref=f4e24]
+        - img "Ausgezeichnet familienfreundlich" [ref=f4e25]
+        - img "BrandEins" [ref=f4e26]
+      - img "Neusta-Logo" [ref=f4e27]
+      - generic [ref=f4e32]:
+        - generic [ref=f4e33]: Alle Firmen
+        - generic [ref=f4e36]: Orte/mobil
+        - generic [ref=f4e39]: Themen/Technologie
+        - generic [ref=f4e42]: Alle Karrierestufen
+        - button "" [ref=f4e46] [cursor=pointer]
+    - text: 
+    - link "Hier geht's zu den Teams" [ref=f4e48] [cursor=pointer]:
+      - /url: /karriere/teams
+    - generic [ref=f4e56]:
+      - heading "Expert:innen bei team neusta" [level=2] [ref=f4e57]
+      - paragraph
+      - generic [ref=f4e58]: Unsere Kolleg:innen erzählen von ihren Wegen in die IT, was so toll an dem Job in der Branche ist und was sie jungen Menschen mit auf den Weg geben würden.
+      - generic [ref=f4e61]: Wenn ihr auch Lust habt, in der IT-Welt zu arbeiten, dann guckt euch unsere offenen Stellenanzeigen an und bewerbt euch!
+      - paragraph
+      - link "Zu den Stellenanzeigen" [ref=f4e63] [cursor=pointer]:
+        - /url: /karriere/offene-stellen
+    - generic [ref=f4e68]:
+      - strong [ref=f4e69]:
+        - paragraph [ref=f4e70]: "An folgenden Orten warten Jobs auf dich:"
+      - tablist [ref=f4e71]:
+        - listitem [ref=f4e72]:
+          - tab "Deutschland" [selected] [ref=f4e73] [cursor=pointer]
+        - listitem [ref=f4e74]:
+          - tab "Schweiz" [ref=f4e75] [cursor=pointer]
+      - tabpanel "Deutschland" [ref=f4e77]:
+        - generic [ref=f4e78]:
+          - generic [ref=f4e80]:
+            - generic [ref=f4e82]:
+              - generic [ref=f4e83]: Bremen
+              - link "freie Jobs in Bremen" [ref=f4e84] [cursor=pointer]:
+                - /url: /karriere/offene-stellen/?company=all&location=bremen&type=all&field=all
+            - generic [ref=f4e86]:
+              - generic [ref=f4e87]: Berlin
+              - link "freie Jobs in Berlin" [ref=f4e88] [cursor=pointer]:
+                - /url: /karriere/offene-stellen/?company=all&location=berlin&type=all&field=all
+            - generic [ref=f4e90]:
+              - generic [ref=f4e91]: Hamburg
+              - link "freie Jobs in Hamburg" [ref=f4e92] [cursor=pointer]:
+                - /url: /karriere/offene-stellen/?company=all&location=hamburg&type=all&field=all
+            - generic [ref=f4e94]:
+              - generic [ref=f4e95]: Hannover
+              - link "freie Jobs in Hannover" [ref=f4e96] [cursor=pointer]:
+                - /url: /karriere/offene-stellen/?company=all&location=hannover&type=all&field=all
+            - generic [ref=f4e98]:
+              - generic [ref=f4e99]: Köln
+              - link "freie Jobs in Köln" [ref=f4e100] [cursor=pointer]:
+                - /url: /karriere/offene-stellen/?company=all&location=köln&type=all&field=all
+            - generic [ref=f4e102]:
+              - generic [ref=f4e103]: Osnabrück
+              - link "freie Jobs in Osnabrück" [ref=f4e104] [cursor=pointer]:
+                - /url: /karriere/offene-stellen/?company=all&location=osnabrück&type=all&field=all
+            - generic [ref=f4e106]:
+              - generic [ref=f4e107]: Friedrichshafen
+              - link "freie Jobs in Friedrichshafen" [ref=f4e108] [cursor=pointer]:
+                - /url: /karriere/offene-stellen/?company=all&location=friedrichshafen&type=all&field=all
+          - generic [ref=f4e109]:
+            - link:
+              - /url: /karriere/offene-stellen/?company=all&location=bremen&type=all&field=all
+              - img [ref=f4e110] [cursor=pointer]
+            - link:
+              - /url: /karriere/offene-stellen/?company=all&location=berlin&type=all&field=all
+              - img [ref=f4e112] [cursor=pointer]
+            - link:
+              - /url: /karriere/offene-stellen/?company=all&location=hamburg&type=all&field=all
+              - img [ref=f4e114] [cursor=pointer]
+            - link:
+              - /url: /karriere/offene-stellen/?company=all&location=hannover&type=all&field=all
+              - img [ref=f4e116] [cursor=pointer]
+            - link:
+              - /url: /karriere/offene-stellen/?company=all&location=köln&type=all&field=all
+              - img [ref=f4e118] [cursor=pointer]
+            - link:
+              - /url: /karriere/offene-stellen/?company=all&location=osnabrück&type=all&field=all
+              - img [ref=f4e120] [cursor=pointer]
+            - link:
+              - /url: /karriere/offene-stellen/?company=all&location=friedrichshafen&type=all&field=all
+              - img [ref=f4e122] [cursor=pointer]
+            - img "Karte Deutschlands" [ref=f4e124]
+  - generic [ref=f4e127]:
+    - link [ref=f4e129] [cursor=pointer]:
+      - /url: https://www.team-neusta.de
+      - img "Neusta-Logo" [ref=f4e130]
+    - generic [ref=f4e131]:
+      - generic [ref=f4e132]: Folge uns auf
+      - link [ref=f4e133] [cursor=pointer]:
+        - /url: https://www.instagram.com/teamneusta/?hl=de
+        - img "Instagram" [ref=f4e134]
+      - link [ref=f4e135] [cursor=pointer]:
+        - /url: https://www.youtube.com/user/teamneusta
+        - img "Youtube" [ref=f4e136]
+      - link [ref=f4e137] [cursor=pointer]:
+        - /url: https://de-de.facebook.com/teamneusta/
+        - img "Facebook" [ref=f4e138]
+    - generic [ref=f4e139]:
+      - link "Impressum" [ref=f4e140] [cursor=pointer]:
+        - /url: https://www.team-neusta.de/impressum
+      - link "Datenschutz" [ref=f4e141] [cursor=pointer]:
+        - /url: https://www.team-neusta.de/datenschutzerklaerung

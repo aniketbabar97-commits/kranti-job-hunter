@@ -1,0 +1,87 @@
+- generic [ref=e1]:
+  - link "Zum Hauptinhalt springen" [ref=e3] [cursor=pointer]:
+    - /url: "#maincontent"
+  - generic [ref=e4]:
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - heading "Initiativbewerbung - Registrierung" [level=1] [ref=e9]
+        - generic [ref=e10]: Bitte erfassen Sie hier Ihre persönlichen Daten. Klicken Sie auf "Jetzt bewerben", wenn Sie Ihre Angaben gemacht haben.
+      - generic [ref=e13]:
+        - generic [ref=e17]: Persönliche Daten
+        - generic [ref=e23]:
+          - generic [ref=e24]: "Anrede*:"
+          - generic [ref=e27]:
+            - generic [ref=e29]:
+              - radio " Frau"
+              - generic [ref=e30] [cursor=pointer]:  Frau
+            - generic [ref=e33]:
+              - radio " Herr"
+              - generic [ref=e34] [cursor=pointer]:  Herr
+            - generic [ref=e37]:
+              - radio " Divers"
+              - generic [ref=e38] [cursor=pointer]:  Divers
+        - generic [ref=e40]:
+          - generic [ref=e41]: "Vorname*:"
+          - textbox "Vorname" [active] [ref=e45]
+        - generic [ref=e46]:
+          - generic [ref=e47]: "Nachname*:"
+          - textbox "Nachname" [ref=e51]
+        - generic [ref=e58]:
+          - generic [ref=e59]: "PLZ:"
+          - textbox "PLZ" [ref=e63]
+        - generic [ref=e64]:
+          - generic [ref=e65]: "Wohnort*:"
+          - textbox "Wohnort" [ref=e69]
+        - generic [ref=e70]:
+          - generic [ref=e71]: "E-Mail-Adresse*:"
+          - generic [ref=e74]:
+            - textbox "E-Mail-Adresse" [ref=e75]
+            - generic [ref=e76]: Die hier angegebene E-Mail-Adresse wird als Korrespondenz-E-Mail verwendet. Bitte stellen Sie sicher, dass die E-Mail-Adresse korrekt geschrieben ist.
+        - generic [ref=e78]:
+          - generic [ref=e79]: "Telefon/Mobiltelefon:"
+          - textbox "Telefon/Mobiltelefon" [ref=e83]
+        - generic [ref=e84]:
+          - generic [ref=e85]: "Gehaltsvorstellung*:"
+          - generic [ref=e88]:
+            - textbox "Gehaltsvorstellung" [ref=e89]
+            - generic [ref=e90]: Bitte geben Sie das gewünschte Bruttojahreseinkommen an. Bei Ausbildung oder Praktikum geben Sie -- ein.
+        - generic [ref=e98]:
+          - generic [ref=e99]: "Wunscharbeitsort*:"
+          - textbox "Wunscharbeitsort" [ref=e103]
+        - generic [ref=e110]:
+          - generic [ref=e111]: "Bewerbungsanschreiben*:"
+          - generic [ref=e114]:
+            - button "Bewerbungsanschreiben" [ref=e116]
+            - generic [ref=e117]: Maximal 50 MB
+        - generic [ref=e119]:
+          - generic [ref=e120]: "Lebenslauf*:"
+          - generic [ref=e123]:
+            - button "Lebenslauf" [ref=e125]
+            - generic [ref=e126]: Maximal 50 MB
+        - generic [ref=e143]: Datenfreigabe
+        - generic [ref=e149]:
+          - generic [ref=e150]: "Datenfreigabe*:"
+          - generic [ref=e153]:
+            - generic [ref=e154]:
+              - radio "Ich bin damit einverstanden, dass meine Daten auch über eine konkrete Stellenbesetzung hinaus gespeichert werden."
+              - text: Ich bin damit einverstanden, dass meine Daten auch über eine konkrete Stellenbesetzung hinaus gespeichert werden.
+            - generic [ref=e155]:
+              - radio "Ich möchte, dass meine Daten nach dem aktuellen Bewerbungsverfahren gelöscht werden."
+              - text: Ich möchte, dass meine Daten nach dem aktuellen Bewerbungsverfahren gelöscht werden.
+        - generic [ref=e156]: Datenschutzerklärung
+        - link "Zur Datenschutzerklärung" [ref=e166] [cursor=pointer]:
+          - /url: /Vacancies/DataProtection?CompanyID=
+        - generic [ref=e167]:
+          - generic [ref=e168]: "Bitte bestätigen*:"
+          - generic [ref=e171]:
+            - checkbox "Ich bin mit der Datenschutzerklärung einverstanden"
+            - generic [ref=e172] [cursor=pointer]: Ich bin mit der Datenschutzerklärung einverstanden
+        - generic [ref=e188]:
+          - button "Jetzt bewerben" [ref=e190] [cursor=pointer]
+          - link "Abbrechen" [ref=e192] [cursor=pointer]:
+            - /url: /Jobs?CustomFunction=CheckMarket
+    - generic "recruitingapp stable | 2026.32.0 (stable)" [ref=e193]:
+      - generic [ref=e195]:
+        - text: Umantis
+        - link "" [ref=e197] [cursor=pointer]:
+          - /url: "#top"

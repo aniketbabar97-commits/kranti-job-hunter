@@ -1,0 +1,231 @@
+- generic [active] [ref=f30e1]:
+  - banner [ref=f30e2]:
+    - generic [ref=f30e4]:
+      - generic [ref=f30e5]:
+        - link [ref=f30e6] [cursor=pointer]:
+          - /url: https://www.weidmueller.de/de/index.jsp
+          - img "Weidmüller Logo" [ref=f30e7]
+        - navigation [ref=f30e8]:
+          - list [ref=f30e9]:
+            - generic [ref=f30e10]:
+              - generic [ref=f30e11]:
+                - link "Onlineshop" [ref=f30e12] [cursor=pointer]:
+                  - /url: https://eshop.weidmueller.com/
+                - link "Support Center" [ref=f30e15] [cursor=pointer]:
+                  - /url: "https://support.weidmueller.com/ "
+                - link "easyConnect" [ref=f30e18] [cursor=pointer]:
+                  - /url: "https://easyconnect.weidmueller.com "
+              - combobox [ref=f30e23] [cursor=pointer]:
+                - option "Land wählen" [disabled]
+                - option "Deutschland" [selected]
+                - option "Argentina"
+                - option "Australia & New Zealand"
+                - option "Belgium" [disabled]
+                - option "-- België"
+                - option "-- Belgique"
+                - option "Brasil"
+                - option "Bulgaria"
+                - option "Canada" [disabled]
+                - option "-- Canada (English)"
+                - option "-- Canada (français)"
+                - option "Chile"
+                - option "China"
+                - option "Colombia"
+                - option "Czech Republic"
+                - option "Danmark"
+                - option "Deutschland"
+                - option "España"
+                - option "Estonia"
+                - option "France"
+                - option "India"
+                - option "International Website"
+                - option "Italia"
+                - option "Japan"
+                - option "Kazakhstan"
+                - option "Korea"
+                - option "Latvia"
+                - option "Lithuania"
+                - option "Magyarország"
+                - option "Middle East"
+                - option "México"
+                - option "Nederland"
+                - option "Norge"
+                - option "Other websites"
+                - option "Peru"
+                - option "Polska"
+                - option "Portugal"
+                - option "România"
+                - option "Saudi Arabia"
+                - option "Schweiz" [disabled]
+                - option "-- Schweiz (Deutsch)"
+                - option "-- Schweiz (français)"
+                - option "-- Schweiz (Italiano)"
+                - option "Serbia"
+                - option "Singapore"
+                - option "Suomi"
+                - option "Sverige"
+                - option "Türkiye"
+                - option "Ukraine"
+                - option "United Kingdom"
+                - option "United States"
+                - option "Österreich"
+            - link "Industrien" [ref=f30e24] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/index.jsp
+            - link "Lösungen" [ref=f30e25] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/index.jsp
+            - link "Produkte" [ref=f30e26] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/index.jsp
+            - link "Service" [ref=f30e27] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/index.jsp
+            - link "Vertrieb" [ref=f30e28] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/vertrieb/index.jsp
+            - link "Unternehmen" [ref=f30e29] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/unternehmen/index.jsp
+            - link "Karriere" [ref=f30e30] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/karriere/index.jsp
+        - button [ref=f30e31] [cursor=pointer]
+      - generic:
+        - generic:
+          - generic:
+            - searchbox "Suchbegriff eingeben"
+          - generic:
+            - button
+  - generic [ref=f30e36]:
+    - heading "Bewerbung abgeschlossen" [level=1] [ref=f30e37]
+    - generic [ref=f30e38]: Vielen Dank für Ihre Bewerbung!Wir werden Ihre Bewerbung gerne berücksichtigen und informieren Sie, sobald wie möglich über den aktuellen Stand des Bewerbungsverfahrens.Mit freundlichen GrüßenIhr Recruitment Team
+    - text: 
+  - generic [ref=f30e44]:
+    - navigation [ref=f30e45]:
+      - generic [ref=f30e46]:
+        - heading "Produkte" [level=3] [ref=f30e47]
+        - list [ref=f30e48]:
+          - listitem [ref=f30e49]:
+            - link "IIoT & Automation Software" [ref=f30e50] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/automatisierung_software/automated_machine_learning/index.jsp
+          - listitem [ref=f30e51]:
+            - link "Industriedrucker" [ref=f30e52] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/werkstatt_zubehoer/drucker/index.jsp
+          - listitem [ref=f30e53]:
+            - link "Koppelrelais" [ref=f30e54] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/elektronik/koppelrelais_halbleiterrelais/index.jsp
+          - listitem [ref=f30e55]:
+            - link "Leiterplattensteckverbinder und Leiterplattenklemmen" [ref=f30e56] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/verbindungstechnik/leiterplattenklemmen_und_steckverbinder/index.jsp
+          - listitem [ref=f30e57]:
+            - link "Markierungssysteme" [ref=f30e58] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/werkstatt_zubehoer/markierer/index.jsp
+          - listitem [ref=f30e59]:
+            - link "Reihenklemmen" [ref=f30e60] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/verbindungstechnik/reihenklemmen/index.jsp
+          - listitem [ref=f30e61]:
+            - link "Stromversorgungen" [ref=f30e62] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/elektronik/stromversorgungen/index.jsp
+      - generic [ref=f30e63]:
+        - heading "Lösungen & Technologien" [level=3] [ref=f30e64]
+        - list [ref=f30e65]:
+          - listitem [ref=f30e66]:
+            - link "Automatisierung" [ref=f30e67] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/systeme_und_loesungen/industrial_automation/index.jsp
+          - listitem [ref=f30e68]:
+            - link "Industrial IoT" [ref=f30e69] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/systeme_und_loesungen/industrial_iot/index.jsp
+          - listitem [ref=f30e70]:
+            - link "Industrial Security" [ref=f30e71] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/systeme_und_loesungen/industrial_security/index.jsp
+          - listitem [ref=f30e72]:
+            - link "Single Pair Ethernet" [ref=f30e73] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/technologien/spe___single_pair_ethernet/index.jsp
+          - listitem [ref=f30e74]:
+            - link "Smart Metering" [ref=f30e75] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/schaltschrank_und_feldebene/smart_metering/index.jsp
+          - listitem [ref=f30e76]:
+            - link "SNAP IN Anschlusstechnologie" [ref=f30e77] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/technologien/snap_in_anschlusstechnologie/index.jsp
+          - listitem [ref=f30e78]:
+            - link "Workplace Solutions" [ref=f30e79] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/schaltschrank_und_feldebene/workplace_solutions/index.jsp
+      - generic [ref=f30e80]:
+        - heading "Service" [level=3] [ref=f30e81]
+        - list [ref=f30e82]:
+          - listitem [ref=f30e83]:
+            - link "Connectivity Consulting" [ref=f30e84] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/beratung_und_digitale_planung/connectivity_consulting/index.jsp
+          - listitem [ref=f30e85]:
+            - link "eShop / Digitale Bestellmöglichkeiten" [ref=f30e86] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/digitale_bestellmoeglichkeiten/index.jsp
+          - listitem [ref=f30e87]:
+            - link "Engineering-Daten" [ref=f30e88] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/engineering_daten.jsp
+          - listitem [ref=f30e89]:
+            - link "PCB Connector Services" [ref=f30e90] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/beratung_und_digitale_planung/pcb_connector_services/index.jsp
+          - listitem [ref=f30e91]:
+            - link "Support Center" [ref=f30e92] [cursor=pointer]:
+              - /url: https://support.weidmueller.com/support-center/
+          - listitem [ref=f30e93]:
+            - link "Technische Produktkataloge" [ref=f30e94] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/technische_produktkataloge.jsp
+          - listitem [ref=f30e95]:
+            - link "Weidmüller Configurator" [ref=f30e96] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/beratung_und_digitale_planung/weidmueller_configurator/index.jsp
+      - generic [ref=f30e97]:
+        - heading "Industrien" [level=3] [ref=f30e98]
+        - list [ref=f30e99]:
+          - listitem [ref=f30e100]:
+            - link "Datencenter" [ref=f30e101] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/datencenter/index.jsp
+          - listitem [ref=f30e102]:
+            - link "Gerätehersteller" [ref=f30e103] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/geraetehersteller/index.jsp
+          - listitem [ref=f30e104]:
+            - link "Maschinenbau" [ref=f30e105] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/maschinenbau/index.jsp
+          - listitem [ref=f30e106]:
+            - link "Photovoltaik" [ref=f30e107] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/photovoltaik/index.jsp
+          - listitem [ref=f30e108]:
+            - link "Wasserstoff" [ref=f30e109] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/wasserstoff/index.jsp
+          - listitem [ref=f30e110]:
+            - link "Weidmüller Industry Match" [ref=f30e111] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/weidmueller_industrymatch/index.jsp
+          - listitem [ref=f30e112]:
+            - link "Windenergie" [ref=f30e113] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/windenergie/index.jsp
+    - generic [ref=f30e114]:
+      - navigation [ref=f30e115]:
+        - list [ref=f30e116]:
+          - listitem [ref=f30e117]:
+            - link "AGB" [ref=f30e118] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/sonstiges/agb/index.jsp
+            - text: •
+          - listitem [ref=f30e119]:
+            - link "Impressum" [ref=f30e120] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/sonstiges/impressum.jsp
+            - text: •
+          - listitem [ref=f30e121]:
+            - link "Einkaufs- /Lieferanteninformationen" [ref=f30e122] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/sonstiges/index.jsp
+            - text: •
+          - listitem [ref=f30e123]:
+            - link "Datenschutzerklärung" [ref=f30e124] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/sonstiges/datenschutzerklaerung.jsp
+            - text: •
+          - listitem [ref=f30e125]:
+            - link "Cookie Richtlinie" [ref=f30e126] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/sonstiges/cookie_richtlinie.jsp
+            - text: •
+          - listitem [ref=f30e127]:
+            - link "Cookie Einstellungen" [ref=f30e128] [cursor=pointer]:
+              - /url: http://#
+      - generic [ref=f30e131]: "Weidmüller GmbH & Co KG• Klingenbergstraße 26• 32758 Detmold• Tel.: +49 5231 14-280• Fax +49 5231 14-28116"
+    - generic [ref=f30e132]:
+      - link [ref=f30e133] [cursor=pointer]:
+        - /url: https://www.linkedin.com/company/weidmueller-group
+      - link [ref=f30e136] [cursor=pointer]:
+        - /url: https://www.youtube.com/@WeidmuellerGlobal
+      - link [ref=f30e139] [cursor=pointer]:
+        - /url: https://www.instagram.com/weidmuellergroup/
+      - link [ref=f30e142] [cursor=pointer]:
+        - /url: https://de-de.facebook.com/weidmuellergermany/
+  - button

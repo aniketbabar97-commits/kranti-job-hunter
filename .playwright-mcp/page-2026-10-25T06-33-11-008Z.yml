@@ -1,0 +1,49 @@
+- generic [ref=e9]:
+  - img "Passion for HR" [ref=e94]
+  - generic [ref=e10]:
+    - heading "Initiativbewerbung bei Bechtle" [level=1] [ref=e95]
+    - generic [ref=e19]:
+      - heading "Bereits registriert?" [level=2] [ref=e22]
+      - button "Einloggen" [ref=e24] [cursor=pointer]
+  - alert "Meldungsleiste für Fehler Dateiname zu lang (maximal 64 Zeichen)" [ref=e104]:
+    - generic: Meldungsleiste für Fehler
+    - generic [ref=e105]: Dateiname zu lang (maximal 64 Zeichen)
+  - generic [ref=e27]:
+    - generic [ref=e31]:
+      - generic:
+        - heading [level=2]
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - generic [ref=e37]: "1"
+        - generic [ref=e39]: Dokumente hochladen
+      - generic [ref=e41]:
+        - generic [ref=e42]: "2"
+        - generic [ref=e44]: Überprüfen
+      - generic [ref=e46]:
+        - generic [ref=e47]: "3"
+        - generic [ref=e49]: Versendet
+    - generic [ref=e55]:
+      - generic [ref=e56]:
+        - generic [ref=e58]:
+          - generic [ref=e60]:
+            - text: Füge bitte einen
+            - strong [ref=e107]: Lebenslauf
+            - paragraph [ref=e108]: "*"
+            - text: "und optional weitere Unterlagen hinzu:"
+          - list
+        - generic [ref=e67]:
+          - button "Dateien hochladen" [active] [ref=e96] [cursor=pointer]
+          - link "Lade Dateien von deinem Gerät hoch" [ref=e73] [cursor=pointer]:
+            - /url: "#"
+      - button "Weiter" [ref=e78] [cursor=pointer]
+      - generic [ref=e81]:
+        - generic [ref=e83]:
+          - text: Erforderliche(s) Dokument(e)
+          - strong [ref=e84]:
+            - paragraph [ref=e85]: "*"
+        - generic [ref=e86]: "Folgende Dokumenttypen können verwendet werden: pdf, doc, docx, jpg, jpeg, png."
+        - generic [ref=e88]: Die Gesamtgröße darf maximal 10 MB betragen.
+        - link "Datenschutzhinweise" [ref=e91] [cursor=pointer]:
+          - /url: https://jobs.bechtle.com/lp/Cookies_de/94c4c2dc7f51137f/?locale=de_DE
+        - link "Impressum" [ref=e93] [cursor=pointer]:
+          - /url: https://bechtle.com/impressum

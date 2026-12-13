@@ -1,0 +1,319 @@
+- generic [ref=f6e2]:
+  - banner [ref=f6e6]:
+    - generic [ref=f6e7]:
+      - generic [ref=f6e8]:
+        - generic [ref=f6e9]: Is this your country and language?
+        - generic [ref=f6e10]:
+          - generic [ref=f6e11]:
+            - button "Germany" [ref=f6e12] [cursor=pointer]
+            - listbox "Germany"
+          - generic [ref=f6e14]:
+            - button "German" [ref=f6e15] [cursor=pointer]
+            - listbox "German"
+          - button "Continue" [ref=f6e17] [cursor=pointer]
+        - generic [ref=f6e18] [cursor=pointer]
+      - link "Zur Startseite" [ref=f6e21] [cursor=pointer]:
+        - /url: /
+        - img "Logo" [ref=f6e22]
+      - generic [ref=f6e23]:
+        - textbox "Suche" [ref=f6e28]:
+          - /placeholder: Suche ...
+        - navigation [ref=f6e30]:
+          - list [ref=f6e31]:
+            - listitem [ref=f6e32] [cursor=pointer]:
+              - link "Deals" [ref=f6e33]:
+                - /url: /deals
+            - listitem [ref=f6e35] [cursor=pointer]:
+              - button "Hardware" [ref=f6e36]
+            - listitem [ref=f6e38] [cursor=pointer]:
+              - button "Software" [ref=f6e39]
+            - listitem [ref=f6e41] [cursor=pointer]:
+              - button "IT-Lösungen" [ref=f6e42]
+            - listitem [ref=f6e44] [cursor=pointer]:
+              - button "Clouds" [ref=f6e45]
+            - listitem [ref=f6e47] [cursor=pointer]:
+              - button "IT-Services" [ref=f6e48]
+            - listitem [ref=f6e50] [cursor=pointer]:
+              - button "Public Sector" [ref=f6e51]
+            - listitem [ref=f6e53] [cursor=pointer]:
+              - button "Karriere" [ref=f6e54]
+            - listitem [ref=f6e56] [cursor=pointer]:
+              - button "Über Bechtle" [ref=f6e57]
+        - generic [ref=f6e59]:
+          - link "Meine Startseite" [ref=f6e61] [cursor=pointer]:
+            - /url: /
+          - generic [ref=f6e65]: Karriere
+      - generic [ref=f6e69]:
+        - button "Land- und Sprachauswahl" [ref=f6e71] [cursor=pointer]:
+          - img "de" [ref=f6e72]
+        - link "Produktvergleich" [ref=f6e73] [cursor=pointer]:
+          - /url: /shop/productcomparison/view
+        - button "Benutzerkonto öffnen" [ref=f6e78] [cursor=pointer]
+        - link "Warenkorb" [ref=f6e83] [cursor=pointer]:
+          - /url: /shop/cart
+  - generic [ref=f6e86]:
+    - generic [ref=f6e87]:
+      - navigation "Seitenübersicht"
+      - main [ref=f6e89]:
+        - img "Zusammen zukunftsstark. Eng vernetzt. Mit weitem Horizont. Bereit?" [ref=f6e93]
+        - generic [ref=f6e97]:
+          - paragraph [ref=f6e98]: Starte jetzt bei uns
+          - generic [ref=f6e99]:
+            - combobox [ref=f6e100]:
+              - option "Bitte auswählen" [selected]
+              - option "mit einer Abschlussarbeit."
+              - option "mit einer Ausbildung."
+              - option "mit einem Berufseinstieg."
+              - option "mit einem dualen Studium."
+              - option "mit einer Fachposition."
+              - option "mit einer Führungsposition."
+              - option "mit einem Praktikum."
+              - option "mit einem Schulpraktikum."
+              - option "mit einem Traineeprogramm."
+              - option "mit einer Werkstudent:innentätigkeit."
+            - button "Jobs finden" [ref=f6e101] [cursor=pointer]
+        - heading "Zusammen zukunftsstark." [level=1] [ref=f6e106]
+        - generic [ref=f6e111] [cursor=pointer]
+        - generic [ref=f6e119]:
+          - paragraph [ref=f6e120]: "Bei Bechtle, einem der führenden IT-Unternehmen in Europa, treffen sie aufeinander: Erfahrung und Fortschritt. Menschen und Technologie. Empathie und Kompetenz. In einem Team, das lokal verankert und gleichzeitig europaweit vernetzt ist. Hier begegnen sich Talente – junge und erfahrene, laute und leise, Newbies und Experts. Einzigartige Persönlichkeiten, die wir fordern und fördern, und die mit uns wachsen – engagiert, neugierig und bereit, mitanzupacken."
+          - paragraph [ref=f6e121]: Du willst viel bewegen? Dann kannst du bei uns alles erreichen!
+          - paragraph [ref=f6e122]:
+            - strong [ref=f6e123]: Bereit für Bechtle?
+        - generic [ref=f6e129]:
+          - generic [ref=f6e132]:
+            - generic [ref=f6e133]: "> 16.000"
+            - paragraph [ref=f6e139]: Mitarbeitende gestalten gemeinsam die IT-Zukunft.
+          - generic [ref=f6e141]:
+            - generic [ref=f6e142]: "> 800"
+            - paragraph [ref=f6e148]: Azubis und dual Studierende starten mit uns ins Berufsleben.
+          - generic [ref=f6e150]:
+            - generic [ref=f6e151]: 8,6 Mrd.
+            - paragraph [ref=f6e157]: Euro Geschäftsvolumen stehen für unseren nachhaltigen Erfolg.
+          - generic [ref=f6e159]:
+            - generic [ref=f6e160]: "> 120"
+            - paragraph [ref=f6e166]: Standorte in 14 Ländern – wir sind international und vor Ort.
+        - heading "Unsere Einstiegslevel." [level=2] [ref=f6e172]
+        - generic [ref=f6e175]:
+          - link [ref=f6e176] [cursor=pointer]:
+            - /url: /karriere/schueler
+            - img "Zwei junge Menschen arbeiten mit dem Flipchart in einer freundlichen, hellen Büroumgebung." [ref=f6e177]
+          - generic [ref=f6e178]:
+            - link "Schüler:innen." [ref=f6e180] [cursor=pointer]:
+              - /url: /karriere/schueler
+            - paragraph [ref=f6e183]: Bereit für deine Zukunftsmusik nach dem letzten Gong?
+        - generic [ref=f6e184]:
+          - link [ref=f6e185] [cursor=pointer]:
+            - /url: /karriere/studierende
+            - img "Freundliche Studentin mit dem Tablet in der Hand." [ref=f6e186]
+          - generic [ref=f6e187]:
+            - link "Student:innen." [ref=f6e189] [cursor=pointer]:
+              - /url: /karriere/studierende
+            - paragraph [ref=f6e192]: Bereit für den Wechsel vom Hörsaal zur Highspeed-Karriere?
+        - generic [ref=f6e193]:
+          - link [ref=f6e194] [cursor=pointer]:
+            - /url: /karriere/berufseinsteigende
+            - img "Zwei Personen schauen gemeinsam auf einen Monitor mit sichtbarem Code und arbeiten konzentriert an einem Laptop." [ref=f6e195]
+          - generic [ref=f6e196]:
+            - link "Berufseinsteiger:innen." [ref=f6e198] [cursor=pointer]:
+              - /url: /karriere/berufseinsteigende
+            - paragraph [ref=f6e201]: Bereit für den ersten Sprint auf deiner Laufbahn?
+        - generic [ref=f6e202]:
+          - link [ref=f6e203] [cursor=pointer]:
+            - /url: /karriere/berufserfahrene
+            - img "Zwei Personen besprechen gemeinsam Informationen auf einem Tablet in einer modernen Büroumgebung." [ref=f6e204]
+          - generic [ref=f6e205]:
+            - link "Berufserfahrene." [ref=f6e207] [cursor=pointer]:
+              - /url: /karriere/berufserfahrene
+            - paragraph [ref=f6e210]: Bereit für einen Restart mit Upgrade?
+        - generic [ref=f6e217]:
+          - generic [ref=f6e221]:
+            - heading "Unsere Fachbereiche? Deine Chance!" [level=2] [ref=f6e224]
+            - paragraph [ref=f6e228]: Bei Bechtle findest du vielfältige Möglichkeiten, deine Talente einzubringen – ob in der IT, im Vertrieb oder woanders. Unsere Fachbereiche bieten dir spannende Aufgaben und die Chance, gemeinsam mit uns die IT-Zukunft zu gestalten. Entdecke, wo deine Stärken gefragt sind.
+          - generic [ref=f6e231]:
+            - link [ref=f6e232] [cursor=pointer]:
+              - /url: https://www.bechtle.com/karriere/fachbereiche#it
+              - img "IT-Mitarbeiter bedient einen durchsichtigen Screen mit dem Code." [ref=f6e233]
+            - generic [ref=f6e234]:
+              - link "IT." [ref=f6e236] [cursor=pointer]:
+                - /url: https://www.bechtle.com/karriere/fachbereiche#it
+              - generic [ref=f6e238]:
+                - paragraph [ref=f6e239]:
+                  - generic [ref=f6e240]: Ob IT-Consulting, System Engineering oder IT Business Architecture – hier gestaltest du Lösungen, die unsere Kunden zukunftsstark machen. Praxisnah, vernetzt und immer einen Schritt voraus.
+                - paragraph [ref=f6e241]:
+                  - link "Erfahre mehr" [ref=f6e242] [cursor=pointer]:
+                    - /url: https://www.bechtle.com/karriere/fachbereiche#it
+          - generic [ref=f6e243]:
+            - link [ref=f6e244] [cursor=pointer]:
+              - /url: https://www.bechtle.com/karriere/fachbereiche#vertrieb
+              - img "Frau sitzt an einem Tisch und arbeitet am Laptop." [ref=f6e245]
+            - generic [ref=f6e246]:
+              - link "Vertrieb." [ref=f6e248] [cursor=pointer]:
+                - /url: https://www.bechtle.com/karriere/fachbereiche#vertrieb
+              - generic [ref=f6e250]:
+                - paragraph [ref=f6e251]:
+                  - generic [ref=f6e252]: Du hörst genau hin, erkennst Bedürfnisse und findest die passende IT-Lösung – mit starken Kolleg:innen im Rücken und viel Freiraum für deine Ideen. So entsteht echte Kundennähe.
+                - paragraph [ref=f6e253]:
+                  - link "Erfahre mehr" [ref=f6e254] [cursor=pointer]:
+                    - /url: https://www.bechtle.com/karriere/fachbereiche#vertrieb
+          - generic [ref=f6e260]:
+            - heading "Weitere Fachbereiche." [level=3] [ref=f6e263]
+            - paragraph [ref=f6e267]: Auch als IT-Unternehmen benötigen wir Mitarbeitende und Skills in Bereichen, ohne die unser Geschäft nicht laufen könnte. Mit Klick auf deinen Wunschbereich erfährst du mehr über deine jeweiligen Karrieremöglichkeiten.
+          - generic [ref=f6e271]:
+            - link [ref=f6e274] [cursor=pointer]:
+              - /url: https://www.bechtle.com/karriere/fachbereiche#projektmanagement
+            - link [ref=f6e280] [cursor=pointer]:
+              - /url: https://www.bechtle.com/karriere/fachbereiche#einkauf
+            - link [ref=f6e286] [cursor=pointer]:
+              - /url: https://www.bechtle.com/karriere/fachbereiche#logistik
+            - link [ref=f6e292] [cursor=pointer]:
+              - /url: https://www.bechtle.com/karriere/fachbereiche#marketing
+            - link [ref=f6e298] [cursor=pointer]:
+              - /url: https://www.bechtle.com/karriere/fachbereiche#service
+        - generic [ref=f6e309]:
+          - generic [ref=f6e313]:
+            - generic [ref=f6e314]: Most wanted.
+            - paragraph [ref=f6e320]:
+              - generic [ref=f6e321]: Eine Auswahl unserer spannendsten offenen Jobs – für alle, die mitdenken, mitgestalten und etwas bewegen wollen. Bewirb dich jetzt und werde Teil von Bechtle.
+          - link [ref=f6e326] [cursor=pointer]:
+            - /url: https://jobs.bechtle.com/job/Hamburg-Ausbildung-zum-IT-Systemelektroniker-%28wmd%29-%28Start-2027%29-22453/83075-de_DE/?utm_source=CareerSite&amp;utm_campaign=MostWantedJobs&amp;applySourceOverride=CareerSite
+            - generic [ref=f6e327]:
+              - generic: Ausbildung IT Systemelektroniker(w/m/d)
+              - generic: Jetzt bewerben!
+          - link [ref=f6e330] [cursor=pointer]:
+            - /url: https://jobs.bechtle.com/job/Hamburg-Ausbildung-zur-Fachkraft-f%C3%BCr-Lagerlogistik-%28wmd%29-%28Start-2027%29-21107/82931-de_DE/?utm_source=CareerSite&amp;utm_campaign=MostWantedJobs&amp;applySourceOverride=CareerSite
+            - generic [ref=f6e331]:
+              - generic: Ausbildung Fachkraft Lagerlogistik (w/m/d)
+              - generic: Jetzt bewerben!
+          - link [ref=f6e334] [cursor=pointer]:
+            - /url: https://jobs.bechtle.com/job/Neckarsulm-Duales-Studium-BWL-Warenwirtschaft-&amp;-Logistik-%28wmd%29-%28Start-2027%29-74172/83236-de_DE/
+            - generic [ref=f6e335]:
+              - generic: Duales Studium BWLWirtschaftsinformatik & Logistik(w/m/d)
+              - generic: Jetzt bewerben!
+          - link [ref=f6e340] [cursor=pointer]:
+            - /url: https://jobs.bechtle.com/job/Affalterbach-Teamleiter-Managed-Services-%28wmd%29-71563/83251-de_DE/
+            - generic [ref=f6e341]:
+              - generic: TeamleiterManaged Services(w/m/d)
+              - generic: Jetzt bewerben!
+          - link [ref=f6e344] [cursor=pointer]:
+            - /url: https://jobs.bechtle.com/job/Bonn-Senior-Cloud-Solution-Architect-%28wmd%29-53177/82847-de_DE/?utm_source=CareerSite&amp;utm_campaign=MostWantedJobs&amp;applySourceOverride=CareerSite
+            - generic [ref=f6e345]:
+              - generic: SeniorCloud Solution Architect(w/m/d)
+              - generic: Jetzt bewerben!
+          - link [ref=f6e348] [cursor=pointer]:
+            - /url: https://jobs.bechtle.com/default/job/IT-Consultant-Security-%28wmd%29/78743-de_DE?utm_source=CareerSite&amp;utm_campaign=MostWantedJobs&amp;applySourceOverride=CareerSite
+            - generic [ref=f6e349]:
+              - generic: IT Consultant Security (w/m/d)
+              - generic: Jetzt bewerben!
+        - heading "Deine Benefits." [level=2] [ref=f6e356]
+        - generic [ref=f6e362]:
+          - 'img "Illustration zum Thema Sicherheit: Eine Person sitzt vor einem Schutzschild" [ref=f6e364]'
+          - generic [ref=f6e365]:
+            - generic [ref=f6e366] [cursor=pointer]: Sicherheit.
+            - generic [ref=f6e374]:
+              - paragraph [ref=f6e375]: Verlässlichkeit zählt. Deshalb bieten wir dir Sicherheit, auf die du bauen kannst – im Job, im Leben und für später.
+              - paragraph [ref=f6e376]
+          - generic [ref=f6e377]: Modern Workplace.
+          - generic [ref=f6e384]: Work-Life-Balance.
+          - generic [ref=f6e391]: Gesundheit & Wellbeing.
+          - generic [ref=f6e398]: Weiterentwicklung.
+          - generic [ref=f6e405]: Finanzielle Vorteile.
+        - link "Alle Benefits entdecken" [ref=f6e415] [cursor=pointer]:
+          - /url: /karriere/benefits
+        - generic [ref=f6e426]:
+          - generic [ref=f6e428]: Warum Bechtle?
+          - paragraph [ref=f6e434]:
+            - strong [ref=f6e435]: In über 40 Jahren haben wir uns zu einem der erfolgreichsten IT-Unternehmen Europas entwickelt. Mit Mitarbeitenden aus rund 100 Nationen.
+            - generic [ref=f6e436]:
+              - text: Erfahre, warum sie Bechtle als Arbeitgeber schätzen, und wie du bei uns auch deine eigene Erfolgsgeschichte weiterschreiben kannst.
+              - strong [ref=f6e437]: Bereit?
+          - link "Arbeiten bei Bechtle" [ref=f6e440] [cursor=pointer]:
+            - /url: /karriere/arbeiten-bei-bechtle
+        - heading "Bewerbung und Einstieg." [level=2] [ref=f6e447]
+        - generic [ref=f6e452]:
+          - paragraph [ref=f6e457]: Du bist bereit für Bechtle? Hier erhältst du alle Infos über unseren Bewerbungsprozess und deinen Start in unserem Team.
+          - link "Erfahre mehr" [ref=f6e460] [cursor=pointer]:
+            - /url: /karriere/bewerbung-und-einstieg
+        - img "Eine junge Frau sitzt entspannt auf einem Bett und führt lächelnd ein Gespräch über ihren Laptop." [ref=f6e465]
+        - generic [ref=f6e477]:
+          - generic [ref=f6e480]: Folge uns auf Instagram.
+          - paragraph [ref=f6e486]: Bereit für Bechtle in Bewegung? Auf Instagram gibt’s Storys und Menschen, die unser Unternehmen besonders machen. Schau doch mal rein!
+          - link "Jetzt entdecken" [ref=f6e489] [cursor=pointer]:
+            - /url: https://www.instagram.com/bechtlekarriere/
+    - link "Jobs" [ref=f6e491] [cursor=pointer]:
+      - /url: https://jobs.bechtle.com/?locale=de_DE&utm_source=CareerSite&utm_campaign=general&applySourceOverride=CareerSite
+  - contentinfo [ref=f6e497]:
+    - heading "Fußzeile" [level=2] [ref=f6e498]
+    - generic [ref=f6e502]:
+      - generic [ref=f6e503]:
+        - heading "Über Bechtle" [level=3] [ref=f6e504]
+        - generic [ref=f6e506]:
+          - link "Unternehmen" [ref=f6e508] [cursor=pointer]:
+            - /url: /ueber-bechtle/unternehmen
+          - link "Standorte" [ref=f6e510] [cursor=pointer]:
+            - /url: /ueber-bechtle/unternehmen/standorte
+          - link "Bechtle Gruppe" [ref=f6e512] [cursor=pointer]:
+            - /url: /ueber-bechtle/unternehmen/unternehmen-der-bechtle-gruppe
+          - link "Karriere" [ref=f6e514] [cursor=pointer]:
+            - /url: /karriere
+          - link "Presse" [ref=f6e516] [cursor=pointer]:
+            - /url: /ueber-bechtle/presse
+          - link "Investor Relations" [ref=f6e518] [cursor=pointer]:
+            - /url: /ueber-bechtle/investoren
+          - link "Events" [ref=f6e520] [cursor=pointer]:
+            - /url: /ueber-bechtle/events
+      - generic [ref=f6e521]:
+        - heading "Kundenservice" [level=3] [ref=f6e522]
+        - generic [ref=f6e524]:
+          - link "Versand- und Zahlungsinformationen" [ref=f6e526] [cursor=pointer]:
+            - /url: /versand-und-zahlungsinformationen
+          - link "Hilfecenter" [ref=f6e528] [cursor=pointer]:
+            - /url: /help-centre
+          - link "Newsletter" [ref=f6e530] [cursor=pointer]:
+            - /url: /marketing/bechtle-news-service-registrierung
+          - link "Hinweise zur Rücknahme und Entsorgung" [ref=f6e532] [cursor=pointer]:
+            - /url: /legal/entsorgung-ruecknahme-elektrog-battdg-verpackg
+      - region [ref=f6e533]:
+        - heading "Social Media" [level=3] [ref=f6e534]
+        - generic [ref=f6e536]:
+          - paragraph [ref=f6e537]:
+            - link [ref=f6e538] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/bechtle
+              - img "LinkedIn Bechtle" [ref=f6e539]
+              - text: LinkedIn
+          - paragraph [ref=f6e540]:
+            - link [ref=f6e541] [cursor=pointer]:
+              - /url: https://www.xing.com/companies/bechtleag
+              - img "XING Bechtle" [ref=f6e542]
+              - text: Xing
+          - paragraph [ref=f6e543]:
+            - link [ref=f6e544] [cursor=pointer]:
+              - /url: https://www.instagram.com/bechtleag
+              - img "Instagram Bechtle" [ref=f6e545]
+              - text: Instagram
+          - paragraph [ref=f6e546]:
+            - link [ref=f6e547] [cursor=pointer]:
+              - /url: https://www.instagram.com/bechtlekarriere/
+              - img "Instagram Bechtle" [ref=f6e548]
+              - text: Instagram Karriere
+          - paragraph [ref=f6e549]:
+            - link [ref=f6e550] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/BechtleAG
+              - img "YouTube Bechtle" [ref=f6e551]
+              - text: YouTube
+    - generic [ref=f6e553]:
+      - generic [ref=f6e558]:
+        - heading "Unser Angebot gilt ausschließlich für gewerbliche Endkunden und öffentliche Auftraggeber." [level=3] [ref=f6e559]
+        - paragraph [ref=f6e561]: Preise in EUR zuzüglich gesetzlicher MwSt.
+      - contentinfo [ref=f6e562]:
+        - generic [ref=f6e563]:
+          - generic [ref=f6e564]:
+            - link "Impressum" [ref=f6e566] [cursor=pointer]:
+              - /url: /impressum
+            - link "Datenschutz" [ref=f6e568] [cursor=pointer]:
+              - /url: /privacy-policy
+            - link "AGB" [ref=f6e570] [cursor=pointer]:
+              - /url: /agb
+            - link "Barrierefreiheit" [ref=f6e572] [cursor=pointer]:
+              - /url: /accessibility-statement
+          - generic [ref=f6e573]: "Support-ID: e395913b9d"
+        - generic "Copyright" [ref=f6e574]: © 2026 Bechtle AG

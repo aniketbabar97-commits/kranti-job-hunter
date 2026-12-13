@@ -1,0 +1,162 @@
+- generic [ref=f48e2]:
+  - banner [ref=f48e3]:
+    - heading "Jobs at Kärcher" [level=1]
+    - generic:
+      - link "Skip to main content":
+        - /url: "#content"
+    - navigation "Header" [ref=f48e4]:
+      - generic [ref=f48e11]:
+        - link [ref=f48e14] [cursor=pointer]:
+          - /url: /
+        - list [ref=f48e19]:
+          - listitem [ref=f48e20]:
+            - button "Language" [ref=f48e21] [cursor=pointer]
+          - listitem [ref=f48e23]:
+            - link "My Profile" [ref=f48e25] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f48e26]:
+            - link "Employee Login" [ref=f48e28] [cursor=pointer]:
+              - /url: javascript:;
+  - main [ref=f48e31]:
+    - generic [ref=f48e32]:
+      - region "Image carousel" [ref=f48e36]:
+        - button "Previous Slide" [ref=f48e37] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f48e38]: 
+        - generic [ref=f48e40]:
+          - group [aria-hidden] [ref=f48e41]:
+            - listitem [ref=f48e43]
+          - group [aria-hidden] [ref=f48e46]:
+            - listitem [ref=f48e48]
+          - group "slide 2" [ref=f48e51]:
+            - listitem [ref=f48e53]
+          - group [aria-hidden] [ref=f48e56]:
+            - listitem [ref=f48e58]
+          - group [aria-hidden] [ref=f48e61]:
+            - listitem [ref=f48e63]
+          - group [aria-hidden] [ref=f48e66]:
+            - listitem [ref=f48e68]
+          - group [aria-hidden] [ref=f48e71]:
+            - listitem [ref=f48e73]
+        - button "Next Slide" [ref=f48e76] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f48e77]: 
+      - search [ref=f48e81]:
+        - generic [ref=f48e83]:
+          - generic [ref=f48e84]:
+            - generic [ref=f48e85]:
+              - generic [ref=f48e86]:
+                - generic [ref=f48e87]: Search by Keyword
+                - textbox "Search by Keyword" [ref=f48e89]
+              - generic [ref=f48e90]:
+                - generic [ref=f48e91]: Search by Location
+                - textbox "Search by Location" [ref=f48e92]
+                - button "Search by postal code instead" [ref=f48e95] [cursor=pointer]: Search by Postal Code
+            - button "Show Fewer Options" [expanded] [ref=f48e98] [cursor=pointer]
+            - generic [ref=f48e102]:
+              - generic [ref=f48e103]:
+                - generic [ref=f48e104]: Job Level
+                - combobox "Job Level" [ref=f48e106]:
+                  - option "All" [selected]
+                  - option "Apprenticeship"
+                  - option "Entry Level"
+                  - option "Professional"
+                  - option "Student"
+              - generic [ref=f48e107]:
+                - generic [ref=f48e108]: Function
+                - combobox "Function" [ref=f48e110]:
+                  - option "All" [selected]
+                  - option "Admin / Office"
+                  - option "Finance / Controlling"
+                  - option "Healthcare Management"
+                  - option "Human Resources"
+                  - option "IT"
+                  - option "Legal"
+                  - option "Marketing"
+                  - option "Other"
+                  - option "Production"
+                  - option "Productmanagement"
+                  - option "Research & Development"
+                  - option "Sales"
+                  - option "Service"
+                  - option "Supply Chain Management / Logistics"
+              - generic [ref=f48e111]:
+                - generic [ref=f48e112]: Country/Region
+                - combobox "Country/Region" [ref=f48e114]:
+                  - option "All" [selected]
+                  - option "Argentina"
+                  - option "Bulgaria"
+                  - option "Canada"
+                  - option "Denmark"
+                  - option "Dominican Republic"
+                  - option "Germany"
+                  - option "Greece"
+                  - option "Ireland"
+                  - option "Italy"
+                  - option "Japan"
+                  - option "Mexico"
+                  - option "Netherlands"
+                  - option "Norway"
+                  - option "Panama"
+                  - option "Peru"
+                  - option "Romania"
+                  - option "Slovakia"
+                  - option "South Africa"
+                  - option "Spain"
+                  - option "Sweden"
+                  - option "Switzerland"
+                  - option "Thailand"
+                  - option "United Kingdom"
+                  - option "United States"
+              - generic [ref=f48e115]:
+                - generic [ref=f48e116]: Company
+                - combobox "Company" [ref=f48e118]:
+                  - option "All" [selected]
+                  - option "AK-CAR"
+                  - option "AK-SCA"
+                  - option "Alfred Kärcher SE & Co. KG"
+                  - option "CEM S.p.A."
+                  - option "KAERCHER (JAPAN) CO.LTD."
+                  - option "KARCHER GLOBAL SERVICES ROMANIA S.R.L."
+                  - option "Kaercher A.E.E., Greece"
+                  - option "Kaercher Peru S.A."
+                  - option "Karcher Canada Inc."
+                  - option "Karcher México S.A."
+                  - option "Karcher Retail Co., Ltd."
+                  - option "Karcher România S.R.L."
+                  - option "Karcher S.A."
+                  - option "Karcher Southeast Asia Limited"
+                  - option "Karcher, S.A"
+                  - option "KÄRCHER Slovakia, s.r.o."
+                  - option "Kärcher (Pty) Ltd"
+                  - option "Kärcher A/S"
+                  - option "Kärcher AB Sverige"
+                  - option "Kärcher AG Switzerland"
+                  - option "Kärcher AS"
+                  - option "Kärcher B.V."
+                  - option "Kärcher Bulgaria"
+                  - option "Kärcher Ltd. (Ireland)"
+                  - option "Kärcher Municipal GmbH"
+                  - option "Kärcher Municipal North America Inc."
+                  - option "Kärcher North America Inc"
+                  - option "Kärcher S.p.A."
+                  - option "Kärcher UK Ltd"
+                  - option "Kärcher Vertriebs-GmbH"
+          - button "Search Jobs" [ref=f48e123] [cursor=pointer]
+      - generic [ref=f48e124]:
+        - generic:
+          - heading "Screen readers cannot read the following searchable map." [level=2] [ref=f48e125]
+          - link "Follow this link to reach our Job Search page to search for available jobs in a more accessible format." [ref=f48e126] [cursor=pointer]:
+            - /url: /search/
+        - iframe [ref=f48e128]:
+          - generic [ref=f49e4]:
+            - textbox "Search jobs and display them on a world map" [ref=f49e5]:
+              - /placeholder: Search jobs
+            - button "" [ref=f49e6] [cursor=pointer]: 
+  - contentinfo [ref=f48e130]:
+    - list [ref=f48e134]:
+      - listitem [ref=f48e135]:
+        - link "Data Privacy" [ref=f48e136] [cursor=pointer]:
+          - /url: /content/Data-Privacy-EN/?locale=en_US
+      - listitem [ref=f48e137]:
+        - link "Imprint" [ref=f48e138] [cursor=pointer]:
+          - /url: /content/Imprint/?locale=de_DE
+    - paragraph [ref=f48e141]: © 2026 Alfred Kärcher SE & Co. KG

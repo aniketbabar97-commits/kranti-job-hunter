@@ -1,0 +1,562 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - banner [ref=f2e3]:
+      - generic [ref=f2e5]:
+        - link "Hoffmann Group Home" [ref=f2e6] [cursor=pointer]:
+          - /url: /DE/de/hom/
+        - generic [ref=f2e12]:
+          - heading "Suchen" [level=2] [ref=f2e13]
+          - generic [ref=f2e15]:
+            - generic [ref=f2e19]: Suche nach Produktname, Artikelnummer, Kategorie, EAN/GTIN, Begriff, Marke...
+            - searchbox "Suche nach Produktname, Artikelnummer, Kategorie, EAN/GTIN, Begriff, Marke..." [ref=f2e20]
+        - generic [ref=f2e23] [cursor=pointer]:
+          - checkbox "inkl. Mwst."
+          - text: inkl. Mwst.
+        - generic [ref=f2e25] [cursor=pointer]
+      - navigation [ref=f2e31]:
+        - paragraph [ref=f2e32]: Hoffmann Group site navigation
+        - generic [ref=f2e33]:
+          - generic [ref=f2e34]:
+            - button "Menü" [ref=f2e36] [cursor=pointer]
+            - list [ref=f2e42]:
+              - listitem [ref=f2e43]:
+                - button "Produkte" [ref=f2e44] [cursor=pointer]
+              - listitem [ref=f2e45]:
+                - button "Anwendungsbereiche" [ref=f2e46] [cursor=pointer]
+              - listitem [ref=f2e47]:
+                - button "Services" [ref=f2e48] [cursor=pointer]
+              - listitem [ref=f2e49]:
+                - button "Wissen" [ref=f2e50] [cursor=pointer]
+              - listitem [ref=f2e51]:
+                - button "Beratung und Support" [ref=f2e52] [cursor=pointer]
+              - listitem [ref=f2e53]:
+                - button "Hoffmann Group" [ref=f2e54] [cursor=pointer]
+              - listitem [ref=f2e55]:
+                - link "Angebote %" [ref=f2e56] [cursor=pointer]:
+                  - /url: https://www.hoffmann-group.com/DE/de/hom/services/angebote/e/28247/
+          - link "Direktkauf" [ref=f2e59] [cursor=pointer]:
+            - /url: /DE/de/hom/cart
+          - generic [ref=f2e65]:
+            - link "DE (de)" [ref=f2e66] [cursor=pointer]:
+              - /url: /DE/de/hom/language-selection
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - button "Schließen"
+                  - generic:
+                    - generic:
+                      - navigation:
+                        - heading "Land & Sprache" [level=3]
+                        - generic: Aktuelle Auswahl
+                        - list:
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Germany
+                              - generic: Deutsch
+                        - generic: Land auswählen
+                        - list:
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Austria
+                              - generic: Deutsch
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Belgium
+                              - generic:
+                                - generic: Français
+                                - generic: Nederlands
+                                - generic: Deutsch
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Bulgaria
+                              - generic: English
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: China
+                              - generic: 简体中文
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Croatia
+                              - generic: Hrvatski
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Czech Republic
+                              - generic: Čeština
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Denmark
+                              - generic: Dansk
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Finland
+                              - generic:
+                                - generic: Suomi
+                                - generic: English
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: France
+                              - generic: Français
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Great Britain
+                              - generic: English
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Greece
+                              - generic: English
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Hungary
+                              - generic: Magyar
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: India
+                              - generic: English
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Indonesia
+                              - generic: English
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Ireland
+                              - generic: English
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Italia
+                              - generic:
+                                - generic: Italiano
+                                - generic: Deutsch
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Liechtenstein
+                              - generic:
+                                - generic: Deutsch
+                                - generic: Français
+                                - generic: Italiano
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Lithuania
+                              - generic: lietuvių kalba
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Malta
+                              - generic: English
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Mexico
+                              - generic: Español
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Netherlands
+                              - generic: Nederlands
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Norway
+                              - generic: norsk
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Poland
+                              - generic: Polski
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Portugal
+                              - generic: Português
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Romania
+                              - generic: Română
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Slovakia
+                              - generic: Slovenčina
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Slovenia
+                              - generic: Slovenščina
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Spain
+                              - generic: Español
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Sweden
+                              - generic: Svenska
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Switzerland
+                              - generic:
+                                - generic: Deutsch
+                                - generic: Français
+                                - generic: Italiano
+                                - generic: English
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: United States
+                              - generic: English
+                        - generic: Ist ihr Land nicht aufgeführt?
+                        - list:
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: International
+                              - generic:
+                                - link "Jetzt international registrieren":
+                                  - /url: https://www.hoffmann-group.com/registerb2b/b2bcustomer
+          - link "Anmelden" [ref=f2e75] [cursor=pointer]:
+            - /url: /DE/de/hom/my-account
+          - link "Warenkorb" [ref=f2e83] [cursor=pointer]:
+            - /url: /DE/de/hom/cart
+    - main [ref=f2e89]:
+      - article [ref=f2e90]:
+        - generic [ref=f2e92]:
+          - generic [ref=f2e115]:
+            - heading "Die Seite konnte nicht gefunden werden." [level=1] [ref=f2e117]
+            - generic [ref=f2e118]: Können wir Ihnen vielleicht hiermit weiterhelfen?
+            - link "Zur Startseite" [ref=f2e122] [cursor=pointer]:
+              - /url: /DE/de/hom/
+          - generic [ref=f2e124]:
+            - generic [ref=f2e126]:
+              - generic [ref=f2e128]:
+                - heading "Hilfe:" [level=2] [ref=f2e129]
+                - generic [ref=f2e130]: Stöbern Sie in unseren FAQ und informieren Sie sich rund um die Themen Bestellung, Bezahlung, Versand, Sicherheit und vieles mehr.
+                - link "Zum FAQ-Bereich" [ref=f2e131] [cursor=pointer]:
+                  - /url: /e/702203/
+              - generic [ref=f2e133]:
+                - heading "Produkte:" [level=2] [ref=f2e134]
+                - generic [ref=f2e135]: Entdecken Sie unsere Produktwelt mit allen einzelnen Produktkategorien.
+                - link "Zu den Produktkategorien" [ref=f2e136] [cursor=pointer]:
+                  - /url: /produkte
+              - generic [ref=f2e138]:
+                - heading "Services:" [level=2] [ref=f2e139]
+                - generic [ref=f2e140]: Finden Sie für jede Aufgabenstellung die richtige Lösung, von der Werkzeugplanung bis zum finalen Werkzeugeinsatz.
+                - link "Zu den Hoffmann Group ToolServices" [ref=f2e141] [cursor=pointer]:
+                  - /url: /e/752249/
+            - paragraph [ref=f2e143]:
+              - text: Wenn dieser Fehler häufiger auftreten sollte, wenden Sie sich bitte an unseren
+              - link "Kundenservice" [ref=f2e144] [cursor=pointer]:
+                - /url: /e/49120/
+              - text: .
+    - generic:
+      - generic:
+        - generic:
+          - button "Schließen"
+        - generic:
+          - generic:
+            - generic:
+              - heading "Direktkauf" [level=3]
+              - generic:
+                - strong: "Artikel direkt dem Warenkorb hinzufügen:"
+              - generic:
+                - generic: Artikelnummer / Sachnummer eingeben
+                - generic: CSV-Datei importieren
+                - generic: Bestellformular ausfüllen
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic: Artikelnummer / Sachnummer
+                      - generic:
+                        - searchbox "Artikelnummer / Sachnummer"
+    - generic:
+      - generic:
+        - generic:
+          - button "Schließen"
+        - generic:
+          - generic:
+            - heading "Anmelden" [level=3]
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic: Benutzername*
+                    - generic:
+                      - generic:
+                        - textbox "Benutzername*":
+                          - /placeholder: Benutzername
+                  - generic:
+                    - generic: Passwort*
+                    - generic:
+                      - generic:
+                        - textbox "Passwort*":
+                          - /placeholder: Passwort
+                      - switch "Passwort anzeigen"
+                  - generic:
+                    - button "Anmelden"
+                  - link "Zugangsdaten vergessen?":
+                    - /url: /DE/de/hom/login/pw/request
+          - generic:
+            - heading "Sie sind Neukunde?" [level=4]
+            - radio "Geschäftskunde" [checked]
+            - radio "Privatperson"
+            - generic:
+              - generic: Geschäftskunde
+              - generic: Privatperson
+            - generic:
+              - link "Ein Konto erstellen":
+                - /url: /DE/de/hom/registerb2b/b2bcustomer
+          - generic:
+            - list:
+              - listitem:
+                - link "Hilfe / FAQ":
+                  - /url: /DE/de/hom/e/702203/
+              - listitem:
+                - link "Newsletter":
+                  - /url: https://www.hoffmann-group.com/DE/de/hom/hoffmann-group/newsletter-anmeldung/e/717724/
+              - listitem:
+                - link "Kontakt":
+                  - /url: /DE/de/hom/e/49120/
+              - listitem:
+                - generic: Chat
+    - generic:
+      - generic:
+        - generic:
+          - button "Schließen"
+        - generic:
+          - heading "Login" [level=3]
+          - generic:
+            - button "Anmelden"
+    - generic:
+      - generic:
+        - generic:
+          - button "Schließen"
+          - generic: Ihre Ansprechperson
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: "mailto:"
+    - generic:
+      - generic:
+        - generic:
+          - button "Schließen"
+        - generic:
+          - generic:
+            - generic:
+              - heading "Kommission festlegen" [level=3]
+    - generic:
+      - generic:
+        - generic:
+          - button "Schließen"
+        - generic:
+          - generic:
+            - heading "Ihre Kundenkarte" [level=3]
+            - generic: Bitte weisen Sie den QR-Code an der Kasse vor.
+            - generic: Abgerufen am
+    - generic:
+      - generic:
+        - generic:
+          - button "Schließen"
+          - generic: Wechseln zu...
+        - generic:
+          - list:
+            - listitem:
+              - link "Go Digital Store":
+                - /url: https://digital.hoffmann-group.com/de-DE/
+            - listitem:
+              - link "ToolScout":
+                - /url: https://toolscout.com/
+            - listitem:
+              - link "Workstation Konfigurator":
+                - /url: https://configurator.dsp.hoffmann-group.com
+            - listitem:
+              - link "Kalibrierservice":
+                - /url: /e/28252/
+    - contentinfo [ref=f2e145]:
+      - heading "Fußzeile" [level=2] [ref=f2e146]
+      - navigation [ref=f2e147]:
+        - generic [ref=f2e148]:
+          - generic [ref=f2e149]:
+            - generic [ref=f2e150]:
+              - heading "Hoffmann Group" [level=3] [ref=f2e151]
+              - list [ref=f2e153]:
+                - listitem [ref=f2e154]:
+                  - link "Karriere" [ref=f2e155] [cursor=pointer]:
+                    - /url: /DE/de/hom/hoffmann-group/karriere/e/116222/
+                - listitem [ref=f2e156]:
+                  - link "Standorte und Partner" [ref=f2e157] [cursor=pointer]:
+                    - /url: /DE/de/hom/hoffmann-group/standorte-und-partner/e/65798/
+                - listitem [ref=f2e158]:
+                  - link "Über uns" [ref=f2e159] [cursor=pointer]:
+                    - /url: /DE/de/hom/hoffmann-group/ueber-uns/e/63555/
+                - listitem [ref=f2e160]:
+                  - link "Presse" [ref=f2e161] [cursor=pointer]:
+                    - /url: /DE/de/hom/hoffmann-group/presse/e/65808/
+                - listitem [ref=f2e162]:
+                  - link "GARANT" [ref=f2e163] [cursor=pointer]:
+                    - /url: /DE/de/hom/hoffmann-group/marken/garant/e/117408/
+                - listitem [ref=f2e164]:
+                  - link "GARANT GridLine" [ref=f2e165] [cursor=pointer]:
+                    - /url: /DE/de/hom/anwendungsbereiche/betriebseinrichtungen/garant-gridline/e/45304/
+                - listitem [ref=f2e166]:
+                  - link "HOLEX" [ref=f2e167] [cursor=pointer]:
+                    - /url: /DE/de/hom/hoffmann-group/marken/holex/e/68979/
+                - listitem [ref=f2e168]:
+                  - link "Alle Marken" [ref=f2e169] [cursor=pointer]:
+                    - /url: /DE/de/hom/hoffmann-group/marken/e/64104/
+            - generic [ref=f2e170]:
+              - heading "Unsere Services" [level=3] [ref=f2e171]
+              - list [ref=f2e173]:
+                - listitem [ref=f2e174]:
+                  - link "Blätterkatalog" [ref=f2e175] [cursor=pointer]:
+                    - /url: /DE/de/hom/services/blaetterkatalog/e/66221/
+                - listitem [ref=f2e176]:
+                  - link "Hoffmann Group ToolScout" [ref=f2e177] [cursor=pointer]:
+                    - /url: /DE/de/hom/services/werkzeuge-daten-finden/toolscout/e/37232/
+                - listitem [ref=f2e178]:
+                  - link "Spannbacken-Finder" [ref=f2e179] [cursor=pointer]:
+                    - /url: /DE/de/hom/services/werkzeuge-daten-finden/spannbacken-finder/e/126241/
+                - listitem [ref=f2e180]:
+                  - link "Werkzeugeinlagen-Konfigurator" [ref=f2e181] [cursor=pointer]:
+                    - /url: /DE/de/hom/services/konfigurieren/werkzeugeinlagen/e/44363/
+                - listitem [ref=f2e182]:
+                  - link "Nachschleifservice" [ref=f2e183] [cursor=pointer]:
+                    - /url: /DE/de/hom/services/nachschleifservice/e/28242/
+                - listitem [ref=f2e184]:
+                  - link "Kalibrierservice" [ref=f2e185] [cursor=pointer]:
+                    - /url: /DE/de/hom/services/kalibrierservice/e/28252/
+                - listitem [ref=f2e186]:
+                  - link "Logistik-Dienstleistungen" [ref=f2e187] [cursor=pointer]:
+                    - /url: /DE/de/hom/services/logistik-dienstleistungen/e/28237/
+            - generic [ref=f2e188]:
+              - heading "Top-Produktkategorien" [level=3] [ref=f2e189]
+              - list [ref=f2e191]:
+                - listitem [ref=f2e192]:
+                  - link "Reibwerkzeuge" [ref=f2e193] [cursor=pointer]:
+                    - /url: /DE/de/hom/Zerspanung/Bohrungsbearbeitung/Reibwerkzeuge/c/10-01-04-00-00
+                - listitem [ref=f2e194]:
+                  - link "Bohrwerkzeuge" [ref=f2e195] [cursor=pointer]:
+                    - /url: /DE/de/hom/Zerspanung/Bohrungsbearbeitung/Bohrwerkzeuge/c/10-01-01-00-00
+                - listitem [ref=f2e196]:
+                  - link "Messschieber" [ref=f2e197] [cursor=pointer]:
+                    - /url: /DE/de/hom/Messtechnik/Messschieber/c/40-01-00-00-00
+                - listitem [ref=f2e198]:
+                  - link "Gleitschleifen" [ref=f2e199] [cursor=pointer]:
+                    - /url: /DE/de/hom/Schleiftechnik-Trenntechnik/Gleitschleifen/c/50-01-00-00-00
+                - listitem [ref=f2e200]: Werkbänke
+                - listitem [ref=f2e201]:
+                  - link "Schutzkleidung" [ref=f2e202] [cursor=pointer]:
+                    - /url: /DE/de/hom/Pers%C3%B6nliche-Schutzausr%C3%BCstung/Schutzkleidung/c/096
+            - generic [ref=f2e203]:
+              - heading "Wir sind für Sie da" [level=3] [ref=f2e204]
+              - list [ref=f2e206]:
+                - listitem [ref=f2e207]:
+                  - link "Kontakt und Bestellung" [ref=f2e208] [cursor=pointer]:
+                    - /url: /DE/de/hom/beratung-support/kontakt-bestellung/e/49120/
+                - listitem [ref=f2e209]:
+                  - link "Hilfe / FAQ" [ref=f2e210] [cursor=pointer]:
+                    - /url: /DE/de/hom/beratung-support/bestellung/e/702203/
+                - listitem [ref=f2e211]:
+                  - link "Rücksendung / Reklamation" [ref=f2e212] [cursor=pointer]:
+                    - /url: /DE/de/hom/beratung-support/ruecksendung/e/702217/
+                - listitem [ref=f2e213]:
+                  - link "Downloads und Anleitungen" [ref=f2e214] [cursor=pointer]:
+                    - /url: /DE/de/hom/beratung-support/downloads/e/31354/
+                - listitem [ref=f2e215]:
+                  - link "Newsletter" [ref=f2e216] [cursor=pointer]:
+                    - /url: /DE/de/hom/hoffmann-group/newsletter-anmeldung/e/717724/
+                - listitem [ref=f2e217]:
+                  - link "Lieferkettensorgfaltspflichtengesetz (LkSG)" [ref=f2e218] [cursor=pointer]:
+                    - /url: /DE/de/hom/hoffmann-group/ueber-uns/compliance/lieferkettensorgfaltspflichtgesetzt-lksg/e/1047205/
+                - listitem [ref=f2e219]:
+                  - link "Produktsicherheit" [ref=f2e220] [cursor=pointer]:
+                    - /url: /DE/de/hom/security/e/2379289/
+          - generic [ref=f2e221]:
+            - generic [ref=f2e222]:
+              - heading "Folgen Sie uns" [level=3] [ref=f2e223]
+              - generic:
+                - link "linkedin" [ref=f2e225] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/hoffmann-group/
+                - link "xing" [ref=f2e230] [cursor=pointer]:
+                  - /url: https://www.xing.com/companies/hoffmanngroup
+                - link "facebook" [ref=f2e237] [cursor=pointer]:
+                  - /url: https://www.facebook.com/hoffmanngroup1919/
+                - link "youtube" [ref=f2e242] [cursor=pointer]:
+                  - /url: https://www.youtube.com/user/HoffmannWerkzeuge
+                - link "insta" [ref=f2e247] [cursor=pointer]:
+                  - /url: https://www.instagram.com/hoffmanngroup_de/
+            - heading "Zahlungsarten" [level=3] [ref=f2e254]
+            - generic [ref=f2e274]:
+              - heading "Schnell und Sicher" [level=3] [ref=f2e275]
+              - generic [ref=f2e276]:
+                - img "Logistik"
+                - list [ref=f2e277]:
+                  - listitem [ref=f2e278]: 500.000 gelistete Artikel
+                  - listitem [ref=f2e279]: Lieferung innerhalb 24h
+                  - listitem [ref=f2e280]: Maximale Lieferfähigkeit
+          - link [ref=f2e283] [cursor=pointer]:
+            - /url: https://www.sfs.com/ch/de/
+        - generic [ref=f2e288]:
+          - paragraph [ref=f2e289]: © Hoffmann SE
+          - list [ref=f2e290]:
+            - listitem [ref=f2e291]:
+              - link "Impressum" [ref=f2e292] [cursor=pointer]:
+                - /url: /DE/de/hom/hoffmann-group/impressum/e/116046/
+            - listitem [ref=f2e293]:
+              - link "AGB / Nutzungsbedingungen" [ref=f2e294] [cursor=pointer]:
+                - /url: /DE/de/hom/hoffmann-group/agb-nutzungsbedingungen/e/117558/
+            - listitem [ref=f2e295]:
+              - link "Datenschutz" [ref=f2e296] [cursor=pointer]:
+                - /url: /DE/de/hom/hoffmann-group/datenschutz/e/120372/
+            - listitem [ref=f2e297]:
+              - link "Öffnet Ihre Cookie Einstellungen" [ref=f2e298] [cursor=pointer]:
+                - /url: /DE/de/hom/hoffmann-group/datenschutz/e/120372/
+                - text: Cookies
+    - generic:
+      - generic:
+        - generic:
+          - button "Schließen"
+          - generic:
+            - heading "Im Warenkorb" [level=2]
+            - paragraph
+            - link "Warenkorb anzeigen":
+              - /url: /DE/de/hom/cart
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - link "Warenkorb anzeigen":
+                  - /url: /DE/de/hom/cart
+    - generic:
+      - generic:
+        - generic:
+          - button "Schließen"
+        - generic:
+          - generic:
+            - generic:
+              - heading "Verfügbarkeit" [level=3]
+  - iframe [aria-hidden] [ref=f2e299]

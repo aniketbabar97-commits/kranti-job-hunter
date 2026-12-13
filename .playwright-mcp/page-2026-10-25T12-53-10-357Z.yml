@@ -1,0 +1,779 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - navigation [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - link "Zurück zur Stellen Übersicht" [ref=f1e5] [cursor=pointer]:
+          - /url: https://jobs.bechtle.com/default/content/search/?locale=de_DE
+        - button "Menü öffnen" [ref=f1e11] [cursor=pointer]
+      - generic [ref=f1e19]:
+        - generic [ref=f1e20]:
+          - button "België" [ref=f1e21] [cursor=pointer]
+          - generic:
+            - link "Nederlands" [ref=f1e30] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/be/content/search/?locale=nl_NL&addresses%2Fcountry=België
+            - link "Français" [ref=f1e31] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/be/content/search/?locale=fr_FR&addresses%2Fcountry=Belgique
+            - link "English" [ref=f1e32] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/be/content/search/?locale=en_US&addresses%2Fcountry=Belgium
+        - generic [ref=f1e33]:
+          - button "Česko" [ref=f1e34] [cursor=pointer]
+          - generic:
+            - link "Čeština" [ref=f1e43] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/cz/content/search/?locale=cs_CZ&addresses%2Fcountry=Česká+republika
+            - link "English" [ref=f1e44] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/cz/content/search/?locale=en_US&addresses%2Fcountry=Czech+Republic
+        - generic [ref=f1e45]:
+          - button "Deutschland" [ref=f1e46] [cursor=pointer]
+          - generic:
+            - link "Deutsch" [ref=f1e55] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/default/content/search/?locale=de_DE&addresses%2Fcountry=Deutschland
+            - link "English" [ref=f1e56] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/default/content/search/?locale=en_US&addresses%2Fcountry=Germany
+        - generic [ref=f1e57]:
+          - button "España" [ref=f1e58] [cursor=pointer]
+          - generic:
+            - link "Español" [ref=f1e541] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/es/content/search/?locale=es_ES&addresses%2Fcountry=España
+            - link "English" [ref=f1e542] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/es/content/search/?locale=en_US&addresses%2Fcountry=Spain
+        - generic [ref=f1e543]:
+          - button "France" [ref=f1e544] [cursor=pointer]
+          - generic:
+            - link "Français" [ref=f1e553] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/fr/content/search/?locale=fr_FR&addresses%2Fcountry=France
+            - link "English" [ref=f1e554] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/fr/content/search/?locale=en_US&addresses%2Fcountry=France
+        - generic [ref=f1e555]:
+          - button "Great Britain" [ref=f1e556] [cursor=pointer]
+          - link "English" [ref=f1e570] [cursor=pointer]:
+            - /url: https://jobs.bechtle.com/gb/content/search/?locale=en_US&addresses%2Fcountry=United+Kingdom
+        - generic [ref=f1e571]:
+          - button "Éire" [ref=f1e572] [cursor=pointer]
+          - link "English" [ref=f1e581] [cursor=pointer]:
+            - /url: https://jobs.bechtle.com/ie/content/search/?locale=en_US&addresses%2Fcountry=Ireland
+        - generic [ref=f1e582]:
+          - button "Italia" [ref=f1e583] [cursor=pointer]
+          - generic:
+            - link "Italiano" [ref=f1e592] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/it/content/search/?locale=it_IT&addresses%2Fcountry=Italia
+            - link "English" [ref=f1e593] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/it/content/search/?locale=en_US&addresses%2Fcountry=Italy
+        - generic [ref=f1e594]:
+          - button "Magyarország" [ref=f1e595] [cursor=pointer]
+          - generic:
+            - link "Magyar" [ref=f1e604] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/hu/content/search/?locale=hu_HU&addresses%2Fcountry=Magyarország
+            - link "English" [ref=f1e605] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/hu/content/search/?locale=en_US&addresses%2Fcountry=Hungary
+        - generic [ref=f1e606]:
+          - button "Nederland" [ref=f1e607] [cursor=pointer]
+          - generic:
+            - link "Nederlands" [ref=f1e616] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/nl/content/search/?locale=nl_NL&addresses%2Fcountry=Nederland
+            - link "English" [ref=f1e617] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/nl/content/search/?locale=en_US&addresses%2Fcountry=Netherlands
+        - generic [ref=f1e618]:
+          - button "Österreich" [ref=f1e619] [cursor=pointer]
+          - generic:
+            - link "Deutsch" [ref=f1e628] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/at/content/search/?locale=de_DE&addresses%2Fcountry=Österreich
+            - link "English" [ref=f1e629] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/at/content/search/?locale=en_US&addresses%2Fcountry=Austria
+        - generic [ref=f1e630]:
+          - button "Polska" [ref=f1e631] [cursor=pointer]
+          - generic:
+            - link "Polski" [ref=f1e639] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/pl/content/search/?locale=pl_PL&addresses%2Fcountry=Polska
+            - link "English" [ref=f1e640] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/pl/content/search/?locale=en_US&addresses%2Fcountry=Poland
+        - generic [ref=f1e641]:
+          - button "Portugal" [ref=f1e642] [cursor=pointer]
+          - generic:
+            - link "Português" [ref=f1e875] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/pt/content/search/?locale=pt_PT&addresses%2Fcountry=Portugal
+            - link "English" [ref=f1e876] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/pt/content/search/?locale=en_US&addresses%2Fcountry=Portugal
+        - generic [ref=f1e877]:
+          - button "Schweiz" [ref=f1e878] [cursor=pointer]
+          - generic:
+            - link "Deutsch" [ref=f1e886] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/ch/content/search/?locale=de_DE&addresses%2Fcountry=Schweiz
+            - link "Français" [ref=f1e887] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/ch/content/search/?locale=fr_FR&addresses%2Fcountry=Suisse
+            - link "English" [ref=f1e888] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/ch/content/search/?locale=en_US&addresses%2Fcountry=Switzerland
+    - main [ref=f1e891]:
+      - generic [ref=f1e896]:
+        - generic [ref=f1e898]:
+          - 'img "Zwei lächelnde Personen - eine Frau und ein Mann - stehen vor einem leuchtend grünen Hintergrund. Zwei Hände im Vordergrund formen ein Parallelogramm und damit symbolisch das Bechtle Logo. Im Bild steht der Text: \"Eng vernetzt. Mit weitem Horizont\" Bereit?\"" [ref=f1e899]'
+          - 'img "Drei lächelnde Personen - zwei Frauen und ein Mann - stehen vor einem leuchtend grünen Hintergrund. Zwei Hände im Vordergrund formen ein Parallelogramm und damit symbolisch das Bechtle Logo. Im Bild steht der Text: \"Eng vernetzt. Mit weitem Horizont\" Bereit?\"" [ref=f1e900]'
+          - 'img "Drei lächelnde Personen - zwei Frauen und ein Mann - stehen vor einem leuchtend grünen Hintergrund. Zwei Hände im Vordergrund formen ein Parallelogramm und damit symbolisch das Bechtle Logo. Im Bild steht der Text: \"Eng vernetzt. Mit weitem Horizont\" Bereit?\"" [ref=f1e901]'
+        - generic [ref=f1e903]:
+          - generic [ref=f1e904]:
+            - textbox "Suchbegriff eingeben" [ref=f1e909]
+            - generic [ref=f1e911]:
+              - button "Standort" [ref=f1e912] [cursor=pointer]
+              - generic [ref=f1e916]:
+                - list:
+                  - listitem [ref=f1e917]:
+                    - button "Belgien" [ref=f1e918] [cursor=pointer]
+                    - list [ref=f1e922]:
+                      - listitem [ref=f1e923]:
+                        - generic [ref=f1e924] [cursor=pointer]: Brussels
+                      - listitem [ref=f1e928]:
+                        - generic [ref=f1e929] [cursor=pointer]: Merelbeke- Melle
+                  - listitem [ref=f1e933]:
+                    - button "Deutschland" [ref=f1e934] [cursor=pointer]
+                    - list [ref=f1e938]:
+                      - listitem [ref=f1e939]:
+                        - generic [ref=f1e940] [cursor=pointer]: Affalterbach
+                      - listitem [ref=f1e944]:
+                        - generic [ref=f1e945] [cursor=pointer]: Augsburg
+                      - listitem [ref=f1e949]:
+                        - generic [ref=f1e950] [cursor=pointer]: Balingen
+                      - listitem [ref=f1e954]:
+                        - generic [ref=f1e955] [cursor=pointer]: Baunatal
+                      - listitem [ref=f1e959]:
+                        - generic [ref=f1e960] [cursor=pointer]: Berlin
+                      - listitem [ref=f1e964]:
+                        - generic [ref=f1e965] [cursor=pointer]: Bielefeld
+                      - listitem [ref=f1e969]:
+                        - generic [ref=f1e970] [cursor=pointer]: Bochum
+                      - listitem [ref=f1e974]:
+                        - generic [ref=f1e975] [cursor=pointer]: Bonn
+                      - listitem [ref=f1e979]:
+                        - generic [ref=f1e980] [cursor=pointer]: Braunschweig
+                      - listitem [ref=f1e984]:
+                        - generic [ref=f1e985] [cursor=pointer]: Bremen
+                      - listitem [ref=f1e989]:
+                        - generic [ref=f1e990] [cursor=pointer]: Bruchsal
+                      - listitem [ref=f1e994]:
+                        - generic [ref=f1e995] [cursor=pointer]: Chemnitz
+                      - listitem [ref=f1e999]:
+                        - generic [ref=f1e1000] [cursor=pointer]: Darmstadt
+                      - listitem [ref=f1e1004]:
+                        - generic [ref=f1e1005] [cursor=pointer]: Detmold
+                      - listitem [ref=f1e1009]:
+                        - generic [ref=f1e1010] [cursor=pointer]: Deutschland
+                      - listitem [ref=f1e1014]:
+                        - generic [ref=f1e1015] [cursor=pointer]: Donauwörth
+                      - listitem [ref=f1e1019]:
+                        - generic [ref=f1e1020] [cursor=pointer]: Dortmund
+                      - listitem [ref=f1e1024]:
+                        - generic [ref=f1e1025] [cursor=pointer]: Dresden
+                      - listitem [ref=f1e1029]:
+                        - generic [ref=f1e1030] [cursor=pointer]: Düsseldorf
+                      - listitem [ref=f1e1034]:
+                        - generic [ref=f1e1035] [cursor=pointer]: Emden
+                      - listitem [ref=f1e1039]:
+                        - generic [ref=f1e1040] [cursor=pointer]: Erfurt
+                      - listitem [ref=f1e1044]:
+                        - generic [ref=f1e1045] [cursor=pointer]: Essen
+                      - listitem [ref=f1e1049]:
+                        - generic [ref=f1e1050] [cursor=pointer]: Ettlingen
+                      - listitem [ref=f1e1054]:
+                        - generic [ref=f1e1055] [cursor=pointer]: Frankfurt am Main
+                      - listitem [ref=f1e1059]:
+                        - generic [ref=f1e1060] [cursor=pointer]: Freiburg im Breisgau
+                      - listitem [ref=f1e1064]:
+                        - generic [ref=f1e1065] [cursor=pointer]: Friedrichshafen
+                      - listitem [ref=f1e1069]:
+                        - generic [ref=f1e1070] [cursor=pointer]: Gaildorf
+                      - listitem [ref=f1e1074]:
+                        - generic [ref=f1e1075] [cursor=pointer]: Graben-Neudorf
+                      - listitem [ref=f1e1079]:
+                        - generic [ref=f1e1080] [cursor=pointer]: Greven
+                      - listitem [ref=f1e1084]:
+                        - generic [ref=f1e1085] [cursor=pointer]: Gütersloh
+                      - listitem [ref=f1e1089]:
+                        - generic [ref=f1e1090] [cursor=pointer]: Hamburg
+                      - listitem [ref=f1e1094]:
+                        - generic [ref=f1e1095] [cursor=pointer]: Hannover
+                      - listitem [ref=f1e1099]:
+                        - generic [ref=f1e1100] [cursor=pointer]: Hille
+                      - listitem [ref=f1e1104]:
+                        - generic [ref=f1e1105] [cursor=pointer]: Ingolstadt
+                      - listitem [ref=f1e1109]:
+                        - generic [ref=f1e1110] [cursor=pointer]: Karlsfeld
+                      - listitem [ref=f1e1114]:
+                        - generic [ref=f1e1115] [cursor=pointer]: Kassel
+                      - listitem [ref=f1e1119]:
+                        - generic [ref=f1e1120] [cursor=pointer]: Kiel
+                      - listitem [ref=f1e1124]:
+                        - generic [ref=f1e1125] [cursor=pointer]: Köln
+                      - listitem [ref=f1e1129]:
+                        - generic [ref=f1e1130] [cursor=pointer]: Leipzig
+                      - listitem [ref=f1e1134]:
+                        - generic [ref=f1e1135] [cursor=pointer]: Ludwigsburg
+                      - listitem [ref=f1e1139]:
+                        - generic [ref=f1e1140] [cursor=pointer]: Magdeburg
+                      - listitem [ref=f1e1144]:
+                        - generic [ref=f1e1145] [cursor=pointer]: Mainz
+                      - listitem [ref=f1e1149]:
+                        - generic [ref=f1e1150] [cursor=pointer]: Mainz-Kostheim
+                      - listitem [ref=f1e1154]:
+                        - generic [ref=f1e1155] [cursor=pointer]: Mannheim
+                      - listitem [ref=f1e1159]:
+                        - generic [ref=f1e1160] [cursor=pointer]: Memmingen
+                      - listitem [ref=f1e1164]:
+                        - generic [ref=f1e1165] [cursor=pointer]: Meschede
+                      - listitem [ref=f1e1169]:
+                        - generic [ref=f1e1170] [cursor=pointer]: Mobiles Arbeiten
+                      - listitem [ref=f1e1174]:
+                        - generic [ref=f1e1175] [cursor=pointer]: München
+                      - listitem [ref=f1e1179]:
+                        - generic [ref=f1e1180] [cursor=pointer]: Münster
+                      - listitem [ref=f1e1184]:
+                        - generic [ref=f1e1185] [cursor=pointer]: Neckarsulm
+                      - listitem [ref=f1e1189]:
+                        - generic [ref=f1e1190] [cursor=pointer]: Neu-Ulm
+                      - listitem [ref=f1e1194]:
+                        - generic [ref=f1e1195] [cursor=pointer]: Nürnberg
+                      - listitem [ref=f1e1199]:
+                        - generic [ref=f1e1200] [cursor=pointer]: Offenburg
+                      - listitem [ref=f1e1204]:
+                        - generic [ref=f1e1205] [cursor=pointer]: Oldenburg (Oldb)
+                      - listitem [ref=f1e1209]:
+                        - generic [ref=f1e1210] [cursor=pointer]: Osnabrück
+                      - listitem [ref=f1e1214]:
+                        - generic [ref=f1e1215] [cursor=pointer]: Paderborn
+                      - listitem [ref=f1e1219]:
+                        - generic [ref=f1e1220] [cursor=pointer]: Radolfzell am Bodensee
+                      - listitem [ref=f1e1224]:
+                        - generic [ref=f1e1225] [cursor=pointer]: Regensburg
+                      - listitem [ref=f1e1229]:
+                        - generic [ref=f1e1230] [cursor=pointer]: Remote Working
+                      - listitem [ref=f1e1234]:
+                        - generic [ref=f1e1235] [cursor=pointer]: Rohrdorf
+                      - listitem [ref=f1e1239]:
+                        - generic [ref=f1e1240] [cursor=pointer]: Rottenburg am Neckar
+                      - listitem [ref=f1e1244]:
+                        - generic [ref=f1e1245] [cursor=pointer]: Saarbrücken
+                      - listitem [ref=f1e1249]:
+                        - generic [ref=f1e1250] [cursor=pointer]: Salzgitter
+                      - listitem [ref=f1e1254]:
+                        - generic [ref=f1e1255] [cursor=pointer]: Sankt Augustin
+                      - listitem [ref=f1e1259]:
+                        - generic [ref=f1e1260] [cursor=pointer]: Seligenstadt
+                      - listitem [ref=f1e1264]:
+                        - generic [ref=f1e1265] [cursor=pointer]: Siegen
+                      - listitem [ref=f1e1269]:
+                        - generic [ref=f1e1270] [cursor=pointer]: Solingen
+                      - listitem [ref=f1e1274]:
+                        - generic [ref=f1e1275] [cursor=pointer]: Stuttgart
+                      - listitem [ref=f1e1279]:
+                        - generic [ref=f1e1280] [cursor=pointer]: Unterschleißheim
+                      - listitem [ref=f1e1284]:
+                        - generic [ref=f1e1285] [cursor=pointer]: Villingen-Schwenningen
+                      - listitem [ref=f1e1289]:
+                        - generic [ref=f1e1290] [cursor=pointer]: Vöhringen
+                      - listitem [ref=f1e1294]:
+                        - generic [ref=f1e1295] [cursor=pointer]: Walluf
+                      - listitem [ref=f1e1299]:
+                        - generic [ref=f1e1300] [cursor=pointer]: Weimar
+                      - listitem [ref=f1e1304]:
+                        - generic [ref=f1e1305] [cursor=pointer]: Wetzlar
+                      - listitem [ref=f1e1309]:
+                        - generic [ref=f1e1310] [cursor=pointer]: Wolfsburg
+                      - listitem [ref=f1e1314]:
+                        - generic [ref=f1e1315] [cursor=pointer]: Würzburg
+                      - listitem [ref=f1e1319]:
+                        - generic [ref=f1e1320] [cursor=pointer]: Zwickau
+                  - listitem [ref=f1e1324]:
+                    - button "Frankreich" [ref=f1e1325] [cursor=pointer]
+                    - list [ref=f1e1329]:
+                      - listitem [ref=f1e1330]:
+                        - generic [ref=f1e1331] [cursor=pointer]: Illkirch-Graffenstaden
+                      - listitem [ref=f1e1335]:
+                        - generic [ref=f1e1336] [cursor=pointer]: Roissy en France
+                  - listitem [ref=f1e1340]:
+                    - button "Großbritannien" [ref=f1e1341] [cursor=pointer]
+                    - list [ref=f1e1345]:
+                      - listitem [ref=f1e1346]:
+                        - generic [ref=f1e1347] [cursor=pointer]: Northampton
+                  - listitem [ref=f1e1351]:
+                    - button "Niederlande" [ref=f1e1352] [cursor=pointer]
+                    - list [ref=f1e1356]:
+                      - listitem [ref=f1e1357]:
+                        - generic [ref=f1e1358] [cursor=pointer]: Eindhoven
+                      - listitem [ref=f1e1362]:
+                        - generic [ref=f1e1363] [cursor=pointer]: Hoofddorp
+                      - listitem [ref=f1e1367]:
+                        - generic [ref=f1e1368] [cursor=pointer]: Maastricht
+                      - listitem [ref=f1e1372]:
+                        - generic [ref=f1e1373] [cursor=pointer]: Pelt
+                      - listitem [ref=f1e1377]:
+                        - generic [ref=f1e1378] [cursor=pointer]: Utrecht
+                  - listitem [ref=f1e1382]:
+                    - button "Österreich" [ref=f1e1383] [cursor=pointer]
+                    - list [ref=f1e1387]:
+                      - listitem [ref=f1e1388]:
+                        - generic [ref=f1e1389] [cursor=pointer]: Gleisdorf
+                      - listitem [ref=f1e1393]:
+                        - generic [ref=f1e1394] [cursor=pointer]: Götzis
+                      - listitem [ref=f1e1398]:
+                        - generic [ref=f1e1399] [cursor=pointer]: Graz
+                      - listitem [ref=f1e1403]:
+                        - generic [ref=f1e1404] [cursor=pointer]: Innsbruck
+                      - listitem [ref=f1e1408]:
+                        - generic [ref=f1e1409] [cursor=pointer]: Klagenfurt
+                      - listitem [ref=f1e1413]:
+                        - generic [ref=f1e1414] [cursor=pointer]: Klagenfurt am Wörthersee
+                      - listitem [ref=f1e1418]:
+                        - generic [ref=f1e1419] [cursor=pointer]: Linz
+                      - listitem [ref=f1e1423]:
+                        - generic [ref=f1e1424] [cursor=pointer]: St. Pölten
+                      - listitem [ref=f1e1428]:
+                        - generic [ref=f1e1429] [cursor=pointer]: Traun
+                      - listitem [ref=f1e1433]:
+                        - generic [ref=f1e1434] [cursor=pointer]: Wels
+                      - listitem [ref=f1e1438]:
+                        - generic [ref=f1e1439] [cursor=pointer]: Wien
+                      - listitem [ref=f1e1443]:
+                        - generic [ref=f1e1444] [cursor=pointer]: Wiener Neudorf
+                  - listitem [ref=f1e1448]:
+                    - button "Portugal" [ref=f1e1449] [cursor=pointer]
+                    - list [ref=f1e1453]:
+                      - listitem [ref=f1e1454]:
+                        - generic [ref=f1e1455] [cursor=pointer]: Oeiras
+                  - listitem [ref=f1e1459]:
+                    - button "Schweiz" [ref=f1e1460] [cursor=pointer]
+                    - list [ref=f1e1464]:
+                      - listitem [ref=f1e1465]:
+                        - generic [ref=f1e1466] [cursor=pointer]: Arbon
+                      - listitem [ref=f1e1470]:
+                        - generic [ref=f1e1471] [cursor=pointer]: Basel
+                      - listitem [ref=f1e1475]:
+                        - generic [ref=f1e1476] [cursor=pointer]: Bern
+                      - listitem [ref=f1e1480]:
+                        - generic [ref=f1e1481] [cursor=pointer]: Dübendorf
+                      - listitem [ref=f1e1485]:
+                        - generic [ref=f1e1486] [cursor=pointer]: Mägenwil
+                      - listitem [ref=f1e1490]:
+                        - generic [ref=f1e1491] [cursor=pointer]: Morges
+                      - listitem [ref=f1e1495]:
+                        - generic [ref=f1e1496] [cursor=pointer]: Rotkreuz
+                      - listitem [ref=f1e1500]:
+                        - generic [ref=f1e1501] [cursor=pointer]: St. Gallen
+                      - listitem [ref=f1e1505]:
+                        - generic [ref=f1e1506] [cursor=pointer]: Zürich
+                  - listitem [ref=f1e1510]:
+                    - button "Spanien" [ref=f1e1511] [cursor=pointer]
+                    - list [ref=f1e1515]:
+                      - listitem [ref=f1e1516]:
+                        - generic [ref=f1e1517] [cursor=pointer]: Sant Cugat del Valles (Barcelona )
+                      - listitem [ref=f1e1521]:
+                        - generic [ref=f1e1522] [cursor=pointer]: Sevilla
+                      - listitem [ref=f1e1526]:
+                        - generic [ref=f1e1527] [cursor=pointer]: Valladolid
+                  - listitem [ref=f1e1531]:
+                    - button "Tschechische Republik" [ref=f1e1532] [cursor=pointer]
+                    - list [ref=f1e1536]:
+                      - listitem [ref=f1e1537]:
+                        - generic [ref=f1e1538] [cursor=pointer]: Prag
+                  - listitem [ref=f1e1542]:
+                    - button "Ungarn" [ref=f1e1543] [cursor=pointer]
+                    - list [ref=f1e1547]:
+                      - listitem [ref=f1e1548]:
+                        - generic [ref=f1e1549] [cursor=pointer]: Budapest
+                      - listitem [ref=f1e1553]:
+                        - generic [ref=f1e1554] [cursor=pointer]: Remote Working
+            - generic [ref=f1e1559]:
+              - button "Einstiegslevel" [ref=f1e1560] [cursor=pointer]
+              - generic [ref=f1e1564]:
+                - list:
+                  - listitem [ref=f1e1565]:
+                    - generic [ref=f1e1566] [cursor=pointer]: Abschlussarbeit
+                  - listitem [ref=f1e1570]:
+                    - generic [ref=f1e1571] [cursor=pointer]: Ausbildungsplatz
+                  - listitem [ref=f1e1575]:
+                    - generic [ref=f1e1576] [cursor=pointer]: Aushilfstätigkeit
+                  - listitem [ref=f1e1580]:
+                    - generic [ref=f1e1581] [cursor=pointer]: Berufseinstieg
+                  - listitem [ref=f1e1585]:
+                    - generic [ref=f1e1586] [cursor=pointer]: Dualer Studienplatz
+                  - listitem [ref=f1e1590]:
+                    - generic [ref=f1e1591] [cursor=pointer]: Fachposition
+                  - listitem [ref=f1e1595]:
+                    - generic [ref=f1e1596] [cursor=pointer]: Führungsposition
+                  - listitem [ref=f1e1600]:
+                    - generic [ref=f1e1601] [cursor=pointer]: Praktikum
+                  - listitem [ref=f1e1605]:
+                    - generic [ref=f1e1606] [cursor=pointer]: Quereinstiegsprogramm
+                  - listitem [ref=f1e1610]:
+                    - generic [ref=f1e1611] [cursor=pointer]: Schüler:innenpraktikum
+                  - listitem [ref=f1e1615]:
+                    - generic [ref=f1e1616] [cursor=pointer]: Traineeprogramm
+                  - listitem [ref=f1e1620]:
+                    - generic [ref=f1e1621] [cursor=pointer]: Werkstudent:innentätigkeit
+            - generic [ref=f1e1626]:
+              - button "Tätigkeitsbereich" [ref=f1e1627] [cursor=pointer]
+              - generic [ref=f1e1631]:
+                - list:
+                  - listitem [ref=f1e1632]:
+                    - generic [ref=f1e1633] [cursor=pointer]: IT
+                  - listitem [ref=f1e1637]:
+                    - generic [ref=f1e1638] [cursor=pointer]: Logistik
+                  - listitem [ref=f1e1642]:
+                    - generic [ref=f1e1643] [cursor=pointer]: Marketing
+                  - listitem [ref=f1e1647]:
+                    - generic [ref=f1e1648] [cursor=pointer]: Produktmanagement
+                  - listitem [ref=f1e1652]:
+                    - generic [ref=f1e1653] [cursor=pointer]: Projektmanagement
+                  - listitem [ref=f1e1657]:
+                    - generic [ref=f1e1658] [cursor=pointer]: Vertrieb
+                  - listitem [ref=f1e1662]:
+                    - generic [ref=f1e1663] [cursor=pointer]: Zentrale Services
+            - generic [ref=f1e1668]:
+              - button "Gesellschaft" [ref=f1e1669] [cursor=pointer]
+              - generic [ref=f1e1673]:
+                - list:
+                  - listitem [ref=f1e1674]:
+                    - generic [ref=f1e1675] [cursor=pointer]: ARP Nederland B.V.
+                  - listitem [ref=f1e1679]:
+                    - generic [ref=f1e1680] [cursor=pointer]: Bechtle AG
+                  - listitem [ref=f1e1684]:
+                    - generic [ref=f1e1685] [cursor=pointer]: Bechtle Austria GmbH
+                  - listitem [ref=f1e1689]:
+                    - generic [ref=f1e1690] [cursor=pointer]: Bechtle B.V.
+                  - listitem [ref=f1e1694]:
+                    - generic [ref=f1e1695] [cursor=pointer]: Bechtle Clouds GmbH
+                  - listitem [ref=f1e1699]:
+                    - generic [ref=f1e1700] [cursor=pointer]: Bechtle direct Kft.
+                  - listitem [ref=f1e1704]:
+                    - generic [ref=f1e1705] [cursor=pointer]: Bechtle direct AG
+                  - listitem [ref=f1e1709]:
+                    - generic [ref=f1e1710] [cursor=pointer]: Bechtle direct GmbH
+                  - listitem [ref=f1e1714]:
+                    - generic [ref=f1e1715] [cursor=pointer]: Bechtle direct S.L.U.
+                  - listitem [ref=f1e1719]:
+                    - generic [ref=f1e1720] [cursor=pointer]: Bechtle direct SAS
+                  - listitem [ref=f1e1724]:
+                    - generic [ref=f1e1725] [cursor=pointer]: Bechtle Financial Services AG
+                  - listitem [ref=f1e1729]:
+                    - generic [ref=f1e1730] [cursor=pointer]: Bechtle GmbH - IT Systemhaus Hannover/Gütersloh
+                  - listitem [ref=f1e1734]:
+                    - generic [ref=f1e1735] [cursor=pointer]: Bechtle GmbH & Co. KG Chemnitz
+                  - listitem [ref=f1e1739]:
+                    - generic [ref=f1e1740] [cursor=pointer]: Bechtle GmbH & Co. KG IT-Systemhaus Darmstadt
+                  - listitem [ref=f1e1744]:
+                    - generic [ref=f1e1745] [cursor=pointer]: Bechtle GmbH & Co. KG Mannheim
+                  - listitem [ref=f1e1749]:
+                    - generic [ref=f1e1750] [cursor=pointer]: Bechtle GmbH & Co. KG Neckarsulm
+                  - listitem [ref=f1e1754]:
+                    - generic [ref=f1e1755] [cursor=pointer]: Bechtle GmbH & Co. KG Regensburg
+                  - listitem [ref=f1e1759]:
+                    - generic [ref=f1e1760] [cursor=pointer]: Bechtle GmbH & Co.KG Bonn/Köln
+                  - listitem [ref=f1e1764]:
+                    - generic [ref=f1e1765] [cursor=pointer]: Bechtle GmbH Berlin
+                  - listitem [ref=f1e1769]:
+                    - generic [ref=f1e1770] [cursor=pointer]: Bechtle GmbH Bodensee
+                  - listitem [ref=f1e1774]:
+                    - generic [ref=f1e1775] [cursor=pointer]: Bechtle GmbH Frankfurt am Main
+                  - listitem [ref=f1e1779]:
+                    - generic [ref=f1e1780] [cursor=pointer]: Bechtle GmbH Freiburg im Breisgau
+                  - listitem [ref=f1e1784]:
+                    - generic [ref=f1e1785] [cursor=pointer]: Bechtle GmbH Hamburg
+                  - listitem [ref=f1e1789]:
+                    - generic [ref=f1e1790] [cursor=pointer]: Bechtle GmbH IT-Systemhaus Bremen
+                  - listitem [ref=f1e1794]:
+                    - generic [ref=f1e1795] [cursor=pointer]: Bechtle GmbH IT-Systemhaus Dresden/Magdeburg
+                  - listitem [ref=f1e1799]:
+                    - generic [ref=f1e1800] [cursor=pointer]: Bechtle GmbH IT-Systemhaus Rheinland
+                  - listitem [ref=f1e1804]:
+                    - generic [ref=f1e1805] [cursor=pointer]: Bechtle GmbH IT-Systemhaus Stuttgart/Rottenburg
+                  - listitem [ref=f1e1809]:
+                    - generic [ref=f1e1810] [cursor=pointer]: Bechtle GmbH IT-Systemhaus Westfalen-Niederrhein
+                  - listitem [ref=f1e1814]:
+                    - generic [ref=f1e1815] [cursor=pointer]: Bechtle GmbH Karlsruhe/Offenburg
+                  - listitem [ref=f1e1819]:
+                    - generic [ref=f1e1820] [cursor=pointer]: Bechtle GmbH Nürnberg/Würzburg
+                  - listitem [ref=f1e1824]:
+                    - generic [ref=f1e1825] [cursor=pointer]: Bechtle GmbH Weimar
+                  - listitem [ref=f1e1829]:
+                    - generic [ref=f1e1830] [cursor=pointer]: Bechtle Holding Schweiz AG
+                  - listitem [ref=f1e1834]:
+                    - generic [ref=f1e1835] [cursor=pointer]: Bechtle International Division GmbH (BID)
+                  - listitem [ref=f1e1839]:
+                    - generic [ref=f1e1840] [cursor=pointer]: Bechtle IT-Systemhaus Ulm/Augsburg
+                  - listitem [ref=f1e1844]:
+                    - generic [ref=f1e1845] [cursor=pointer]: Bechtle Logistik & Service GmbH
+                  - listitem [ref=f1e1849]:
+                    - generic [ref=f1e1850] [cursor=pointer]: Bechtle Ltd.
+                  - listitem [ref=f1e1854]:
+                    - generic [ref=f1e1855] [cursor=pointer]: Bechtle Managed Services GmbH
+                  - listitem [ref=f1e1859]:
+                    - generic [ref=f1e1860] [cursor=pointer]: Bechtle Managed Services s.r.o.
+                  - listitem [ref=f1e1864]:
+                    - generic [ref=f1e1865] [cursor=pointer]: Bechtle Management B.V.
+                  - listitem [ref=f1e1869]:
+                    - generic [ref=f1e1870] [cursor=pointer]: Bechtle Management GmbH
+                  - listitem [ref=f1e1874]:
+                    - generic [ref=f1e1875] [cursor=pointer]: Bechtle NV
+                  - listitem [ref=f1e1879]:
+                    - generic [ref=f1e1880] [cursor=pointer]: Bechtle PLM Austria GmbH
+                  - listitem [ref=f1e1884]:
+                    - generic [ref=f1e1885] [cursor=pointer]: Bechtle PLM Deutschland GmbH
+                  - listitem [ref=f1e1889]:
+                    - generic [ref=f1e1890] [cursor=pointer]: Bechtle PLM Schweiz AG
+                  - listitem [ref=f1e1894]:
+                    - generic [ref=f1e1895] [cursor=pointer]: Bechtle Schweiz AG
+                  - listitem [ref=f1e1899]:
+                    - generic [ref=f1e1900] [cursor=pointer]: Bechtle Systemhaus Holding AG
+                  - listitem [ref=f1e1904]:
+                    - generic [ref=f1e1905] [cursor=pointer]: Bechtle-Comsoft GmbH
+                  - listitem [ref=f1e1909]:
+                    - generic [ref=f1e1910] [cursor=pointer]: Bücker IT-Security GmbH
+                  - listitem [ref=f1e1914]:
+                    - generic [ref=f1e1915] [cursor=pointer]: Cadmes Systems B.V.
+                  - listitem [ref=f1e1919]:
+                    - generic [ref=f1e1920] [cursor=pointer]: Evoware
+                  - listitem [ref=f1e1924]:
+                    - generic [ref=f1e1925] [cursor=pointer]: Inmac WStore SAS
+                  - listitem [ref=f1e1929]:
+                    - generic [ref=f1e1930] [cursor=pointer]: Interforce Networks NL
+                  - listitem [ref=f1e1934]:
+                    - generic [ref=f1e1935] [cursor=pointer]: KubeOps GmbH
+                  - listitem [ref=f1e1939]:
+                    - generic [ref=f1e1940] [cursor=pointer]: Planet AI
+                  - listitem [ref=f1e1944]:
+                    - generic [ref=f1e1945] [cursor=pointer]: PQR B.V.
+                  - listitem [ref=f1e1949]:
+                    - generic [ref=f1e1950] [cursor=pointer]: smartpoint dataformers GmbH
+                  - listitem [ref=f1e1954]:
+                    - generic [ref=f1e1955] [cursor=pointer]: SOLUTIA INNOVAWORLD TECHNOLOGIES, S.L.
+            - generic [ref=f1e1960]:
+              - button "Arbeitsmodell" [ref=f1e1961] [cursor=pointer]
+              - generic [ref=f1e1965]:
+                - list:
+                  - listitem [ref=f1e1966]:
+                    - generic [ref=f1e1967] [cursor=pointer]: Hybrid
+                  - listitem [ref=f1e1971]:
+                    - generic [ref=f1e1972] [cursor=pointer]: Remote
+                  - listitem [ref=f1e1976]:
+                    - generic [ref=f1e1977] [cursor=pointer]: Vor Ort
+            - button "Job finden" [ref=f1e1982] [cursor=pointer]
+          - button "Filter zurücksetzen" [ref=f1e1984] [cursor=pointer]
+        - generic [ref=f1e1987]:
+          - generic [ref=f1e1988]:
+            - heading "Karriere bei Bechtle." [level=1] [ref=f1e1989]
+            - paragraph [ref=f1e1990]: Du willst viel bewegen? Dann kannst du bei uns alles erreichen. Bei Bechtle findest du vielfältige Möglichkeiten, deine Talente einzubringen.Wir bieten dir spannende Aufgaben und die Chance, gemeinsam mit uns die IT-Zukunft zu gestalten. Bereit für Bechtle?
+          - generic [ref=f1e1992]:
+            - generic [ref=f1e1993]:
+              - link "Neu Bechtle GmbH Nürnberg/Würzburg Zu Favoriten hinzufügen Mitarbeiter Inside Sales Commercial (w/m/d) Würzburg DE Vertrieb Fachposition" [ref=f1e1995] [cursor=pointer]:
+                - /url: https://jobs.bechtle.com/job-invite/83639/?locale=de_DE
+                - generic [ref=f1e1996]:
+                  - generic [ref=f1e1997]:
+                    - generic [ref=f1e1998]: Neu
+                    - paragraph [ref=f1e1999]: Bechtle GmbH Nürnberg/Würzburg
+                    - generic "Zu Favoriten hinzufügen" [ref=f1e2001]:
+                      - button "Zu Favoriten hinzufügen" [ref=f1e2002]
+                  - generic [ref=f1e2006]:
+                    - heading "Mitarbeiter Inside Sales Commercial (w/m/d)" [level=2] [ref=f1e2007]
+                    - generic [ref=f1e2008]: Würzburg DE
+                    - generic [ref=f1e2014]:
+                      - paragraph [ref=f1e2015]: Vertrieb
+                      - paragraph [ref=f1e2016]: Fachposition
+              - link "Neu SOLUTIA INNOVAWORLD TECHNOLOGIES, S.L. Zu Favoriten hinzufügen Arquitecto/a de Ciberseguridad Sevilla ES IT Berufseinstieg" [ref=f1e2018] [cursor=pointer]:
+                - /url: https://jobs.bechtle.com/job-invite/83590/?locale=de_DE
+                - generic [ref=f1e2019]:
+                  - generic [ref=f1e2020]:
+                    - generic [ref=f1e2021]: Neu
+                    - paragraph [ref=f1e2022]: SOLUTIA INNOVAWORLD TECHNOLOGIES, S.L.
+                    - generic "Zu Favoriten hinzufügen" [ref=f1e2024]:
+                      - button "Zu Favoriten hinzufügen" [ref=f1e2025]
+                  - generic [ref=f1e2029]:
+                    - heading "Arquitecto/a de Ciberseguridad" [level=2] [ref=f1e2030]
+                    - generic [ref=f1e2031]: Sevilla ES
+                    - generic [ref=f1e2037]:
+                      - paragraph [ref=f1e2038]: IT
+                      - paragraph [ref=f1e2039]: Berufseinstieg
+              - link "Neu Bechtle direct S.L.U. Zu Favoriten hinzufügen Key Account Manager Sant Cugat del Valles (Barcelona ) ES Vertrieb Berufseinstieg" [ref=f1e2041] [cursor=pointer]:
+                - /url: https://jobs.bechtle.com/job-invite/82820/?locale=de_DE
+                - generic [ref=f1e2042]:
+                  - generic [ref=f1e2043]:
+                    - generic [ref=f1e2044]: Neu
+                    - paragraph [ref=f1e2045]: Bechtle direct S.L.U.
+                    - generic "Zu Favoriten hinzufügen" [ref=f1e2047]:
+                      - button "Zu Favoriten hinzufügen" [ref=f1e2048]
+                  - generic [ref=f1e2052]:
+                    - heading "Key Account Manager" [level=2] [ref=f1e2053]
+                    - generic [ref=f1e2054]: Sant Cugat del Valles (Barcelona ) ES
+                    - generic [ref=f1e2060]:
+                      - paragraph [ref=f1e2061]: Vertrieb
+                      - paragraph [ref=f1e2062]: Berufseinstieg
+              - link "Bechtle B.V. Zu Favoriten hinzufügen Bechtle Boost (talentontwikkelingprogramma) Eindhoven NL Zentrale Services Traineeprogramm" [ref=f1e2064] [cursor=pointer]:
+                - /url: https://jobs.bechtle.com/job-invite/83633/?locale=de_DE
+                - generic [ref=f1e2065]:
+                  - generic [ref=f1e2066]:
+                    - paragraph [ref=f1e2067]: Bechtle B.V.
+                    - generic "Zu Favoriten hinzufügen" [ref=f1e2069]:
+                      - button "Zu Favoriten hinzufügen" [ref=f1e2070]
+                  - generic [ref=f1e2074]:
+                    - heading "Bechtle Boost (talentontwikkelingprogramma)" [level=2] [ref=f1e2075]
+                    - generic [ref=f1e2076]: Eindhoven NL
+                    - generic [ref=f1e2082]:
+                      - paragraph [ref=f1e2083]: Zentrale Services
+                      - paragraph [ref=f1e2084]: Traineeprogramm
+              - link "Bechtle GmbH IT-Systemhaus Westfalen-Niederrhein Zu Favoriten hinzufügen IT Service Techniker (w/m/d) Dortmund DE IT Fachposition" [ref=f1e2086] [cursor=pointer]:
+                - /url: https://jobs.bechtle.com/job-invite/83632/?locale=de_DE
+                - generic [ref=f1e2087]:
+                  - generic [ref=f1e2088]:
+                    - paragraph [ref=f1e2089]: Bechtle GmbH IT-Systemhaus Westfalen-Niederrhein
+                    - generic "Zu Favoriten hinzufügen" [ref=f1e2091]:
+                      - button "Zu Favoriten hinzufügen" [ref=f1e2092]
+                  - generic [ref=f1e2096]:
+                    - heading "IT Service Techniker (w/m/d)" [level=2] [ref=f1e2097]
+                    - generic [ref=f1e2098]: Dortmund DE
+                    - generic [ref=f1e2104]:
+                      - paragraph [ref=f1e2105]: IT
+                      - paragraph [ref=f1e2106]: Fachposition
+              - link "Bechtle GmbH & Co.KG Bonn/Köln Zu Favoriten hinzufügen Experte Informationssicherheit & Security Governance (w/m/d) Sankt Augustin DE IT Fachposition" [ref=f1e2108] [cursor=pointer]:
+                - /url: https://jobs.bechtle.com/job-invite/83630/?locale=de_DE
+                - generic [ref=f1e2109]:
+                  - generic [ref=f1e2110]:
+                    - paragraph [ref=f1e2111]: Bechtle GmbH & Co.KG Bonn/Köln
+                    - generic "Zu Favoriten hinzufügen" [ref=f1e2113]:
+                      - button "Zu Favoriten hinzufügen" [ref=f1e2114]
+                  - generic [ref=f1e2118]:
+                    - heading "Experte Informationssicherheit & Security Governance (w/m/d)" [level=2] [ref=f1e2119]
+                    - generic [ref=f1e2120]: Sankt Augustin DE
+                    - generic [ref=f1e2126]:
+                      - paragraph [ref=f1e2127]: IT
+                      - paragraph [ref=f1e2128]: Fachposition
+              - link "Bechtle GmbH IT-Systemhaus Stuttgart/Rottenburg Zu Favoriten hinzufügen IT System Engineer - Managed Services (w/m/d) Rottenburg am Neckar DE, Stuttgart DE IT Fachposition" [ref=f1e2130] [cursor=pointer]:
+                - /url: https://jobs.bechtle.com/job-invite/83629/?locale=de_DE
+                - generic [ref=f1e2131]:
+                  - generic [ref=f1e2132]:
+                    - paragraph [ref=f1e2133]: Bechtle GmbH IT-Systemhaus Stuttgart/Rottenburg
+                    - generic "Zu Favoriten hinzufügen" [ref=f1e2135]:
+                      - button "Zu Favoriten hinzufügen" [ref=f1e2136]
+                  - generic [ref=f1e2140]:
+                    - heading "IT System Engineer - Managed Services (w/m/d)" [level=2] [ref=f1e2141]
+                    - generic [ref=f1e2146]:
+                      - generic [ref=f1e2147]: Rottenburg am Neckar DE,
+                      - generic [ref=f1e2148]: Stuttgart DE
+                    - generic [ref=f1e2149]:
+                      - paragraph [ref=f1e2150]: IT
+                      - paragraph [ref=f1e2151]: Fachposition
+              - link "Bechtle GmbH IT-Systemhaus Stuttgart/Rottenburg Zu Favoriten hinzufügen IT Service Desk Specialist (w/m/d) Rottenburg am Neckar DE, Stuttgart DE IT Fachposition" [ref=f1e2153] [cursor=pointer]:
+                - /url: https://jobs.bechtle.com/job-invite/83627/?locale=de_DE
+                - generic [ref=f1e2154]:
+                  - generic [ref=f1e2155]:
+                    - paragraph [ref=f1e2156]: Bechtle GmbH IT-Systemhaus Stuttgart/Rottenburg
+                    - generic "Zu Favoriten hinzufügen" [ref=f1e2158]:
+                      - button "Zu Favoriten hinzufügen" [ref=f1e2159]
+                  - generic [ref=f1e2163]:
+                    - heading "IT Service Desk Specialist (w/m/d)" [level=2] [ref=f1e2164]
+                    - generic [ref=f1e2169]:
+                      - generic [ref=f1e2170]: Rottenburg am Neckar DE,
+                      - generic [ref=f1e2171]: Stuttgart DE
+                    - generic [ref=f1e2172]:
+                      - paragraph [ref=f1e2173]: IT
+                      - paragraph [ref=f1e2174]: Fachposition
+              - link "Bechtle AG Zu Favoriten hinzufügen Senior SAP Basis Administrator SAP S/4 HANA (w/m/d) Mobiles Arbeiten DE IT Fachposition" [ref=f1e2176] [cursor=pointer]:
+                - /url: https://jobs.bechtle.com/job-invite/83628/?locale=de_DE
+                - generic [ref=f1e2177]:
+                  - generic [ref=f1e2178]:
+                    - paragraph [ref=f1e2179]: Bechtle AG
+                    - generic "Zu Favoriten hinzufügen" [ref=f1e2181]:
+                      - button "Zu Favoriten hinzufügen" [ref=f1e2182]
+                  - generic [ref=f1e2186]:
+                    - heading "Senior SAP Basis Administrator SAP S/4 HANA (w/m/d)" [level=2] [ref=f1e2187]
+                    - generic [ref=f1e2188]: Mobiles Arbeiten DE
+                    - generic [ref=f1e2194]:
+                      - paragraph [ref=f1e2195]: IT
+                      - paragraph [ref=f1e2196]: Fachposition
+              - 'link "PQR B.V. Zu Favoriten hinzufügen Stage-/ Afstudeeropdracht AI/ CSC/ SD: AI-Assisted VCF Upgrade Validation framework Utrecht NL IT Praktikum" [ref=f1e2198] [cursor=pointer]':
+                - /url: https://jobs.bechtle.com/job-invite/83613/?locale=de_DE
+                - generic [ref=f1e2199]:
+                  - generic [ref=f1e2200]:
+                    - paragraph [ref=f1e2201]: PQR B.V.
+                    - generic "Zu Favoriten hinzufügen" [ref=f1e2203]:
+                      - button "Zu Favoriten hinzufügen" [ref=f1e2204]
+                  - generic [ref=f1e2208]:
+                    - 'heading "Stage-/ Afstudeeropdracht AI/ CSC/ SD: AI-Assisted VCF Upgrade Validation framework" [level=2] [ref=f1e2209]'
+                    - generic [ref=f1e2210]: Utrecht NL
+                    - generic [ref=f1e2216]:
+                      - paragraph [ref=f1e2217]: IT
+                      - paragraph [ref=f1e2218]: Praktikum
+              - link "Bechtle Managed Services GmbH Zu Favoriten hinzufügen Senior SE IT Professional Service Engineer (w/m/d) Dortmund DE + 2 mehr Friedrichshafen DE Neckarsulm DE IT Fachposition" [ref=f1e2220] [cursor=pointer]:
+                - /url: https://jobs.bechtle.com/job-invite/83618/?locale=de_DE
+                - generic [ref=f1e2221]:
+                  - generic [ref=f1e2222]:
+                    - paragraph [ref=f1e2223]: Bechtle Managed Services GmbH
+                    - generic "Zu Favoriten hinzufügen" [ref=f1e2225]:
+                      - button "Zu Favoriten hinzufügen" [ref=f1e2226]
+                  - generic [ref=f1e2230]:
+                    - heading "Senior SE IT Professional Service Engineer (w/m/d)" [level=2] [ref=f1e2231]
+                    - generic [ref=f1e2236]:
+                      - generic [ref=f1e2237]: Dortmund DE
+                      - button "+ 2 mehr" [ref=f1e2238]
+                      - list [ref=f1e2239]:
+                        - listitem [ref=f1e2240]: Friedrichshafen DE
+                        - listitem [ref=f1e2241]: Neckarsulm DE
+                    - generic [ref=f1e2242]:
+                      - paragraph [ref=f1e2243]: IT
+                      - paragraph [ref=f1e2244]: Fachposition
+              - link "Bücker IT-Security GmbH Zu Favoriten hinzufügen Ausbildung zum Fachinformatiker für Systemintegration (w/m/d) (Start 2027) Hille DE IT Ausbildungsplatz" [ref=f1e2246] [cursor=pointer]:
+                - /url: https://jobs.bechtle.com/job-invite/83617/?locale=de_DE
+                - generic [ref=f1e2247]:
+                  - generic [ref=f1e2248]:
+                    - paragraph [ref=f1e2249]: Bücker IT-Security GmbH
+                    - generic "Zu Favoriten hinzufügen" [ref=f1e2251]:
+                      - button "Zu Favoriten hinzufügen" [ref=f1e2252]
+                  - generic [ref=f1e2256]:
+                    - heading "Ausbildung zum Fachinformatiker für Systemintegration (w/m/d) (Start 2027)" [level=2] [ref=f1e2257]
+                    - generic [ref=f1e2258]: Hille DE
+                    - generic [ref=f1e2264]:
+                      - paragraph [ref=f1e2265]: IT
+                      - paragraph [ref=f1e2266]: Ausbildungsplatz
+            - 'button "{0} weitere Jobs anzeigen" [ref=f1e2268] [cursor=pointer]': Mehr Jobs anzeigen.
+        - generic [ref=f1e2271]:
+          - heading "Das könnte dich auch interessieren." [level=2] [ref=f1e2272]
+          - generic [ref=f1e2273]:
+            - generic [ref=f1e2274]:
+              - img "Eine lächelnde Frau sitzt mit einem Tablet in einer Büroumgebung." [ref=f1e2275]
+              - generic [ref=f1e2276]:
+                - heading "Ergreife die Initiative" [level=3] [ref=f1e2277]
+                - paragraph [ref=f1e2278]: Kein passendes Angebot gefunden? Dann freuen wir uns auf deine Initiativbewerbung unter Angabe deines Wunschbereichs.
+                - link "Jetzt bewerben" [ref=f1e2280] [cursor=pointer]:
+                  - /url: https://bechtle-production.p78quickapply.com/comp78sfrecruitingp78quickapplyui/index.html?Reqid=42719&sap-language=de_DE&sap-theme=bechtlequickapplytheme&sap-ui-versionedLibCss=true&utm_source=p78QuickApply&utm_campaign=p78QuickApply#/Attachment
+            - generic [ref=f1e2283]:
+              - img "Zwei Männer und eine Frau unterhalten sich an einem Tisch während sie einen Kaffee trinken." [ref=f1e2284]
+              - generic [ref=f1e2285]:
+                - heading "Dein Weg zu uns" [level=3] [ref=f1e2286]
+                - paragraph [ref=f1e2287]: Lerne unseren schlanken Bewerbungsprozess kennen und erhalte Bewerbungstipps aus erster Hand.
+                - link "Mehr erfahren" [ref=f1e2289] [cursor=pointer]:
+                  - /url: https://www.bechtle.com/karriere/bewerbung-und-einstieg
+            - generic [ref=f1e2292]:
+              - img "Eine Frau mit einem Laptop im Arm schaut lächelnd in die Kamera." [ref=f1e2293]
+              - generic [ref=f1e2294]:
+                - heading "Noch Fragen?" [level=3] [ref=f1e2295]
+                - paragraph [ref=f1e2296]: Wir sind immer für dich da und helfen dir gerne persönlich weiter, wenn du mehr zu deiner Karriere bei Bechtle wissen möchtest.
+                - link "Kontaktiere uns" [ref=f1e2298] [cursor=pointer]:
+                  - /url: https://www.bechtle.com/karriere/kontakt
+        - generic [ref=f1e2304]:
+          - button "Job Alert" [ref=f1e2306] [cursor=pointer]
+          - link "Favoriten" [ref=f1e2310] [cursor=pointer]:
+            - /url: https://jobs.bechtle.com/default/content/favorites/?locale=de_DE
+          - button "Profil" [ref=f1e2315] [cursor=pointer]
+        - button [ref=f1e2322] [cursor=pointer]
+    - generic [ref=f1e2327]:
+      - generic [ref=f1e2328]:
+        - generic [ref=f1e2329]:
+          - link "Instagram" [ref=f1e2331] [cursor=pointer]:
+            - /url: https://www.instagram.com/bechtlekarriere/
+          - link "LinkedIn" [ref=f1e2337] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/bechtle
+          - link "Xing" [ref=f1e2343] [cursor=pointer]:
+            - /url: https://www.xing.com/companies/bechtleag
+          - link "Youtube" [ref=f1e2349] [cursor=pointer]:
+            - /url: https://www.youtube.com/user/BechtleAG
+        - generic [ref=f1e2354]:
+          - button "Über Bechtle" [ref=f1e2355] [cursor=pointer]
+          - button "Impressum" [ref=f1e2356] [cursor=pointer]
+          - button "Datenschutzerklärung" [ref=f1e2357] [cursor=pointer]
+          - button "Cookie Consent Manager" [ref=f1e2358] [cursor=pointer]
+      - generic [ref=f1e2359]: © 2026 - Bechtle AG
+  - generic: Ja Nein   Ja Nein Ja Nein   Ja Nein Ja Nein   Ja Nein Ja Nein

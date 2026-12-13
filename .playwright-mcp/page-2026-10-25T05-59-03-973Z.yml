@@ -1,0 +1,51 @@
+- generic [ref=e9]:
+  - img "Passion for HR" [ref=e10]
+  - generic [ref=e11]:
+    - heading "Initiativbewerbung" [level=1] [ref=e17]
+    - generic [ref=e21]:
+      - heading "Bereits registriert?" [level=2] [ref=e24]
+      - button "Einloggen" [ref=e26] [cursor=pointer]
+  - alert "Meldungsleiste für Fehler Dateiname zu lang (maximal 64 Zeichen)" [ref=e109]:
+    - generic: Meldungsleiste für Fehler
+    - generic [ref=e110]: Dateiname zu lang (maximal 64 Zeichen)
+  - generic [ref=e29]:
+    - generic [ref=e33]:
+      - heading "Geberit e-Recruiting" [level=2] [ref=e35]
+      - generic [ref=e37]:
+        - paragraph [ref=e38]: "Schnell und einfach bewerben:"
+        - list [ref=e39]:
+          - listitem [ref=e40]: Lebenslauf, Anschreiben und weitere Dokumente hochladen
+          - listitem [ref=e41]: Persönliche Daten eingeben und überprüfen
+          - listitem [ref=e42]: Bewerbung abschicken, automatisch wird ein Profil für dich erstellt
+        - paragraph [ref=e43]: Wir freuen uns auf deine Bewerbung!
+    - generic [ref=e47]:
+      - generic [ref=e48]:
+        - generic [ref=e49]: "1"
+        - generic [ref=e51]: 1. Dokumente hochladen
+      - generic [ref=e53]:
+        - generic [ref=e54]: "2"
+        - generic [ref=e56]: 2. Überprüfen
+      - generic [ref=e58]:
+        - generic [ref=e59]: "3"
+        - generic [ref=e61]: 3. Versendet
+    - generic [ref=e67]:
+      - generic [ref=e68]:
+        - generic [ref=e70]:
+          - generic [ref=e72]:
+            - text: Füge bitte deinen
+            - strong [ref=e112]: Lebenslauf
+            - paragraph [ref=e113]
+            - text: und optional dein Anschreiben sowie weitere Dokumente hinzu. Bitte gib an, welche Dateien du hochgeladen hast und fahre fort mit "weiter".
+          - list
+        - generic [ref=e78]:
+          - button "Dateien hochladen" [active] [ref=e81] [cursor=pointer]
+          - generic [ref=e82]:
+            - generic [aria-hidden] [ref=e84] [cursor=pointer]: 
+            - link "Lade Dateien von deinem Gerät hoch" [ref=e86] [cursor=pointer]:
+              - /url: "#"
+      - button "Weiter" [ref=e91] [cursor=pointer]
+      - generic [ref=e94]:
+        - generic [ref=e96]: "Folgende Dokumenttypen können verwendet werden: pdf,gif,jpg,jpeg,bmp,doc,docx."
+        - generic [ref=e98]: Die Gesamtgrösse darf maximal 10 MB betragen.
+        - link "Datenschutzhinweise" [ref=e101] [cursor=pointer]:
+          - /url: https://jobs.geberit.com/content/Datenschutz/?locale=de_DE

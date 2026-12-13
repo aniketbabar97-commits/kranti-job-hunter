@@ -1,0 +1,183 @@
+- generic [ref=f59e2]:
+  - banner [ref=f59e3]:
+    - button "Menu öffnen/schließen" [ref=f59e7] [cursor=pointer]
+    - generic [ref=f59e12]:
+      - link "" [ref=f59e14] [cursor=pointer]:
+        - /url: /deine-arbeit
+      - link "" [ref=f59e17] [cursor=pointer]:
+        - /url: /erfolgreich
+    - link [ref=f59e19] [cursor=pointer]:
+      - /url: https://www.megapart.de/
+      - img "Logo" [ref=f59e21]
+      - img "Logo" [ref=f59e22]
+  - main [ref=f59e23]:
+    - complementary [ref=f59e24]:
+      - generic [ref=f59e29]:
+        - figure "Aufnahme des MegaPart Büros" [ref=f59e35]:
+          - img "MegaPart Büro" [ref=f59e38]
+        - figure [ref=f59e45]:
+          - img "Grafik Fehlermeldung 404" [ref=f59e48]
+    - generic [ref=f59e49]:
+      - text: 
+      - navigation [ref=f59e50]:
+        - list [ref=f59e51]:
+          - listitem [ref=f59e52]:
+            - link " " [ref=f59e53] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f59e54]:
+            - link "404 Fehlerseite" [ref=f59e55]:
+              - /url: /404-fehlerseite
+    - generic [ref=f59e58]:
+      - heading "404 Fehlerseite Seite nicht gefunden" [level=1] [ref=f59e60]:
+        - text: 404 Fehlerseite
+        - generic [ref=f59e61]: Seite nicht gefunden
+      - generic [ref=f59e65]:
+        - paragraph [ref=f59e67]: Hier geht es leider nicht weiter, da die von Ihnen gewählte Adresse auf unserem Server nicht oder nicht mehr vorhanden ist. Möglicherweise finden Sie den gesuchten Inhalt über unsere Startseite.
+        - link "Zurück zur Startseite" [ref=f59e71] [cursor=pointer]:
+          - /url: /
+        - heading "Navigationshilfen und Übersichten" [level=4] [ref=f59e76]
+        - generic [ref=f59e79]:
+          - link "Suche " [ref=f59e80] [cursor=pointer]:
+            - /url: /search
+            - text: Suche
+            - generic [ref=f59e81]: 
+          - link "Kontakt " [ref=f59e82] [cursor=pointer]:
+            - /url: /kontakt
+            - text: Kontakt
+            - generic [ref=f59e83]: 
+          - link "Sitemap " [ref=f59e84] [cursor=pointer]:
+            - /url: /sitemap
+            - text: Sitemap
+            - generic [ref=f59e85]: 
+        - heading "Weitere Angebote auf unserer Seite" [level=4] [ref=f59e89]
+        - generic [ref=f59e92]:
+          - link "Für Kandidaten" [ref=f59e93] [cursor=pointer]:
+            - /url: /deine-arbeit
+          - link "Für Unternehmen" [ref=f59e94] [cursor=pointer]:
+            - /url: /erfolgreich
+          - link "Wissendatenbank" [ref=f59e95] [cursor=pointer]:
+            - /url: /fuer-wissbegierige
+        - generic [ref=f59e98]:
+          - link "Über uns" [ref=f59e99] [cursor=pointer]:
+            - /url: /ueber-uns
+          - link "Mega Jobfinder" [ref=f59e100] [cursor=pointer]:
+            - /url: /jobs
+          - link "Blog" [ref=f59e101] [cursor=pointer]:
+            - /url: /blog
+  - complementary:
+    - link "" [ref=f59e104] [cursor=pointer]:
+      - /url: /kontakt
+    - text:  
+    - button "" [ref=f59e107] [cursor=pointer]
+  - contentinfo [ref=f59e109]:
+    - generic [ref=f59e113]:
+      - generic [ref=f59e116]:
+        - heading "MegaPart - be part of IT" [level=6] [ref=f59e119]
+        - paragraph [ref=f59e121]: MegaPart ist ein angesehenes inhabergeführtes Unternehmen mit treuem Kundenstamm aus den Bereichen IT, System- und Software-Engineering. Mit tiefgehendem Menschen- und Sachverstand sind wir seit 1999 zu einem Partner für Personal und Projekte in Süddeutschland, insbesondere in der TechnologieRegion Karlsruhe gewachsen.
+      - generic [ref=f59e124]:
+        - banner [ref=f59e126]:
+          - heading "Fokussiert und nachhaltig" [level=6] [ref=f59e127]
+        - paragraph [ref=f59e129]: Wir bieten Perspektiven in den Branchen Informationstechnik, Fahrzeugtechnik, Elektrotechnik, Medizintechnik, Luft- und Raumfahrttechnik und unterstützen Projekte und Jobs, die unsere Welt ein Stück besser machen.
+    - navigation [ref=f59e133]:
+      - list [ref=f59e134]:
+        - listitem [ref=f59e135]:
+          - link "Für Kandidat*innen" [ref=f59e136] [cursor=pointer]:
+            - /url: /deine-arbeit
+          - list [ref=f59e137]:
+            - listitem [ref=f59e138]:
+              - link "So kommen wir zusammen" [ref=f59e139] [cursor=pointer]:
+                - /url: /kandidaten/deine-moeglichkeiten
+            - listitem [ref=f59e140]:
+              - link "Freiberuflich mit MegaPart" [ref=f59e141] [cursor=pointer]:
+                - /url: /kandidaten/freiberuflich-mit-megapart
+            - listitem [ref=f59e142]:
+              - link "Du in unserem Team" [ref=f59e143] [cursor=pointer]:
+                - /url: /kandidaten/du-in-unserem-team
+            - listitem [ref=f59e144]:
+              - link "Direktvermittlung" [ref=f59e145] [cursor=pointer]:
+                - /url: /kandidaten/unsere-passion
+            - listitem [ref=f59e146]:
+              - link "Initiativbewerbung" [ref=f59e147] [cursor=pointer]:
+                - /url: /kandidaten/initiativbewerbung
+        - listitem [ref=f59e148]:
+          - link "Für Unternehmen" [ref=f59e149] [cursor=pointer]:
+            - /url: /erfolgreich
+          - list [ref=f59e150]:
+            - listitem [ref=f59e151]:
+              - link "Personaleinsatz" [ref=f59e152] [cursor=pointer]:
+                - /url: /unternehmen/projekteinsatz
+            - listitem [ref=f59e153]:
+              - link "Professional Services" [ref=f59e154] [cursor=pointer]:
+                - /url: /unternehmen/professional-services
+            - listitem [ref=f59e155]:
+              - link "Executive Search" [ref=f59e156] [cursor=pointer]:
+                - /url: /unternehmen/executive-search
+            - listitem [ref=f59e157]:
+              - link "Personal anfragen" [ref=f59e158] [cursor=pointer]:
+                - /url: /unternehmen/personal-anfragen
+            - listitem [ref=f59e159]:
+              - link "Aktuelle Top-Kandidat*innen" [ref=f59e160] [cursor=pointer]:
+                - /url: /erfolgreich/topkandidaten
+        - listitem [ref=f59e161]:
+          - link "Über uns" [ref=f59e162] [cursor=pointer]:
+            - /url: /ueber-uns
+          - list [ref=f59e163]:
+            - listitem [ref=f59e164]:
+              - link "IT & Engineering" [ref=f59e165] [cursor=pointer]:
+                - /url: /ueber-uns/it-engineering
+            - listitem [ref=f59e166]:
+              - link "Unternehmensleitbild" [ref=f59e167] [cursor=pointer]:
+                - /url: /ueber-uns/unternehmensleitbild
+            - listitem [ref=f59e168]:
+              - link "Mitarbeiter*innen" [ref=f59e169] [cursor=pointer]:
+                - /url: /ueber-uns/mitarbeiterinnen
+            - listitem [ref=f59e170]:
+              - link "Historie" [ref=f59e171] [cursor=pointer]:
+                - /url: /ueber-uns/historie
+        - listitem [ref=f59e172]:
+          - link "Jobs & Projekte" [ref=f59e173] [cursor=pointer]:
+            - /url: /jobs
+        - listitem [ref=f59e174]:
+          - link "Blog" [ref=f59e175] [cursor=pointer]:
+            - /url: /blog
+        - listitem [ref=f59e176]:
+          - link "Kontakt" [ref=f59e177] [cursor=pointer]:
+            - /url: /kontakt
+        - generic [ref=f59e179]:
+          - link "" [ref=f59e180] [cursor=pointer]:
+            - /url: https://www.facebook.com/megapartgmbh
+          - link "" [ref=f59e182] [cursor=pointer]:
+            - /url: https://www.instagram.com/megapartgmbh/
+          - link "" [ref=f59e184] [cursor=pointer]:
+            - /url: https://www.xing.com/companies/megapartgmbh
+          - link "" [ref=f59e186] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/megapart-gmbh
+    - generic [ref=f59e192]:
+      - paragraph [ref=f59e195]: Zertifiziert nach
+      - figure [ref=f59e200]:
+        - link [ref=f59e202] [cursor=pointer]:
+          - /url: /fileadmin/content/00_Startseite/Zertifikate.pdf
+    - generic [ref=f59e207]:
+      - text:    
+      - generic [ref=f59e208]:
+        - generic [ref=f59e209]: © 2026 MegaPart, Karlsruhe, Deutschland
+        - navigation [ref=f59e212]:
+          - list [ref=f59e213]:
+            - listitem [ref=f59e214]:
+              - link "Impressum" [ref=f59e215] [cursor=pointer]:
+                - /url: /impressum
+            - listitem [ref=f59e216]:
+              - link "Datenschutz" [ref=f59e217] [cursor=pointer]:
+                - /url: /datenschutz
+            - listitem [ref=f59e218]:
+              - link "Streitbeilegung" [ref=f59e219] [cursor=pointer]:
+                - /url: /meta-unten/streitbeilegung
+            - listitem [ref=f59e220]:
+              - link "Haftungsausschluss" [ref=f59e221] [cursor=pointer]:
+                - /url: /haftungsausschluss
+            - listitem [ref=f59e222]:
+              - link "Copyright" [ref=f59e223] [cursor=pointer]:
+                - /url: /copyright
+            - listitem [ref=f59e224]:
+              - link "Sitemap" [ref=f59e225] [cursor=pointer]:
+                - /url: /sitemap

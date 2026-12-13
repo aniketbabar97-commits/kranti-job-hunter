@@ -1,0 +1,95 @@
+- generic [ref=f8e4]:
+  - link "Zum Hauptinhalt springen" [ref=f8e5] [cursor=pointer]:
+    - /url: ""
+  - banner [ref=f8e8]:
+    - generic [ref=f8e10]:
+      - link [ref=f8e13] [cursor=pointer]:
+        - /url: https://www.cgm.com/corp_en
+        - img "Karriere - Home" [ref=f8e14]
+      - heading "CGM Career" [level=1] [ref=f8e16]
+      - generic [ref=f8e18]:
+        - generic [ref=f8e19]:
+          - button "Deutsch (‏Deutschland)" [ref=f8e21] [cursor=pointer]
+          - button "Anmelden" [ref=f8e27] [cursor=pointer]
+        - navigation [ref=f8e33]:
+          - button "Homepage" [ref=f8e34] [cursor=pointer]
+          - button "Stellen suchen" [ref=f8e35] [cursor=pointer]
+          - button "Initiativbewerbung" [ref=f8e36] [cursor=pointer]
+  - main [ref=f8e71]:
+    - generic [ref=f8e72]:
+      - generic [ref=f8e73]:
+        - link "Zurück zur Stellenausschreibung" [ref=f8e75] [cursor=pointer]
+        - heading "Product Owner – SAP Commerce Cloud (m/w/d)" [level=2] [ref=f8e80]
+      - generic "Application Progress" [ref=f8e81]:
+        - list [ref=f8e82]:
+          - listitem [ref=f8e83]:
+            - generic: completed step 1 of 6
+            - generic [ref=f8e89]: Meine Daten
+          - listitem [ref=f8e90]:
+            - generic: current step 2 of 6
+            - generic [ref=f8e96]: Meine Erfahrung
+          - listitem [ref=f8e97]:
+            - generic: step 3 of 6
+            - generic [ref=f8e103]: Bewerbungsfragen 1 von 2
+          - listitem [ref=f8e104]:
+            - generic: step 4 of 6
+            - generic [ref=f8e110]: Bewerbungsfragen 2 von 2
+          - listitem [ref=f8e111]:
+            - generic: step 5 of 6
+            - generic [ref=f8e117]: Freiwillige Angaben
+          - listitem [ref=f8e118]:
+            - generic: step 6 of 6
+            - generic [ref=f8e124]: Prüfen
+      - generic [ref=f8e129]:
+        - generic [ref=f8e130]:
+          - heading "Meine Erfahrung" [level=3] [ref=f8e1421]
+          - generic [ref=f8e132]: "* Erforderliches Feld"
+          - generic [ref=f8e1422]:
+            - group "Sprachen" [ref=f8e1423]:
+              - heading "Sprachen" [level=4] [ref=f8e1424]
+              - paragraph [ref=f8e1427]: Welche Sprachen beherrschst Du?
+              - button "Hinzufügen" [ref=f8e1431] [cursor=pointer]
+            - group "Kenntnisse" [ref=f8e1433]:
+              - heading "Kenntnisse" [level=4] [ref=f8e1434]
+              - paragraph [ref=f8e1437]: Fülle deine Skills aus, wenn Du möchtest. Um nach Skills zu suchen, tippe ein Stichwort ein und bestätige mit "Enter".
+              - generic [ref=f8e1439]:
+                - generic [ref=f8e1440]: Text eingeben, um Kenntnisse hinzufügen
+                - generic [ref=f8e1446] [cursor=pointer]:
+                  - textbox "Text eingeben, um Kenntnisse hinzufügen" [ref=f8e1447]:
+                    - /placeholder: Suchen
+                  - generic [aria-hidden] [ref=f8e1448]: 0 items selected
+            - group "Lebenslauf und andere Dokumente" [ref=f8e1453]:
+              - heading "Lebenslauf und andere Dokumente" [level=4] [ref=f8e1454]
+              - paragraph [ref=f8e1457]: Bitte beachte beim Hochladen der Dokumente, dass komprimierte Dateien genutzt werden sollten.
+              - paragraph [ref=f8e1459]:
+                - generic [ref=f8e1460]:
+                  - generic [ref=f8e1461]: Laden Sie eine Datei hoch (max. 5 MB)*
+                  - generic "Laden Sie eine Datei hoch (max. 5 MB)" [ref=f8e1465]:
+                    - generic [ref=f8e1467] [cursor=pointer]:
+                      - generic [ref=f8e1473]: Dateien hier ablegen
+                      - generic [ref=f8e1474]:
+                        - generic [ref=f8e1475]: oder
+                        - button "Dateien auswählen" [active] [ref=f8e1476]
+                    - generic [ref=f8e1499]:
+                      - generic [ref=f8e1510]:
+                        - alert [ref=f8e1511]: Kranti_Chavan_Lebenslauf_see-posting_Product-Owner-SAP-Commerce-Cloud-bei-CGM.pdf successfully uploaded
+                        - generic [ref=f8e1512]: Kranti_Chavan_Lebenslauf_see-posting_Product-Owner-SAP-Commerce-Cloud-bei-CGM.pdf
+                        - generic [ref=f8e1513]: 42,22 KB
+                        - generic [ref=f8e1514]: Erfolgreich hochgeladen!
+                      - button "Löschen Kranti_Chavan_Lebenslauf_see-posting_Product-Owner-SAP-Commerce-Cloud-bei-CGM.pdf" [ref=f8e1519] [cursor=pointer]
+            - group "Websites" [ref=f8e1479]:
+              - heading "Websites" [level=4] [ref=f8e1480]
+              - generic [ref=f8e1481]: Fügen Sie alle relevanten Websites hinzu.
+              - button "Hinzufügen" [ref=f8e1485] [cursor=pointer]
+            - group "URLs sozialer Netzwerke" [ref=f8e1487]:
+              - heading "URLs sozialer Netzwerke" [level=4] [ref=f8e1488]
+              - generic [ref=f8e1490]:
+                - generic [ref=f8e1491]: LinkedIn oder Xing
+                - textbox "LinkedIn oder Xing" [ref=f8e1494]
+        - generic [ref=f8e257]:
+          - button "Zurück" [ref=f8e1497] [cursor=pointer]
+          - button "Weiter" [ref=f8e260] [cursor=pointer]
+  - generic [ref=f8e40]:
+    - link "CGM Datenschutzerklärung" [ref=f8e42] [cursor=pointer]:
+      - /url: https://www.cgm.com/corp_en/career/data-protection-declaration-cgm-applicant-portal-wd.html
+    - generic [ref=f8e43]: © 2026 Workday, Inc. Alle Rechte vorbehalten.

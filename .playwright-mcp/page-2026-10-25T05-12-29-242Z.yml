@@ -1,0 +1,353 @@
+- generic [active] [ref=f99e1]:
+  - text: 
+  - generic [ref=f99e2]:
+    - link "Skip to main content" [ref=f99e3] [cursor=pointer]:
+      - /url: "#main"
+    - banner [ref=f99e6]:
+      - generic [ref=f99e8]:
+        - link [ref=f99e10] [cursor=pointer]:
+          - /url: https://careers.qcells.com/
+          - img "Qcells" [ref=f99e11]
+        - text: 
+        - navigation [ref=f99e13]:
+          - list [ref=f99e14]:
+            - listitem [ref=f99e15]:
+              - link "Search Jobs" [ref=f99e16] [cursor=pointer]:
+                - /url: /search/jobs
+            - listitem [ref=f99e17]:
+              - link "Saved Jobs" [ref=f99e18] [cursor=pointer]:
+                - /url: /pages/saved-jobs
+    - generic [ref=f99e19]:
+      - generic [ref=f99e27]:
+        - generic [ref=f99e29]:
+          - generic [ref=f99e30]:
+            - generic [ref=f99e31]: Keyword, Job Title, skills
+            - textbox "Keyword, Job Title, skills" [ref=f99e32]
+            - status [ref=f99e33]
+          - generic [ref=f99e34]:
+            - generic [ref=f99e35]: Enter a Location
+            - textbox "Enter a Location" [ref=f99e36]
+        - button "Find Jobs" [ref=f99e39] [cursor=pointer]
+      - generic [ref=f99e41]:
+        - heading "Job Search Results" [level=1] [ref=f99e45]
+        - generic [ref=f99e46]: Showing 1-25 of 305 results
+        - generic [ref=f99e50]:
+          - generic [ref=f99e52]:
+            - generic [ref=f99e53]:
+              - heading [level=2] [ref=f99e55]:
+                - text: Filter Your Results
+                - link "Clear All" [ref=f99e57] [cursor=pointer]:
+                  - /url: /search/jobs
+              - generic [ref=f99e58]:
+                - generic [ref=f99e59]:
+                  - link "Category +" [ref=f99e61] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                    - text: Category
+                    - generic [ref=f99e62]: +
+                  - text:                       
+                - generic [ref=f99e63]:
+                  - link "Location Type +" [ref=f99e65] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                    - text: Location Type
+                    - generic [ref=f99e66]: +
+                  - text:    
+                - generic [ref=f99e67]:
+                  - link "State +" [ref=f99e69] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                    - text: State
+                    - generic [ref=f99e70]: +
+                  - text:        
+                - generic [ref=f99e71]:
+                  - link "City +" [ref=f99e73] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                    - text: City
+                    - generic [ref=f99e74]: +
+                  - text:            
+            - link "Set Up Job Alerts" [ref=f99e76] [cursor=pointer]:
+              - /url: javascript:void(0);
+          - generic [ref=f99e80]:
+            - generic [ref=f99e81]:
+              - alert "Showing 1-25 of 305 results"
+              - generic [ref=f99e85]:
+                - heading [level=3] [ref=f99e87]:
+                  - link "Job Title" [ref=f99e88] [cursor=pointer]:
+                    - /url: javascript:sortjobs('title');
+                    - text: Job Title
+                    - generic [aria-hidden] [ref=f99e89]: 
+                - heading [level=3] [ref=f99e91]:
+                  - link "Location" [ref=f99e92] [cursor=pointer]:
+                    - /url: javascript:sortjobs('location_city');
+                    - text: Location
+                    - generic [aria-hidden] [ref=f99e93]: 
+                - heading [level=3] [ref=f99e95]:
+                  - link "Location Type" [ref=f99e96] [cursor=pointer]:
+                    - /url: javascript:sortjobs('cfm2');
+                    - text: Location Type
+                    - generic [aria-hidden] [ref=f99e97]: 
+              - generic [ref=f99e99]:
+                - heading [level=4] [ref=f99e101]:
+                  - link "Manager of Electrical Engineering" [ref=f99e102] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18402765-manager-of-electrical-engineering
+                  - superscript [ref=f99e103]: NEW
+                - generic [ref=f99e104]: Remote, United States
+                - generic [ref=f99e105]: Hybrid
+              - generic [ref=f99e107]:
+                - heading [level=4] [ref=f99e109]:
+                  - link "Senior Civil Engineer - Level 4" [ref=f99e110] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18394573-senior-civil-engineer-level-4
+                  - superscript [ref=f99e111]: NEW
+                - generic [ref=f99e112]: Remote, United States
+                - generic [ref=f99e113]: Remote
+              - generic [ref=f99e115]:
+                - heading [level=4] [ref=f99e117]:
+                  - link "Ingot Equipment Technician Supervisor" [ref=f99e118] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18393962-ingot-equipment-technician-supervisor
+                  - superscript [ref=f99e119]: NEW
+                - generic [ref=f99e120]: Cartersville, GA, United States
+                - generic [ref=f99e121]: On-site
+              - generic [ref=f99e123]:
+                - heading [level=4] [ref=f99e125]:
+                  - link "Data Scientist" [ref=f99e126] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18393961-data-scientist
+                  - superscript [ref=f99e127]: NEW
+                - generic [ref=f99e128]: Cartersville, GA, United States
+              - generic [ref=f99e130]:
+                - heading [level=4] [ref=f99e132]:
+                  - link "Quality Engineer (Module)" [ref=f99e133] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18391832-quality-engineer-module
+                  - superscript [ref=f99e134]: NEW
+                - generic [ref=f99e135]: Cartersville, GA, United States
+              - generic [ref=f99e137]:
+                - heading [level=4] [ref=f99e139]:
+                  - link "Sr. Director, Project Controls" [ref=f99e140] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18385004-sr-director-project-controls
+                  - superscript [ref=f99e141]: NEW
+                - generic [ref=f99e142]: Remote, United States
+                - generic [ref=f99e143]: Remote
+              - generic [ref=f99e145]:
+                - heading [level=4] [ref=f99e147]:
+                  - link "Electrical Engineer" [ref=f99e148] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18384335-electrical-engineer
+                  - superscript [ref=f99e149]: NEW
+                - generic [ref=f99e150]: Cartersville, GA, United States
+                - generic [ref=f99e151]: On-site
+              - generic [ref=f99e153]:
+                - heading [level=4] [ref=f99e155]:
+                  - link "Civil & Architecture Engineer" [ref=f99e156] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18384334-civil-and-architecture-engineer
+                  - superscript [ref=f99e157]: NEW
+                - generic [ref=f99e158]: Cartersville, GA, United States
+                - generic [ref=f99e159]: On-site
+              - generic [ref=f99e161]:
+                - heading [level=4] [ref=f99e163]:
+                  - link "Equipment Specialist" [ref=f99e164] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18381736-equipment-specialist
+                  - superscript [ref=f99e165]: NEW
+                - generic [ref=f99e166]: Ankeny, IA, United States
+                - generic [ref=f99e167]: On-site
+              - generic [ref=f99e169]:
+                - heading [level=4] [ref=f99e171]:
+                  - link "Subcontracts Specialist" [ref=f99e172] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18377885-subcontracts-specialist
+                  - superscript [ref=f99e173]: NEW
+                - generic [ref=f99e174]: Remote, United States
+                - generic [ref=f99e175]: Remote
+              - generic [ref=f99e177]:
+                - heading [level=4] [ref=f99e179]:
+                  - link "Subcontracts Specialist" [ref=f99e180] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18377884-subcontracts-specialist
+                  - superscript [ref=f99e181]: NEW
+                - generic [ref=f99e182]: Houston, TX, United States
+                - generic [ref=f99e183]: Remote
+              - generic [ref=f99e185]:
+                - heading [level=4] [ref=f99e187]:
+                  - link "Asset Performance and Value Assurance Manager" [ref=f99e188] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18374953-asset-performance-and-value-assurance-manager
+                  - superscript [ref=f99e189]: NEW
+                - generic [ref=f99e190]: Teaneck, NJ, United States
+                - generic [ref=f99e191]: On-site
+              - generic [ref=f99e193]:
+                - heading [level=4] [ref=f99e195]:
+                  - link "Asset Performance and Value Assurance Manager" [ref=f99e196] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18374952-asset-performance-and-value-assurance-manager
+                  - superscript [ref=f99e197]: NEW
+                - generic [ref=f99e198]: Irvine, CA, United States
+                - generic [ref=f99e199]: On-site
+              - generic [ref=f99e201]:
+                - heading [level=4] [ref=f99e203]:
+                  - link "Asset Performance and Value Assurance Manager" [ref=f99e204] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18374951-asset-performance-and-value-assurance-manager
+                  - superscript [ref=f99e205]: NEW
+                - generic [ref=f99e206]: San Francisco, CA, United States
+                - generic [ref=f99e207]: On-site
+              - generic [ref=f99e209]:
+                - heading [level=4] [ref=f99e211]:
+                  - link "Accounting Specialist II" [ref=f99e212] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18374895-accounting-specialist-ii
+                  - superscript [ref=f99e213]: NEW
+                - generic [ref=f99e214]: Cartersville, GA, United States
+                - generic [ref=f99e215]: On-site
+              - generic [ref=f99e217]:
+                - heading [level=4] [ref=f99e219]:
+                  - link "TPO Business Analyst" [ref=f99e220] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18374894-tpo-business-analyst
+                  - superscript [ref=f99e221]: NEW
+                - generic [ref=f99e222]: Santa Clara, CA, United States
+                - generic [ref=f99e223]: On-site
+              - generic [ref=f99e225]:
+                - heading [level=4] [ref=f99e227]:
+                  - link "TPO Business Analyst" [ref=f99e228] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18374893-tpo-business-analyst
+                  - superscript [ref=f99e229]: NEW
+                - generic [ref=f99e230]: San Francisco, CA, United States
+                - generic [ref=f99e231]: On-site
+              - generic [ref=f99e233]:
+                - heading [level=4] [ref=f99e235]:
+                  - link "Accounting Manager" [ref=f99e236] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18374778-accounting-manager
+                  - superscript [ref=f99e237]: NEW
+                - generic [ref=f99e238]: Cartersville, GA, United States
+                - generic [ref=f99e239]: On-site
+              - generic [ref=f99e241]:
+                - heading [level=4] [ref=f99e243]:
+                  - link "Civil Superintendent" [ref=f99e244] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18374152-civil-superintendent
+                  - superscript [ref=f99e245]: NEW
+                - generic [ref=f99e246]: Ankeny, IA, United States
+                - generic [ref=f99e247]: On-site
+              - generic [ref=f99e249]:
+                - heading [level=4] [ref=f99e251]:
+                  - link "Manager, Safety Systems" [ref=f99e252] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18370315-manager-safety-systems
+                  - superscript [ref=f99e253]: NEW
+                - generic [ref=f99e254]: Houston, TX, United States
+                - generic [ref=f99e255]: Hybrid
+              - generic [ref=f99e257]:
+                - heading [level=4] [ref=f99e259]:
+                  - link "Senior Manager, EPC Warranty" [ref=f99e260] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18370314-senior-manager-epc-warranty
+                  - superscript [ref=f99e261]: NEW
+                - generic [ref=f99e262]: Houston, TX, United States
+                - generic [ref=f99e263]: Hybrid
+              - generic [ref=f99e265]:
+                - heading [level=4] [ref=f99e267]:
+                  - link "Quality Operation Manager" [ref=f99e268] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18369828-quality-operation-manager
+                  - superscript [ref=f99e269]: NEW
+                - generic [ref=f99e270]: Cartersville, GA, United States
+              - generic [ref=f99e272]:
+                - heading [level=4] [ref=f99e274]:
+                  - link "Permitting Specialist" [ref=f99e275] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18369826-permitting-specialist
+                  - superscript [ref=f99e276]: NEW
+                - generic [ref=f99e277]: Houston, TX, United States
+                - generic [ref=f99e278]: Hybrid
+              - generic [ref=f99e280]:
+                - heading [level=4] [ref=f99e282]:
+                  - link "SVP, Environment, Safety, Health & Quality (ESHQ)" [ref=f99e283] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18369740-svp-environment-safety-health-and-quality-eshq
+                  - superscript [ref=f99e284]: NEW
+                - generic [ref=f99e285]: Houston, TX, United States
+                - generic [ref=f99e286]: Hybrid
+              - generic [ref=f99e288]:
+                - heading [level=4] [ref=f99e290]:
+                  - link "Manager of Electrical Engineering" [ref=f99e291] [cursor=pointer]:
+                    - /url: https://careers.qcells.com/jobs/18369739-manager-of-electrical-engineering
+                  - superscript [ref=f99e292]: NEW
+                - generic [ref=f99e293]: Houston, TX, United States
+                - generic [ref=f99e294]: Hybrid
+            - navigation "Pagination" [ref=f99e296]:
+              - generic [ref=f99e297]: previous
+              - generic [ref=f99e298]: "1"
+              - link "2" [ref=f99e299] [cursor=pointer]:
+                - /url: /search/jobs/in?page=2#
+              - link "3" [ref=f99e300] [cursor=pointer]:
+                - /url: /search/jobs/in?page=3#
+              - link "4" [ref=f99e301] [cursor=pointer]:
+                - /url: /search/jobs/in?page=4#
+              - link "5" [ref=f99e302] [cursor=pointer]:
+                - /url: /search/jobs/in?page=5#
+              - link "6" [ref=f99e303] [cursor=pointer]:
+                - /url: /search/jobs/in?page=6#
+              - link "7" [ref=f99e304] [cursor=pointer]:
+                - /url: /search/jobs/in?page=7#
+              - link "8" [ref=f99e305] [cursor=pointer]:
+                - /url: /search/jobs/in?page=8#
+              - link "9" [ref=f99e306] [cursor=pointer]:
+                - /url: /search/jobs/in?page=9#
+              - generic [ref=f99e307]: …
+              - link "12" [ref=f99e308] [cursor=pointer]:
+                - /url: /search/jobs/in?page=12#
+              - link "13" [ref=f99e309] [cursor=pointer]:
+                - /url: /search/jobs/in?page=13#
+              - link "next" [ref=f99e310] [cursor=pointer]:
+                - /url: /search/jobs/in?page=2#
+    - contentinfo [ref=f99e311]:
+      - generic [ref=f99e316]:
+        - generic [ref=f99e317]:
+          - heading "SITE LINKS" [level=2] [ref=f99e318]
+          - navigation [ref=f99e319]:
+            - list [ref=f99e320]:
+              - listitem [ref=f99e321]:
+                - link "Search Jobs" [ref=f99e322] [cursor=pointer]:
+                  - /url: /search/jobs
+              - listitem [ref=f99e323]:
+                - link "Saved Jobs" [ref=f99e324] [cursor=pointer]:
+                  - /url: /pages/saved-jobs
+        - generic [ref=f99e325]:
+          - heading "MORE INFO" [level=2] [ref=f99e326]
+          - navigation [ref=f99e327]:
+            - list [ref=f99e328]:
+              - listitem [ref=f99e329]:
+                - link "Our Locations" [ref=f99e330] [cursor=pointer]:
+                  - /url: https://us.qcells.com/our-locations/
+              - listitem [ref=f99e331]:
+                - link "Careers at Qcells" [ref=f99e332] [cursor=pointer]:
+                  - /url: https://us.qcells.com/careers-at-qcells/
+              - listitem [ref=f99e333]:
+                - link "Code of Conduct" [ref=f99e334] [cursor=pointer]:
+                  - /url: https://us.qcells.com/code-of-conduct/
+              - listitem [ref=f99e335]:
+                - link "Sitemap" [ref=f99e336] [cursor=pointer]:
+                  - /url: https://us.qcells.com/sitemap/
+              - listitem [ref=f99e337]:
+                - link "Product Claims" [ref=f99e338] [cursor=pointer]:
+                  - /url: https://www.qpartnerus.com/qpp/s/article/Where-do-I-submit-a-claim-for-Qcells-Products
+        - generic [ref=f99e339]:
+          - heading "SOCIAL MEDIA" [level=2] [ref=f99e340]
+          - generic [ref=f99e341]:
+            - link " linkedin" [ref=f99e342] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/qcells-northamerica/
+              - generic [ref=f99e343]:
+                - text: 
+                - generic [ref=f99e344]: linkedin
+            - link " facebook" [ref=f99e345] [cursor=pointer]:
+              - /url: https://www.facebook.com/Qcells.NA
+              - generic [ref=f99e346]:
+                - text: 
+                - generic [ref=f99e347]: facebook
+            - link " instagram" [ref=f99e348] [cursor=pointer]:
+              - /url: https://www.instagram.com/qcells.na/
+              - generic [ref=f99e349]:
+                - text: 
+                - generic [ref=f99e350]: instagram
+            - link " twitter" [ref=f99e351] [cursor=pointer]:
+              - /url: https://twitter.com/QCELLS_NA
+              - generic [ref=f99e352]:
+                - text: 
+                - generic [ref=f99e353]: twitter
+            - link " youtube" [ref=f99e354] [cursor=pointer]:
+              - /url: https://www.youtube.com/c/QCELLSNorthAmerica
+              - generic [ref=f99e355]:
+                - text: 
+                - generic [ref=f99e356]: youtube
+      - generic [ref=f99e361]:
+        - generic [ref=f99e363]:
+          - link "Terms of Use" [ref=f99e364] [cursor=pointer]:
+            - /url: https://us.qcells.com/terms-of-use/
+          - text: "|"
+          - link "Privacy Policy" [ref=f99e365] [cursor=pointer]:
+            - /url: https://us.qcells.com/privacy-policy/
+        - generic [ref=f99e366]: Copyright © 2026 Qcells. All rights reserved.
+  - generic:
+    - iframe

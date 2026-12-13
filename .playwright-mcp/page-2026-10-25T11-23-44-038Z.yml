@@ -1,0 +1,391 @@
+- generic [ref=f2e1]:
+  - generic [ref=f2e4]:
+    - link "Skip to main content" [ref=f2e5] [cursor=pointer]:
+      - /url: ""
+    - banner [ref=f2e8]:
+      - generic [ref=f2e10]:
+        - link [ref=f2e13] [cursor=pointer]:
+          - /url: https://www.sartorius.com/en/company/career/vacancies-job-opportunities
+          - img "careers home" [ref=f2e14]
+        - generic [ref=f2e15]:
+          - heading [level=1]
+        - generic [ref=f2e17]:
+          - generic [ref=f2e18]:
+            - button "English" [ref=f2e20] [cursor=pointer]
+            - button "Settings" [ref=f2e217] [cursor=pointer]
+            - button "krantichavan198@gmail.com" [ref=f2e225] [cursor=pointer]
+          - navigation [ref=f2e32]:
+            - button "Corporate Website" [ref=f2e33] [cursor=pointer]
+            - button "Search for Jobs" [ref=f2e34] [cursor=pointer]
+            - button "Candidate Home" [ref=f2e231] [cursor=pointer]
+            - button "Job Alerts" [ref=f2e232] [cursor=pointer]
+    - main [ref=f2e94]:
+      - generic [ref=f2e95]:
+        - generic [ref=f2e96]:
+          - link "Back to Job Posting" [ref=f2e98] [cursor=pointer]
+          - heading "Initiativbewerbung (x|w|m)" [level=2] [ref=f2e103]
+        - generic "Application Progress" [ref=f2e104]:
+          - list [ref=f2e105]:
+            - listitem [ref=f2e106]:
+              - generic: current step 1 of 5
+              - generic [ref=f2e112]: My Information
+            - listitem [ref=f2e113]:
+              - generic: step 2 of 5
+              - generic [ref=f2e119]: My Experience
+            - listitem [ref=f2e120]:
+              - generic: step 3 of 5
+              - generic [ref=f2e126]: Application Questions
+            - listitem [ref=f2e127]:
+              - generic: step 4 of 5
+              - generic [ref=f2e133]: Voluntary Disclosures
+            - listitem [ref=f2e134]:
+              - generic: step 5 of 5
+              - generic [ref=f2e140]: Review
+        - generic [ref=f2e148]:
+          - generic [ref=f2e149]:
+            - heading "My Information" [level=3] [ref=f2e233]
+            - generic [ref=f2e234]: "* Indicates a required field"
+            - generic [ref=f2e235]:
+              - group [ref=f2e236]:
+                - generic [ref=f2e238]:
+                  - generic [ref=f2e239]: How Did You Hear About Us?*
+                  - generic [ref=f2e246] [cursor=pointer]:
+                    - textbox "How Did You Hear About Us?" [ref=f2e247]:
+                      - /placeholder: Search
+                    - generic [aria-hidden] [ref=f2e248]: 0 items selected
+              - group [ref=f2e252]:
+                - group [ref=f2e255]:
+                  - generic [ref=f2e256]: Have you previously worked for this organization?*
+                  - generic "Have you previously worked for this organization?" [ref=f2e261]:
+                    - generic [ref=f2e262]:
+                      - radio "Yes" [ref=f2e264] [cursor=pointer]
+                      - generic [ref=f2e265]: "Yes"
+                    - generic [ref=f2e266]:
+                      - radio "No" [ref=f2e268] [cursor=pointer]
+                      - generic [ref=f2e269]: "No"
+              - group [ref=f2e270]:
+                - generic [ref=f2e272]:
+                  - generic [ref=f2e273]: Country*
+                  - button "Country India Required" [expanded] [ref=f2e278]: India
+              - group [ref=f2e280]:
+                - heading "Name" [level=4] [ref=f2e281]
+                - generic [ref=f2e282]:
+                  - generic [ref=f2e283]:
+                    - generic [ref=f2e284]: Given Name(s)*
+                    - textbox "Given Name(s)" [ref=f2e288]
+                  - generic [ref=f2e289]:
+                    - generic [ref=f2e290]: Family Name*
+                    - textbox "Family Name" [ref=f2e294]
+                  - generic [ref=f2e295]:
+                    - generic [ref=f2e296]: Local Given Name(s)
+                    - textbox "Local Given Name(s)" [ref=f2e299]
+                  - generic [ref=f2e300]:
+                    - generic [ref=f2e301]: Local Family Name
+                    - textbox "Local Family Name" [ref=f2e304]
+              - group [ref=f2e306]:
+                - heading "Address" [level=4] [ref=f2e307]
+                - generic [ref=f2e308]:
+                  - generic [ref=f2e309]:
+                    - generic [ref=f2e310]: Address Line 1*
+                    - textbox "Address Line 1" [ref=f2e314]
+                  - generic [ref=f2e315]:
+                    - generic [ref=f2e316]: City*
+                    - textbox "City" [ref=f2e320]
+                  - generic [ref=f2e321]:
+                    - generic [ref=f2e322]: Postal Code*
+                    - textbox "Postal Code" [ref=f2e326]
+              - group [ref=f2e328]:
+                - heading "Email Address" [level=4] [ref=f2e329]
+                - generic [ref=f2e330]: krantichavan198@gmail.com
+              - group [ref=f2e334]:
+                - heading "Phone" [level=4] [ref=f2e335]
+                - generic [ref=f2e336]:
+                  - generic [ref=f2e337]:
+                    - generic [ref=f2e338]: Phone Device Type*
+                    - button "Phone Device Type Select One Required" [ref=f2e343]: Select One
+                  - generic [ref=f2e344]:
+                    - generic [ref=f2e345]: Country Phone Code*
+                    - generic [ref=f2e351] [cursor=pointer]:
+                      - generic:
+                        - textbox "Country Phone Code" [ref=f2e352]:
+                          - /placeholder: Search
+                        - generic [aria-hidden] [ref=f2e353]: 1 item selected, India (+91)
+                      - listbox "items selected" [ref=f2e355]:
+                        - option "India (+91), press delete to clear value." [ref=f2e356]:
+                          - paragraph [ref=f2e361]: India (+91)
+                  - generic [ref=f2e365]:
+                    - generic [ref=f2e366]: Phone Number*
+                    - textbox "Phone Number" [ref=f2e370]
+                  - generic [ref=f2e371]:
+                    - generic [ref=f2e372]: Phone Extension
+                    - textbox "Phone Extension" [ref=f2e375]
+          - button "Save and Continue" [ref=f2e379] [cursor=pointer]
+    - generic [ref=f2e41]:
+      - heading "Follow Us" [level=4] [ref=f2e42]
+      - list [ref=f2e43]:
+        - listitem [ref=f2e44] [cursor=pointer]:
+          - link "YouTube" [ref=f2e45]:
+            - /url: https://www.youtube.com/user/SartoriusTV
+        - listitem [ref=f2e51] [cursor=pointer]:
+          - link "Glassdoor" [ref=f2e52]:
+            - /url: https://www.glassdoor.com/Overview/Working-at-Sartorius-EI_IE264283.11,20.htm
+        - listitem [ref=f2e57] [cursor=pointer]:
+          - link "X" [ref=f2e58]:
+            - /url: https://twitter.com/SartoriusGlobal
+        - listitem [ref=f2e62] [cursor=pointer]:
+          - link "LinkedIn" [ref=f2e63]:
+            - /url: https://www.linkedin.com/company/sartorius/
+      - link "Privacy Notice" [ref=f2e68] [cursor=pointer]:
+        - /url: https://www.sartorius.com/download/445504/privacy-information-careerportal-sartorius-av-data.pdf
+      - generic [ref=f2e69]: © 2026 Workday, Inc. All rights reserved.
+  - listbox [active] [ref=f2e382]:
+    - option "Select One" [disabled] [ref=f2e383]
+    - option "Afghanistan" [ref=f2e385]
+    - option "Åland Islands" [ref=f2e387]
+    - option "Albania" [ref=f2e389]
+    - option "Algeria" [ref=f2e391]
+    - option "American Samoa" [ref=f2e393]
+    - option "Andorra" [ref=f2e395]
+    - option "Angola" [ref=f2e397]
+    - option "Anguilla" [ref=f2e399]
+    - option "Antigua and Barbuda" [ref=f2e401]
+    - option "Argentina" [ref=f2e403]
+    - option "Armenia" [ref=f2e405]
+    - option "Aruba" [ref=f2e407]
+    - option "Australia" [ref=f2e409]
+    - option "Austria" [ref=f2e411]
+    - option "Azerbaijan" [ref=f2e413]
+    - option "Bahamas" [ref=f2e415]
+    - option "Bahrain" [ref=f2e417]
+    - option "Bangladesh" [ref=f2e419]
+    - option "Barbados" [ref=f2e421]
+    - option "Belarus" [ref=f2e423]
+    - option "Belgium" [ref=f2e425]
+    - option "Belize" [ref=f2e427]
+    - option "Benin" [ref=f2e429]
+    - option "Bermuda" [ref=f2e431]
+    - option "Bhutan" [ref=f2e433]
+    - option "Bolivia" [ref=f2e435]
+    - option "Bonaire, Sint Eustatius, and Saba" [ref=f2e437]
+    - option "Bosnia and Herzegovina" [ref=f2e439]
+    - option "Botswana" [ref=f2e441]
+    - option "Bouvet Island" [ref=f2e443]
+    - option "Brazil" [ref=f2e445]
+    - option "British Indian Ocean Territory" [ref=f2e447]
+    - option "British Virgin Islands" [ref=f2e449]
+    - option "Brunei" [ref=f2e451]
+    - option "Bulgaria" [ref=f2e453]
+    - option "Burkina Faso" [ref=f2e455]
+    - option "Burundi" [ref=f2e457]
+    - option "Cabo Verde" [ref=f2e459]
+    - option "Cambodia" [ref=f2e461]
+    - option "Cameroon" [ref=f2e463]
+    - option "Canada" [ref=f2e465]
+    - option "Cayman Islands" [ref=f2e467]
+    - option "Central African Republic" [ref=f2e469]
+    - option "Chad" [ref=f2e471]
+    - option "Chile" [ref=f2e473]
+    - option "China" [ref=f2e475]
+    - option "Christmas Island" [ref=f2e477]
+    - option "Cocos (Keeling) Islands" [ref=f2e479]
+    - option "Colombia" [ref=f2e481]
+    - option "Comoros" [ref=f2e483]
+    - option "Congo" [ref=f2e485]
+    - option "Congo, Democratic Republic of the" [ref=f2e487]
+    - option "Cook Islands" [ref=f2e489]
+    - option "Costa Rica" [ref=f2e491]
+    - option "Côte d'Ivoire" [ref=f2e493]
+    - option "Croatia" [ref=f2e495]
+    - option "Cuba" [ref=f2e497]
+    - option "Curaçao" [ref=f2e499]
+    - option "Cyprus" [ref=f2e501]
+    - option "Czechia" [ref=f2e503]
+    - option "Denmark" [ref=f2e505]
+    - option "Djibouti" [ref=f2e507]
+    - option "Dominica" [ref=f2e509]
+    - option "Dominican Republic" [ref=f2e511]
+    - option "Ecuador" [ref=f2e513]
+    - option "Egypt" [ref=f2e515]
+    - option "El Salvador" [ref=f2e517]
+    - option "Equatorial Guinea" [ref=f2e519]
+    - option "Eritrea" [ref=f2e521]
+    - option "Estonia" [ref=f2e523]
+    - option "Eswatini" [ref=f2e525]
+    - option "Ethiopia" [ref=f2e527]
+    - option "Falkland Islands" [ref=f2e529]
+    - option "Faroe Islands" [ref=f2e531]
+    - option "Fiji" [ref=f2e533]
+    - option "Finland" [ref=f2e535]
+    - option "France" [ref=f2e537]
+    - option "French Guiana" [ref=f2e539]
+    - option "French Polynesia" [ref=f2e541]
+    - option "French Southern Territories" [ref=f2e543]
+    - option "Gabon" [ref=f2e545]
+    - option "Gambia" [ref=f2e547]
+    - option "Georgia" [ref=f2e549]
+    - option "Germany" [ref=f2e551]
+    - option "Ghana" [ref=f2e553]
+    - option "Gibraltar" [ref=f2e555]
+    - option "Greece" [ref=f2e557]
+    - option "Greenland" [ref=f2e559]
+    - option "Grenada" [ref=f2e561]
+    - option "Guadeloupe" [ref=f2e563]
+    - option "Guam" [ref=f2e565]
+    - option "Guatemala" [ref=f2e567]
+    - option "Guernsey" [ref=f2e569]
+    - option "Guinea" [ref=f2e571]
+    - option "Guinea-Bissau" [ref=f2e573]
+    - option "Guyana" [ref=f2e575]
+    - option "Haiti" [ref=f2e577]
+    - option "Heard Island and McDonald Islands" [ref=f2e579]
+    - option "Holy See (Vatican City State)" [ref=f2e581]
+    - option "Honduras" [ref=f2e583]
+    - option "Hong Kong (China)" [ref=f2e585]
+    - option "Hungary" [ref=f2e587]
+    - option "Iceland" [ref=f2e589]
+    - option "India" [selected] [ref=f2e591]
+    - option "Indonesia" [ref=f2e593]
+    - option "Iran" [ref=f2e595]
+    - option "Iraq" [ref=f2e597]
+    - option "Ireland" [ref=f2e599]
+    - option "Isle of Man" [ref=f2e601]
+    - option "Israel" [ref=f2e603]
+    - option "Italy" [ref=f2e605]
+    - option "Jamaica" [ref=f2e607]
+    - option "Japan" [ref=f2e609]
+    - option "Jersey" [ref=f2e611]
+    - option "Jordan" [ref=f2e613]
+    - option "Kazakhstan" [ref=f2e615]
+    - option "Kenya" [ref=f2e617]
+    - option "Kiribati" [ref=f2e619]
+    - option "Korea, Democratic People's Republic of" [ref=f2e621]
+    - option "Korea, Republic of" [ref=f2e623]
+    - option "Kosovo" [ref=f2e625]
+    - option "Kuwait" [ref=f2e627]
+    - option "Kyrgyzstan" [ref=f2e629]
+    - option "Laos" [ref=f2e631]
+    - option "Latvia" [ref=f2e633]
+    - option "Lebanon" [ref=f2e635]
+    - option "Lesotho" [ref=f2e637]
+    - option "Liberia" [ref=f2e639]
+    - option "Libya" [ref=f2e641]
+    - option "Liechtenstein" [ref=f2e643]
+    - option "Lithuania" [ref=f2e645]
+    - option "Luxembourg" [ref=f2e647]
+    - option "Macao" [ref=f2e649]
+    - option "Madagascar" [ref=f2e651]
+    - option "Malawi" [ref=f2e653]
+    - option "Malaysia" [ref=f2e655]
+    - option "Maldives" [ref=f2e657]
+    - option "Mali" [ref=f2e659]
+    - option "Malta" [ref=f2e661]
+    - option "Marshall Islands" [ref=f2e663]
+    - option "Martinique" [ref=f2e665]
+    - option "Mauritania" [ref=f2e667]
+    - option "Mauritius" [ref=f2e669]
+    - option "Mayotte" [ref=f2e671]
+    - option "Mexico" [ref=f2e673]
+    - option "Micronesia, Federated States of" [ref=f2e675]
+    - option "Moldova" [ref=f2e677]
+    - option "Monaco" [ref=f2e679]
+    - option "Mongolia" [ref=f2e681]
+    - option "Montenegro" [ref=f2e683]
+    - option "Montserrat" [ref=f2e685]
+    - option "Morocco" [ref=f2e687]
+    - option "Mozambique" [ref=f2e689]
+    - option "Myanmar" [ref=f2e691]
+    - option "Namibia" [ref=f2e693]
+    - option "Nauru" [ref=f2e695]
+    - option "Nepal" [ref=f2e697]
+    - option "Netherlands" [ref=f2e699]
+    - option "New Caledonia" [ref=f2e701]
+    - option "New Zealand" [ref=f2e703]
+    - option "Nicaragua" [ref=f2e705]
+    - option "Niger" [ref=f2e707]
+    - option "Nigeria" [ref=f2e709]
+    - option "Niue" [ref=f2e711]
+    - option "Norfolk Island" [ref=f2e713]
+    - option "Northern Mariana Islands" [ref=f2e715]
+    - option "North Macedonia" [ref=f2e717]
+    - option "Norway" [ref=f2e719]
+    - option "Oman" [ref=f2e721]
+    - option "Pakistan" [ref=f2e723]
+    - option "Palau" [ref=f2e725]
+    - option "Panama" [ref=f2e727]
+    - option "Papua New Guinea" [ref=f2e729]
+    - option "Paraguay" [ref=f2e731]
+    - option "Peru" [ref=f2e733]
+    - option "Philippines" [ref=f2e735]
+    - option "Pitcairn Islands" [ref=f2e737]
+    - option "Poland" [ref=f2e739]
+    - option "Portugal" [ref=f2e741]
+    - option "Puerto Rico" [ref=f2e743]
+    - option "Qatar" [ref=f2e745]
+    - option "Reunion" [ref=f2e747]
+    - option "Romania" [ref=f2e749]
+    - option "Russian Federation" [ref=f2e751]
+    - option "Rwanda" [ref=f2e753]
+    - option "Saint Barthelemy" [ref=f2e755]
+    - option "Saint Helena, Ascension and Tristan da Cunha" [ref=f2e757]
+    - option "Saint Kitts and Nevis" [ref=f2e759]
+    - option "Saint Lucia" [ref=f2e761]
+    - option "Saint Martin" [ref=f2e763]
+    - option "Saint Pierre and Miquelon" [ref=f2e765]
+    - option "Saint Vincent and the Grenadines" [ref=f2e767]
+    - option "Samoa" [ref=f2e769]
+    - option "San Marino" [ref=f2e771]
+    - option "Sao Tome and Principe" [ref=f2e773]
+    - option "Saudi Arabia" [ref=f2e775]
+    - option "Senegal" [ref=f2e777]
+    - option "Serbia" [ref=f2e779]
+    - option "Seychelles" [ref=f2e781]
+    - option "Sierra Leone" [ref=f2e783]
+    - option "Singapore" [ref=f2e785]
+    - option "Sint Maarten" [ref=f2e787]
+    - option "Slovakia" [ref=f2e789]
+    - option "Slovenia" [ref=f2e791]
+    - option "Solomon Islands" [ref=f2e793]
+    - option "Somalia" [ref=f2e795]
+    - option "South Africa" [ref=f2e797]
+    - option "South Georgia and the South Sandwich Islands" [ref=f2e799]
+    - option "South Sudan" [ref=f2e801]
+    - option "Spain" [ref=f2e803]
+    - option "Sri Lanka" [ref=f2e805]
+    - option "State of Palestine" [ref=f2e807]
+    - option "Sudan" [ref=f2e809]
+    - option "Suriname" [ref=f2e811]
+    - option "Svalbard and Jan Mayen" [ref=f2e813]
+    - option "Sweden" [ref=f2e815]
+    - option "Switzerland" [ref=f2e817]
+    - option "Syria" [ref=f2e819]
+    - option "Taiwan (China)" [ref=f2e821]
+    - option "Tajikistan" [ref=f2e823]
+    - option "Tanzania" [ref=f2e825]
+    - option "Thailand" [ref=f2e827]
+    - option "Timor-Leste" [ref=f2e829]
+    - option "Togo" [ref=f2e831]
+    - option "Tokelau" [ref=f2e833]
+    - option "Tonga" [ref=f2e835]
+    - option "Trinidad and Tobago" [ref=f2e837]
+    - option "Tunisia" [ref=f2e839]
+    - option "Türkiye" [ref=f2e841]
+    - option "Turkmenistan" [ref=f2e843]
+    - option "Turks and Caicos Islands" [ref=f2e845]
+    - option "Tuvalu" [ref=f2e847]
+    - option "U. S. Virgin Islands" [ref=f2e849]
+    - option "Uganda" [ref=f2e851]
+    - option "Ukraine" [ref=f2e853]
+    - option "United Arab Emirates" [ref=f2e855]
+    - option "United Kingdom" [ref=f2e857]
+    - option "United States Minor Outlying Islands" [ref=f2e859]
+    - option "United States of America" [ref=f2e861]
+    - option "Uruguay" [ref=f2e863]
+    - option "Uzbekistan" [ref=f2e865]
+    - option "Vanuatu" [ref=f2e867]
+    - option "Venezuela" [ref=f2e869]
+    - option "Vietnam" [ref=f2e871]
+    - option "Wallis and Futuna" [ref=f2e873]
+    - option "Western Sahara" [ref=f2e875]
+    - option "Yemen" [ref=f2e877]
+    - option "Zambia" [ref=f2e879]
+    - option "Zimbabwe" [ref=f2e881]

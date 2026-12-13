@@ -1,0 +1,250 @@
+- generic [ref=e4]:
+  - link "Zum Hauptinhalt springen" [ref=e5] [cursor=pointer]:
+    - /url: ""
+  - generic "Ihre Privatsphäre ist für Villeroy & Boch von größter Bedeutung und wir möchten Ihnen die bestmögliche Erfahrung auf unserer Website bieten. Aus diesem Grund verwenden wir Cookies und Tracking-Methoden. Für die Verwendung dieser Cookies benötigen wir Ihre Zustimmung. Weitere Informationen über Cookies finden Sie in unserer Datenschutzrichtlinie. Sie können Ihre Cookie-Einstellungen auf unserer Website jederzeit anpassen." [ref=e9]:
+    - paragraph [ref=e11]: Ihre Privatsphäre ist für Villeroy & Boch von größter Bedeutung und wir möchten Ihnen die bestmögliche Erfahrung auf unserer Website bieten. Aus diesem Grund verwenden wir Cookies und Tracking-Methoden. Für die Verwendung dieser Cookies benötigen wir Ihre Zustimmung. Weitere Informationen über Cookies finden Sie in unserer Datenschutzrichtlinie. Sie können Ihre Cookie-Einstellungen auf unserer Website jederzeit anpassen.
+    - generic [ref=e12]:
+      - button "Ablehnen" [ref=e15] [cursor=pointer]
+      - button "Cookies akzeptieren" [ref=e19] [cursor=pointer]
+  - banner [ref=e22]:
+    - generic [ref=e24]:
+      - link [ref=e27] [cursor=pointer]:
+        - /url: https://www.villeroyboch-group.com/en/careers/career-opportunities-at-vb.html
+        - img "Karriere - Home" [ref=e28]
+      - heading "Global Job Portal Villeroy & Boch Group" [level=1] [ref=e30]
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - button "Deutsch (‏Deutschland)" [ref=e35] [cursor=pointer]
+          - button "Anmelden" [ref=e41] [cursor=pointer]
+        - navigation [ref=e47]:
+          - button "Karriere Home" [ref=e48] [cursor=pointer]
+          - button "Stellen suchen" [ref=e49] [cursor=pointer]
+  - generic [ref=e54]:
+    - generic [ref=e55]:
+      - search [ref=e56]:
+        - generic [ref=e57]:
+          - generic [ref=e58]:
+            - textbox "Suchen" [ref=e63]:
+              - /placeholder: Stellen oder Schlüsselwörter suchen
+              - text: Initiativ
+            - button "Reset Search Input" [ref=e64] [cursor=pointer]
+          - status [ref=e68]
+        - button "Suchen" [ref=e71] [cursor=pointer]
+      - group "Filters" [ref=e72]:
+        - button "Entfernung oder Standort" [ref=e75] [cursor=pointer]
+        - button "Voll-/Teilzeit" [ref=e80] [cursor=pointer]
+        - button "Tätigkeitskategorie" [ref=e85] [cursor=pointer]
+        - button "Mehr" [ref=e90] [cursor=pointer]
+      - group "Filters Applied" [ref=e95]:
+        - list [ref=e97]:
+          - listitem [ref=e98]:
+            - 'button "Suche: \"Initiativ\" clear filter" [ref=e99]': "Suche: \"Initiativ\""
+          - listitem [ref=e103]:
+            - button "Auswahl aufheben (1)" [ref=e105] [cursor=pointer]
+    - generic [ref=e107]:
+      - alert [ref=e108]: Stellen suchen page is loaded
+      - region "Search Results" [ref=e109]:
+        - paragraph [ref=e110]: 14 STELLEN GEFUNDEN
+        - list "Page 1 of 1" [ref=e111]:
+          - listitem [ref=e112]:
+            - heading [level=3] [ref=e116]:
+              - link "Initiativbewerbung nur für den Standort Treuchtlingen (m/w/d)" [ref=e117] [cursor=pointer]:
+                - /url: /de-DE/careers/job/Treuchtlingen/Initiativbewerbung--m-w-d-_JR_3111?q=Initiativ
+            - generic [ref=e126]:
+              - term [ref=e127]: locations
+              - definition [ref=e128]: Treuchtlingen
+            - generic [ref=e138]:
+              - term [ref=e139]: posted on
+              - definition [ref=e140]: Vor mehr als 30 Tagen ausgeschrieben
+            - list [ref=e141]:
+              - listitem [ref=e142]: JR_3111
+          - listitem [ref=e143]:
+            - heading [level=3] [ref=e147]:
+              - link "Manager (m/w/d) Group Strategy & Transformation" [ref=e148] [cursor=pointer]:
+                - /url: /de-DE/careers/job/Mettlach/Manager--m-w-d--Group-Strategy---Transformation_JR_9902?q=Initiativ
+            - generic [ref=e157]:
+              - term [ref=e158]: locations
+              - definition [ref=e159]: Mettlach
+            - generic [ref=e169]:
+              - term [ref=e170]: posted on
+              - definition [ref=e171]: Vor 19 Tagen ausgeschrieben
+            - list [ref=e172]:
+              - listitem [ref=e173]: JR_9902
+          - listitem [ref=e174]:
+            - heading [level=3] [ref=e178]:
+              - link "IT Systems Administrator (Business Applications and Systems)" [ref=e179] [cursor=pointer]:
+                - /url: /de-DE/careers/job/Sevlievo/IT-Systems-Administrator--Business-Applications-and-Systems-_JR_8925?q=Initiativ
+            - generic [ref=e188]:
+              - term [ref=e189]: locations
+              - definition [ref=e190]: Sevlievo
+            - generic [ref=e200]:
+              - term [ref=e201]: posted on
+              - definition [ref=e202]: Vor mehr als 30 Tagen ausgeschrieben
+            - list [ref=e203]:
+              - listitem [ref=e204]: JR_8925
+          - listitem [ref=e205]:
+            - heading [level=3] [ref=e209]:
+              - link "Business Development Manager UK/IE" [ref=e210] [cursor=pointer]:
+                - /url: /de-DE/careers/job/GB_London---showroom/Business-Development-Manager-UK-IE_JR_9731-3?q=Initiativ
+            - generic [ref=e219]:
+              - term [ref=e220]: locations
+              - definition [ref=e221]: GB_London - showroom
+            - generic [ref=e231]:
+              - term [ref=e232]: posted on
+              - definition [ref=e233]: Vor mehr als 30 Tagen ausgeschrieben
+            - list [ref=e234]:
+              - listitem [ref=e235]: JR_9731
+          - listitem [ref=e236]:
+            - heading [level=3] [ref=e240]:
+              - link "Cost Accountant" [ref=e241] [cursor=pointer]:
+                - /url: /de-DE/careers/job/Cairo/Cost-Accountant_JR_9973?q=Initiativ
+            - generic [ref=e250]:
+              - term [ref=e251]: locations
+              - definition [ref=e252]: Cairo
+            - generic [ref=e262]:
+              - term [ref=e263]: posted on
+              - definition [ref=e264]: Vor 3 Tagen ausgeschrieben
+            - list [ref=e265]:
+              - listitem [ref=e266]: JR_9973
+          - listitem [ref=e267]:
+            - heading [level=3] [ref=e271]:
+              - link "Channel Manager Wholesale / Showroom / DIY" [ref=e272] [cursor=pointer]:
+                - /url: /de-DE/careers/job/Warszawa/Channel-Manager-Wholesale---Showroom---DIY_JR_9015?q=Initiativ
+            - generic [ref=e281]:
+              - term [ref=e282]: locations
+              - definition [ref=e283]: Warszawa
+            - generic [ref=e293]:
+              - term [ref=e294]: posted on
+              - definition [ref=e295]: Vor mehr als 30 Tagen ausgeschrieben
+            - list [ref=e296]:
+              - listitem [ref=e297]: JR_9015
+          - listitem [ref=e298]:
+            - heading [level=3] [ref=e302]:
+              - link "Internal Control System Officer" [ref=e303] [cursor=pointer]:
+                - /url: /de-DE/careers/job/Cairo/Internal-Control-System-Officer_JR_9646?q=Initiativ
+            - generic [ref=e312]:
+              - term [ref=e313]: locations
+              - definition [ref=e314]: Cairo
+            - generic [ref=e324]:
+              - term [ref=e325]: posted on
+              - definition [ref=e326]: Vor mehr als 30 Tagen ausgeschrieben
+            - list [ref=e327]:
+              - listitem [ref=e328]: JR_9646
+          - listitem [ref=e329]:
+            - heading [level=3] [ref=e333]:
+              - link "Regional Technical Service Manager, RoA" [ref=e334] [cursor=pointer]:
+                - /url: /de-DE/careers/job/Bangkok/Regional-Technical-Service-Manager--RoA_JR_9763-5?q=Initiativ
+            - generic [ref=e343]:
+              - term [ref=e344]: locations
+              - definition [ref=e345]: Bangkok
+            - generic [ref=e355]:
+              - term [ref=e356]: posted on
+              - definition [ref=e357]: Vor mehr als 30 Tagen ausgeschrieben
+            - list [ref=e358]:
+              - listitem [ref=e359]: JR_9763
+          - listitem [ref=e360]:
+            - heading [level=3] [ref=e364]:
+              - link "Night Shift Supervisor" [ref=e365] [cursor=pointer]:
+                - /url: /de-DE/careers/job/Armitage/Night-Shift-Supervisor_JR_9093?q=Initiativ
+            - generic [ref=e374]:
+              - term [ref=e375]: locations
+              - definition [ref=e376]: Armitage
+            - generic [ref=e386]:
+              - term [ref=e387]: posted on
+              - definition [ref=e388]: Vor mehr als 30 Tagen ausgeschrieben
+            - list [ref=e389]:
+              - listitem [ref=e390]: JR_9093
+          - listitem [ref=e391]:
+            - heading [level=3] [ref=e395]:
+              - link "Night Shift Supervisor" [ref=e396] [cursor=pointer]:
+                - /url: /de-DE/careers/job/Armitage/Night-Shift-Supervisor_JR_9380?q=Initiativ
+            - generic [ref=e405]:
+              - term [ref=e406]: locations
+              - definition [ref=e407]: Armitage
+            - generic [ref=e417]:
+              - term [ref=e418]: posted on
+              - definition [ref=e419]: Vor mehr als 30 Tagen ausgeschrieben
+            - list [ref=e420]:
+              - listitem [ref=e421]: JR_9380
+          - listitem [ref=e422]:
+            - heading [level=3] [ref=e426]:
+              - link "Charge(E)_De_Projet_Mark_Digital" [ref=e427] [cursor=pointer]:
+                - /url: /de-DE/careers/job/Paris/Charge-E--De-Projet-Mark-Digital_JR_9841?q=Initiativ
+            - generic [ref=e436]:
+              - term [ref=e437]: locations
+              - definition [ref=e438]: Paris
+            - generic [ref=e448]:
+              - term [ref=e449]: posted on
+              - definition [ref=e450]: Vor 27 Tagen ausgeschrieben
+            - list [ref=e451]:
+              - listitem [ref=e452]: JR_9841
+          - listitem [ref=e453]:
+            - heading [level=3] [ref=e457]:
+              - link "Network Engineer/Administrator" [ref=e458] [cursor=pointer]:
+                - /url: /de-DE/careers/job/Cairo/Network-Engineer-Administrator_JR_9044?q=Initiativ
+            - generic [ref=e467]:
+              - term [ref=e468]: locations
+              - definition [ref=e469]: Cairo
+            - generic [ref=e479]:
+              - term [ref=e480]: posted on
+              - definition [ref=e481]: Vor mehr als 30 Tagen ausgeschrieben
+            - list [ref=e482]:
+              - listitem [ref=e483]: JR_9044
+          - listitem [ref=e484]:
+            - heading [level=3] [ref=e488]:
+              - link "Shift_Maintenance_Electrical" [ref=e489] [cursor=pointer]:
+                - /url: /de-DE/careers/job/Armitage/Shift-Maintenance-Electrical_JR_9474-1?q=Initiativ
+            - generic [ref=e498]:
+              - term [ref=e499]: locations
+              - definition [ref=e500]: Armitage
+            - generic [ref=e510]:
+              - term [ref=e511]: posted on
+              - definition [ref=e512]: Vor mehr als 30 Tagen ausgeschrieben
+            - list [ref=e513]:
+              - listitem [ref=e514]: JR_9474
+          - listitem [ref=e515]:
+            - heading [level=3] [ref=e519]:
+              - link "Regional Key Account Manager, B&W" [ref=e520] [cursor=pointer]:
+                - /url: /de-DE/careers/job/Bangkok/Regional-Key-Account-Manager--B-W_JR_9736?q=Initiativ
+            - generic [ref=e529]:
+              - term [ref=e530]: locations
+              - definition [ref=e531]: Bangkok
+            - generic [ref=e541]:
+              - term [ref=e542]: posted on
+              - definition [ref=e543]: Vor mehr als 30 Tagen ausgeschrieben
+            - list [ref=e544]:
+              - listitem [ref=e545]: JR_9736
+        - generic [ref=e546]:
+          - navigation "pagination" [ref=e547]:
+            - list [ref=e550]:
+              - listitem [ref=e551]:
+                - button "page 1" [ref=e552] [cursor=pointer]: "1"
+          - paragraph [ref=e554]: 1 - 14 von 14 Stellen
+      - generic [ref=e558]:
+        - img "Logo" [ref=e560]
+        - heading "Welcome to the global job portal of the Villeroy & Boch Group!" [level=1] [ref=e567]
+        - generic [ref=e571]:
+          - heading [level=2] [aria-hidden] [ref=e574]: The Villeroy & Boch Group is one of the global leaders in premium dining & lifestyle, as well as bathroom and wellness products. Founded in 1748 and headquartered in Mettlach, Germany, the company stands for innovation, design and quality. With its two main brands Villeroy & Boch and Ideal Standard, the Group has about 12.000 employees and is present in around 140 countries worldwide.
+          - generic [ref=e575] [cursor=pointer]
+          - button "Mehr" [ref=e577] [cursor=pointer]
+        - generic [ref=e583]:
+          - heading "Impressionen" [level=3] [ref=e584]
+          - img "Picture" [ref=e585]
+        - img "Picture" [ref=e588]
+        - img "Picture" [ref=e591]
+        - img "Picture" [ref=e594]
+  - generic [ref=e595]:
+    - heading "Folgen Sie uns" [level=4] [ref=e596]
+    - list [ref=e597]:
+      - listitem [ref=e598] [cursor=pointer]:
+        - link "Facebook" [ref=e599]:
+          - /url: https://www.facebook.com/VilleroyandBoch
+      - listitem [ref=e603] [cursor=pointer]:
+        - link "YouTube" [ref=e604]:
+          - /url: https://www.youtube.com/user/VilleroyundBoch
+      - listitem [ref=e610] [cursor=pointer]:
+        - link "LinkedIn" [ref=e611]:
+          - /url: https://www.linkedin.com/company/21046
+    - link "Datenschutz" [ref=e616] [cursor=pointer]:
+      - /url: https://www.villeroyboch-group.com/en/privacy.html
+    - generic [ref=e617]: © 2026 Workday, Inc. Alle Rechte vorbehalten.

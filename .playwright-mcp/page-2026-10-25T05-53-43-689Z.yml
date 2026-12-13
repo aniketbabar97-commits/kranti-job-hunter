@@ -1,0 +1,379 @@
+- generic [ref=f6e1]:
+  - dialog "Willkommen bei Hilti Group Einverständnis-Verwaltung" [ref=f6e4]:
+    - document [active] [ref=f6e5]:
+      - generic [ref=f6e6]:
+        - paragraph [ref=f6e8]:
+          - text: HILTI RESPEKTIERT IHRE PRIVATSPHÄREMit Ihrer Zustimmung verwenden wir und
+          - button "unsere 16 Partner" [ref=f6e9] [cursor=pointer]
+          - text: Cookies oder ähnliche Techniken, um personenbezogene Daten wie Ihren Besuch auf dieser Website, IP-Adressen und Cookie-Identifikatoren zu speichern, darauf zuzugreifen und zu verarbeiten. Einige Partner bitten Sie nicht um Ihre Zustimmung zur Datenverarbeitung, sondern stützen sich auf ihr berechtigtes geschäftliches Interesse. Sie können jederzeit Ihre Zustimmung widerrufen oder der Datenverarbeitung aufgrund berechtigter Interessen widersprechen, indem Sie auf „Mehr erfahren" klicken oder in unserer Datenschutzrichtlinie auf dieser Website.
+        - paragraph [ref=f6e11]:
+          - heading "Wir und unsere Partner führen die folgenden Datenverarbeitungsprozesse durch:" [level=2] [ref=f6e12]
+          - generic [ref=f6e13]: Content performance measurement, content personalization and audience data, Genaue Standortdaten und Identifikation durch Scannen von Endgeräten, Personalisierte Werbung und Inhalte, Messung von Werbeleistung und der Performance von Inhalten, Zielgruppenforschung sowie Entwicklung und Verbesserung von Angeboten, Strictly necessary
+      - generic [ref=f6e14]:
+        - 'button "Mehr Infos: Ihre Zustimmungen konfigurieren" [ref=f6e15] [cursor=pointer]': Mehr Infos
+        - 'button "Ablehnen und Schließen: Unsere Datenverarbeitung ablehnen und schließen" [ref=f6e16] [cursor=pointer]': Ablehnen und Schließen
+        - 'button "Annehmen und Schließen: Unsere Datenverarbeitung akzeptieren und schließen" [ref=f6e17] [cursor=pointer]': Annehmen und Schließen
+  - link "Zum Hauptinhalt springen" [ref=f6e18] [cursor=pointer]:
+    - /url: "#content"
+  - generic [ref=f6e19]:
+    - banner [ref=f6e20]:
+      - generic [ref=f6e22]:
+        - link [ref=f6e24] [cursor=pointer]:
+          - /url: /de-de/
+          - img "Hilti Careers logo" [ref=f6e25]
+        - navigation [ref=f6e27]:
+          - generic [ref=f6e28]:
+            - list [ref=f6e29]:
+              - listitem [ref=f6e30]:
+                - button "Über uns" [ref=f6e31] [cursor=pointer]
+              - listitem [ref=f6e32]:
+                - button "Unsere Überzeugungen" [ref=f6e33] [cursor=pointer]
+              - listitem [ref=f6e34]:
+                - button "Unsere Tätigkeitsbereiche" [ref=f6e35] [cursor=pointer]
+              - listitem [ref=f6e36]:
+                - link "Standorte" [ref=f6e37] [cursor=pointer]:
+                  - /url: /de-de/standorte/
+              - listitem [ref=f6e38]:
+                - button "Events" [ref=f6e39] [cursor=pointer]
+              - listitem [ref=f6e40]:
+                - link "Jobs (current)" [ref=f6e41] [cursor=pointer]:
+                  - /url: /de-de/jobs/
+                  - text: Jobs
+                  - generic [ref=f6e42]: (current)
+              - listitem [ref=f6e43]:
+                - link "Life at Hilti" [ref=f6e44] [cursor=pointer]:
+                  - /url: /de-de/life-at-hilti/
+            - list [ref=f6e45]:
+              - listitem [ref=f6e46]:
+                - link "Gespeicherte Jobs" [ref=f6e47] [cursor=pointer]:
+                  - /url: /de-de/jobs/gespeicherte-jobs/
+                  - generic: "0"
+              - listitem [ref=f6e52]:
+                - button "Deutsch (Deutschland)" [ref=f6e53] [cursor=pointer]:
+                  - generic [ref=f6e54]: Sprache (de-DE)
+    - navigation "Breadcrumb" [ref=f6e61]:
+      - list [ref=f6e62]:
+        - listitem [ref=f6e63]:
+          - link "Startseite" [ref=f6e64] [cursor=pointer]:
+            - /url: /de-de/
+        - listitem [ref=f6e65]: Jobs
+  - main [ref=f6e67]:
+    - generic [ref=f6e68]:
+      - heading "Jobs" [level=1] [ref=f6e70]
+      - generic [ref=f6e71]:
+        - complementary [ref=f6e72]:
+          - group "Jobs filtern" [ref=f6e75]:
+            - generic [ref=f6e77]:
+              - generic [ref=f6e78]:
+                - generic [ref=f6e79]: Suchbegriff eingeben
+                - link "Filter löschen" [ref=f6e80] [cursor=pointer]:
+                  - /url: /de-de/jobs/#content
+              - searchbox "Suchbegriff eingeben" [ref=f6e81]: Commerce
+            - button "Land" [ref=f6e84] [cursor=pointer]
+            - button "Region" [ref=f6e89] [cursor=pointer]
+            - button "Karrierebereiche" [ref=f6e94] [cursor=pointer]
+            - button "Berufserfahrung" [ref=f6e99] [cursor=pointer]
+            - button "Sprache wählen" [ref=f6e104] [cursor=pointer]
+            - button "Filter anwenden" [ref=f6e107] [cursor=pointer]
+            - heading "Suchhilfe" [level=2] [ref=f6e108]
+            - paragraph [ref=f6e110]: "Tipp: Du kannst das Platzhalterzeichen * verwenden, um teilweise Suchbegriffe zuzuordnen, z.B. \"tech*\" würde \"Techniker\", \"technisch\" oder \"Technologie\" übereinstimmen."
+        - generic [ref=f6e111]:
+          - paragraph [ref=f6e114]:
+            - strong [ref=f6e115]: "1"
+            - text: to
+            - strong [ref=f6e116]: "20"
+            - text: of
+            - strong [ref=f6e117]: "31"
+            - text: passende Jobs werden angezeigt
+          - generic [ref=f6e118]:
+            - generic [ref=f6e120]:
+              - heading [level=2] [ref=f6e121]:
+                - link "Business Developer - Power Transmission and Distribution" [ref=f6e122] [cursor=pointer]:
+                  - /url: /de-de/jobs/21799-sv/business-developer-power-transmission-and-distribution/
+              - button "Speichern Business Developer - Power Transmission and Distribution" [ref=f6e124] [cursor=pointer]:
+                - generic [ref=f6e127]: Speichern
+              - list [ref=f6e128]:
+                - listitem [ref=f6e129]: Göteborg, Stockholm, Stockholms län, Sverige /
+                - listitem [ref=f6e130]: Försäljning
+            - generic [ref=f6e132]:
+              - heading [level=2] [ref=f6e133]:
+                - link "Regional E-commerce & Inside Sales Manager, North Asia" [ref=f6e134] [cursor=pointer]:
+                  - /url: /de-de/jobs/19105-en/regional-e-commerce-inside-sales-manager-north-asia/
+              - button "Speichern Regional E-commerce & Inside Sales Manager, North Asia" [ref=f6e136] [cursor=pointer]:
+                - generic [ref=f6e139]: Speichern
+              - list [ref=f6e140]:
+                - listitem [ref=f6e141]: Hong Kong, Hong Kong, Hong Kong /
+                - listitem [ref=f6e142]: Marketing, Sales
+            - generic [ref=f6e144]:
+              - heading [level=2] [ref=f6e145]:
+                - link "Transport Manager Distribution Deutschland (m/w/d)" [ref=f6e146] [cursor=pointer]:
+                  - /url: /de-de/jobs/20381-de/transport-manager-distribution-deutschland-m-w-d/
+              - button "Speichern Transport Manager Distribution Deutschland (m/w/d)" [ref=f6e148] [cursor=pointer]:
+                - generic [ref=f6e151]: Speichern
+              - list [ref=f6e152]:
+                - listitem [ref=f6e153]: Oberhausen, Kaufering, Bayern, Deutschland / Oberhausen, Kaufering, Nordrhein-Westfalen, Deutschland /
+                - listitem [ref=f6e154]: Logistik
+            - generic [ref=f6e156]:
+              - heading [level=2] [ref=f6e157]:
+                - link "IT Business Analyst – SAP Sales & Distribution" [ref=f6e158] [cursor=pointer]:
+                  - /url: /de-de/jobs/18120-en/it-business-analyst-sap-sales-distribution/
+              - button "Speichern IT Business Analyst – SAP Sales & Distribution" [ref=f6e160] [cursor=pointer]:
+                - generic [ref=f6e163]: Speichern
+              - list [ref=f6e164]:
+                - listitem [ref=f6e165]: Petaling Jaya, Selangor, Malaysia /
+                - listitem [ref=f6e166]: IT, Software & Digital
+            - generic [ref=f6e168]:
+              - heading [level=2] [ref=f6e169]:
+                - link "Product Owner-Hilti Mobile App" [ref=f6e170] [cursor=pointer]:
+                  - /url: /de-de/jobs/21857-en/product-owner-hilti-mobile-app/
+              - button "Speichern Product Owner-Hilti Mobile App" [ref=f6e172] [cursor=pointer]:
+                - generic [ref=f6e175]: Speichern
+              - list [ref=f6e176]:
+                - listitem [ref=f6e177]: Petaling Jaya, Selangor, Malaysia /
+                - listitem [ref=f6e178]: IT, Software & Digital
+            - generic [ref=f6e180]:
+              - heading [level=2] [ref=f6e181]:
+                - link "EB2B Specialist" [ref=f6e182] [cursor=pointer]:
+                  - /url: /de-de/jobs/21334-en/eb2b-specialist/
+              - button "Speichern EB2B Specialist" [ref=f6e184] [cursor=pointer]:
+                - generic [ref=f6e187]: Speichern
+              - list [ref=f6e188]:
+                - listitem [ref=f6e189]: Panama, Panama City, Panama /
+                - listitem [ref=f6e190]: Marketing
+            - generic [ref=f6e192]:
+              - heading [level=2] [ref=f6e193]:
+                - link "Supply Chain System Specialist" [ref=f6e194] [cursor=pointer]:
+                  - /url: /de-de/jobs/20707-en/supply-chain-system-specialist/
+              - button "Speichern Supply Chain System Specialist" [ref=f6e196] [cursor=pointer]:
+                - generic [ref=f6e199]: Speichern
+              - list [ref=f6e200]:
+                - listitem [ref=f6e201]: Manchester, North West, United Kingdom /
+                - listitem [ref=f6e202]: Logistics
+            - generic [ref=f6e204]:
+              - heading [level=2] [ref=f6e205]:
+                - link "Global Segment Manager (m/f/d)" [ref=f6e206] [cursor=pointer]:
+                  - /url: /de-de/jobs/18661-en/global-segment-manager-m-f-d/
+              - button "Speichern Global Segment Manager (m/f/d)" [ref=f6e208] [cursor=pointer]:
+                - generic [ref=f6e211]: Speichern
+              - list [ref=f6e212]:
+                - listitem [ref=f6e213]: Schaan, Schaan, Liechtenstein /
+                - listitem [ref=f6e214]: Marketing
+            - generic [ref=f6e216]:
+              - heading [level=2] [ref=f6e217]:
+                - link "Future Leadership Pool – Global Strategic Marketing Leaders of Tomorrow." [ref=f6e218] [cursor=pointer]:
+                  - /url: /de-de/jobs/21498-en/future-leadership-pool-global-strategic-marketing-leaders-of-tomorrow/
+              - button "Speichern Future Leadership Pool – Global Strategic Marketing Leaders of Tomorrow." [ref=f6e220] [cursor=pointer]:
+                - generic [ref=f6e223]: Speichern
+              - list [ref=f6e224]:
+                - listitem [ref=f6e225]: Boulogne Billancourt, Ile-de-France, France /
+                - listitem [ref=f6e226]: IT, Software & Digital
+            - generic [ref=f6e228]:
+              - heading [level=2] [ref=f6e229]:
+                - link "Value Added Services Center Team Lead" [ref=f6e230] [cursor=pointer]:
+                  - /url: /de-de/jobs/21402-en/value-added-services-center-team-lead/
+              - button "Speichern Value Added Services Center Team Lead" [ref=f6e232] [cursor=pointer]:
+                - generic [ref=f6e235]: Speichern
+              - list [ref=f6e236]:
+                - listitem [ref=f6e237]: Lewisville, Texas, United States /
+                - listitem [ref=f6e238]: Manufacturing, Quality
+            - generic [ref=f6e240]:
+              - heading [level=2] [ref=f6e241]:
+                - link "IT Business Analyst - SAP SD (Billing)" [ref=f6e242] [cursor=pointer]:
+                  - /url: /de-de/jobs/21211-en/it-business-analyst-sap-sd-billing/
+              - button "Speichern IT Business Analyst - SAP SD (Billing)" [ref=f6e244] [cursor=pointer]:
+                - generic [ref=f6e247]: Speichern
+              - list [ref=f6e248]:
+                - listitem [ref=f6e249]: Petaling Jaya, Selangor, Malaysia /
+                - listitem [ref=f6e250]: IT, Software & Digital
+            - generic [ref=f6e252]:
+              - heading [level=2] [ref=f6e253]:
+                - link "Engineering Services Material Handler" [ref=f6e254] [cursor=pointer]:
+                  - /url: /de-de/jobs/21672-en/engineering-services-material-handler/
+              - button "Speichern Engineering Services Material Handler" [ref=f6e256] [cursor=pointer]:
+                - generic [ref=f6e259]: Speichern
+              - list [ref=f6e260]:
+                - listitem [ref=f6e261]: Lewisville, Texas, United States /
+                - listitem [ref=f6e262]: Engineering, Logistics, Manufacturing, Quality
+            - generic [ref=f6e264]:
+              - heading [level=2] [ref=f6e265]:
+                - link "Commercial Point de Vente (F/H)" [ref=f6e266] [cursor=pointer]:
+                  - /url: /de-de/jobs/19532-fr/commercial-point-de-vente-f-h/
+              - button "Speichern Commercial Point de Vente (F/H)" [ref=f6e268] [cursor=pointer]:
+                - generic [ref=f6e271]: Speichern
+              - list [ref=f6e272]:
+                - listitem [ref=f6e273]: Saint-Denis, Ile-de-France, France /
+                - listitem [ref=f6e274]: Développement commercial, Points de vente, Ventes
+            - generic [ref=f6e276]:
+              - heading [level=2] [ref=f6e277]:
+                - link "Project Manager - Customer Projects" [ref=f6e278] [cursor=pointer]:
+                  - /url: /de-de/jobs/18352-en/project-manager-customer-projects/
+              - button "Speichern Project Manager - Customer Projects" [ref=f6e280] [cursor=pointer]:
+                - generic [ref=f6e283]: Speichern
+              - list [ref=f6e284]:
+                - listitem [ref=f6e285]: Plano, Texas, United States /
+                - listitem [ref=f6e286]: Project & Process Management
+            - generic [ref=f6e288]:
+              - heading [level=2] [ref=f6e289]:
+                - link "Warehouse Operator - Part Time" [ref=f6e290] [cursor=pointer]:
+                  - /url: /de-de/jobs/20954-en/warehouse-operator-part-time/
+              - button "Speichern Warehouse Operator - Part Time" [ref=f6e292] [cursor=pointer]:
+                - generic [ref=f6e295]: Speichern
+              - list [ref=f6e296]:
+                - listitem [ref=f6e297]: Perth, Western Australia, Australia /
+                - listitem [ref=f6e298]: Logistics
+            - generic [ref=f6e300]:
+              - heading [level=2] [ref=f6e301]:
+                - link "Commercial Point de Vente (F/H)" [ref=f6e302] [cursor=pointer]:
+                  - /url: /de-de/jobs/18947-fr/commercial-point-de-vente-f-h/
+              - button "Speichern Commercial Point de Vente (F/H)" [ref=f6e304] [cursor=pointer]:
+                - generic [ref=f6e307]: Speichern
+              - list [ref=f6e308]:
+                - listitem [ref=f6e309]: Paris, Ile-de-France, France /
+                - listitem [ref=f6e310]: Développement commercial, Points de vente, Ventes
+            - generic [ref=f6e312]:
+              - heading [level=2] [ref=f6e313]:
+                - link "Apprenti.e - Service Client & Gestion Back Office (H/F)" [ref=f6e314] [cursor=pointer]:
+                  - /url: /de-de/jobs/17254-fr/apprenti-e-service-client-gestion-back-office-h-f/
+              - button "Speichern Apprenti.e - Service Client & Gestion Back Office (H/F)" [ref=f6e316] [cursor=pointer]:
+                - generic [ref=f6e319]: Speichern
+              - list [ref=f6e320]:
+                - listitem [ref=f6e321]: Boulogne - Billancourt, Ile-de-France, France /
+                - listitem [ref=f6e322]: Services après-vente, Service client
+            - generic [ref=f6e324]:
+              - heading [level=2] [ref=f6e325]:
+                - link "Commercial.e Point de Vente (F/H)" [ref=f6e326] [cursor=pointer]:
+                  - /url: /de-de/jobs/16220-fr/commercial-e-point-de-vente-f-h/
+              - button "Speichern Commercial.e Point de Vente (F/H)" [ref=f6e328] [cursor=pointer]:
+                - generic [ref=f6e331]: Speichern
+              - list [ref=f6e332]:
+                - listitem [ref=f6e333]: Saint-Brice-sous-Forêt, Ile-de-France, France /
+                - listitem [ref=f6e334]: Développement commercial, Points de vente, Ventes
+            - generic [ref=f6e336]:
+              - heading [level=2] [ref=f6e337]:
+                - link "Business Developer" [ref=f6e338] [cursor=pointer]:
+                  - /url: /de-de/jobs/21428-en/business-developer/
+              - button "Speichern Business Developer" [ref=f6e340] [cursor=pointer]:
+                - generic [ref=f6e343]: Speichern
+              - list [ref=f6e344]:
+                - listitem [ref=f6e345]: Houston, Texas, United States /
+                - listitem [ref=f6e346]: Business Development
+            - generic [ref=f6e348]:
+              - heading [level=2] [ref=f6e349]:
+                - link "Commercial.e Point de Vente - F/H" [ref=f6e350] [cursor=pointer]:
+                  - /url: /de-de/jobs/15552-fr/commercial-e-point-de-vente-f-h/
+              - button "Speichern Commercial.e Point de Vente - F/H" [ref=f6e352] [cursor=pointer]:
+                - generic [ref=f6e355]: Speichern
+              - list [ref=f6e356]:
+                - listitem [ref=f6e357]: Arcueil, Ile-de-France, France /
+                - listitem [ref=f6e358]: Développement commercial, Points de vente, Ventes
+          - navigation "Pagination" [ref=f6e359]:
+            - list [ref=f6e360]:
+              - listitem [ref=f6e361]:
+                - link "Current page, Go to page 1 of results" [ref=f6e362] [cursor=pointer]:
+                  - /url: https://careers.hilti.group/de-de/jobs/?search=Commerce#results
+                  - text: "1"
+              - listitem [ref=f6e363]:
+                - link "Go to page 2 of results" [ref=f6e364] [cursor=pointer]:
+                  - /url: https://careers.hilti.group/de-de/jobs/?page=2&search=Commerce#results
+                  - text: "2"
+              - listitem [ref=f6e365]:
+                - link "Go to next page of results" [ref=f6e366] [cursor=pointer]:
+                  - /url: https://careers.hilti.group/de-de/jobs/?page=2&search=Commerce#results
+                  - generic [ref=f6e369]: Next
+  - contentinfo [ref=f6e370]:
+    - generic [ref=f6e372]:
+      - generic [ref=f6e373]:
+        - button "Über uns"
+        - list [ref=f6e374]:
+          - listitem [ref=f6e375]:
+            - link "Kultur und Werte" [ref=f6e376] [cursor=pointer]:
+              - /url: /de-de/uber-uns/kultur-werte/
+          - listitem [ref=f6e377]:
+            - link "Sustainability" [ref=f6e378] [cursor=pointer]:
+              - /url: /de-de/uber-uns/sustainability/
+          - listitem [ref=f6e379]:
+            - link "Vielfalt, Chancengleichheit & Inklusion" [ref=f6e380] [cursor=pointer]:
+              - /url: /de-de/uber-uns/vielfalt-chancengleichheit-inklusion/
+          - listitem [ref=f6e381]:
+            - link "Unsere Innovation" [ref=f6e382] [cursor=pointer]:
+              - /url: /de-de/uber-uns/unsere-innovation/
+          - listitem [ref=f6e383]:
+            - link "Unsere Einstellung zur Personalentwicklung" [ref=f6e384] [cursor=pointer]:
+              - /url: /de-de/unsere-uberzeugungen/unser-personalansatz/
+          - listitem [ref=f6e385]:
+            - link "Deine Stärken im Fokus" [ref=f6e386] [cursor=pointer]:
+              - /url: /de-de/unsere-uberzeugungen/deine-starken-im-fokus/
+          - listitem [ref=f6e387]:
+            - link "Lebenslanges Lernen" [ref=f6e388] [cursor=pointer]:
+              - /url: /de-de/unsere-uberzeugungen/lebenslanges-lernen/
+      - generic [ref=f6e389]:
+        - button "Unsere Tätigkeitsbereiche"
+        - list [ref=f6e390]:
+          - listitem [ref=f6e391]:
+            - link "Vertrieb und Engineering" [ref=f6e392] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/vertrieb-engineering/
+          - listitem [ref=f6e393]:
+            - link "Digital" [ref=f6e394] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/digital/
+          - listitem [ref=f6e395]:
+            - link "Forschung & Entwicklung" [ref=f6e396] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/forschung-entwicklung/
+          - listitem [ref=f6e397]:
+            - link "Marketing" [ref=f6e398] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/marketing/
+          - listitem [ref=f6e399]:
+            - link "Global Operations" [ref=f6e400] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/global-operations/
+          - listitem [ref=f6e401]:
+            - link "Zentralfunktionen" [ref=f6e402] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/zentralfunktionen/
+          - listitem [ref=f6e403]:
+            - link "Studierende & Absolvierende" [ref=f6e404] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/studierende-absolvierende/
+          - listitem [ref=f6e405]:
+            - link "Ausbildung" [ref=f6e406] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/auszubildene/
+      - generic [ref=f6e407]:
+        - button "Unser Bewerbungsprozess"
+        - list [ref=f6e408]:
+          - listitem [ref=f6e409]:
+            - link "Tipps für Vorstellungsgespräche" [ref=f6e410] [cursor=pointer]:
+              - /url: /de-de/tipps-fur-vorstellungsgesprache/
+          - listitem [ref=f6e411]:
+            - link "Häufig gestellte Fragen" [ref=f6e412] [cursor=pointer]:
+              - /url: /de-de/faqs-haufig-gestellte-fragen/
+    - generic [ref=f6e415]:
+      - generic [ref=f6e417]:
+        - paragraph [ref=f6e418]: Folge Hilti
+        - list [ref=f6e419]:
+          - listitem [ref=f6e420]:
+            - link "Facebook page (Opens in new window)" [ref=f6e421] [cursor=pointer]:
+              - /url: https://www.facebook.com/hiltikarrieredeutschland
+          - listitem [ref=f6e424]:
+            - link "LinkedIn page (Opens in new window)" [ref=f6e425] [cursor=pointer]:
+              - /url: https://de.linkedin.com/company/hilti-deutschland-ag
+          - listitem [ref=f6e428]:
+            - link "YouTube page (Opens in new window)" [ref=f6e429] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCehvSg5owBDiKQafVpQlGwg
+          - listitem [ref=f6e432]:
+            - link "Instagram page (Opens in new window)" [ref=f6e433] [cursor=pointer]:
+              - /url: https://www.instagram.com/hiltikarrieredeutschland/
+      - list [ref=f6e437]:
+        - listitem [ref=f6e438]:
+          - link "Cookies" [ref=f6e439] [cursor=pointer]:
+            - /url: /de-de/cookies/
+        - listitem [ref=f6e440]:
+          - link "Nutzungsbestimmungen" [ref=f6e441] [cursor=pointer]:
+            - /url: /de-de/access-agreement/
+        - listitem [ref=f6e442]:
+          - link "Seitenverzeichnis" [ref=f6e443] [cursor=pointer]:
+            - /url: /de-de/sitemap/
+        - listitem [ref=f6e444]:
+          - link "Impressum" [ref=f6e445] [cursor=pointer]:
+            - /url: /de-de/impressum/
+        - listitem [ref=f6e446]:
+          - link "Datenschutz" [ref=f6e447] [cursor=pointer]:
+            - /url: /de-de/datenschutzerklarung/
+        - listitem [ref=f6e448]:
+          - link "Einwilligungsmöglichkeiten" [ref=f6e449] [cursor=pointer]:
+            - /url: javascript:Didomi.preferences.show()

@@ -1,0 +1,61 @@
+- generic [ref=f63e3]:
+  - generic [ref=f63e4]:
+    - banner [ref=f63e5]:
+      - generic:
+        - link "Skip to main content":
+          - /url: "#skipContent"
+      - text: 
+      - navigation "Header" [ref=f63e6]:
+        - generic [ref=f63e8]:
+          - link [ref=f63e11] [cursor=pointer]:
+            - /url: https://www.orbis.de/en/
+            - img "ORBIS Logo" [ref=f63e12]
+          - list [ref=f63e18]:
+            - listitem [ref=f63e19]:
+              - link "Company" [ref=f63e20] [cursor=pointer]:
+                - /url: https://www.orbis.de/en/company/
+            - listitem [ref=f63e21]:
+              - link "SAP by ORBIS" [ref=f63e22] [cursor=pointer]:
+                - /url: https://www.orbis.de/en/sap/
+            - listitem [ref=f63e23]:
+              - link "Microsoft by ORBIS" [ref=f63e24] [cursor=pointer]:
+                - /url: https://www.orbis.de/en/microsoft/
+            - listitem [ref=f63e25]:
+              - link "Career" [ref=f63e26] [cursor=pointer]:
+                - /url: https://www.orbis.de/karriere/
+        - generic [ref=f63e36]:
+          - generic:
+            - list:
+              - listitem
+    - main [ref=f63e38]:
+      - generic [ref=f63e39]:
+        - region "Skip to Main Content"
+        - region "Career Opportunities:Sign In" [ref=f63e42]:
+          - generic [ref=f63e44]:
+            - 'heading "Career Opportunities: Sign In" [level=1] [ref=f63e46]'
+            - generic [ref=f63e49]:
+              - generic [ref=f63e50]:
+                - heading "Already have an account?" [level=2] [ref=f63e51]
+                - paragraph [ref=f63e52]: Enter your email address and password (Credentials are case sensitive).
+                - generic [ref=f63e53]: "*indicates a required field."
+              - generic "Required" [ref=f63e54]: Email Address:*
+              - textbox "Email Address:" [ref=f63e55]
+              - generic "Required" [ref=f63e56]: Password:*
+              - generic [ref=f63e57]:
+                - textbox "Password:" [ref=f63e58]
+                - button "Show" [ref=f63e59] [cursor=pointer]
+              - button "Sign In" [ref=f63e62] [cursor=pointer]
+              - link "Forgot your password?" [ref=f63e64] [cursor=pointer]:
+                - /url: /career?company=orbisag&site=&lang=en_US&requestParams=b9v3DyEjEOX76p5ma%2bCCzotTIyB42m1R3UqCQRCd%2fElNKSXorleQLM2gi5LCEgoCsZsuvtb9Jl3Z%0adj9nxzSCnqgeInqCuuwFooveodWCPqmFXZZzzsycs%2fvwCWlHUBqIG1EesdLlY%2bH6pyJKZ96entcu%0aX5KQaMKStiJsCsmWWpDjPqHrWx1Oor19mK7COOvPot95hpRTjCOC1YuTWVctTK%2fcZlKmt%2fv4ev7%2b%0asX53lACYRF6%2bwAAMWakVGm6FoyHcQ%2fIbzw5s122OsctQkoIQKfBIQDgM1JwwtVWr1hjyzkoldCOK%0a9G2cTl8J7dDzvvpMRaiVwTi%2feKgIJTMsS0uEWrCyJpj3UqhUK9XqTq1e396oeKVyLcNIRuiOQ%2fpv%0aWkba60iYXycJj1nqKid68VvuJ5px8S4r06TCJ1FyZseHnL7i3CA0QafNUPQ%2fMW5oJD4gFIzhXzeT%0aL6OticI%3d&login_ns=forgot_pwd&career_ns=job%5fapplication&career_job_req_id=3545&jobPipeline=Direct&clientId=jobs2web&_s.crb=6NGiOm0JOUvUq%2fA4pSqTWM0TRw4Uilvreok2A9d%2fBXA%3d
+              - paragraph
+              - heading "Not a registered user yet?" [level=2] [ref=f63e65]
+              - generic [ref=f63e66]:
+                - link "Create an account" [ref=f63e67] [cursor=pointer]:
+                  - /url: /career?company=orbisag&site=&lang=en_US&requestParams=b9v3DyEjEOX76p5ma%2bCCzotTIyB42m1R3UqCQRCd%2fElNKSXorleQLM2gi5LCEgoCsZsuvtb9Jl3Z%0adj9nxzSCnqgeInqCuuwFooveodWCPqmFXZZzzsycs%2fvwCWlHUBqIG1EesdLlY%2bH6pyJKZ96entcu%0aX5KQaMKStiJsCsmWWpDjPqHrWx1Oor19mK7COOvPot95hpRTjCOC1YuTWVctTK%2fcZlKmt%2fv4ev7%2b%0asX53lACYRF6%2bwAAMWakVGm6FoyHcQ%2fIbzw5s122OsctQkoIQKfBIQDgM1JwwtVWr1hjyzkoldCOK%0a9G2cTl8J7dDzvvpMRaiVwTi%2feKgIJTMsS0uEWrCyJpj3UqhUK9XqTq1e396oeKVyLcNIRuiOQ%2fpv%0aWkba60iYXycJj1nqKid68VvuJ5px8S4r06TCJ1FyZseHnL7i3CA0QafNUPQ%2fMW5oJD4gFIzhXzeT%0aL6OticI%3d&login_ns=register&career_ns=job%5fapplication&career_job_req_id=3545&jobPipeline=Direct&clientId=jobs2web&_s.crb=6NGiOm0JOUvUq%2fA4pSqTWM0TRw4Uilvreok2A9d%2fBXA%3d
+                - text: to apply for our career opportunities.
+                - paragraph
+  - contentinfo [ref=f63e70]:
+    - generic [ref=f63e71]:
+      - generic:
+        - generic:
+          - list

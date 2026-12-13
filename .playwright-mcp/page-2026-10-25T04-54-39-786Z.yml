@@ -1,0 +1,75 @@
+- generic [ref=f56e2]:
+  - banner [ref=f56e3]:
+    - generic:
+      - link "Skip to main content":
+        - /url: "#content"
+    - navigation "Header" [ref=f56e4]:
+      - generic [ref=f56e6]:
+        - link "Würth Group" [ref=f56e11] [cursor=pointer]:
+          - /url: https://www.wuerth.com/wuerth-group/Career/Career.php
+        - list [ref=f56e15]:
+          - listitem [ref=f56e16]:
+            - button "Language" [ref=f56e17] [cursor=pointer]
+          - listitem [ref=f56e19]:
+            - link "View Profile" [ref=f56e21] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f56e22]:
+            - link "Employee Login" [ref=f56e24] [cursor=pointer]:
+              - /url: javascript:;
+  - main [ref=f56e27]:
+    - search [ref=f56e30]:
+      - generic [ref=f56e31]:
+        - generic [ref=f56e33]:
+          - generic "Search by Keyword" [ref=f56e34]: 
+          - searchbox "Search by Keyword" [ref=f56e35]: Commerce
+        - generic [ref=f56e37]:
+          - generic "Search by Location" [ref=f56e38]: 
+          - searchbox "Search by Location" [ref=f56e39]
+        - button "Search Jobs" [ref=f56e41] [cursor=pointer]
+  - contentinfo [ref=f56e42]:
+    - generic [ref=f56e45]:
+      - list
+    - contentinfo [ref=f56e48]:
+      - navigation "The Würth Group" [ref=f56e49]:
+        - heading "The Würth Group" [level=2] [ref=f56e50]
+        - list [ref=f56e51]:
+          - listitem [ref=f56e52]:
+            - link "Company" [ref=f56e53] [cursor=pointer]:
+              - /url: https://www.wuerth.com/wuerth-group/Company/Company.php
+          - listitem [ref=f56e54]:
+            - link "The boards" [ref=f56e55] [cursor=pointer]:
+              - /url: https://www.wuerth.com/wuerth-group/Company/The-boards/The-boards.php
+          - listitem [ref=f56e56]:
+            - link "Operational units" [ref=f56e57] [cursor=pointer]:
+              - /url: https://www.wuerth.com/wuerth-group/Company/Operational-units/Operational-units.php
+          - listitem [ref=f56e58]:
+            - link "History" [ref=f56e59] [cursor=pointer]:
+              - /url: https://www.wuerth.com/wuerth-group/Company/History/History.php
+      - navigation "Learn more" [ref=f56e60]:
+        - heading "Learn more" [level=2] [ref=f56e61]
+        - list [ref=f56e62]:
+          - listitem [ref=f56e63]:
+            - link "Responsibility" [ref=f56e64] [cursor=pointer]:
+              - /url: https://www.wuerth.com/wuerth-group/responsibility/Engagement.php
+          - listitem [ref=f56e65]:
+            - link "Careers" [ref=f56e66] [cursor=pointer]:
+              - /url: https://www.wuerth.com/wuerth-group/Career/Career.php
+          - listitem [ref=f56e67]:
+            - link "Annual report" [ref=f56e68] [cursor=pointer]:
+              - /url: https://www.wuerth.com/wuerth-group/press/Annual-Report/Annual-report.php
+          - listitem [ref=f56e69]:
+            - link "Newsroom" [ref=f56e70] [cursor=pointer]:
+              - /url: https://news.wuerth.com/
+      - navigation "Information" [ref=f56e71]:
+        - heading "Information" [level=2] [ref=f56e72]
+        - list [ref=f56e73]:
+          - listitem [ref=f56e74]:
+            - link "Imprint" [ref=f56e75] [cursor=pointer]:
+              - /url: https://www.wuerth.com/wuerth-group/Legal/Imprint.php
+          - listitem [ref=f56e76]:
+            - link "Cookies" [ref=f56e77] [cursor=pointer]:
+              - /url: https://www.wuerth.com/wuerth-group/Legal/Cookies.php
+          - listitem [ref=f56e78]:
+            - link "Legal notice" [ref=f56e79] [cursor=pointer]:
+              - /url: https://www.wuerth.com/wuerth-group/Legal/Legal-notice.php
+    - paragraph [ref=f56e82]: © Adolf Würth GmbH & Co. KG

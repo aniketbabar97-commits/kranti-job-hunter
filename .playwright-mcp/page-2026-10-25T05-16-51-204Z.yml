@@ -1,0 +1,326 @@
+- generic [active] [ref=e1]:
+  - region [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e5]:
+        - img "Logo" [ref=e7]
+        - link "Cookiebot von Usercentrics - öffnet in einem neuen Fenster" [ref=e8] [cursor=pointer]:
+          - /url: https://www.cookiebot.com/de/was-steckt-hinter-powered-by-cookiebot/?utm_source=banner_cb&utm_medium=referral&utm_content=v2
+      - tablist [ref=e36]:
+        - tab "Zustimmung" [selected] [ref=e37] [cursor=pointer]
+        - tab "Details" [ref=e38] [cursor=pointer]
+        - tab "Über Cookies" [ref=e39] [cursor=pointer]
+      - tabpanel "Zustimmung" [ref=e41]:
+        - generic [ref=e43]:
+          - heading "Diese Webseite verwendet Cookies" [level=2] [ref=e44]
+          - generic [ref=e45]: Wir verwenden Cookies, um Inhalte und Anzeigen zu personalisieren, Funktionen für soziale Medien anbieten zu können und die Zugriffe auf unsere Webseite zu analysieren. Außerdem geben wir Informationen zu Ihrer Verwendung unserer Webseite an unsere Partner für soziale Medien, Werbung und Analysen weiter. Unsere Partner führen diese Informationen möglicherweise mit weiteren Daten zusammen, die Sie ihnen bereitgestellt haben oder die sie im Rahmen Ihrer Nutzung der Dienste gesammelt haben.
+        - group "Einwilligungsauswahl" [ref=e52]:
+          - generic [ref=e54]:
+            - generic [ref=e55]:
+              - strong [ref=e57]: Notwendig
+              - generic [ref=e58]:
+                - checkbox "Notwendig" [checked] [disabled]
+            - generic [ref=e59]:
+              - strong [ref=e61] [cursor=pointer]: Präferenzen
+              - switch "Präferenzen" [ref=e63] [cursor=pointer]
+            - generic [ref=e64]:
+              - strong [ref=e66] [cursor=pointer]: Statistiken
+              - switch "Statistiken" [ref=e68] [cursor=pointer]
+            - generic [ref=e69]:
+              - strong [ref=e71] [cursor=pointer]: Marketing
+              - switch "Marketing" [ref=e73] [cursor=pointer]
+      - generic [ref=e77]:
+        - button "Nur notwendige Cookies" [ref=e78] [cursor=pointer]
+        - button "Auswahl erlauben" [ref=e79] [cursor=pointer]
+        - button "Cookies zulassen" [ref=e80] [cursor=pointer]
+  - generic [ref=e82]:
+    - link "Mit ORBIS in die Zukunft!" [ref=e83] [cursor=pointer]:
+      - /url: https://www.orbis-group.com/de-de/digitale-zukunft-mit-orbis/
+    - button "Banner ausblenden" [ref=e86] [cursor=pointer]
+  - generic [ref=e90]:
+    - generic [ref=e91]:
+      - generic [ref=e93]:
+        - generic [ref=e94]:
+          - link "ORBIS Blog" [ref=e95] [cursor=pointer]:
+            - /url: https://www.orbis-group.com/de-de/blog/
+          - link "Presse" [ref=e96] [cursor=pointer]:
+            - /url: https://www.orbis-group.com/de-de/presse/
+          - link "Media Center" [ref=e97] [cursor=pointer]:
+            - /url: https://www.orbis-group.com/de-de/media-center/
+          - link "Events" [ref=e98] [cursor=pointer]:
+            - /url: https://www.orbis-group.com/de-de/events/
+          - link "Webinare" [ref=e99] [cursor=pointer]:
+            - /url: https://www.orbis-group.com/de-de/webinare/
+        - generic [ref=e102] [cursor=pointer]:
+          - img "Sprachauswahl deutsch" [ref=e103]
+          - generic [ref=e104]: 
+          - text: 
+        - generic [ref=e107] [cursor=pointer]:
+          - generic [ref=e108]: ORBIS Gruppe
+          - generic [ref=e109]: 
+          - text: 
+      - generic [ref=e110]:
+        - link [ref=e112] [cursor=pointer]:
+          - /url: /de-de/
+          - img "ORBIS Logo" [ref=e113]
+        - generic [ref=e114]:
+          - generic [ref=e115]:
+            - link "Unternehmen " [ref=e116] [cursor=pointer]:
+              - /url: https://www.orbis-group.com/de-de/unternehmen/
+              - generic [ref=e117]: Unternehmen
+              - generic [ref=e118]: 
+            - link "SAP by ORBIS " [ref=e119] [cursor=pointer]:
+              - /url: https://www.orbis-group.com/de-de/sap/
+              - generic [ref=e120]: SAP by ORBIS
+              - generic [ref=e121]: 
+            - link "Microsoft by ORBIS " [ref=e122] [cursor=pointer]:
+              - /url: https://www.orbis-group.com/de-de/microsoft/
+              - generic [ref=e123]: Microsoft by ORBIS
+              - generic [ref=e124]: 
+            - link "Karriere " [ref=e125] [cursor=pointer]:
+              - /url: https://www.orbis-group.com/de-de/karriere/
+              - generic [ref=e126]: Karriere
+              - generic [ref=e127]: 
+          - text:                                     
+          - generic [ref=e128] [cursor=pointer]: 
+          - text: 
+    - text:                                       
+  - generic [ref=e130]:
+    - listbox [ref=e135]:
+      - option [ref=e136]
+    - generic [ref=e142]:
+      - link "Start " [ref=e144] [cursor=pointer]:
+        - /url: https://www.orbis-group.com/de-de/
+      - generic [ref=e145]: Karriere
+    - heading "Karrieremöglichkeiten bei ORBIS" [level=1] [ref=e152]
+    - heading "ORBIS als Arbeitgeber" [level=2] [ref=e160]
+    - generic [ref=e167]:
+      - paragraph [ref=e168]: Du möchtest spannende IT-Projekte im Consulting-Umfeld mit sympathischen Kolleg:innen vorantreiben? Du möchtest smarte Prozesse gestalten und Dich persönlich vernetzen? Dann mache uns zu Deinem Arbeitgeber, werde Teil der ORBIS Gruppe und arbeite von überall für uns oder unsere Tochterunternehmen. Wir begleiten unsere Kunden weltweit durch den digitalen Wandel.
+      - paragraph [ref=e169]: Dabei bauen wir auf die innovativen Lösungen unserer Partner SAP und Microsoft auf oder entwickeln unsere eigenen ORBIS Lösungen.
+    - generic [ref=e173]:
+      - iframe [ref=e178]:
+        - generic [ref=f1e1]:
+          - generic "YouTube Video Player" [ref=f1e3]
+          - generic [ref=f1e5]:
+            - generic:
+              - generic:
+                - generic [ref=f1e6] [cursor=pointer]
+                - button "Play video" [ref=f1e10] [cursor=pointer]
+                - button "Hide player controls" [ref=f1e12] [cursor=pointer]
+                - generic [ref=f1e14]:
+                  - generic [ref=f1e21]:
+                    - generic [ref=f1e22]:
+                      - link "Deine Karriere bei ORBIS" [ref=f1e23] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=uh2mFR07ULg
+                      - link "ORBIS SE" [ref=f1e24] [cursor=pointer]:
+                        - /url: /channel/UC3O-5XqEEvMbvSPCNSSNnBQ
+                    - generic [ref=f1e26]:
+                      - button [ref=f1e27] [cursor=pointer]
+                      - generic [ref=f1e29]:
+                        - generic: ORBIS SE
+                        - generic: 226 subscribers
+                  - generic [ref=f1e30]:
+                    - button "Copy link" [ref=f1e33] [cursor=pointer]
+                    - link "Watch on YouTube" [ref=f1e44] [cursor=pointer]:
+                      - /url: https://www.youtube.com/watch?v=uh2mFR07ULg
+                      - generic [ref=f1e45]: Watch on
+      - paragraph [ref=e184]: ORBIS – Evolving Innovative Minds
+    - generic [ref=e188]:
+      - paragraph [ref=e194]: Als Arbeitgeber stehen wir für Expertise, Kontinuität, Vertrauen und (Eigen-)Verantwortung.
+      - generic [ref=e198] [cursor=pointer]:
+        - generic [ref=e199]:
+          - heading "Dafür steht ORBIS als Arbeitgeber" [level=3] [ref=e201]
+          - img "Dafür steht ORBIS als Arbeitgeber" [ref=e203]
+        - generic [ref=e204]: 
+    - generic [ref=e209]:
+      - generic [ref=e213] [cursor=pointer]:
+        - generic [ref=e214]:
+          - heading "Einsatzbereiche bei ORBIS" [level=3] [ref=e216]
+          - img "Einsatzbereiche bei ORBIS" [ref=e218]
+        - generic [ref=e219]: 
+      - paragraph [ref=e226]: Deine Möglichkeiten in den Bereichen SAP, Microsoft, Sales & Marketing und Internal Services sind vielfältig.
+    - generic [ref=e230]:
+      - paragraph [ref=e236]: Wir bieten Dir Entwicklungsperspektiven, Gemeinschaft, Innovation, Sicherheit und vieles mehr.
+      - generic [ref=e240] [cursor=pointer]:
+        - generic [ref=e241]:
+          - heading "Das bietet ORBIS Dir als Arbeitgeber" [level=3] [ref=e243]
+          - img "Benefits bei ORBIS" [ref=e245]
+        - generic [ref=e246]: 
+    - generic [ref=e251]:
+      - generic [ref=e255] [cursor=pointer]:
+        - generic [ref=e256]:
+          - heading "Gesellschaften der ORBIS Gruppe" [level=3] [ref=e258]
+          - img "Lerne unsere weiteren Gesellschaften kennen." [ref=e260]
+        - generic [ref=e261]: 
+      - paragraph [ref=e268]: Lerne neben der ORBIS SE auch unsere weiteren Gesellschaften kennen.
+    - generic [ref=e272]:
+      - generic [ref=e273]:
+        - heading "Wir sind Top-Arbeitgeber" [level=3] [ref=e275]
+        - paragraph [ref=e277]: Auch 2026 wurden wir wieder u.a. von Focus als Arbeitgeber mit „Top-Karrierechancen“ ausgezeichnet. Zudem haben wir auch auf kununu das „Top-Company 2026“ Siegel inne. Wir freuen uns über unsere Auszeichnungen!
+      - generic [ref=e278]:
+        - generic:
+          - generic:
+            - img "TOP-Arbeitgeber IT-Branche 2026"
+    - heading "Einstiegsmöglichkeiten in die Karriere bei ORBIS" [level=2] [ref=e285]
+    - generic [ref=e289]:
+      - generic [ref=e293] [cursor=pointer]:
+        - generic:
+          - heading "Direkteinstieg" [level=3] [ref=e295]
+          - generic:
+            - generic:
+              - img "Direkteinstieg bei ORBIS"
+        - generic [ref=e296]: 
+      - generic [ref=e301] [cursor=pointer]:
+        - generic:
+          - heading "Trainee" [level=3] [ref=e303]
+          - generic:
+            - generic:
+              - img "Trainee bei ORBIS"
+        - generic [ref=e304]: 
+      - generic [ref=e309] [cursor=pointer]:
+        - generic:
+          - heading "Duales Studium" [level=3] [ref=e311]
+          - generic:
+            - generic:
+              - img "Duales Studium bei ORBIS"
+        - generic [ref=e312]: 
+    - generic [ref=e317]:
+      - generic [ref=e321] [cursor=pointer]:
+        - generic:
+          - heading "Praktikum/ Werkstudententätigkeit" [level=3] [ref=e323]
+          - generic:
+            - generic:
+              - img "Praktikum/Werkstudententätigkeit bei ORBIS"
+        - generic [ref=e324]: 
+      - generic [ref=e329] [cursor=pointer]:
+        - generic:
+          - heading "Ausbildung" [level=3] [ref=e331]
+          - generic:
+            - generic:
+              - img "Ausbildung bei ORBIS"
+        - generic [ref=e332]: 
+      - generic [ref=e337] [cursor=pointer]:
+        - generic:
+          - heading "Bewerbungsprozess" [level=3] [ref=e339]
+          - generic:
+            - generic:
+              - img "Bewerbungsprozess bei ORBIS"
+        - generic [ref=e340]: 
+    - generic [ref=e349] [cursor=pointer]:
+      - heading "Aktuelle Stellenangebote bei ORBIS" [level=3] [ref=e351]
+      - link "Mehr erfahren" [ref=e353]:
+        - /url: https://jobs.orbis.de/?utm_campaign=career
+    - heading "ORBIS4Future" [level=2] [ref=e360]
+    - generic [ref=e365]:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - heading "Unser ORBIS Girl's day" [level=3] [ref=e367] [cursor=pointer]
+              - generic:
+                - generic:
+                  - img "Girls’ Day at ORBIS"
+            - generic [ref=e368] [cursor=pointer]: 
+    - heading "Insights" [level=2] [ref=e376]
+    - generic [ref=e380]:
+      - generic [ref=e384] [cursor=pointer]:
+        - generic:
+          - heading "Events" [level=3] [ref=e386]
+          - generic:
+            - generic:
+              - img "Lerne uns persönlich kennen."
+        - generic [ref=e387]: 
+      - generic [ref=e392] [cursor=pointer]:
+        - generic:
+          - heading "FAQ" [level=3] [ref=e394]
+          - generic:
+            - generic:
+              - img "Antworten zu den häufigsten Fragen"
+        - generic [ref=e395]: 
+  - generic [ref=e397]:
+    - generic [ref=e400]:
+      - generic [ref=e401]:
+        - generic [ref=e402]: ORBIS SE
+        - generic [ref=e403]:
+          - link "Unternehmen" [ref=e405] [cursor=pointer]:
+            - /url: https://www.orbis-group.com/de-de/unternehmen/
+          - link "SAP by ORBIS" [ref=e407] [cursor=pointer]:
+            - /url: https://www.orbis-group.com/de-de/sap/
+          - link "Microsoft by ORBIS" [ref=e409] [cursor=pointer]:
+            - /url: https://www.orbis-group.com/de-de/microsoft/
+      - generic [ref=e410]:
+        - generic [ref=e411]: Social Media
+        - generic [ref=e412]:
+          - generic [ref=e413]:
+            - link " Instagram" [ref=e415] [cursor=pointer]:
+              - /url: https://www.instagram.com/orbis_career/?hl=de
+            - link " YouTube" [ref=e417] [cursor=pointer]:
+              - /url: https://www.youtube.com/@orbisse
+          - generic [ref=e418]:
+            - link " Facebook" [ref=e420] [cursor=pointer]:
+              - /url: https://www.facebook.com/ORBIS.SE
+            - link " Blog" [ref=e422] [cursor=pointer]:
+              - /url: https://www.orbis-group.com/de-de/blog/
+          - link " LinkedIn" [ref=e425] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/orbis-se/
+      - generic [ref=e426]:
+        - generic [ref=e427]: Standorte
+        - generic [ref=e428]:
+          - link "Locations Map":
+            - /url: https://www.orbis-group.com/de-de/ueber-uns/standorte.html
+            - img "Locations Map"
+      - generic [ref=e429]:
+        - generic [ref=e430]: Kontakt
+        - generic [ref=e431]:
+          - generic [ref=e432]:  ORBIS SENell-Breuning-Allee 3-5D-66115 Saarbrücken
+          - generic [ref=e434]:  +49 681 9924-0
+          - generic [ref=e437]:
+            - text: 
+            - link "info(at)orbis.de" [ref=e438] [cursor=pointer]:
+              - /url: javascript:linkTo_UnCryptMailto(%27iwehpk6ejbkWknxeo%3Aza%27);
+    - generic [ref=e440]:
+      - generic [ref=e441]: © 2026 ORBIS SE
+      - generic [ref=e442]:
+        - img "SAP Gold Partner Logo" [ref=e443]
+        - img "Microsoft Solutions Partner Logo" [ref=e444]
+      - generic [ref=e445]:
+        - link "Nutzungsbedingungen" [ref=e446] [cursor=pointer]:
+          - /url: https://www.orbis-group.com/de-de/nutzungsbedingungen.html
+        - link "Impressum" [ref=e447] [cursor=pointer]:
+          - /url: https://www.orbis-group.com/de-de/impressum.html
+        - link "Datenschutz" [ref=e448] [cursor=pointer]:
+          - /url: https://www.orbis-group.com/de-de/datenschutz.html
+        - link "Allgemeine Geschäftsbedingungen" [ref=e449] [cursor=pointer]:
+          - /url: https://www.orbis-group.com/downloads/allgemeine-geschaeftsbedingungen-2026-de-de.pdf
+  - generic [ref=e450]:
+    - link "" [ref=e452] [cursor=pointer]:
+      - /url: https://www.orbis-group.com/de-de/blog/
+    - link "" [ref=e455] [cursor=pointer]:
+      - /url: https://www.facebook.com/ORBIS.SE
+    - link "" [ref=e458] [cursor=pointer]:
+      - /url: https://www.linkedin.com/company/orbis-se/
+    - link "" [ref=e461] [cursor=pointer]:
+      - /url: https://www.instagram.com/orbis_career/?hl=de
+    - generic [ref=e463]:
+      - link "" [ref=e464]:
+        - /url: javascript:void(0)
+      - generic [ref=e466]:
+        - generic [ref=e467]: RUF UNS AN
+        - generic [ref=e473]: "Tel.: +49 681 9924-0"
+    - generic [ref=e479]:
+      - link "" [ref=e480]:
+        - /url: javascript:void(0)
+      - generic [ref=e486]:
+        - generic [ref=e487]: SCHREIBE UNS
+        - paragraph [ref=e490]:
+          - text: "E-Mail:"
+          - link "infohr(at)orbis.de" [ref=e491] [cursor=pointer]:
+            - /url: javascript:linkTo_UnCryptMailto(%27iwehpk6ejbkdnWknxeo%3Aza%27);
+    - generic [ref=e492]:
+      - link "" [ref=e493]:
+        - /url: javascript:void(0)
+      - generic [ref=e499]:
+        - generic [ref=e500]: Jetzt bewerben
+        - paragraph [ref=e503]:
+          - link "https://jobs.orbis.de/" [ref=e504] [cursor=pointer]:
+            - /url: https://jobs.orbis.de/?utm_campaign=career
+  - iframe [aria-hidden] [ref=e505]

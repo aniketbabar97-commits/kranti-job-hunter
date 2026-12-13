@@ -1,0 +1,572 @@
+- generic [active] [ref=f22e1]:
+  - banner "Top bar menu" [ref=f22e2]:
+    - generic:
+      - link "Skip to main content" [ref=f22e3] [cursor=pointer]:
+        - /url: "#start-content"
+      - link [ref=f22e6] [cursor=pointer]:
+        - /url: https://www.cgi.com/en
+        - img "CGI official logo" [ref=f22e7]
+      - button "Access to main navigation" [ref=f22e14] [cursor=pointer]
+  - generic [ref=f22e17]:
+    - banner [ref=f22e18]:
+      - generic [ref=f22e19]:
+        - generic [ref=f22e20]:
+          - heading "Suche" [level=1] [ref=f22e21]
+          - heading "Stellenangebote durchsuchen" [level=2] [ref=f22e22]
+        - img "Careers" [ref=f22e24]
+    - region "Main content" [ref=f22e27]:
+      - generic [ref=f22e36]:
+        - list [ref=f22e38]:
+          - listitem [ref=f22e39]:
+            - link "Profil anlegen | Anmelden" [ref=f22e40] [cursor=pointer]:
+              - /url: xweb.asp?NTKN=c&clid=21001&page=login
+          - listitem [ref=f22e41]:
+            - link "Karriere-Newsletter aktivieren" [ref=f22e42] [cursor=pointer]:
+              - /url: xweb.asp?NTKN=c&clid=21001&page=JobMatchSubscription
+        - generic [ref=f22e46]:
+          - heading "Aktuelle Stellenangebote" [level=3] [ref=f22e47]
+          - generic [ref=f22e50]:
+            - generic [ref=f22e53]:
+              - generic [ref=f22e54]:
+                - text: Suchbegriffe
+                - textbox "Suchbegriffe" [ref=f22e55]
+              - generic [ref=f22e56]:
+                - text: Standort
+                - textbox "Standort" [ref=f22e57]
+              - button [ref=f22e59] [cursor=pointer]:
+                - link "Weitere Suchkriterien " [ref=f22e60]:
+                  - /url: "#"
+              - button "Suche" [ref=f22e61] [cursor=pointer]
+            - generic [ref=f22e62]:
+              - generic [ref=f22e63]: Suchergebnisse (3036)
+              - table [ref=f22e65]:
+                - rowgroup [ref=f22e66]:
+                  - row [ref=f22e67]:
+                    - columnheader [ref=f22e68]:
+                      - link "Stellen ID" [ref=f22e69] [cursor=pointer]:
+                        - /url: javascript:sortby('jobid ')
+                    - columnheader [ref=f22e70]:
+                      - link "Title" [ref=f22e71] [cursor=pointer]:
+                        - /url: javascript:sortby('title ')
+                    - columnheader [ref=f22e72]:
+                      - link "Kategorie" [ref=f22e73] [cursor=pointer]:
+                        - /url: javascript:sortby('categoryname ')
+                    - columnheader [ref=f22e74]:
+                      - link "Standort" [ref=f22e75] [cursor=pointer]:
+                        - /url: javascript:sortby('cityname ')
+                    - columnheader [ref=f22e76]:
+                      - link "Land" [ref=f22e77] [cursor=pointer]:
+                        - /url: javascript:sortby('CountryName ')
+                - rowgroup [ref=f22e78]:
+                  - row [ref=f22e79]:
+                    - cell [ref=f22e80]:
+                      - link "J1026-1958" [ref=f22e81] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1958&BRID=1343562&lang=4
+                    - cell "Senior Cloud Architect" [ref=f22e82]
+                    - cell "Architektur" [ref=f22e83]
+                    - cell "Lafayette" [ref=f22e84]
+                    - cell "United States" [ref=f22e85]
+                  - row [ref=f22e86]:
+                    - cell [ref=f22e87]:
+                      - link "J1026-2173" [ref=f22e88] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2173&BRID=1343559&lang=4
+                    - cell "Senior Informatica ETL Developer (AWS)" [ref=f22e89]
+                    - cell "Softwareentwicklung / Programmierung" [ref=f22e90]
+                    - cell "Lafayette" [ref=f22e91]
+                    - cell "United States" [ref=f22e92]
+                  - row [ref=f22e93]:
+                    - cell [ref=f22e94]:
+                      - link "J0926-2101" [ref=f22e95] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-2101&BRID=1335910&lang=4
+                    - cell "DevOps Consultant - Kubernetes/Azure/Openshift" [ref=f22e96]
+                    - cell "Projektmanagement" [ref=f22e97]
+                    - cell "Halifax, Fredericton, Moncton, St. Johns, Stratford" [ref=f22e98]
+                    - cell "Kanada" [ref=f22e99]
+                  - row [ref=f22e100]:
+                    - cell [ref=f22e101]:
+                      - link "J0926-0903" [ref=f22e102] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-0903&BRID=1332024&lang=4
+                    - cell "Senior UX Designer" [ref=f22e103]
+                    - cell "Digital Customer Experience" [ref=f22e104]
+                    - cell "Halifax, Moncton" [ref=f22e105]
+                    - cell "Kanada" [ref=f22e106]
+                  - row [ref=f22e107]:
+                    - cell [ref=f22e108]:
+                      - link "J1026-2180" [ref=f22e109] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2180&BRID=1343553&lang=4
+                    - cell "Data Engineer" [ref=f22e110]
+                    - cell "Softwareentwicklung / Programmierung" [ref=f22e111]
+                    - cell "Remote" [ref=f22e112]
+                    - cell "United States" [ref=f22e113]
+                  - row [ref=f22e114]:
+                    - cell [ref=f22e115]:
+                      - link "J1026-1984" [ref=f22e116] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1984&BRID=1343552&lang=4
+                    - cell "Android DevOps Engineer" [ref=f22e117]
+                    - cell "Projektmanagement" [ref=f22e118]
+                    - cell "Cary, Burlington, Plano" [ref=f22e119]
+                    - cell "United States" [ref=f22e120]
+                  - row [ref=f22e121]:
+                    - cell [ref=f22e122]:
+                      - link "J1026-1983" [ref=f22e123] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1983&BRID=1343551&lang=4
+                    - cell "iOS DevOps Engineer" [ref=f22e124]
+                    - cell "Projektmanagement" [ref=f22e125]
+                    - cell "Cary, Burlington, Plano" [ref=f22e126]
+                    - cell "United States" [ref=f22e127]
+                  - row [ref=f22e128]:
+                    - cell [ref=f22e129]:
+                      - link "J1026-2211" [ref=f22e130] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2211&BRID=1343549&lang=4
+                    - cell "ICON Payments Experienced Candidate 6+" [ref=f22e131]
+                    - cell "Softwareentwicklung / Programmierung" [ref=f22e132]
+                    - cell "Hyderabad" [ref=f22e133]
+                    - cell "Indien" [ref=f22e134]
+                  - row [ref=f22e135]:
+                    - cell [ref=f22e136]:
+                      - link "J1026-2212" [ref=f22e137] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2212&BRID=1343548&lang=4
+                    - cell "ICON Payments Experienced Candidate 6+" [ref=f22e138]
+                    - cell "Softwareentwicklung / Programmierung" [ref=f22e139]
+                    - cell "Hyderabad" [ref=f22e140]
+                    - cell "Indien" [ref=f22e141]
+                  - row [ref=f22e142]:
+                    - cell [ref=f22e143]:
+                      - link "J1026-2213" [ref=f22e144] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2213&BRID=1343546&lang=4
+                    - cell "BSA/Scrum Master with Mobile Banking Experience" [ref=f22e145]
+                    - cell "Business Analyse (funktional und technisch)" [ref=f22e146]
+                    - cell "Hyderabad" [ref=f22e147]
+                    - cell "Indien" [ref=f22e148]
+                  - row [ref=f22e149]:
+                    - cell [ref=f22e150]:
+                      - link "J1026-2251" [ref=f22e151] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2251&BRID=1343522&lang=4
+                    - cell "Conseiller(ère) principal(e) – Gouvernance des TI" [ref=f22e152]
+                    - cell "Geschäftsprozessberatung, Strategie und Digitale Transformation" [ref=f22e153]
+                    - cell "Montréal" [ref=f22e154]
+                    - cell "Kanada" [ref=f22e155]
+                  - row [ref=f22e156]:
+                    - cell [ref=f22e157]:
+                      - link "J1026-1682" [ref=f22e158] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1682&BRID=1342002&lang=4
+                    - cell "Observability Platform Consultant (Datadog/AWS)" [ref=f22e159]
+                    - cell "Softwareentwicklung / Programmierung" [ref=f22e160]
+                    - cell "Halifax, Fredericton, Moncton, St. Johns, Stratford" [ref=f22e161]
+                    - cell "Kanada" [ref=f22e162]
+                  - row [ref=f22e163]:
+                    - cell [ref=f22e164]:
+                      - link "J1026-2242" [ref=f22e165] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2242&BRID=1343498&lang=4
+                    - cell "Adjointe administrative (temporaire)" [ref=f22e166]
+                    - cell "Verwaltung" [ref=f22e167]
+                    - cell "Saguenay-Lac-St-Jean" [ref=f22e168]
+                    - cell "Kanada" [ref=f22e169]
+                  - row [ref=f22e170]:
+                    - cell [ref=f22e171]:
+                      - link "J0926-0787" [ref=f22e172] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-0787&BRID=1332467&lang=4
+                    - cell "Senior Full Stack Data Engineer" [ref=f22e173]
+                    - cell "Architektur" [ref=f22e174]
+                    - cell "St Louis" [ref=f22e175]
+                    - cell "United States" [ref=f22e176]
+                  - row [ref=f22e177]:
+                    - cell [ref=f22e178]:
+                      - link "J0726-0661" [ref=f22e179] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0726-0661&BRID=1314880&lang=4
+                    - cell "EDI EDIFECS Application Developer" [ref=f22e180]
+                    - cell "Softwareentwicklung / Programmierung" [ref=f22e181]
+                    - cell "Any" [ref=f22e182]
+                    - cell "United States" [ref=f22e183]
+                  - row [ref=f22e184]:
+                    - cell [ref=f22e185]:
+                      - link "J1026-2241" [ref=f22e186] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2241&BRID=1343496&lang=4
+                    - cell "Data Analyst (F/H)" [ref=f22e187]
+                    - cell "Softwareentwicklung / Programmierung" [ref=f22e188]
+                    - cell "Rabat/Casablanca" [ref=f22e189]
+                    - cell "Marokko" [ref=f22e190]
+                  - row [ref=f22e191]:
+                    - cell [ref=f22e192]:
+                      - link "J1026-2240" [ref=f22e193] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2240&BRID=1343494&lang=4
+                    - cell "Data Engineer Confirmé (F/H)" [ref=f22e194]
+                    - cell "Softwareentwicklung / Programmierung" [ref=f22e195]
+                    - cell "Rabat/Casablanca" [ref=f22e196]
+                    - cell "Marokko" [ref=f22e197]
+                  - row [ref=f22e198]:
+                    - cell [ref=f22e199]:
+                      - link "J1026-1406" [ref=f22e200] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1406&BRID=1341572&lang=4
+                    - cell "Project Manager" [ref=f22e201]
+                    - cell "Projektmanagement" [ref=f22e202]
+                    - cell "Halifax, Bedford" [ref=f22e203]
+                    - cell "Kanada" [ref=f22e204]
+                  - row [ref=f22e205]:
+                    - cell [ref=f22e206]:
+                      - link "J1026-2143" [ref=f22e207] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2143&BRID=1343492&lang=4
+                    - cell "Sr. IOS Mobile Developer" [ref=f22e208]
+                    - cell "Softwareentwicklung / Programmierung" [ref=f22e209]
+                    - cell "Cary" [ref=f22e210]
+                    - cell "United States" [ref=f22e211]
+                  - row [ref=f22e212]:
+                    - cell [ref=f22e213]:
+                      - link "J1026-2239" [ref=f22e214] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2239&BRID=1343491&lang=4
+                    - cell "Security Risk Analyst - Space Projects" [ref=f22e215]
+                    - cell "Cyber Security" [ref=f22e216]
+                    - cell "Randstad" [ref=f22e217]
+                    - cell "Niederlande" [ref=f22e218]
+                  - row [ref=f22e219]:
+                    - cell [ref=f22e220]:
+                      - link "J1026-2175" [ref=f22e221] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2175&BRID=1343483&lang=4
+                    - cell "IT Support Manager - Lead" [ref=f22e222]
+                    - cell "Service Desk / End User Services" [ref=f22e223]
+                    - cell "Chantilly" [ref=f22e224]
+                    - cell "United States" [ref=f22e225]
+                  - row [ref=f22e226]:
+                    - cell [ref=f22e227]:
+                      - link "J1026-2238" [ref=f22e228] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2238&BRID=1343478&lang=4
+                    - cell "Configuration and Data Management (CADM) Lead – Space Galileo" [ref=f22e229]
+                    - cell "Projektmanagement" [ref=f22e230]
+                    - cell "Randstad" [ref=f22e231]
+                    - cell "Niederlande" [ref=f22e232]
+                  - row [ref=f22e233]:
+                    - cell [ref=f22e234]:
+                      - link "J1026-2218" [ref=f22e235] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2218&BRID=1343476&lang=4
+                    - cell "Spécialiste en ingénierie des réseaux" [ref=f22e236]
+                    - cell "Infrastruktur/Cloud" [ref=f22e237]
+                    - cell "Montréal" [ref=f22e238]
+                    - cell "Kanada" [ref=f22e239]
+                  - row [ref=f22e240]:
+                    - cell [ref=f22e241]:
+                      - link "J0326-0557" [ref=f22e242] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0326-0557&BRID=1280106&lang=4
+                    - cell "Expert(e) technique Customer Data Platform F/H" [ref=f22e243]
+                    - cell "Softwareentwicklung / Programmierung" [ref=f22e244]
+                    - cell "Toulouse" [ref=f22e245]
+                    - cell "Frankreich" [ref=f22e246]
+                  - row [ref=f22e247]:
+                    - cell [ref=f22e248]:
+                      - link "J1026-2148" [ref=f22e249] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2148&BRID=1343197&lang=4
+                    - cell "Analyste SAP Sécurité et surveillance" [ref=f22e250]
+                    - cell "ERP/CRM/Tools" [ref=f22e251]
+                    - cell "Sagunenay/Montreal" [ref=f22e252]
+                    - cell "Kanada" [ref=f22e253]
+                  - row [ref=f22e254]:
+                    - cell [ref=f22e255]:
+                      - link "J1026-2147" [ref=f22e256] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2147&BRID=1343212&lang=4
+                    - cell "Développeur SAP Intégration BTP" [ref=f22e257]
+                    - cell "ERP/CRM/Tools" [ref=f22e258]
+                    - cell "Montréal" [ref=f22e259]
+                    - cell "Kanada" [ref=f22e260]
+                  - row [ref=f22e261]:
+                    - cell [ref=f22e262]:
+                      - link "J1026-2237" [ref=f22e263] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2237&BRID=1343470&lang=4
+                    - cell "QKD System Engineer – European Space Programmes" [ref=f22e264]
+                    - cell "Softwareentwicklung / Programmierung" [ref=f22e265]
+                    - cell "Randstad" [ref=f22e266]
+                    - cell "Niederlande" [ref=f22e267]
+                  - row [ref=f22e268]:
+                    - cell [ref=f22e269]:
+                      - link "J0326-0556" [ref=f22e270] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0326-0556&BRID=1280105&lang=4
+                    - cell "Expert(e) technique Customer Data Platform F/H" [ref=f22e271]
+                    - cell "Softwareentwicklung / Programmierung" [ref=f22e272]
+                    - cell "Montpellier" [ref=f22e273]
+                    - cell "Frankreich" [ref=f22e274]
+                  - row [ref=f22e275]:
+                    - cell [ref=f22e276]:
+                      - link "J1026-2146" [ref=f22e277] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2146&BRID=1343236&lang=4
+                    - cell "Développeur SAP HANA" [ref=f22e278]
+                    - cell "ERP/CRM/Tools" [ref=f22e279]
+                    - cell "Saguenay/ Montréal" [ref=f22e280]
+                    - cell "Kanada" [ref=f22e281]
+                  - row [ref=f22e282]:
+                    - cell [ref=f22e283]:
+                      - link "J1026-2236" [ref=f22e284] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2236&BRID=1343469&lang=4
+                    - cell "Director Consulting Expert - Enterprise Innovation & AI" [ref=f22e285]
+                    - cell "Analytics and Emerging Digital Technologies" [ref=f22e286]
+                    - cell "Groningen" [ref=f22e287]
+                    - cell "Niederlande" [ref=f22e288]
+                  - row [ref=f22e289]:
+                    - cell [ref=f22e290]:
+                      - link "J0926-2301" [ref=f22e291] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-2301&BRID=1336695&lang=4
+                    - cell "Change & Communication Strategist" [ref=f22e292]
+                    - cell "Geschäftsprozessberatung, Strategie und Digitale Transformation" [ref=f22e293]
+                    - cell "Toronto" [ref=f22e294]
+                    - cell "Kanada" [ref=f22e295]
+                  - row [ref=f22e296]:
+                    - cell [ref=f22e297]:
+                      - link "J1026-2235" [ref=f22e298] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2235&BRID=1343468&lang=4
+                    - cell "Cards / Payments specialist" [ref=f22e299]
+                    - cell "Business Analyse (funktional und technisch)" [ref=f22e300]
+                    - cell "Brussels" [ref=f22e301]
+                    - cell "Belgien" [ref=f22e302]
+                  - row [ref=f22e303]:
+                    - cell [ref=f22e304]:
+                      - link "J1026-2234" [ref=f22e305] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2234&BRID=1343467&lang=4
+                    - cell "Context Engineer - Business Functional Analyst Banking (m/w/d)" [ref=f22e306]
+                    - cell "Business Analyse (funktional und technisch)" [ref=f22e307]
+                    - cell "Eschborn" [ref=f22e308]
+                    - cell "Deutschland" [ref=f22e309]
+                  - row [ref=f22e310]:
+                    - cell [ref=f22e311]:
+                      - link "J1026-2233" [ref=f22e312] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2233&BRID=1343466&lang=4
+                    - cell "Medior/Senior | Dynamics 365, .NET, Azure & Power Platform - Overheid, Zorg en Welzijn" [ref=f22e313]
+                    - cell "Softwareentwicklung / Programmierung" [ref=f22e314]
+                    - cell "Randstad" [ref=f22e315]
+                    - cell "Niederlande" [ref=f22e316]
+                  - row [ref=f22e317]:
+                    - cell [ref=f22e318]:
+                      - link "J1026-2230" [ref=f22e319] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2230&BRID=1343465&lang=4
+                    - cell "Value Engineer - GenAI Engineer Banking (m/w/d)" [ref=f22e320]
+                    - cell "Softwareentwicklung / Programmierung" [ref=f22e321]
+                    - cell "Eschborn" [ref=f22e322]
+                    - cell "Deutschland" [ref=f22e323]
+                  - row [ref=f22e324]:
+                    - cell [ref=f22e325]:
+                      - link "J1026-2229" [ref=f22e326] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2229&BRID=1343464&lang=4
+                    - cell "Director Consulting Expert - AI Assisted Software Engineering" [ref=f22e327]
+                    - cell "Analytics and Emerging Digital Technologies" [ref=f22e328]
+                    - cell "Randstad" [ref=f22e329]
+                    - cell "Niederlande" [ref=f22e330]
+                  - row [ref=f22e331]:
+                    - cell [ref=f22e332]:
+                      - link "J1026-1884" [ref=f22e333] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1884&BRID=1343438&lang=4
+                    - cell "Senior Python Developer" [ref=f22e334]
+                    - cell "Softwareentwicklung / Programmierung" [ref=f22e335]
+                    - cell "Toronto" [ref=f22e336]
+                    - cell "Kanada" [ref=f22e337]
+                  - row [ref=f22e338]:
+                    - cell [ref=f22e339]:
+                      - link "J1026-1783" [ref=f22e340] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1783&BRID=1343437&lang=4
+                    - cell "Systems Analyst" [ref=f22e341]
+                    - cell "Business Analyse (funktional und technisch)" [ref=f22e342]
+                    - cell "Cary" [ref=f22e343]
+                    - cell "United States" [ref=f22e344]
+                  - row [ref=f22e345]:
+                    - cell [ref=f22e346]:
+                      - link "J1026-1378" [ref=f22e347] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1378&BRID=1343409&lang=4
+                    - cell "Trade Settlement and Private Wealth Manager" [ref=f22e348]
+                    - cell "Service Desk / End User Services" [ref=f22e349]
+                    - cell "Toronto" [ref=f22e350]
+                    - cell "Kanada" [ref=f22e351]
+                  - row [ref=f22e352]:
+                    - cell [ref=f22e353]:
+                      - link "J0926-0820" [ref=f22e354] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-0820&BRID=1335712&lang=4
+                    - cell "Business Systems Analyst" [ref=f22e355]
+                    - cell "Geschäftsprozessberatung, Strategie und Digitale Transformation" [ref=f22e356]
+                    - cell "Taguig" [ref=f22e357]
+                    - cell "Philippinen" [ref=f22e358]
+                  - row [ref=f22e359]:
+                    - cell [ref=f22e360]:
+                      - link "J1026-2217" [ref=f22e361] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2217&BRID=1343408&lang=4
+                    - cell "Intent Lead - IT-Projektleiter Banking (m/w/d)" [ref=f22e362]
+                    - cell "Projektmanagement" [ref=f22e363]
+                    - cell "Eschborn" [ref=f22e364]
+                    - cell "Deutschland" [ref=f22e365]
+                  - row [ref=f22e366]:
+                    - cell [ref=f22e367]:
+                      - link "J1026-1290" [ref=f22e368] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1290&BRID=1343406&lang=4
+                    - cell "Lead Software Engineer- Automation\\Dashboards" [ref=f22e369]
+                    - cell "Cyber Security" [ref=f22e370]
+                    - cell "Bangalore" [ref=f22e371]
+                    - cell "Indien" [ref=f22e372]
+                  - row [ref=f22e373]:
+                    - cell [ref=f22e374]:
+                      - link "J1026-2108" [ref=f22e375] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2108&BRID=1343404&lang=4
+                    - cell "Business Consultant" [ref=f22e376]
+                    - cell "Geschäftsprozessberatung, Strategie und Digitale Transformation" [ref=f22e377]
+                    - cell "Any - United Kingdom" [ref=f22e378]
+                    - cell "Großbritannien" [ref=f22e379]
+                  - row [ref=f22e380]:
+                    - cell [ref=f22e381]:
+                      - link "J0526-1260" [ref=f22e382] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0526-1260&BRID=1303310&lang=4
+                    - 'cell "Lead System Engineer - Azure/Citrix (L3) (Taleo ID: 25000QAY)" [ref=f22e383]'
+                    - cell "Infrastruktur/Cloud" [ref=f22e384]
+                    - cell "Bangalore" [ref=f22e385]
+                    - cell "Indien" [ref=f22e386]
+                  - row [ref=f22e387]:
+                    - cell [ref=f22e388]:
+                      - link "J1026-2216" [ref=f22e389] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2216&BRID=1343403&lang=4
+                    - cell "Intent & Alignment Lead - IT-Projektleiter Banking (m/w/d)" [ref=f22e390]
+                    - cell "Projektmanagement" [ref=f22e391]
+                    - cell "Eschborn" [ref=f22e392]
+                    - cell "Deutschland" [ref=f22e393]
+                  - row [ref=f22e394]:
+                    - cell [ref=f22e395]:
+                      - link "J1026-2199" [ref=f22e396] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2199&BRID=1343401&lang=4
+                    - cell "Software Tester" [ref=f22e397]
+                    - cell "Test/Qualitätssicherung" [ref=f22e398]
+                    - cell "Tallinn/Tartu" [ref=f22e399]
+                    - cell "Estland" [ref=f22e400]
+                  - row [ref=f22e401]:
+                    - cell [ref=f22e402]:
+                      - link "J1026-2012" [ref=f22e403] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2012&BRID=1343400&lang=4
+                    - cell "Team Manager – Service Delivery" [ref=f22e404]
+                    - cell "Management und Leadership Positionen" [ref=f22e405]
+                    - cell "Stockholm" [ref=f22e406]
+                    - cell "Schweden" [ref=f22e407]
+                  - row [ref=f22e408]:
+                    - cell [ref=f22e409]:
+                      - link "J1026-0648" [ref=f22e410] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-0648&BRID=1339443&lang=4
+                    - cell "Account Control Officer" [ref=f22e411]
+                    - cell "Geschäftsprozessberatung, Strategie und Digitale Transformation" [ref=f22e412]
+                    - cell "Taguig" [ref=f22e413]
+                    - cell "Philippinen" [ref=f22e414]
+                  - row [ref=f22e415]:
+                    - cell [ref=f22e416]:
+                      - link "J1026-2207" [ref=f22e417] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2207&BRID=1343398&lang=4
+                    - cell "Context & Orchestration Architect - AI Architect Banking (m/w/d)" [ref=f22e418]
+                    - cell "Architektur" [ref=f22e419]
+                    - cell "Eschborn" [ref=f22e420]
+                    - cell "Deutschland" [ref=f22e421]
+                  - row [ref=f22e422]:
+                    - cell [ref=f22e423]:
+                      - link "J0926-0745" [ref=f22e424] [cursor=pointer]:
+                        - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-0745&BRID=1335447&lang=4
+                    - cell "Senior Software Engineer - Power Apps Engineer (M365)" [ref=f22e425]
+                    - cell "Softwareentwicklung / Programmierung" [ref=f22e426]
+                    - cell "Bangalore" [ref=f22e427]
+                    - cell "Indien" [ref=f22e428]
+              - generic [ref=f22e429]:
+                - text: Seite 1 von 61
+                - link "Weitere Job-Vorschläge" [ref=f22e430] [cursor=pointer]:
+                  - /url: javascript:gotopage(2)
+    - contentinfo [ref=f22e431]:
+      - generic [ref=f22e433]:
+        - generic [ref=f22e436]:
+          - heading "Fragen? Gerne helfen wir weiter." [level=2] [ref=f22e437]
+          - link "Kontakt" [ref=f22e439] [cursor=pointer]:
+            - /url: https://www.cgi.com/de/de/kontakt
+        - generic [ref=f22e442]:
+          - generic [ref=f22e444]:
+            - img "CGI official logo" [ref=f22e446]
+            - heading "Insights you can act on" [level=2] [ref=f22e452]
+            - paragraph [ref=f22e453]: CGI wurde 1976 gegründet und gehört zu den größten Unternehmen für IT und Business Consulting weltweit. Wir kennen Ihre Branche, handeln ergebnisorientiert und helfen Ihnen so, den ROI zu steigern.
+            - paragraph [ref=f22e454]: © 2026 CGI Inc.
+          - generic [ref=f22e455]:
+            - heading "Unternehmen" [level=2] [ref=f22e456]
+            - navigation [ref=f22e458]:
+              - heading "Useful links GERMANY" [level=2] [ref=f22e459]
+              - list [ref=f22e460]:
+                - listitem [ref=f22e461]:
+                  - link "Über uns" [ref=f22e462] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/unternehmen
+                - listitem [ref=f22e463]:
+                  - link "Verantwortung" [ref=f22e464] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/verantwortung
+                - listitem [ref=f22e465]:
+                  - link "Management" [ref=f22e466] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/management-team-deutschland
+                - listitem [ref=f22e467]:
+                  - link "Standorte" [ref=f22e468] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/Lokationen
+                - listitem [ref=f22e469]:
+                  - link "Allianzen" [ref=f22e470] [cursor=pointer]:
+                    - /url: https://www.cgi.com/en/alliances
+                - listitem [ref=f22e471]:
+                  - link "Merger" [ref=f22e472] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/merger
+          - generic [ref=f22e473]:
+            - heading "Mediathek" [level=2] [ref=f22e474]
+            - navigation [ref=f22e476]:
+              - heading "Library Links GERMANY" [level=2] [ref=f22e477]
+              - list [ref=f22e478]:
+                - listitem [ref=f22e479]:
+                  - link "Aktuelles" [ref=f22e480] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter
+                - listitem [ref=f22e481]:
+                  - link "Artikel" [ref=f22e482] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/articles
+                - listitem [ref=f22e483]:
+                  - link "Blogs" [ref=f22e484] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/blogs
+                - listitem [ref=f22e485]:
+                  - link "Events" [ref=f22e486] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/events
+                - listitem [ref=f22e487]:
+                  - link "Podcasts" [ref=f22e488] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/podcasts
+                - listitem [ref=f22e489]:
+                  - link "Presse" [ref=f22e490] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/press-releases
+                - listitem [ref=f22e491]:
+                  - link "Standpunkt" [ref=f22e492] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/standpunkte
+          - generic [ref=f22e493]:
+            - heading "Rechtliches" [level=2] [ref=f22e494]
+            - navigation [ref=f22e496]:
+              - heading "Legal GERMANY" [level=2] [ref=f22e497]
+              - list [ref=f22e498]:
+                - listitem [ref=f22e499]:
+                  - link "Beschwerden/Hinweise" [ref=f22e500] [cursor=pointer]:
+                    - /url: https://app.convercent.com/de-de/Anonymous/IssueIntake/LandingPage/c430ea19-76ad-e911-a96a-000d3ab9f062?_=1571951870663
+                - listitem [ref=f22e501]:
+                  - link "Compliance" [ref=f22e502] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/verantwortung/unternehmensfuehrung
+                - listitem [ref=f22e503]:
+                  - link "Datenschutz" [ref=f22e504] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/datenschutz
+                - listitem [ref=f22e505]:
+                  - link "Impressum" [ref=f22e506] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/impressum
+                - listitem [ref=f22e507]:
+                  - link "Cookie-Einstellungen" [ref=f22e508] [cursor=pointer]
+          - generic [ref=f22e509]:
+            - generic [ref=f22e513]:
+              - heading "CGI abonnieren" [level=2] [ref=f22e514]
+              - heading "Wir informieren Sie" [level=3] [ref=f22e515]
+              - link "Abonnieren" [ref=f22e516] [cursor=pointer]:
+                - /url: https://www.cgi.com/de/de/content-subscription
+            - generic [ref=f22e517]:
+              - heading "Folgen Sie uns" [level=2] [ref=f22e518]
+              - navigation [ref=f22e520]:
+                - heading "Social Media GERMANY" [level=2] [ref=f22e521]
+                - generic [ref=f22e522]:
+                  - list:
+                    - listitem [ref=f22e523]:
+                      - link " Xing" [ref=f22e524] [cursor=pointer]:
+                        - /url: https://www.xing.com/companies/cgi
+                    - listitem [ref=f22e525]:
+                      - link " LinkedIn" [ref=f22e526] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/cgi/?originalSubdomain=de
+                    - listitem [ref=f22e527]:
+                      - link " Twitter" [ref=f22e528] [cursor=pointer]:
+                        - /url: https://twitter.com/cgi_de?lang=de
+                    - listitem [ref=f22e529]:
+                      - link " Facebook" [ref=f22e530] [cursor=pointer]:
+                        - /url: https://www.facebook.com/CGIDeutschland/
+                    - listitem [ref=f22e531]:
+                      - link " Youtube" [ref=f22e532] [cursor=pointer]:
+                        - /url: https://www.youtube.com/channel/UCGQHK_7t782ivIcar8PIsTw
+  - text: 

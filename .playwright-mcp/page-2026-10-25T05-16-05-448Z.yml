@@ -1,0 +1,282 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - link "Phoenix Contact" [ref=e4] [cursor=pointer]:
+        - /url: /de-de/
+        - img "Phoenix Contact"
+      - generic [ref=e5]:
+        - text:  
+        - list "Secondary Navigation" [ref=e6]:
+          - listitem [ref=e7]:
+            - generic [ref=e9]:
+              - textbox "Suchen" [ref=e10]
+              - button "Suchen" [ref=e11] [cursor=pointer]
+          - listitem [ref=e14]:
+            - generic "Deutschland" [ref=e17] [cursor=pointer]: 
+          - listitem [ref=e19]:
+            - link " Anmelden" [ref=e21] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e22]: 
+              - strong [ref=e23]: Anmelden
+          - listitem [ref=e24]:
+            - link [ref=e25] [cursor=pointer]:
+              - /url: /product/comparison?_realm=de&_locale=de-DE
+              - generic [ref=e26]:
+                - generic [aria-hidden] [ref=e27]: "0"
+                - tooltip "Keine Produkte im Produktvergleich"
+          - listitem [ref=e31]:
+            - link "Keine Produkte im Warenkorb" [ref=e33] [cursor=pointer]:
+              - /url: /de-de/warenkorb
+              - generic [ref=e34]:
+                - generic [aria-hidden] [ref=e35]: "0"
+                - tooltip "Keine Produkte im Warenkorb"
+      - navigation [ref=e40]:
+        - list "Main Navigation" [ref=e41]:
+          - listitem [ref=e42]:
+            - generic [ref=e43]:
+              - link "Produkte" [ref=e44] [cursor=pointer]:
+                - /url: "#"
+              - text: 
+          - listitem [ref=e45]:
+            - generic [aria-hidden] [ref=e46]:
+              - link [ref=e47] [cursor=pointer]:
+                - /url: /de-de/industrien
+                - text: Industrien & Applikationen
+              - text: 
+          - listitem [ref=e48]:
+            - generic [aria-hidden] [ref=e49]:
+              - link [ref=e50] [cursor=pointer]:
+                - /url: /de-de/unternehmen
+                - text: Unternehmen
+              - text: 
+          - listitem [ref=e51]:
+            - generic [aria-hidden] [ref=e52]:
+              - link [ref=e53] [cursor=pointer]:
+                - /url: /de-de/karriere
+                - text: Karriere
+              - text: 
+          - listitem [ref=e54]:
+            - generic [aria-hidden] [ref=e55]:
+              - link [ref=e56] [cursor=pointer]:
+                - /url: /de-de/events-und-news
+                - text: Events & News
+              - text: 
+          - listitem [ref=e57]:
+            - generic [aria-hidden] [ref=e58]:
+              - link [ref=e59] [cursor=pointer]:
+                - /url: /de-de/service-und-support
+                - text: Service & Support
+              - text: 
+          - listitem [ref=e60]:
+            - generic [ref=e61]:
+              - link "Mein Phoenix Contact" [ref=e62] [cursor=pointer]:
+                - /url: /de-de/mein-phoenix-contact
+              - text: 
+    - generic [ref=e63]:
+      - generic [ref=e64]: 
+      - paragraph [ref=e67]:
+        - text: Die Inhalte, die Sie sich ansehen, sind maßgeschneidert für Deutschland.
+        - link "Inhalte für Indien ansehen" [ref=e68] [cursor=pointer]:
+          - /url: https://www.phoenixcontact.com/en-in/
+        - text: "|"
+        - link "Anderes Land auswählen" [ref=e69] [cursor=pointer]:
+          - /url: https://www.phoenixcontact.com/de-de/sprach-und-landerauswahl
+      - link "" [ref=e70] [cursor=pointer]:
+        - /url: "#"
+  - main [ref=e72]:
+    - list [ref=e75]:
+      - listitem [ref=e76]:
+        - link "Startseite" [ref=e77] [cursor=pointer]:
+          - /url: /de-de/
+      - listitem [ref=e78]:  Ihre Karriere bei Phoenix Contact
+    - generic [ref=e81]:
+      - generic [ref=e82]:
+        - heading "Ihre Karriere bei Phoenix Contact" [level=1] [ref=e83]
+        - generic [ref=e84]: Werden Sie Teil unseres Teams und lassen Sie uns gemeinsam die Zukunft gestalten.
+        - link "Jobs entdecken" [ref=e87] [cursor=pointer]:
+          - /url: /de-de/karriere/jobboerse
+      - img "Starten Sie Ihre Karriere bei Phoenix Contact" [ref=e89]
+    - generic [ref=e92]:
+      - heading "Sie möchten etwas bewirken? Wir auch!" [level=2] [ref=e93]
+      - paragraph [ref=e94]: "Wir leben Teamwork und verfolgen ein gemeinsames Ziel: Wir bereiten den Weg für die All Electric Society. Bei uns wartet eine Vielzahl an spannenden Arbeitsbereichen und Projekten darauf, durch Sie und Ihre Ideen verstärkt zu werden. Lassen Sie uns gemeinsam Ihren perfekten Platz finden und eine nachhaltige Welt gestalten."
+    - link "Erfahren Sie mehr über uns als Arbeitgeber" [ref=e99] [cursor=pointer]:
+      - /url: /de-de/karriere/phoenix-contact-arbeitgeber
+      - text:  Erfahren Sie mehr über uns als Arbeitgeber
+    - generic [ref=e100]:
+      - heading "Einstiegsmöglichkeiten" [level=2] [ref=e103]
+      - generic [ref=e104]:
+        - generic [ref=e106]:
+          - img "Einstiegsmöglichkeiten für Schülerinnen und Schüler bei Phoenix Contact" [ref=e108]
+          - generic [ref=e109]: Schülerinnen und Schüler
+          - generic [ref=e110]: Mehr erfahren
+          - link "Mehr erfahren" [ref=e111] [cursor=pointer]:
+            - /url: /de-de/karriere/schuelerinnen-schueler
+        - generic [ref=e113]:
+          - img "Einstiegsmöglichkeiten für Studierende bei Phoenix Contact" [ref=e115]
+          - generic [ref=e116]: Studierende
+          - generic [ref=e117]: Mehr erfahren
+          - link "Mehr erfahren" [ref=e118] [cursor=pointer]:
+            - /url: /de-de/karriere/studierende
+        - generic [ref=e120]:
+          - img "Direkteinstieg bei Phoenix Contact" [ref=e122]
+          - generic [ref=e123]: Fach- und Führungskräfte, Absolventinnen und Absolventen
+          - generic [ref=e124]: Mehr erfahren
+          - link "Mehr erfahren" [ref=e125] [cursor=pointer]:
+            - /url: /de-de/karriere/fach-fuehrungskraefte
+    - generic [ref=e127]:
+      - generic [ref=e129]:
+        - img "Die Benefits bei Phoenix Contact" [ref=e131]
+        - generic [ref=e132]: Benefits
+        - generic [ref=e133]: Mehr erfahren
+        - link "Mehr erfahren" [ref=e134] [cursor=pointer]:
+          - /url: /de-de/karriere/benefits
+      - generic [ref=e136]:
+        - img "Die Standorte von Phoenix Contact" [ref=e138]
+        - generic [ref=e139]: Standorte
+        - generic [ref=e140]: Mehr erfahren
+        - link "Mehr erfahren" [ref=e141] [cursor=pointer]:
+          - /url: /de-de/karriere/standorte
+    - generic [ref=e142]:
+      - heading "Was unsere Produkte und Lösungen leisten" [level=2] [ref=e145]
+      - generic [ref=e146]:
+        - generic [ref=e147]:
+          - img "Mitarbeiter arbeitet in der Produktion und hält ein Produktionsteil in den Händen" [ref=e149]
+          - img "Mitarbeiter arbeitet in der Produktion und hält ein Produktionsteil in den Händen" [ref=e151]
+          - img "Mitarbeiter arbeitet in der Produktion und hält ein Produktionsteil in den Händen" [ref=e153]
+          - img "Mitarbeiter arbeitet in der Produktion und hält ein Produktionsteil in den Händen" [ref=e155]
+          - img "Mitarbeiter arbeitet in der Produktion und hält ein Produktionsteil in den Händen" [ref=e157]
+        - generic [ref=e159]:
+          - generic [ref=e160]:
+            - generic [ref=e161] [cursor=pointer]:
+              - generic [ref=e162]: Elektroautos in wenigen Minuten laden
+              - generic [ref=e163]: 
+            - generic [ref=e165]:
+              - paragraph
+              - paragraph [ref=e166]: Tanken Sie noch oder laden Sie schon? Mit unserer High Power Charging Technology (HPC) ist das Laden des Elektromobils nur noch eine Sache von Minuten. Innerhalb von drei bis fünf Minuten kann der Akku für eine Reichweite von 100 Kilometern aufgeladen werden. Gerade mal genug Zeit, um einen Kaffee zu holen.
+              - paragraph
+          - generic [ref=e167]:
+            - generic [ref=e168] [cursor=pointer]:
+              - generic [ref=e169]: Datenübertragung im Tunnel
+              - generic [ref=e170]: 
+            - generic [ref=e171]:
+              - paragraph
+              - paragraph [ref=e172]: Schon mal mit dem Auto vor einem gesperrten Tunnel gestanden? Dann war das nicht der Cholfirst-Tunnel in der Schweiz. Über unsere Managed Ethernet Switches werden dort Daten zwischen den Verkehrseinrichtungen und der Leittechnik übertragen. Dazu gehören z. B. Wechselsignale, die bei einer Tunnelsperrung die Fahrzeuge zum nächstmöglichen Anschluss umleiten.
+              - paragraph
+          - generic [ref=e173]:
+            - generic [ref=e174] [cursor=pointer]:
+              - generic [ref=e175]: Die Messung von Blitzen am Burj Khalifa
+              - generic [ref=e176]: 
+            - generic [ref=e177]:
+              - paragraph
+              - paragraph [ref=e178]: Kennen Sie das höchste Gebäude der Welt? Im Burj Khalifa in Dubai ist ein Blitzmesssystem aus unserem Haus verbaut. Damit erfasst der Betreiber die Blitze, die in die Blitzfangstange – den höchsten Punkt des Gebäudes – einschlagen. Im Anschluss kann er diese dann auswerten. So kann permanent überwacht werden, ob das Gebäude beschädigt wurde oder ob das Blitzschutzsystem noch einwandfrei funktioniert.
+              - paragraph
+          - generic [ref=e179]:
+            - generic [ref=e180] [cursor=pointer]:
+              - generic [ref=e181]: Effizientes Gebäudemanagement mit Emalytics
+              - generic [ref=e182]: 
+            - generic [ref=e183]:
+              - paragraph
+              - paragraph [ref=e184]: "Von Daten und Salaten: Curry-Quinoa-Salat, getrocknete Tomaten oder soll es doch lieber der klassische Kartoffelsalat sein? Für ihre Feinkostsalate und Antipasti ist die Heinrich Kühlmann GmbH & Co. KG bekannt. Damit alle Liegenschaften nachhaltig und wirtschaftlich betrieben werden, setzt das Unternehmen das Gebäudemanagementsystem Emalytics ein. Die IoT-Lösung sorgt für einen transparenten und effizienten Betrieb."
+              - paragraph
+          - generic [ref=e185]:
+            - generic [ref=e186] [cursor=pointer]:
+              - generic [ref=e187]: Datensammlung bei Ricola
+              - generic [ref=e188]: 
+            - generic [ref=e189]:
+              - paragraph
+              - paragraph [ref=e190]: Wenn im Hals ein Kratzen zu verspüren ist, greifen Sie zum berühmten schweizerischen Kräuterbonbon? In der Produktion von Ricola dokumentiert und übermittelt unsere Proficloud relevante Messwerte aus Lager- und Fertigungsprozessen. Dazu gehören z. B. die Temperaturdaten in den verschiedenen Lagerstätten. Diese sind wichtig für die FDA (Food & Drug Administration), die Lebensmittelüberwachungs- und Arzneimittelbehörde der USA.
+              - paragraph
+    - generic [ref=e193]:
+      - heading "Menschen bei Phoenix Contact" [level=2] [ref=e194]
+      - iframe [ref=e197]:
+        - main [ref=f1e3]:
+          - region "Video Player" [ref=f1e5]:
+            - application [ref=f1e6]
+            - generic [ref=f1e9]:
+              - generic:
+                - generic:
+                  - button "Play video"
+                  - generic:
+                    - button "Mute volume"
+                    - generic:
+                      - slider "Volume": "0.7"
+                  - button "Turn fullscreen on"
+              - button "Play video" [ref=f1e11] [cursor=pointer]
+    - generic [ref=e201]:
+      - generic [ref=e202]:
+        - generic [ref=e203]: Phoenix Contact Career Community
+        - generic [ref=e204]: Bleibe up-to-date
+        - paragraph [ref=e206]: Als Teil unserer Career Community erwarten dich spannende Insights aus unserem Phoenix Contact-Universum, Tipps und Tricks zum Thema Karriere und die Möglichkeit, uns zu treffen oder mit uns in Kontakt zu treten.
+        - link "Jetzt vernetzen" [ref=e208] [cursor=pointer]:
+          - /url: /de-de/karriere/career-community
+      - generic [ref=e210]:
+        - img "Die Phoenix Contact Career Community"
+    - generic [ref=e211]:
+      - heading "Kontakt" [level=2] [ref=e212]
+      - heading "Kontaktieren Sie Silvana Kukla und ihr Team" [level=4] [ref=e213]
+      - generic [ref=e214]:
+        - generic [ref=e216]:
+          - img "Mitarbeitern lächelt in die Kamera" [ref=e219]
+          - generic [ref=e220]:
+            - strong [ref=e223]: Team Recruiting Services
+            - link " +49 5235 / 343999" [ref=e224] [cursor=pointer]:
+              - /url: tel:+49 5235 / 343999
+              - generic [ref=e225]: 
+              - text: +49 5235 / 343999
+            - link " recruitingservice@phoenixcontact.com" [ref=e226] [cursor=pointer]:
+              - /url: mailto:recruitingservice@phoenixcontact.com
+              - generic [ref=e227]: 
+              - text: recruitingservice@phoenixcontact.com
+        - generic [ref=e228]: „Wir helfen Ihnen gerne bei Fragen zu uns als Arbeitgeber, unseren Stellenangeboten und weiteren Anliegen.“
+    - generic [ref=e231]:
+      - heading "Arbeiten bei einem Top-Arbeitgeber" [level=2] [ref=e234]
+      - generic [ref=e237]:
+        - generic [ref=e238]:
+          - img "Logo Top Company 2025" [ref=e241]
+          - img "Logo Faires Traineeprogramm 2024" [ref=e244]
+          - img "Ecovadis Badge" [ref=e247]
+        - generic [ref=e248] [cursor=pointer]
+        - generic [ref=e249] [cursor=pointer]
+  - contentinfo [ref=e250]:
+    - complementary [ref=e251]:
+      - generic [ref=e252]:
+        - generic [ref=e253]: PHOENIX CONTACT Deutschland GmbH (Vertrieb)Phoenix Contact GmbH & Co. KG (Unternehmenszentrale)
+        - generic [ref=e254]: Flachsmarktstraße 8, D-32825 Blomberg
+        - generic [ref=e255]:
+          - link " Eine Frage stellen" [ref=e256] [cursor=pointer]:
+            - /url: /customer/askquestion?&_locale=de-DE&_realm=de
+            - generic [ref=e257]: 
+            - text: Eine Frage stellen
+          - link " +49 5235 3-12000" [ref=e258] [cursor=pointer]:
+            - /url: tel:+49 5235 3-12000
+            - generic [ref=e259]: 
+            - text: +49 5235 3-12000
+          - link " info@phoenixcontact.de" [ref=e260] [cursor=pointer]:
+            - /url: mailto:info@phoenixcontact.de
+            - generic [ref=e261]: 
+            - text: info@phoenixcontact.de
+    - generic [aria-hidden] [ref=e263]:
+      - generic [ref=e264]:
+        - link [ref=e265] [cursor=pointer]:
+          - /url: /de-de/
+          - text: © 2026 Phoenix Contact
+        - link [ref=e266] [cursor=pointer]:
+          - /url: /de-de/impressum
+          - text: Impressum
+        - link [ref=e267] [cursor=pointer]:
+          - /url: /de-de/rechtliche-hinweise
+          - text: Rechtliche Hinweise
+        - link [ref=e268] [cursor=pointer]:
+          - /url: /de-de/rechtliche-hinweise/datenschutz
+          - text: Datenschutz
+        - link [ref=e269] [cursor=pointer]:
+          - /url: /de-de/hinweisgebersystem
+          - text: Hinweisgebersystem
+        - link [ref=e270] [cursor=pointer]:
+          - /url: /de-de/digital-services-act
+          - text: Digital Services Act
+        - link [ref=e271] [cursor=pointer]:
+          - /url: "#"
+          - text: Privatsphäre Einstellungen
+      - button [ref=e275] [cursor=pointer]: Sagen Sie uns, was Sie denken
+  - text: 

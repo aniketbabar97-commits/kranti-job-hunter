@@ -1,0 +1,60 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - generic [ref=f3e3]:
+      - banner [ref=f3e4]:
+        - generic [ref=f3e5]:
+          - link [ref=f3e7] [cursor=pointer]:
+            - /url: https://www.team-neusta.de/
+            - img "Jobs | team neusta Karriereportal" [ref=f3e8]
+          - button "Sprache wählen" [ref=f3e11] [cursor=pointer]:
+            - img "de" [ref=f3e12]
+      - main [ref=f3e16]:
+        - img "Jobs | team neusta Karriereportal" [ref=f3e18]
+        - heading "Offene Stellen" [level=1] [ref=f3e22]
+        - generic [ref=f3e25]:
+          - generic [ref=f3e27]:
+            - textbox "Search" [ref=f3e30]:
+              - /placeholder: Suchen
+            - button "Suchen" [ref=f3e31] [cursor=pointer]
+          - generic [ref=f3e33]:
+            - button "Erweiterte Suche" [expanded] [ref=f3e34] [cursor=pointer]
+            - generic:
+              - heading "Erweiterte Suche" [level=2]
+            - region "Erweiterte Suche" [ref=f3e40]:
+              - generic [ref=f3e43]:
+                - generic [ref=f3e44]:
+                  - generic [ref=f3e47]:
+                    - combobox "Arbeitsort" [ref=f3e48]:
+                      - generic [ref=f3e49]: Alle
+                    - generic: Arbeitsort
+                  - generic [ref=f3e52]:
+                    - combobox "Tätigkeitsbereich" [ref=f3e53]:
+                      - generic [ref=f3e54]: Alle
+                    - generic: Tätigkeitsbereich
+                  - generic [ref=f3e57]:
+                    - combobox "Karrierestufe" [ref=f3e58]:
+                      - generic [ref=f3e59]: Alle
+                    - generic: Karrierestufe
+                  - generic [ref=f3e62]:
+                    - combobox "Arbeitsverhältnis" [ref=f3e63]:
+                      - generic [ref=f3e64]: Alle
+                    - generic: Arbeitsverhältnis
+                  - generic [ref=f3e67]:
+                    - combobox "Arbeitszeit" [ref=f3e68]:
+                      - generic [ref=f3e69]: Alle
+                    - generic: Arbeitszeit
+                - button "Zurücksetzen" [ref=f3e70] [cursor=pointer]
+        - generic [ref=f3e71]: Keine Stellenangebote gefunden.
+    - contentinfo [ref=f3e73]:
+      - generic [ref=f3e74]:
+        - generic [ref=f3e75]:
+          - link "Datenschutzerklärung" [ref=f3e76] [cursor=pointer]:
+            - /url: https://www.team-neusta.de/de/datenschutz-karriereportal
+          - generic [aria-hidden] [ref=f3e77]: "|"
+          - link "Impressum" [ref=f3e78] [cursor=pointer]:
+            - /url: https://www.team-neusta.de/service/impressum/
+        - link "Bereitgestellt von HR WORKS" [ref=f3e79] [cursor=pointer]:
+          - /url: https://www.hrworks.de
+  - region "Benachrichtigungen"
+  - region "Benachrichtigungen"
+  - alert [ref=f3e80]

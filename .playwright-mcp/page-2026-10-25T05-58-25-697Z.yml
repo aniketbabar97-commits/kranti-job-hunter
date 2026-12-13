@@ -1,0 +1,47 @@
+- generic [active] [ref=f13e1]:
+  - heading "Initiativbewerbung" [level=1] [ref=f13e2]
+  - generic [ref=f13e3]:
+    - banner [ref=f13e4]:
+      - generic:
+        - link "Zum Hauptinhalt":
+          - /url: "#content"
+      - navigation "Header Menü" [ref=f13e8]:
+        - link [ref=f13e9] [cursor=pointer]:
+          - /url: /search?searchResultView=LIST&sortBy=date&pageNumber=0&locale=de_DE
+        - list
+      - generic [ref=f13e12]:
+        - button "Sprache" [ref=f13e14] [cursor=pointer]
+        - link "Profil anzeigen" [ref=f13e18] [cursor=pointer]:
+          - /url: "#"
+    - main [ref=f13e20]:
+      - generic [ref=f13e25]:
+        - region "Stellenbeschreibung"
+    - contentinfo [ref=f13e28]:
+      - generic [ref=f13e31]:
+        - list [ref=f13e32]:
+          - listitem [ref=f13e33]:
+            - link "Geberit Karriere" [ref=f13e34] [cursor=pointer]:
+              - /url: https://www.geberit.com/karriere/
+          - listitem [ref=f13e35]:
+            - link "Karriereeinblicke" [ref=f13e36] [cursor=pointer]:
+              - /url: https://www.geberit.com/einblicke/?topic=Mitarbeitende
+          - listitem [ref=f13e37]:
+            - link "Datenschutzerklärung" [ref=f13e38] [cursor=pointer]:
+              - /url: /content/Datenschutz/?locale=de_DE
+        - list [ref=f13e40]:
+          - listitem [ref=f13e41]:
+            - link "Folgen Sie uns auf LinkedIn" [ref=f13e42] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/geberit/
+              - generic [ref=f13e43]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f13e46]:
+            - link "Besuchen Sie unseren YouTube-Kanal" [ref=f13e47] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/GeberitGroup
+              - generic [ref=f13e48]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f13e51]:
+            - link "Folgen Sie uns auf Instagram" [ref=f13e52] [cursor=pointer]:
+              - /url: https://www.instagram.com/geberit_group/
+              - generic [ref=f13e53]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f13e57]:
+            - link "Besuchen Sie unsere Facebook-Seite" [ref=f13e58] [cursor=pointer]:
+              - /url: https://www.facebook.com/geberit
+              - generic [ref=f13e59]: Wird auf einer neuen Registerkarte geöffnet.

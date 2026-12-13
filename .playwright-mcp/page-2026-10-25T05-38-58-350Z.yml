@@ -1,0 +1,276 @@
+- generic [active] [ref=f31e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=f31e2] [cursor=pointer]
+      - link "Accessibility help" [ref=f31e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+  - generic [ref=f31e8]:
+    - search [ref=f31e9]:
+      - generic [ref=f31e11]:
+        - link "Go to Google Home" [ref=f31e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwjilMGJutSXAxWCcGwGHYPoKysQPHoECAYQBA
+        - generic [ref=f31e22]:
+          - combobox "Search" [ref=f31e24]: KPS Karriere Initiativbewerbung kps.com KPS Karriere Initiativbewerbung kps.com
+          - generic [ref=f31e25]:
+            - button "Clear" [ref=f31e29] [cursor=pointer]
+            - generic [ref=f31e34]:
+              - button "Search by voice" [ref=f31e37] [cursor=pointer]
+              - button "Search by image" [ref=f31e42] [cursor=pointer]
+    - generic [ref=f31e45]:
+      - button "Settings" [ref=f31e47] [cursor=pointer]
+      - button "Share" [ref=f31e52] [cursor=pointer]
+      - generic [ref=f31e58]:
+        - button "Google apps" [ref=f31e60] [cursor=pointer]
+        - link "Sign in" [ref=f31e65] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3DKPS%2BKarriere%2BInitiativbewerbung%2Bkps.com&ec=futura_srp_og_si_72236_p
+  - generic [ref=f31e67]:
+    - navigation [ref=f31e73]:
+      - generic [ref=f31e79]:
+        - list [ref=f31e80]:
+          - listitem [ref=f31e81]:
+            - link "AI Mode" [ref=f31e84] [cursor=pointer]:
+              - /url: /search?q=KPS+Karriere+Initiativbewerbung+kps.com&sca_esv=19ec17d16c31503a&sxsrf=APpeQnvtDBwsXU7eSyPFS7OX2tCgLhi8ZQ:1792906737248&udm=50&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYQR84vEJkyW62ul7Q3Bkhu9lnQJN2b4NlD2btUk2oQl-um5dTOJckOd8F7bNk0O5v7xGD5evuMsApNcXOBvQmY4EkRFBbpmtkfIv_ziTeexY7Ik3GCcyDJgN4EWf2MHVAbtafvr4TRuAfAKovGNSoczoPx_NQ&vsint=&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwjilMGJutSXAxWCcGwGHYPoKysQ2J8OegQIERAD
+          - listitem [ref=f31e88]:
+            - link "All" [disabled] [ref=f31e89]
+          - listitem [ref=f31e92]:
+            - link "Images" [ref=f31e93] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnvtDBwsXU7eSyPFS7OX2tCgLhi8ZQ:1792906737248&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYQR84vEJkyW62ul7Q3Bkhu9lnQJN2b4NlD2btUk2oQl-um5dTOJckOd8F7bNk0O5v7xGD5evuMsApNcXOBvQmY4EkRFBbpmtkfIv_ziTeexY7Ik3GCcyDJgN4EWf2MHVAbtafvr4TRuAfAKovGNSoczoPx_NQ&q=KPS+Karriere+Initiativbewerbung+kps.com&sa=X&ved=2ahUKEwjilMGJutSXAxWCcGwGHYPoKysQtKgLegQIFRAB
+          - listitem [ref=f31e96]:
+            - link "Shopping" [ref=f31e97] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnvtDBwsXU7eSyPFS7OX2tCgLhi8ZQ:1792906737248&udm=28&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYQR84vEJkyW62ul7Q3Bkhu9lnQJN2b4NlD2btUk2oQl-um5dTOJckOd8F7bNk0O5v7xGD5evuMsApNcXOBvQmY4EkRFBbpmtkfIv_ziTeexY7Ik3GCcyDJgN4EWf2MHVAbtafvr4TRuAfAKovGNSoczoPx_NQ&q=KPS+Karriere+Initiativbewerbung+kps.com&ved=1t:220175&ictx=111
+          - listitem [ref=f31e100]:
+            - link "Videos" [ref=f31e101] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnvtDBwsXU7eSyPFS7OX2tCgLhi8ZQ:1792906737248&udm=vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYQR84vEJkyW62ul7Q3Bkhu9lnQJN2b4NlD2btUk2oQl-um5dTOJckOd8F7bNk0O5v7xGD5evuMsApNcXOBvQmY4EkRFBbpmtkfIv_ziTeexY7Ik3GCcyDJgN4EWf2MHVAbtafvr4TRuAfAKovGNSoczoPx_NQ&q=KPS+Karriere+Initiativbewerbung+kps.com&sa=X&ved=2ahUKEwjilMGJutSXAxWCcGwGHYPoKysQtKgLegQIFhAB
+          - listitem [ref=f31e104]:
+            - link "News" [ref=f31e105] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnvtDBwsXU7eSyPFS7OX2tCgLhi8ZQ:1792906737248&q=KPS+Karriere+Initiativbewerbung+kps.com&tbm=nws&source=lnms&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYQR84vEJkyW62ul7Q3Bkhu9lnQJN2b4NlD2btUk2oQl-um5dTOJckOd8F7bNk0O5v7xGD5evuMsApNcXOBvQmY4EkRFBbpmtkfIv_ziTeexY7Ik3GCcyDJgN4EWf2MHVAbtafvr4TRuAfAKovGNSoczoPx_NQ&sa=X&ved=2ahUKEwjilMGJutSXAxWCcGwGHYPoKysQ0pQJegQIFxAB
+          - listitem [ref=f31e108]:
+            - link "Short videos" [ref=f31e109] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnvtDBwsXU7eSyPFS7OX2tCgLhi8ZQ:1792906737248&udm=short_vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYQR84vEJkyW62ul7Q3Bkhu9lnQJN2b4NlD2btUk2oQl-um5dTOJckOd8F7bNk0O5v7xGD5evuMsApNcXOBvQmY4EkRFBbpmtkfIv_ziTeexY7Ik3GCcyDJgN4EWf2MHVAbtafvr4TRuAfAKovGNSoczoPx_NQ&q=KPS+Karriere+Initiativbewerbung+kps.com&sa=X&ved=2ahUKEwjilMGJutSXAxWCcGwGHYPoKysQs6gLegQIGBAB
+          - listitem [ref=f31e112]:
+            - button [ref=f31e113] [cursor=pointer]:
+              - generic "More filters" [ref=f31e114]: More
+        - button "Tools" [ref=f31e121] [cursor=pointer]
+    - heading "Search Results" [level=1] [ref=f31e128]
+    - generic [ref=f31e133]:
+      - generic [ref=f31e152]:
+        - heading "Thinking" [level=2] [ref=f31e156]
+        - progressbar "Generating" [ref=f31e159]
+      - main [ref=f31e161]:
+        - generic [ref=f31e165]:
+          - generic [ref=f31e168]:
+            - heading "Webergebnisse" [level=2] [ref=f31e169]
+            - generic [ref=f31e170]:
+              - generic [ref=f31e173]:
+                - 'link "Karriere bei KPS: Gestalte digitale Transformation KPS Consulting https://kps.com › karriere" [ref=f31e175] [cursor=pointer]':
+                  - /url: /goto?url=CAESVwHrOzAVXOdJLSgbkatjSZozp9chP-mDurg4PP-A77EoO34sAFUkSaF9DsaKb5QWkA6YcxL0BbQnExFzhfH_aqXhpw_nCIO56l6JYpepPfb0ZnhRNC3lmA
+                  - 'heading "Karriere bei KPS: Gestalte digitale Transformation" [level=3] [ref=f31e176]'
+                  - generic [ref=f31e182]:
+                    - generic [ref=f31e183]: KPS Consulting
+                    - generic [ref=f31e185]: https://kps.com › karriere
+                - generic [ref=f31e187]:
+                  - generic [ref=f31e188]: ·
+                  - link "Translate this page" [ref=f31e189] [cursor=pointer]:
+                    - /url: /goto?url=CAESoAEB6zswFU_fiSn4HuNOJkLFgwHIjR7U0Txm18CXwD1oyMzoglXXnUS09UPajAtxAJg1efE2UzldmSKY4wbnoZKUmoicMqudaNaPlUHs0UTTmc2Pc8jHxUjzkXaZwQY26OEPCcDJOJIquwFp59qQNwa9X09vMQWrsXvWIs5mR4noZqTqH-T8CupljFiv8RJaWfRrZkJPlq5fi4CKoRMJzAV3
+                - button "About this result" [ref=f31e194] [cursor=pointer]
+              - generic [ref=f31e201]:
+                - text: "Werde Teil von KPS: Wir suchen"
+                - emphasis [ref=f31e202]: Berater:innen, Entwickler:innen und Spezialist:innen
+                - text: für innovative Digital- & SAP-Projekte.
+              - generic [ref=f31e204]:
+                - text: "Missing: Initiativbewerbung ‎| Show results with:"
+                - link "Initiativbewerbung" [ref=f31e205] [cursor=pointer]:
+                  - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnvtDBwsXU7eSyPFS7OX2tCgLhi8ZQ:1792906737248&q=KPS+Karriere+%22Initiativbewerbung%22+kps.com&sa=X&ved=2ahUKEwjilMGJutSXAxWCcGwGHYPoKysQ5t4CegQINRAB
+          - generic [ref=f31e209]:
+            - generic [ref=f31e212]:
+              - 'link "KPS AG: Karriere Insights KPS Consulting https://career.kps.com" [ref=f31e214] [cursor=pointer]':
+                - /url: /goto?url=CAESUgHrOzAVqyTb2hypuJOwvt4Ey_dGgyf0_LPHG2nfNXj6hu6p0XpSlrHxcEzdlH5bicr4Egp3GWcpYn7T2zZcAl9rUxJRAC4q6m7qUyfhlkUmFLs
+                - 'heading "KPS AG: Karriere Insights" [level=3] [ref=f31e215]'
+                - generic [ref=f31e221]:
+                  - generic [ref=f31e222]: KPS Consulting
+                  - generic [ref=f31e224]: https://career.kps.com
+              - generic [ref=f31e226]:
+                - generic [ref=f31e227]: ·
+                - link "Translate this page" [ref=f31e228] [cursor=pointer]:
+                  - /url: /goto?url=CAESmwEB6zswFb-d38aTDgP0N4u6hLo_6PhfH1vossPV1axM8qD5RWooKaF1bgCXjIFDcZt248x6PzWenmAumFSca6CNlsMmBKug_P6KFiIoLGdKgLl_MeEpHR8YNZrB_LgxtDzUldIicBlm0jIpBAqWXczLuHdVSunRyxC05e2h-7TzfYC6lXOg4V67oEAE4B6sH9xlSkNBwZhRvzEyMQ
+              - button "About this result" [ref=f31e233] [cursor=pointer]
+            - generic [ref=f31e239]:
+              - generic [ref=f31e240]:
+                - text: Du hast vor Deiner
+                - emphasis [ref=f31e241]: Bewerbung
+                - text: schon die Möglichkeit mit uns in Kontakt zu treten und ein erstes Gespräch zu vereinbaren. Lass uns über
+                - emphasis [ref=f31e242]: KPS
+                - text: und die Position ...
+              - link "Read more" [ref=f31e243] [cursor=pointer]:
+                - /url: /goto?url=CAESqQEB6zswFZeW1uKjEP5FmN7lE6dLWorTmSUgxDBGeLaDpfZPvi0tg-vgYEugcG8KCT7tYGO-Bi7mpe3QQuTHSFBFck6X5qt6aL0QuxmTemUV6E7xcWNBqQ51BAKcgjntf534MjNW3TAN5znPqN4nHaBy4r1t3zPjs98bLCUG8do6iM1x2DwoXL3B3OhcEMXQTADEKgelsCOib23rl2-EaQa5A9RVN9n1yMcU
+          - generic [ref=f31e247]:
+            - generic [ref=f31e250]:
+              - link "Karriere KPS-Gruppe https://kps-gruppe.de › karriere" [ref=f31e252] [cursor=pointer]:
+                - /url: /goto?url=CAESWgHrOzAV3uwZotnWFOnW6PjzM32H9Tup2BWzThV9O1Odw3scsw1mYo0XpgV44cZQZ-XWzKaCMPo_WvQHsp7C1S__2UIt_gCennv19iEtWVuM8intoQrwkdvsoQ
+                - heading "Karriere" [level=3] [ref=f31e253]
+                - generic [ref=f31e259]:
+                  - generic [ref=f31e260]: KPS-Gruppe
+                  - generic [ref=f31e262]: https://kps-gruppe.de › karriere
+              - generic [ref=f31e264]:
+                - generic [ref=f31e265]: ·
+                - link "Translate this page" [ref=f31e266] [cursor=pointer]:
+                  - /url: /goto?url=CAESowEB6zswFbNIWWI2y6evJaAaEOrALNGpsyXmF6QgPRhomhIJ5ILB8U-6gBq7i9BfBYrSX9CnNTk3xnB_VqYyhavs7bHV_A8Asd1zFHokm-H1hCb4tKXMibNj-fJzi3zhIfB4wH2UkDWXVs2mHs7c8p3jB7qcawHqJhKSwtXn8dCE_nHI-TyqFWmcxJHmguSAJE8ID_OHmJ05Yhbr770eC0XJGJBs
+              - button "About this result" [ref=f31e271] [cursor=pointer]
+            - generic [ref=f31e277]:
+              - generic [ref=f31e278]:
+                - emphasis [ref=f31e279]: Füll das Formular unter der ausgewählten Anzeige aus
+                - text: oder schick uns eine Initiativbewerbung. Du kannst dich auch einfach über WhatsApp bewerben. DSC01698.
+              - link "Read more" [ref=f31e280] [cursor=pointer]:
+                - /url: /goto?url=CAESvgEB6zswFdCAsXmA1q-UF1_Xev4ANoZ6s7LzQSLIOMXia-CcTU7WexJhv1zSBKGCOxDyeO1SyF7-l-1n16wXRQZl6hsPw0GBCecURPsAykHrGQ7k7bbIkBh52bM5CFvcnUidp8i2NboC_QBzi7pKvlEpPhMRWcoW4KKXX3U_ID8i-T24lP-3QV6RR0ssThW3G9nctBgsy6HeWGLYny-UwgKVU05cDsF6IuqmKha-xBRhkrnSkXsu2Zf79vB3ey0V
+          - generic [ref=f31e284]:
+            - generic [ref=f31e287]:
+              - link "Current job openings KPS Consulting https://career.kps.com › jobs" [ref=f31e289] [cursor=pointer]:
+                - /url: /goto?url=CAESWQHrOzAVRlRmG-cJz-WkmotgycgL_DB50tmCRZylz22UmxL3RWH1rZ1EG_QnL7dDRQ4n-gRljeINbXiPoz7SoEvH8-Vr0yvQXDgb0sfE-WpR4Oj9BQkCDBIZ
+                - heading "Current job openings" [level=3] [ref=f31e290]
+                - generic [ref=f31e296]:
+                  - generic [ref=f31e297]: KPS Consulting
+                  - generic [ref=f31e299]: https://career.kps.com › jobs
+              - button "About this result" [ref=f31e305] [cursor=pointer]
+            - generic [ref=f31e311]:
+              - generic [ref=f31e312]:
+                - emphasis [ref=f31e313]: 16 jobs
+                - text: ; Freelance Requirements Engineer – E-Commerce & CMS (m/w/d) · KPS Dortmund, KPS München, Remote Deutschland · Fully Remote ; SAP TM Functional Consultant ...
+              - link "Read more" [ref=f31e314] [cursor=pointer]:
+                - /url: /goto?url=CAESjQMB6zswFZIegUNl4hcdfUh4zHtFB9wUE60USnGA1p6DNRny2rjeGkvLeZ9ZefoX--9Okj-_gd7ytVq6xd8SYliiZcAd1C9dM1uotihUvv7-b45SsDeLWvVn9pCG2EOwpHyuKfb7aPocdRyNiFzEwg4M_WusYYgxVho4kxO7jsAxBfDM6CPfNcL13steFxJzA7Z7tunfJYobVJ4RIgkVnTa6IKWF4YCHXMC7ITTEivMDkhXGw2y6t_pI1344v8JKDeS8mtrYDro6_yc-37Uj7hmjf5bySKUnc2z0WqRhwftaNeVYJOFqO0jVspHGGHTo2GwZI5mWrMeYH4xuM7ezc3VPTtgkoag6A4-x8VfROBePJwIN8ENASUhf2-JspfnGQWwCDgjXzcyeSH4g304WKtWl8-hR-mpsmsUEMR8g0DLjC2O0HGsUlwQM-0qc0KjTmARPyRRNSx_eMHh8FCTcHvql92sjpY8hXsI22gIRYllWAjpbU84JZeInh6FEvX6k93vCYHiK0fUfDXCCDIAA
+            - generic [ref=f31e316]:
+              - text: "Missing: Initiativbewerbung ‎| Show results with:"
+              - link "Initiativbewerbung" [ref=f31e317] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnvtDBwsXU7eSyPFS7OX2tCgLhi8ZQ:1792906737248&q=KPS+Karriere+%22Initiativbewerbung%22+kps.com&sa=X&ved=2ahUKEwjilMGJutSXAxWCcGwGHYPoKysQ5t4CegQINhAB
+          - generic [ref=f31e321]:
+            - generic [ref=f31e324]:
+              - link "Werden Sie Teil der KPS-Familie KPS Automotive https://kpsgrup.com › karriere" [ref=f31e326] [cursor=pointer]:
+                - /url: /goto?url=CAESWgHrOzAVYQGg8zY7A7YadR6JW41j1F5KoLZ7vClIhu61yDTCWBxulspMU0xfGHKArzdt4HixARuJAuZHdxQBtKu_MNRxQH4I7qym6slNA5EGHeZdnE1g1WrUuA
+                - heading "Werden Sie Teil der KPS-Familie" [level=3] [ref=f31e327]
+                - generic [ref=f31e333]:
+                  - generic [ref=f31e334]: KPS Automotive
+                  - generic [ref=f31e336]: https://kpsgrup.com › karriere
+              - generic [ref=f31e338]:
+                - generic [ref=f31e339]: ·
+                - link "Translate this page" [ref=f31e340] [cursor=pointer]:
+                  - /url: /goto?url=CAESowEB6zswFZST-SaZRHbLTXoOqG8EPHp9xwtKXXSSHh7KdgD7pS1qH9WreddGL0vuvZL1-9779KbLAvYO-U27qRn0aOQ8B-uRnAv5tgR45pSC3_gNojdsOlsjMDihLAS3scuI1Ve4W_1Ybr5Y60-PpRmUCDKg1imoUCWaPOJIzGbCCogipy_szMvSrJWOvB1GjLhQKxOjcUzZkFR4Yp9WEVfR-Cqa
+              - button "About this result" [ref=f31e345] [cursor=pointer]
+            - generic [ref=f31e351]:
+              - generic [ref=f31e352]:
+                - emphasis [ref=f31e353]: Senden Sie uns Ihre Bewerbung und Ihren Lebenslauf
+                - text: – unser Team meldet sich bei Ihnen. Von der Produktion bis zur Qualität, von der Technik bis zur Logistik – ...
+              - link "Read more" [ref=f31e354] [cursor=pointer]:
+                - /url: /goto?url=CAESsgEB6zswFY1U18JZsXDmyjlmza4BUe9jz7IUK1KlxGlGTe5erH7CtO6BH1JiADFy7NeloND-yakSJ2t5AxJICnIJA4wok4gw0KGIL0xWTqtKbkyFI8KxDRgbfr_Hxw-jfu8efpJKIKBWBt6cZhJqulsvTqN9ynVGTCpY7zn5quBf7E6-EayTRqo9GdSTX224KJblwGCvgwCuirePhTkhfwbZpRKXXuR4LEr-pOtdEvEtLtCW
+          - generic [ref=f31e358]:
+            - generic [ref=f31e361]:
+              - link "Karriere - KPS-Gruppe kps-gruppe.at https://kps-gruppe.at › karriere" [ref=f31e363] [cursor=pointer]:
+                - /url: /goto?url=CAESWgHrOzAVBR9b7X6uRPXlV8hZB_9TyM916dobDUpbv9A3m5pUVpAtl6lYa2fegNmMholM8h3E23g-Nu3MhuHDmCwQk7ZVtYDyExyQS_eOEUFyZ1w20YQaGyrjsA
+                - heading "Karriere - KPS-Gruppe" [level=3] [ref=f31e364]
+                - generic [ref=f31e370]:
+                  - generic [ref=f31e371]: kps-gruppe.at
+                  - generic [ref=f31e373]: https://kps-gruppe.at › karriere
+              - generic [ref=f31e375]:
+                - generic [ref=f31e376]: ·
+                - link "Translate this page" [ref=f31e377] [cursor=pointer]:
+                  - /url: /goto?url=CAESowEB6zswFdDYgSCy41NDHeXL9tHlS8mMngFMr7ypvqLzL_A9ZxdZfy6l5t5phOaKwPNSyNwFCo8ZO4BGnZO2iRkol_IahJw8NaH1mFO0V8qq-4GgH3ca2x9ll7Xlg1-M9Mt8IgMF1DNpX6O1in_jXfdyfXKpaeCF-7II9ccJ8Md2nOPssf88QBctXgUXZou560LqQVnMptOClkQ_qUZQ2g77Qfsb
+              - button "About this result" [ref=f31e382] [cursor=pointer]
+            - generic [ref=f31e389]:
+              - text: Karriere bei KPS. Wir bieten.
+              - emphasis [ref=f31e390]: Initiativbewerbung
+              - text: . von 24–48 Stunden. Telefon +49 (0)6201 / 8460-121. Telefon +49 (0)6201-8460-121. Initiativbewerbung
+          - generic [ref=f31e394]:
+            - generic [ref=f31e397]:
+              - link "Career Insights - KPS AG KPS Consulting https://career.kps.com › ..." [ref=f31e399] [cursor=pointer]:
+                - /url: /goto?url=CAESVAHrOzAVrNZYVshBc7OwOElNUTsRPa0rm8rRPVf01c_PKMLOrZxChd3T6J1N6YMT0GViNNgpS_7A4ZGrPDoigOVnOUyQ0XxOmvmftSaXgnJooEvDQQ
+                - heading "Career Insights - KPS AG" [level=3] [ref=f31e400]
+                - generic [ref=f31e406]:
+                  - generic [ref=f31e407]: KPS Consulting
+                  - generic [ref=f31e409]: https://career.kps.com › ...
+              - button "About this result" [ref=f31e415] [cursor=pointer]
+            - generic [ref=f31e422]:
+              - text: At
+              - emphasis [ref=f31e423]: KPS
+              - text: ", we enable B2B and B2C companies across industries to achieve measurable success. With deep expertise in ERP, CX, finance, logistics, and other core ..."
+            - generic [ref=f31e425]:
+              - text: "Missing: Initiativbewerbung ‎| Show results with:"
+              - link "Initiativbewerbung" [ref=f31e426] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnvtDBwsXU7eSyPFS7OX2tCgLhi8ZQ:1792906737248&q=KPS+Karriere+%22Initiativbewerbung%22+kps.com&sa=X&ved=2ahUKEwjilMGJutSXAxWCcGwGHYPoKysQ5t4CegQIMBAB
+          - generic [ref=f31e430]:
+            - generic [ref=f31e433]:
+              - link "Kaufmännische Jobs bei der KPS KPS-Gruppe https://kps-gruppe.de › Karriere" [ref=f31e435] [cursor=pointer]:
+                - /url: /goto?url=CAESaAHrOzAVupvWS7xe5JoDHeOd66_pCJPTsvl19RZUQdORVP-PpyN-i4w3lY0NgdgjH9eSXzvSrxK9f4wNcU_8X03DXcdr4_XJAiYVcfuJrWgZ6l9Jj5g1y2i7Ydl12Gw6Mhu8lP4EPvGo
+                - heading "Kaufmännische Jobs bei der KPS" [level=3] [ref=f31e436]
+                - generic [ref=f31e442]:
+                  - generic [ref=f31e443]: KPS-Gruppe
+                  - generic [ref=f31e445]: https://kps-gruppe.de › Karriere
+              - generic [ref=f31e447]:
+                - generic [ref=f31e448]: ·
+                - link "Translate this page" [ref=f31e449] [cursor=pointer]:
+                  - /url: /goto?url=CAESsQEB6zswFTKNacHI65ZYsCo6J453xEGAYMmm_Hqo6nLvEtm6khMDQYHx9liC04IXyZur3UzBSbP4qW7A00eriNbWKg2Y2ylxmy3JP7stjSAAdxmHw3xT02uvJKzqpAqN5W7N_sLe_0KttEsJ_JQNhv9Y2buYuCrArS8-e4HtQmcY7zqFS6jVTBGFNdm3JWR9tVa3H2ujy00tc6VhfdbdG2qXP3ilEoBMtOeWZTnmbEkxfjk
+              - button "About this result" [ref=f31e454] [cursor=pointer]
+            - generic [ref=f31e460]:
+              - generic [ref=f31e461]:
+                - emphasis [ref=f31e462]: Füll das Formular unter der ausgewählten Anzeige aus
+                - text: oder schick uns eine Initiativbewerbung. Du kannst dich auch einfach über WhatsApp bewerben. DSC01698.
+              - link "Read more" [ref=f31e463] [cursor=pointer]:
+                - /url: /goto?url=CAESzAEB6zswFdxCQk1WUXw3J_t9fBGxwIKVKB0EPFUOWHcCZl3P1aqP3lG_DARfECoxAiNTnCTQn88ruxVVmCVfdAy6mFc9zHdu8hVm7khmSQl8yYpX3nzNMT92vINd5IrqfLEBpxqhnwDkXqzzxnW47y1pC4kV1IU9M7gCkykdwHQmV4pH75OXdp-R31M_QjN6WzX5pHmfuDkL4TUhY17tHc7bxs8jqqD_WXVVtEH-4lb0_NsO6EGS0by1awBAUJ162D7C6kBVuxGMO9hKBkc
+          - generic [ref=f31e467]:
+            - generic [ref=f31e470]:
+              - link "Karriere | KPS Partner kps-partner.at https://kps-partner.at › karriere" [ref=f31e472] [cursor=pointer]:
+                - /url: /goto?url=CAESWwHrOzAVb8IiSKDX8qnJ-_uf3sgQyWJOvgoaQYE4ErmC69fI9lT76EO5aNz8G7q467Nvc_Z52-SStE2KqLlzQdTwkh5yfaQ65G5xuQhdeMzerbXHNArkCN9IpJg
+                - heading "Karriere | KPS Partner" [level=3] [ref=f31e473]
+                - generic [ref=f31e479]:
+                  - generic [ref=f31e480]: kps-partner.at
+                  - generic [ref=f31e482]: https://kps-partner.at › karriere
+              - generic [ref=f31e484]:
+                - generic [ref=f31e485]: ·
+                - link "Translate this page" [ref=f31e486] [cursor=pointer]:
+                  - /url: /goto?url=CAESpAEB6zswFaVdb_K0JyTgDrhRZ43WEgrcOvf33dwVEdrLhAz6YH2Iq1fIPcS-bbGz95GduJnOHgQt_r2ndzQBwyRE9rL3FfQLa7CE8Z6LFmDVkK9oVzcAwAoYuKmvqBm8lUYbg5gKY4Ru1jeA9vgMcfry5tRviaPr0f2DJE1W_griNm8CH-DAY7FJmk0VZt-kWKKyqvCu7KulOQGzc2LDtcKYDucPqQ
+              - button "About this result" [ref=f31e491] [cursor=pointer]
+            - generic [ref=f31e497]:
+              - generic [ref=f31e498]:
+                - text: Deine Karriere bei KPS. Was dich bei uns erwartet. Unser Anspruch ist proaktive, laufende ...
+                - emphasis [ref=f31e499]: Initiativbewerbung
+                - text: . Vollzeit, Teilzeit, Werkvertrag. Ansehen ...
+              - link "Read more" [ref=f31e500] [cursor=pointer]:
+                - /url: /goto?url=CAES4QEB6zswFZTvt8h_dLYdCXXM1eUm0c62XK4lzwb6lwm-M5lmstgHhAxInGf4u8BrpNJiTdCZH-vExbdGSVlPdV45MP5hKLcnYwNegvthWwO2fSz_jLGqxIANYOhOeZlQUb5rIy6_UZncYzVrQEw8V97Hsp2guwC6R3J8hKPEgYdJmhEjzMIHsdGkUOocZA45iB1LQMbwb-owGZtIcHsCk82EytSKK0NRQrs08m7F-KZawv67ZJDaoDH26-L_6VFAxv8qy5vL84gBkStTbM7Zflk3M_PCwzhWFCMedKn9Xtb7VAM
+        - navigation [ref=f31e503]:
+          - heading "Page navigation" [level=1] [ref=f31e504]
+          - text: "1"
+          - link "Page 2" [ref=f31e507] [cursor=pointer]:
+            - /url: /search?q=KPS+Karriere+Initiativbewerbung+kps.com&sca_esv=19ec17d16c31503a&sxsrf=APpeQnvtDBwsXU7eSyPFS7OX2tCgLhi8ZQ:1792906737248&ei=8ZXdaqLYDoLhseMPg9Gv2QI&start=10&sa=N&sstk=AS6-VmJYWx43esbLtQCNXQ6KCU0pk1IedwcOWF3_e3FMGOBfvbk53GLqYOcTK-Q6N-5IQ9ReWb33vYM3fk_DwMV9ECZreVp_suzkaA&ved=2ahUKEwjilMGJutSXAxWCcGwGHYPoKysQ8tMDegQINxAE
+            - text: "2"
+          - link "Page 3" [ref=f31e509] [cursor=pointer]:
+            - /url: /search?q=KPS+Karriere+Initiativbewerbung+kps.com&sca_esv=19ec17d16c31503a&sxsrf=APpeQnvtDBwsXU7eSyPFS7OX2tCgLhi8ZQ:1792906737248&ei=8ZXdaqLYDoLhseMPg9Gv2QI&start=20&sa=N&sstk=AS6-VmJYWx43esbLtQCNXQ6KCU0pk1IedwcOWF3_e3FMGOBfvbk53GLqYOcTK-Q6N-5IQ9ReWb33vYM3fk_DwMV9ECZreVp_suzkaA&ved=2ahUKEwjilMGJutSXAxWCcGwGHYPoKysQ8tMDegQINxAG
+            - text: "3"
+          - link "Page 4" [ref=f31e511] [cursor=pointer]:
+            - /url: /search?q=KPS+Karriere+Initiativbewerbung+kps.com&sca_esv=19ec17d16c31503a&sxsrf=APpeQnvtDBwsXU7eSyPFS7OX2tCgLhi8ZQ:1792906737248&ei=8ZXdaqLYDoLhseMPg9Gv2QI&start=30&sa=N&sstk=AS6-VmJYWx43esbLtQCNXQ6KCU0pk1IedwcOWF3_e3FMGOBfvbk53GLqYOcTK-Q6N-5IQ9ReWb33vYM3fk_DwMV9ECZreVp_suzkaA&ved=2ahUKEwjilMGJutSXAxWCcGwGHYPoKysQ8tMDegQINxAI
+            - text: "4"
+          - link "Page 5" [ref=f31e513] [cursor=pointer]:
+            - /url: /search?q=KPS+Karriere+Initiativbewerbung+kps.com&sca_esv=19ec17d16c31503a&sxsrf=APpeQnvtDBwsXU7eSyPFS7OX2tCgLhi8ZQ:1792906737248&ei=8ZXdaqLYDoLhseMPg9Gv2QI&start=40&sa=N&sstk=AS6-VmJYWx43esbLtQCNXQ6KCU0pk1IedwcOWF3_e3FMGOBfvbk53GLqYOcTK-Q6N-5IQ9ReWb33vYM3fk_DwMV9ECZreVp_suzkaA&ved=2ahUKEwjilMGJutSXAxWCcGwGHYPoKysQ8tMDegQINxAK
+            - text: "5"
+          - heading [level=2] [ref=f31e515]:
+            - link "Next" [ref=f31e516] [cursor=pointer]:
+              - /url: /search?q=KPS+Karriere+Initiativbewerbung+kps.com&sca_esv=19ec17d16c31503a&sxsrf=APpeQnvtDBwsXU7eSyPFS7OX2tCgLhi8ZQ:1792906737248&ei=8ZXdaqLYDoLhseMPg9Gv2QI&start=10&sa=N&sstk=AS6-VmJYWx43esbLtQCNXQ6KCU0pk1IedwcOWF3_e3FMGOBfvbk53GLqYOcTK-Q6N-5IQ9ReWb33vYM3fk_DwMV9ECZreVp_suzkaA&ved=2ahUKEwjilMGJutSXAxWCcGwGHYPoKysQ8NMDegQINxAM
+        - navigation
+    - contentinfo [ref=f31e519]:
+      - heading "Footer links" [level=1] [ref=f31e520]
+      - generic [ref=f31e524]:
+        - generic [ref=f31e526]:
+          - text: India
+          - generic [ref=f31e528]:
+            - button "Konappana Agrahara, Karnataka - Based on your past activity" [ref=f31e530] [cursor=pointer]:
+              - generic [ref=f31e531]: Konappana Agrahara, Karnataka
+              - generic [ref=f31e533]:
+                - text: "-"
+                - generic [ref=f31e534]: Based on your past activity
+            - text: "-"
+            - button "Update location" [ref=f31e536] [cursor=pointer]
+        - generic [ref=f31e539]:
+          - link "Help" [ref=f31e540] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1
+          - link "Send feedback" [ref=f31e541] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy" [ref=f31e542] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+          - link "Terms" [ref=f31e543] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en-IN&fg=1

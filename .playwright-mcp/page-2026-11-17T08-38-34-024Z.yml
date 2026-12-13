@@ -1,0 +1,122 @@
+- generic [ref=f3e1]:
+  - generic [ref=f3e4]:
+    - img "SCAYLE Logo" [ref=f3e6]
+    - generic [ref=f3e7]:
+      - paragraph [ref=f3e8]: Expert Business Analyst - Checkout (all genders)
+      - paragraph [ref=f3e9]:
+        - generic "Location" [ref=f3e10]
+        - text: Hamburg, Germany
+  - generic [ref=f3e16]:
+    - generic:
+      - generic:
+        - generic [ref=f3e20]:
+          - banner:
+            - heading "Expert Business Analyst - Checkout (all genders)" [level=1] [ref=f3e21]
+          - main [ref=f3e22]:
+            - generic [ref=f3e369]:
+              - heading "Preliminary questions" [level=2] [ref=f3e370]
+              - generic [ref=f3e377]:
+                - generic:
+                  - generic [ref=f3e382]:
+                    - generic [ref=f3e388]:
+                      - generic: As this position requires to be onsite, are you open to work from our office in Hamburg three times per week (Tuesdays to Thursdays)?
+                      - text: "*"
+                    - radiogroup "As this position requires to be onsite, are you open to work from our office in Hamburg three times per week (Tuesdays to Thursdays)?" [ref=f3e390]:
+                      - generic:
+                        - radio "Yes" [checked] [ref=f3e391]
+                        - radio "No" [ref=f3e405]
+                    - generic:
+                      - paragraph
+                  - generic [ref=f3e420]:
+                    - generic [ref=f3e423]:
+                      - generic [ref=f3e429] [cursor=pointer]:
+                        - generic: What are your gross annual salary expectations?
+                        - text: "*"
+                      - textbox "What are your gross annual salary expectations?" [ref=f3e433]:
+                        - /placeholder: ""
+                        - text: 60000 EUR brutto/Jahr, verhandelbar
+                      - generic:
+                        - paragraph
+                    - generic [ref=f3e434]: 35/200
+                  - generic [ref=f3e438]:
+                    - generic [ref=f3e441]:
+                      - generic [ref=f3e447] [cursor=pointer]:
+                        - generic: What is your notice period or your earliest possible start date?
+                        - text: "*"
+                      - textbox "What is your notice period or your earliest possible start date?" [ref=f3e451]:
+                        - /placeholder: ""
+                        - text: Serving notice, last day 15.12.2026, earliest start 16.12.2026
+                      - generic:
+                        - paragraph
+                    - generic [ref=f3e452]: 62/200
+                  - generic [ref=f3e459]:
+                    - generic [ref=f3e465]:
+                      - generic: Are you currently employed at any Zalando Group entity?
+                      - text: "*"
+                    - radiogroup "Are you currently employed at any Zalando Group entity?" [ref=f3e467]:
+                      - generic:
+                        - radio "Yes" [ref=f3e468]
+                        - radio "No" [checked] [ref=f3e482]
+                    - generic:
+                      - paragraph
+                  - generic "Select Where did you see our job description first?" [ref=f3e498]:
+                    - generic [ref=f3e501]:
+                      - generic:
+                        - status [ref=f3e502]
+                        - generic [ref=f3e504]:
+                          - generic [ref=f3e506]:
+                            - generic [ref=f3e509]:
+                              - generic [ref=f3e514] [cursor=pointer]:
+                                - generic: Where did you see our job description first?
+                                - text: "*"
+                              - combobox "Where did you see our job description first?" [ref=f3e518]: Indeed
+                            - button "Clear value" [ref=f3e782] [cursor=pointer]
+                          - generic: Corporate Page
+                          - generic: Fashion United
+                          - generic: Indeed
+                          - generic: Job fair
+                          - generic: Jobteaser
+                          - generic: LinkedIn
+                          - generic: Media (posters, tv, radio, public transport, etc.)
+                          - generic: myAbility
+                          - generic: Recruiter outreach
+                          - generic: Reddit
+                          - generic: Referral
+                          - generic: Stellenwerk
+                          - generic: Stepstone
+                          - generic: Working Nomads
+                          - generic: Xing
+                          - status [ref=f3e525]
+                      - generic:
+                        - paragraph
+              - generic [ref=f3e530]:
+                - paragraph [ref=f3e532]:
+                  - generic:
+                    - text: Here you can find details of our
+                    - link "privacy notice" [ref=f3e533] [cursor=pointer]:
+                      - /url: https://corporate.aboutyou.de/de/privacy-policy
+                    - text: .
+                - separator [ref=f3e534]
+                - generic [ref=f3e537]:
+                  - checkbox "You declare that you have read and agree to the privacy notice of ABOUT YOU SE & Co. KG." [checked] [ref=f3e540] [cursor=pointer]
+                  - generic [ref=f3e541]:
+                    - generic [ref=f3e546] [cursor=pointer]:
+                      - generic: You declare that you have read and agree to the privacy notice of ABOUT YOU SE & Co. KG.
+                      - text: "*"
+                    - generic:
+                      - paragraph
+              - generic [ref=f3e551]:
+                - button "Back" [ref=f3e555] [cursor=pointer]
+                - button "Submit" [ref=f3e561] [cursor=pointer]
+              - link "Privacy Notice, opens in new tab" [ref=f3e566] [cursor=pointer]:
+                - /url: https://corporate.aboutyou.de/de/privacy-policy
+                - text: Privacy Notice
+          - generic [ref=f3e305]:
+            - generic [ref=f3e307]:
+              - paragraph [ref=f3e308]: powered by
+              - img "SmartRecruiters - Logo" [ref=f3e309]
+            - button "Cookie Settings" [ref=f3e311] [cursor=pointer]
+        - generic:
+          - generic:
+            - status
+            - alert

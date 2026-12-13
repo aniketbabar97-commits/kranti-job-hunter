@@ -1,0 +1,220 @@
+- generic [active] [ref=f5e1]:
+  - generic [ref=f5e4]:
+    - generic [ref=f5e5]:
+      - generic [ref=f5e7]:
+        - heading "Initiativbewerbung" [level=1] [ref=f5e8]
+        - heading "CANCOM" [level=2] [ref=f5e9]
+        - paragraph [ref=f5e10]: Du hast die Möglichkeit, deinen vorhandenen Lebenslauf durch den Button "CV-Upload" zu scannen oder dich mit deinem finest jobs- , oder LinkedIn-Profil zu bewerben. Das Formular wird dann komfortabel mit deinen Daten vorbelegt. Anschließend kannst du Änderungen und Ergänzungen vornehmen. Die durch ein * gekennzeichneten Felder sind Pflichtfelder.
+        - generic [ref=f5e11]:
+          - generic [ref=f5e12]:
+            - generic [ref=f5e15] [cursor=pointer]:
+              - button "Choose File" [ref=f5e16]
+              - link "CV-Upload" [ref=f5e17]:
+                - /url: "javascript: void(0);"
+            - link "Mit finest jobs-Profil bewerben" [ref=f5e20] [cursor=pointer]:
+              - /url: javascript:void(0);
+          - text: ✓
+        - generic [ref=f5e22]:
+          - group [ref=f5e24]:
+            - heading "Stammdaten" [level=2] [ref=f5e25]
+            - generic [ref=f5e27]:
+              - generic [ref=f5e28]:
+                - generic [ref=f5e29]:
+                  - generic [ref=f5e30]: Anrede
+                  - combobox "Geschlecht" [ref=f5e32] [cursor=pointer]:
+                    - generic [ref=f5e33]: 
+                    - generic [ref=f5e34]: "---"
+                - generic [ref=f5e35]:
+                  - generic [ref=f5e36]: Anredetitel
+                  - combobox "Anredetitel" [ref=f5e38] [cursor=pointer]:
+                    - generic [ref=f5e39]: 
+                    - generic [ref=f5e40]: "---"
+              - generic [ref=f5e41]:
+                - generic [ref=f5e42]:
+                  - generic [ref=f5e43]: Vorname *
+                  - textbox "Vorname *" [ref=f5e45]
+                - generic [ref=f5e46]:
+                  - generic [ref=f5e47]: Nachname *
+                  - textbox "Nachname *" [ref=f5e49]
+              - generic [ref=f5e50]:
+                - generic [ref=f5e51]:
+                  - generic [ref=f5e52]: Straße *
+                  - textbox "Straße *" [ref=f5e54]
+                - generic [ref=f5e55]:
+                  - generic [ref=f5e56]: PLZ *
+                  - textbox "PLZ *" [ref=f5e58]
+              - generic [ref=f5e59]:
+                - generic [ref=f5e60]:
+                  - generic [ref=f5e61]: Ort *
+                  - textbox "Ort *" [ref=f5e63]
+                - generic [ref=f5e64]:
+                  - generic [ref=f5e65]: Land *
+                  - combobox "Land" [ref=f5e67] [cursor=pointer]:
+                    - generic [ref=f5e68]: 
+                    - generic [ref=f5e69]: "---"
+              - generic [ref=f5e71]:
+                - generic [ref=f5e72]: Telefon *
+                - textbox "Telefon *" [ref=f5e74]
+              - generic [ref=f5e76]:
+                - generic [ref=f5e77]: E-Mail *
+                - textbox "E-Mail *" [ref=f5e79]
+          - group [ref=f5e81]:
+            - heading "Schule, Ausbildung, Beruf" [level=2] [ref=f5e82]
+            - generic [ref=f5e84]:
+              - generic [ref=f5e85]:
+                - generic [ref=f5e86]:
+                  - generic [ref=f5e87]: Schulabschluss
+                  - combobox "Schulabschluss" [ref=f5e89] [cursor=pointer]:
+                    - generic [ref=f5e90]: 
+                    - generic [ref=f5e91]: "---"
+                - generic [ref=f5e92]:
+                  - generic [ref=f5e93]: Berufsausbildung (Bezeichnung)
+                  - textbox "Berufsausbildung (Bezeichnung)" [ref=f5e95]
+              - generic [ref=f5e97]:
+                - generic [ref=f5e98]: Berufserfahrung
+                - combobox "Berufserfahrung" [ref=f5e100] [cursor=pointer]:
+                  - generic [ref=f5e101]: 
+                  - generic [ref=f5e102]: "---"
+          - group [ref=f5e104]:
+            - heading "Sonstiges" [level=2] [ref=f5e105]
+            - generic [ref=f5e107]:
+              - generic [ref=f5e108]:
+                - generic [ref=f5e109]:
+                  - generic [ref=f5e110]: Gehaltswunsch p.a. (nur Zahl) *
+                  - textbox "Gehaltswunsch p.a. (nur Zahl) *" [ref=f5e112]
+                - generic [ref=f5e113]:
+                  - generic [ref=f5e114]: Frühester Eintritt (TT.MM.JJJJ) *
+                  - textbox "Frühester Eintritt (TT.MM.JJJJ) *" [ref=f5e116]
+              - generic [ref=f5e117]:
+                - generic [ref=f5e118]:
+                  - generic [ref=f5e119]: Gewünschte Anstellungsart *
+                  - combobox "Gewünschte Anstellungsart" [ref=f5e121] [cursor=pointer]:
+                    - generic [ref=f5e122]: 
+                    - generic [ref=f5e123]: "---"
+                - generic [ref=f5e124]:
+                  - generic [ref=f5e125]: Für welche Standorte möchtest du dich bewerben? *
+                  - textbox "Für welche Standorte möchtest du dich bewerben? *" [ref=f5e127]
+              - generic [ref=f5e128]:
+                - generic [ref=f5e129]:
+                  - generic [ref=f5e130]: Wie hast du uns gefunden? *
+                  - combobox "Wie hast du uns gefunden?" [ref=f5e132] [cursor=pointer]:
+                    - generic [ref=f5e133]: 
+                    - generic [ref=f5e134]: "---"
+                - generic [ref=f5e135]:
+                  - generic [ref=f5e136]: Du wurdest empfohlen? Bitte nenne uns den Namen des/der CANCOM-Mitarbeiter:in
+                  - textbox "Du wurdest empfohlen? Bitte nenne uns den Namen des/der CANCOM-Mitarbeiter:in" [ref=f5e138]
+              - generic [ref=f5e140]:
+                - generic [ref=f5e141]: Was ist dir bei deinem neuen Arbeitgeber am Wichtigsten?
+                - button "Was ist dir bei deinem neuen Arbeitgeber am Wichtigsten?" [ref=f5e143] [cursor=pointer]:
+                  - generic [ref=f5e144]: 
+                  - generic [ref=f5e145]: "---"
+          - group [ref=f5e147]:
+            - heading "Allgemeine Kompetenzen" [level=2] [ref=f5e148]
+            - generic [ref=f5e151]:
+              - generic [ref=f5e152]:
+                - generic [ref=f5e153]: Welchen Studiengang besuchst du derzeit?
+                - combobox "Welchen Studiengang besuchst du derzeit?" [ref=f5e155] [cursor=pointer]:
+                  - generic [ref=f5e156]: 
+                  - generic [ref=f5e157]: "---"
+              - generic [ref=f5e158]:
+                - generic [ref=f5e159]: Führerschein
+                - combobox "Führerschein" [ref=f5e161] [cursor=pointer]:
+                  - generic [ref=f5e162]: 
+                  - generic [ref=f5e163]: "---"
+          - group [ref=f5e165]:
+            - heading "Anlagen" [level=2] [ref=f5e166]
+            - generic [ref=f5e168]:
+              - paragraph [ref=f5e170]: "Du kannst hier entweder ein gesamtes Bewerbungs-Dokument oder einzelne Dokumente hochladen. Folgende Dateiformate sind möglich: Word (doc, docx), PDF, JPG, PNG, GIF. Ein Einzeldokument darf die Größe von 25 MB nicht überschreiten. Bitte lade keine PDF- und Word-Dokumente hoch, die mit einem Passwort- oder Schreibschutz versehen sind."
+              - generic [ref=f5e171]:
+                - generic [ref=f5e172]:
+                  - generic [ref=f5e173]: Foto
+                  - generic [ref=f5e174]:
+                    - generic "Foto hochladen" [ref=f5e176]:
+                      - generic [ref=f5e177]:
+                        - button "Foto" [ref=f5e178] [cursor=pointer]
+                        - generic [ref=f5e179]: Datei hochladen
+                    - text: ❌
+                - generic [ref=f5e183]:
+                  - generic [ref=f5e184]: Anschreiben
+                  - generic [ref=f5e185]:
+                    - generic "Anschreiben hochladen" [ref=f5e187]:
+                      - generic [ref=f5e188]:
+                        - button "Anschreiben" [ref=f5e189] [cursor=pointer]
+                        - generic [ref=f5e192]:
+                          - generic [ref=f5e193]: Datei hochladen
+                          - generic "Du hast deine Unterlagen schon in einem Dokument zusammengefasst? Dann lade nur hier deine Komplett-Bewerbungsdokument hoch! Wenn du mehrere Einzeldokumente hast, lade hier nur dein Anschreiben hoch und nutze die anderen Anlagenfelder für deine weiteren Dokumente." [ref=f5e195]: 
+                    - text: ❌
+              - generic [ref=f5e196]:
+                - generic [ref=f5e197]:
+                  - generic [ref=f5e198]: Lebenslauf
+                  - generic [ref=f5e199]:
+                    - generic "Lebenslauf hochladen" [ref=f5e201]:
+                      - generic [ref=f5e202]:
+                        - button "Lebenslauf" [ref=f5e203] [cursor=pointer]
+                        - generic [ref=f5e204]: Datei hochladen
+                    - text: ❌
+                - generic [ref=f5e208]:
+                  - generic [ref=f5e209]: Hochschulzeugnis
+                  - generic [ref=f5e210]:
+                    - generic "Hochschulzeugnis hochladen" [ref=f5e212]:
+                      - generic [ref=f5e213]:
+                        - button "Hochschulzeugnis" [ref=f5e214] [cursor=pointer]
+                        - generic [ref=f5e215]: Datei hochladen
+                    - text: ❌
+              - generic [ref=f5e219]:
+                - generic [ref=f5e220]:
+                  - generic [ref=f5e221]: letztes Schulzeugnis
+                  - generic [ref=f5e222]:
+                    - generic "letztes Schulzeugnis hochladen" [ref=f5e224]:
+                      - generic [ref=f5e225]:
+                        - button "letztes Schulzeugnis" [ref=f5e226] [cursor=pointer]
+                        - generic [ref=f5e227]: Datei hochladen
+                    - text: ❌
+                - generic [ref=f5e231]:
+                  - generic [ref=f5e232]: letztes Arbeitgeberzeugnis
+                  - generic [ref=f5e233]:
+                    - generic "letztes Arbeitgeberzeugnis hochladen" [ref=f5e235]:
+                      - generic [ref=f5e236]:
+                        - button "letztes Arbeitgeberzeugnis" [ref=f5e237] [cursor=pointer]
+                        - generic [ref=f5e238]: Datei hochladen
+                    - text: ❌
+              - generic [ref=f5e242]:
+                - generic [ref=f5e243]:
+                  - generic [ref=f5e244]: "Alternativ: komplette Unterlagen"
+                  - generic [ref=f5e245]:
+                    - 'generic "Alternativ: komplette Unterlagen hochladen" [ref=f5e247]':
+                      - generic [ref=f5e248]:
+                        - 'button "Alternativ: komplette Unterlagen" [ref=f5e249] [cursor=pointer]'
+                        - generic [ref=f5e252]:
+                          - generic [ref=f5e253]: Datei hochladen
+                          - generic "Du hast deine Unterlagen schon in einem Dokument zusammengefasst? Dann lade nur hier dein Komplett-Bewerbungsdokument hoch!" [ref=f5e255]: 
+                    - text: ❌
+                - generic [ref=f5e256]:
+                  - generic [ref=f5e257]: Einverständniserklärung der gesetzlichen Vertreter bei Bewerber:innen unter 16 Jahren
+                  - generic [ref=f5e258]:
+                    - generic "Einverständniserklärung der gesetzlichen Vertreter bei Bewerber:innen unter 16 Jahren hochladen" [ref=f5e260]:
+                      - generic [ref=f5e261]:
+                        - button "Einverständniserklärung der gesetzlichen Vertreter bei Bewerber:innen unter 16 Jahren" [ref=f5e262] [cursor=pointer]
+                        - generic [ref=f5e263]: Datei hochladen
+                    - text: ❌
+          - group [ref=f5e268]:
+            - heading "Bleib mit uns in Kontakt" [level=2] [ref=f5e269]
+            - generic [ref=f5e271]:
+              - paragraph [ref=f5e273]: Bei CANCOM soll sich jede:r willkommen und gut aufgenommen fühlen. Daher würden wir uns freuen, wenn wir dich zur Evaluierung und Verbesserung unseres Bewerbungsprozess kontaktieren dürfen. Zusätzlich organisiert CANCOM regelmäßig Karriereevents & Meetups. Hier kannst du dich mit uns vernetzen und wertvolle Informationen erhalten. Sichere dir den Kontakt zu CANCOM, indem du im Dropdownfeld "Ja" auswählst.
+              - generic [ref=f5e275]:
+                - generic [ref=f5e276]: "Hiermit willige ich ausdrücklich darin ein, dass CANCOM die von mir angegebenen Daten vor Arbeitsbeginn zur Kontaktierung nutzt. Weitere Details zur Datenverarbeitung durch CANCOM finde ich unter: https://karriere.cancom.de/bewerbungsbedingungen *"
+                - 'combobox "Hiermit willige ich ausdrücklich darin ein, dass CANCOM die von mir angegebenen Daten vor Arbeitsbeginn zur Kontaktierung nutzt. Weitere Details zur Datenverarbeitung durch CANCOM finde ich unter: https://karriere.cancom.de/bewerbungsbedingungen" [ref=f5e278] [cursor=pointer]':
+                  - generic [ref=f5e279]: 
+                  - generic [ref=f5e280]: "---"
+        - generic [ref=f5e283] [cursor=pointer]:
+          - text: Hiermit nehme ich zur Kenntnis, dass die von mir im Bewerbungsverfahren angegebenen personenbezogenen Daten im Rahmen des allgemeinen Bewerbungsprozesses verarbeitet werden. Weitere Details zur Verarbeitung meiner personenbezogenen Daten durch CANCOM finde ich
+          - link "hier" [ref=f5e284]:
+            - /url: https://karriere.cancom.de/bewerbungsbedingungen
+          - text: .
+      - link "Jetzt bewerben" [ref=f5e287] [cursor=pointer]:
+        - /url: "#"
+    - link [ref=f5e290] [cursor=pointer]:
+      - /url: https://www.rexx-systems.com
+      - img "Rexx Systems - software for success" [ref=f5e291]
+  - log [ref=f5e295]
+  - log [ref=f5e296]

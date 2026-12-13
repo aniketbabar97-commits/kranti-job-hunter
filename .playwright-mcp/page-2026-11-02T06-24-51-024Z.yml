@@ -1,0 +1,238 @@
+- generic [ref=f4e1]:
+  - dialog "Willkommen bei Festo Einverständnis-Verwaltung" [ref=f4e4]:
+    - document [active] [ref=f4e5]:
+      - generic [ref=f4e8]:
+        - paragraph [ref=f4e9]: Festo verwendet Cookies
+        - text: Wir verwenden Cookies, um die Inhalte unserer Webseite nutzerfreundlicher zu gestalten und Ihnen auf Basis Ihrer Interessen angepasste Inhalte und Werbeanzeigen darzustellen. Sie können auswählen und zustimmen, welche Einstellungen für Sie optimal sind. Weitere Informationen finden Sie in unserer
+        - link "Datenschutzerklärung" [ref=f4e10] [cursor=pointer]:
+          - /url: https://www.festo.com/de/de/e/privacy-statement-id_3749
+        - text: .
+      - generic [ref=f4e11]:
+        - button "Einstellungen" [ref=f4e12] [cursor=pointer]
+        - button "Nur notwendige Cookies" [ref=f4e14] [cursor=pointer]
+        - button "Alle Cookies akzeptieren" [ref=f4e16] [cursor=pointer]
+  - banner [ref=f4e18]:
+    - navigation [ref=f4e19]:
+      - img [ref=f4e21] [cursor=pointer]
+      - generic [ref=f4e25]:
+        - list [ref=f4e27]:
+          - listitem [ref=f4e28]:
+            - button [ref=f4e33] [cursor=pointer]
+          - listitem [ref=f4e37]:
+            - link [ref=f4e39] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/cart
+          - listitem [ref=f4e44]:
+            - generic [ref=f4e46]:
+              - link [ref=f4e49] [cursor=pointer]:
+                - /url: https://www.festo.com/locale
+              - generic [ref=f4e55]: DE
+        - link [ref=f4e56] [cursor=pointer]:
+          - /url: https://www.festo.com/de/de
+          - img "#" [ref=f4e57]
+    - generic [ref=f4e64]:
+      - button [ref=f4e65] [cursor=pointer]
+      - searchbox "Search" [ref=f4e71]
+      - button [ref=f4e72] [cursor=pointer]
+  - list [ref=f4e79]:
+    - listitem [ref=f4e80]:
+      - paragraph [ref=f4e81]:
+        - link "Home" [ref=f4e82] [cursor=pointer]:
+          - /url: https://www.festo.com/de/de
+    - listitem [ref=f4e83]:
+      - paragraph [ref=f4e84]: Karriere
+  - generic [ref=f4e87]:
+    - heading "Karriere für eine Welt in Bewegung" [level=1] [ref=f4e90]
+    - paragraph [ref=f4e91]: Werden Sie Teil eines Teams, das Sie jederzeit inspiriert, ermutigt und gemeinsam mit Ihnen wächst. Als globaler Innovationsführer und gleichzeitig werteorientiertes Familienunternehmen gestalten wir die Zukunft der Automatisierung und technischen Bildung. Bei uns entwickeln Sie nicht nur wegweisende Technologien, sondern auch sich selbst – mit dem nötigen Freiraum, um Ihre Ideen voranzutreiben, und einem starken Team an Ihrer Seite.
+  - generic [ref=f4e92]:
+    - generic [ref=f4e95]:
+      - generic [ref=f4e96]:
+        - heading "Stellenangebote und Bewerbung" [level=4] [ref=f4e97]
+        - heading "Jobs für eine Welt in Bewegung" [level=2] [ref=f4e98]
+        - link "Join the Movement" [ref=f4e101] [cursor=pointer]:
+          - /url: https://jobs.festo.com/search/?createNewAlert=false&q=&locationsearch=&optionsFacetsDD_customfield2=&optionsFacetsDD_customfield1=&optionsFacetsDD_country=
+      - img "Festo:Karriere" [ref=f4e104]
+    - generic [ref=f4e109]:
+      - heading [level=2] [ref=f4e110]:
+        - strong [ref=f4e111]: Vier Gründe für Festo.
+      - paragraph [ref=f4e112]: Im Team wachsen wir mit der Herausforderung – und freuen uns über alle, die mit uns die Welt bewegen wollen.
+    - generic [ref=f4e119]:
+      - link [ref=f4e122] [cursor=pointer]:
+        - /url: https://jobs.festo.com/search/?createNewAlert=false&q=&locationsearch=&optionsFacetsDD_customfield2=&optionsFacetsDD_customfield1=&optionsFacetsDD_country=DE
+        - article [ref=f4e123]:
+          - 'img "Festo: Karriere" [ref=f4e125]'
+          - heading "From innovation to implementation." [level=3] [ref=f4e127]
+          - paragraph [ref=f4e128]:
+            - paragraph [ref=f4e129]: Bei uns findet Ihr Erfindergeist sein Zuhause. Denn wir lieben es, an Fragestellungen zu arbeiten, für die es noch keine Lösung gibt. Sie haben die Freiheit, Ihre Ideen einzubringen, kreative Lösungsansätze zu finden und neue Technologien zu entwickeln, die echten Mehrwert bieten.
+          - list [ref=f4e130]:
+            - button "Innovate with Festo" [ref=f4e131]
+      - link [ref=f4e134] [cursor=pointer]:
+        - /url: https://jobs.festo.com/search/?createNewAlert=false&q=&locationsearch=&optionsFacetsDD_customfield2=&optionsFacetsDD_customfield1=&optionsFacetsDD_country=DE
+        - article [ref=f4e135]:
+          - 'img "Festo: Karriere" [ref=f4e137]'
+          - heading "From colleagues to friends." [level=3] [ref=f4e139]
+          - paragraph [ref=f4e140]:
+            - paragraph [ref=f4e141]: Wir unterstützen und inspirieren uns gegenseitig, um gemeinsam die besten Lösungen zu finden. In unserem internationalen Team sind offene Arme und Ohren selbstverständlich. Wir sehen jede Frage als Chance, voneinander zu lernen, zusammen zu wachsen und gemeinsam Top-Leistungen zu erzielen.
+          - list [ref=f4e142]:
+            - button "Team up with Festo" [ref=f4e143]
+    - generic [ref=f4e150]:
+      - link [ref=f4e153] [cursor=pointer]:
+        - /url: https://jobs.festo.com/search/?createNewAlert=false&q=&locationsearch=&optionsFacetsDD_customfield2=&optionsFacetsDD_customfield1=&optionsFacetsDD_country=DE
+        - article [ref=f4e154]:
+          - 'img "Festo: Karriere" [ref=f4e156]'
+          - heading "From how to knowhow." [level=3] [ref=f4e158]
+          - paragraph [ref=f4e159]:
+            - paragraph [ref=f4e160]: Neugier und der Wille, neue Ideen und Perspektiven zu gewinnen, treiben uns an. Bei uns haben Sie täglich die Chance, sich fachlich und persönlich weiterzuentwickeln und gemeinsam mit uns zu wachsen.
+          - list [ref=f4e161]:
+            - button "Grow with Festo" [ref=f4e162]
+      - link [ref=f4e165] [cursor=pointer]:
+        - /url: https://jobs.festo.com/search/?createNewAlert=false&q=&locationsearch=&optionsFacetsDD_customfield2=&optionsFacetsDD_customfield1=&optionsFacetsDD_country=DE
+        - article [ref=f4e166]:
+          - 'img "Festo: Karriere" [ref=f4e168]'
+          - heading "From responsibility to driving sustainability." [level=3] [ref=f4e170]
+          - paragraph [ref=f4e171]:
+            - paragraph [ref=f4e172]: Als werteorientiertes Familienunternehmen schaffen wir eine stabile Arbeitsumgebung und fördern mit einer langfristigen Strategie sowohl die Entwicklung und Eigenverantwortung unserer Mitarbeitenden als auch die Verantwortung gegenüber der Umwelt und unseren Kunden.
+          - list [ref=f4e173]:
+            - button "Act responsibly with Festo" [ref=f4e174]
+    - generic [ref=f4e176]:
+      - heading "Ihre Vorteile im Überblick" [level=2] [ref=f4e177]
+      - generic [ref=f4e178]:
+        - generic [ref=f4e179]:
+          - img "Ihre Vorteile im Überblick" [ref=f4e180]
+          - paragraph [ref=f4e182]: Vielfältige Möglichkeiten für Ihre Weiterentwicklung
+        - generic [ref=f4e183]:
+          - img "Ihre Vorteile im Überblick" [ref=f4e184]
+          - paragraph [ref=f4e186]: Ein starkes Team an Ihrer Seite
+        - generic [ref=f4e187]:
+          - img "Ihre Vorteile im Überblick" [ref=f4e188]
+          - paragraph [ref=f4e190]: Freiraum Ihre Ideen voranzutreiben
+        - generic [ref=f4e191]:
+          - img "Ihre Vorteile im Überblick" [ref=f4e192]
+          - paragraph [ref=f4e194]: Innovative Lösungen entwickeln, die einen echten Mehrwert schaffen
+        - generic [ref=f4e195]:
+          - img "Ihre Vorteile im Überblick" [ref=f4e196]
+          - paragraph [ref=f4e198]: Ein wertvolles Netzwerk in einem globalen Familienunternehmen
+        - generic [ref=f4e199]:
+          - img "Ihre Vorteile im Überblick" [ref=f4e200]
+          - paragraph [ref=f4e202]: Attraktive Vergütung und weitere Benefits
+    - generic [ref=f4e206]:
+      - 'heading "Bewegende Karrieren: Erfolgsgeschichten von unseren Teams" [level=2] [ref=f4e207]'
+      - generic [ref=f4e211]:
+        - generic [ref=f4e213]:
+          - 'img "Festo: Karriere" [ref=f4e217] [cursor=pointer]'
+          - generic [ref=f4e221]:
+            - paragraph [ref=f4e222]: Katharina Wieininger, Software Developer
+            - paragraph [ref=f4e223]: Ich schätze es sehr, dass ich hier die Möglichkeit habe zu wachsen und mich weiterzuentwickeln. Neben den spannenden Aufgaben sind es vor allem die Menschen, die die Arbeit besonders machen.
+        - generic [ref=f4e225]:
+          - 'img "Festo: Karriere" [ref=f4e229] [cursor=pointer]'
+          - generic [ref=f4e233]:
+            - paragraph [ref=f4e234]: Steve Bucknor, Head of Plant Technology
+            - paragraph [ref=f4e235]: Es ist sehr erfüllend, aktiv an der Entwicklung und Einführung innovativer Technologien mitzuwirken, die die Produktionseffizienz steigern, die Produktqualität verbessern und langfristigen Erfolg sichern.
+        - generic [ref=f4e237]:
+          - 'img "Festo: Karriere" [ref=f4e241] [cursor=pointer]'
+          - generic [ref=f4e245]:
+            - paragraph [ref=f4e246]: Austin Wentzel, Sales Engineer
+            - paragraph [ref=f4e247]: Es motiviert mich zu wissen, dass meine Arbeit mit den Kunden einen echten Unterschied macht und dazu beiträgt, die Welt zum Besseren zu verändern.
+    - generic [ref=f4e253]:
+      - img "https://www.festo.com/media/cms/central/media/mam_upload/F100_Preview_Imagevideo_w1320.webp" [ref=f4e255] [cursor=pointer]
+      - region "Video Player" [ref=f4e261]:
+        - application [ref=f4e262]
+        - text:            
+  - generic [ref=f4e264]:
+    - button [ref=f4e265] [cursor=pointer]
+    - button [ref=f4e268] [cursor=pointer]
+  - contentinfo [ref=f4e276]:
+    - generic [ref=f4e277]:
+      - generic [ref=f4e278]:
+        - link [ref=f4e279] [cursor=pointer]:
+          - /url: https://www.festo.com/facebook
+        - link [ref=f4e282] [cursor=pointer]:
+          - /url: https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Ffesto%2F&data=05%7C02%7Ccarmen.schmohl%40festo.com%7C039ac874f59a45e60b3c08dd34808241%7Ca1ae89fb21b940bf9d82a10ae85a2407%7C0%7C0%7C638724448722114535%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=2ojPYrF6PGCedr3Dg8s0mnLC0DKt3rnpHOkxmrfd0wg%3D&reserved=0
+        - link [ref=f4e286] [cursor=pointer]:
+          - /url: https://www.youtube.com/user/FestoHQ
+        - link [ref=f4e289] [cursor=pointer]:
+          - /url: https://www.instagram.com/festo_global/
+        - link [ref=f4e292] [cursor=pointer]:
+          - /url: https://www.xing.com/pages/festovertriebgmbh-co-kg
+      - generic [ref=f4e296]:
+        - generic [ref=f4e297]:
+          - paragraph [ref=f4e298]: Mein Konto
+          - generic [ref=f4e299]:
+            - paragraph [ref=f4e301]: Jetzt auf Services und Informationen von Festo zugreifen. Gleich einloggen oder einfach und schnell neu registrieren!
+            - link "Anmeldung" [ref=f4e302] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/login/
+        - generic [ref=f4e303]:
+          - paragraph [ref=f4e304]: Highlights
+          - generic [ref=f4e305]:
+            - link "Online Shop" [ref=f4e307] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/support/weitere-services/beschaffung-und-lieferung-id_21549
+            - link "Registrierung" [ref=f4e309] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/login
+            - link "Mein Konto" [ref=f4e311] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/login
+            - link "Virtual Assistant" [ref=f4e313] [cursor=pointer]:
+              - /url: https://virtual-assistant.festo.com/
+            - link "Engineering Tools" [ref=f4e315] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/loesungen/digitale-transformation/digitale-engineering-tools-id_253334
+            - link "Elektrische Automatisierung" [ref=f4e317] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/loesungen/automatisierungstechnologien-id_4158
+            - link "Produkte" [ref=f4e319] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/c/produkte-id_pim1
+            - link "Highlights" [ref=f4e321] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/produkte/neuheiten-id_651422
+            - link "Vertriebspartner" [ref=f4e323] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/support/finden-sie-ihren-vertriebspartner-id_35195
+            - link "Über Festo" [ref=f4e325] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/ueber-festo-id_3847
+        - generic [ref=f4e326]:
+          - paragraph [ref=f4e327]: Kontakt
+          - generic [ref=f4e328]:
+            - link "Kontakt aufnehmen" [ref=f4e330] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/kontakt-id_59297
+            - link "Newsletter" [ref=f4e332] [cursor=pointer]:
+              - /url: https://www2.festo.com/Newsletter-anmelden?source=foxfooter
+            - link "Technischer Support" [ref=f4e334] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/technischer-support-id_646900
+            - link "Festo Online Services" [ref=f4e336] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/support/support-erhalten/online-service-experiences-id_2020809
+            - link "Technische Bildung" [ref=f4e338] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/technische-bildung-id_3776
+            - link "Presseportal" [ref=f4e340] [cursor=pointer]:
+              - /url: https://press.festo.com
+            - link "Jobs und Karriere" [ref=f4e342] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/karriere-id_3685/
+        - generic [ref=f4e343]:
+          - paragraph [ref=f4e344]: Lösungen
+          - generic [ref=f4e345]:
+            - link "Service und Support" [ref=f4e347] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/support-id_21695
+            - link "Ersatzteilkatalog" [ref=f4e349] [cursor=pointer]:
+              - /url: https://www.festo.com/spc/de_de/SparePartsCatalogue/
+            - link "Branchen" [ref=f4e351] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/loesungen/branchen-id_3834
+            - link "Digitalisierung" [ref=f4e353] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/loesungen/digitale-transformation-id_253122
+            - link "Energieeffizienz" [ref=f4e355] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/loesungen/sicherheit-und-nachhaltigkeit-id_5159
+            - link "Industrie 4.0" [ref=f4e357] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/industrie-4-0-technologien-id_14811
+            - link "Lieferantenportal (SIS)" [ref=f4e359] [cursor=pointer]:
+              - /url: https://sis.festo.com/de/de/festo-lieferanten-portal/index.html
+      - generic [ref=f4e360]:
+        - paragraph [ref=f4e362]: © 2026 Festo. Gewerblicher Online Shop.
+        - list [ref=f4e363]:
+          - listitem [ref=f4e364]:
+            - link "Impressum" [ref=f4e365] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/rechtliche-hinweise/-id_3741
+          - listitem [ref=f4e366]:
+            - link "Datenschutz" [ref=f4e367] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/datenschutz-id_3749
+          - listitem [ref=f4e368]: Cookie-Einstellungen
+          - listitem [ref=f4e369]:
+            - link "AGB" [ref=f4e370] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/rechtliche-hinweise/agb-id_3747
+          - listitem [ref=f4e371]:
+            - link "Tracking-Informationen" [ref=f4e372] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/datenschutz/web-tools-id_36410
+          - listitem [ref=f4e373]:
+            - link "Home" [ref=f4e374] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/

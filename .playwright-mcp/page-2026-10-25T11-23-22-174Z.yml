@@ -1,0 +1,104 @@
+- generic [ref=f2e4]:
+  - link "Skip to main content" [ref=f2e5] [cursor=pointer]:
+    - /url: ""
+  - banner [ref=f2e8]:
+    - generic [ref=f2e10]:
+      - link [ref=f2e13] [cursor=pointer]:
+        - /url: https://www.sartorius.com/en/company/career/vacancies-job-opportunities
+        - img "careers home" [ref=f2e14]
+      - generic [ref=f2e15]:
+        - heading [level=1]
+      - generic [ref=f2e17]:
+        - generic [ref=f2e18]:
+          - button "English" [ref=f2e20] [cursor=pointer]
+          - button "Sign In" [ref=f2e26] [cursor=pointer]
+        - navigation [ref=f2e32]:
+          - button "Corporate Website" [ref=f2e33] [cursor=pointer]
+          - button "Search for Jobs" [ref=f2e34] [cursor=pointer]
+  - main [ref=f2e94]:
+    - generic [ref=f2e95]:
+      - generic [ref=f2e96]:
+        - link "Back to Job Posting" [ref=f2e98] [cursor=pointer]
+        - heading "Initiativbewerbung (x|w|m)" [level=2] [ref=f2e103]
+      - generic "Application Progress" [ref=f2e104]:
+        - list [ref=f2e105]:
+          - listitem [ref=f2e106]:
+            - generic: current step 1 of 6
+            - generic [ref=f2e112]: Create Account/Sign In
+          - listitem [ref=f2e113]:
+            - generic: step 2 of 6
+            - generic [ref=f2e119]: My Information
+          - listitem [ref=f2e120]:
+            - generic: step 3 of 6
+            - generic [ref=f2e126]: My Experience
+          - listitem [ref=f2e127]:
+            - generic: step 4 of 6
+            - generic [ref=f2e133]: Application Questions
+          - listitem [ref=f2e134]:
+            - generic: step 5 of 6
+            - generic [ref=f2e140]: Voluntary Disclosures
+          - listitem [ref=f2e141]:
+            - generic: step 6 of 6
+            - generic [ref=f2e147]: Review
+      - generic [ref=f2e150]:
+        - generic [ref=f2e153]:
+          - heading "Create Account" [active] [level=3] [ref=f2e154]
+          - generic [ref=f2e157]:
+            - paragraph [ref=f2e158]: "Password Requirements:"
+            - list [ref=f2e159]:
+              - listitem [ref=f2e160]: A numeric character
+              - listitem [ref=f2e161]: A lowercase character
+              - listitem [ref=f2e162]: A minimum of 8 characters
+              - listitem [ref=f2e163]: An alphabetic character
+              - listitem [ref=f2e164]: An uppercase character
+              - listitem [ref=f2e165]: A special character
+          - generic [ref=f2e166]:
+            - generic [ref=f2e167]:
+              - generic [ref=f2e168]: Email Address*
+              - textbox "Email Address" [ref=f2e172]
+            - generic [ref=f2e174]:
+              - generic [ref=f2e175]: Password*
+              - textbox "Password" [ref=f2e179]
+            - generic [ref=f2e180]:
+              - generic [ref=f2e181]: Verify New Password*
+              - textbox "Verify New Password" [ref=f2e185]
+            - paragraph [ref=f2e191]:
+              - text: By creating your account, you read and acknowledge the
+              - link "Terms of Use" [ref=f2e192] [cursor=pointer]:
+                - /url: https://www.sartorius.com/resource/static/celum/247343/Terms%20of%20Use%20Candidate%20Portal.pdf
+              - text: . Please find the Sartorius Privacy Notice
+              - link "here" [ref=f2e193] [cursor=pointer]:
+                - /url: https://www.sartorius.com/download/445488/privacy-information-careerportal-sartorius-e-data.pdf
+              - text: .
+            - generic [ref=f2e199]:
+              - checkbox "I agree to the Terms of Use." [ref=f2e201] [cursor=pointer]
+              - generic [ref=f2e202] [cursor=pointer]: I agree to the Terms of Use.
+            - generic [ref=f2e207]:
+              - button "Create Account" [ref=f2e208] [cursor=pointer]
+              - button [aria-hidden] [ref=f2e209] [cursor=pointer]: Create Account
+          - generic [ref=f2e210]:
+            - text: Already have an account?
+            - button "Sign In" [ref=f2e211] [cursor=pointer]
+          - button "Forgot your password?" [ref=f2e213] [cursor=pointer]
+        - generic:
+          - generic:
+            - generic [ref=f2e214]: Enter website. This input is for robots only, do not enter if you're human.
+            - textbox "Enter website. This input is for robots only, do not enter if you're human." [ref=f2e215]
+  - generic [ref=f2e41]:
+    - heading "Follow Us" [level=4] [ref=f2e42]
+    - list [ref=f2e43]:
+      - listitem [ref=f2e44] [cursor=pointer]:
+        - link "YouTube" [ref=f2e45]:
+          - /url: https://www.youtube.com/user/SartoriusTV
+      - listitem [ref=f2e51] [cursor=pointer]:
+        - link "Glassdoor" [ref=f2e52]:
+          - /url: https://www.glassdoor.com/Overview/Working-at-Sartorius-EI_IE264283.11,20.htm
+      - listitem [ref=f2e57] [cursor=pointer]:
+        - link "X" [ref=f2e58]:
+          - /url: https://twitter.com/SartoriusGlobal
+      - listitem [ref=f2e62] [cursor=pointer]:
+        - link "LinkedIn" [ref=f2e63]:
+          - /url: https://www.linkedin.com/company/sartorius/
+    - link "Privacy Notice" [ref=f2e68] [cursor=pointer]:
+      - /url: https://www.sartorius.com/download/445504/privacy-information-careerportal-sartorius-av-data.pdf
+    - generic [ref=f2e69]: © 2026 Workday, Inc. All rights reserved.

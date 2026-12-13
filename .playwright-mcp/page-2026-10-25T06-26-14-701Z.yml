@@ -1,0 +1,274 @@
+- generic [active] [ref=f70e1]:
+  - banner [ref=f70e2]:
+    - generic [ref=f70e4]:
+      - link [ref=f70e6] [cursor=pointer]:
+        - /url: https://www.cbs-consulting.com
+      - navigation "Menü" [ref=f70e8]:
+        - generic "Menü Umschalter" [ref=f70e9]:
+          - list [ref=f70e10]:
+            - listitem [ref=f70e11]:
+              - generic [ref=f70e12] [cursor=pointer]:
+                - generic [ref=f70e13]: Fokusthemen
+                - button "Öffne Fokusthemen" [ref=f70e15]
+            - listitem [ref=f70e20]:
+              - generic [ref=f70e21] [cursor=pointer]:
+                - generic [ref=f70e22]: Expertise
+                - button "Öffne Expertise" [ref=f70e24]
+            - listitem [ref=f70e29]:
+              - link "Kunden" [ref=f70e31] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/unsere-kunden/
+            - listitem [ref=f70e33]:
+              - generic [ref=f70e34] [cursor=pointer]:
+                - generic [ref=f70e35]: Über cbs
+                - button "Öffne Über cbs" [ref=f70e37]
+            - listitem [ref=f70e42]:
+              - generic [ref=f70e43] [cursor=pointer]:
+                - generic [ref=f70e44]: Karriere
+                - button "Öffne Karriere" [ref=f70e46]
+      - generic [ref=f70e51]:
+        - link "Kontakt" [ref=f70e53] [cursor=pointer]:
+          - /url: https://www.cbs-consulting.com/kontakt/
+        - generic [ref=f70e58]:
+          - generic [ref=f70e59] [cursor=pointer]: D-A-CH
+          - generic:
+            - link "EMEA":
+              - /url: https://www.cbs-consulting.com/en/careers-at-cbs/vacancies/
+            - link "USA":
+              - /url: https://www.cbs-consulting.com/us/careers-at-cbs/vacancies/
+            - link "APAC":
+              - /url: https://www.cbs-consulting.com/apac/careers-at-cbs/vacancies/
+            - link "简体中文":
+              - /url: https://www.cbs-consulting.com/cn/
+            - link "繁体中文":
+              - /url: https://www.cbs-consulting.com/tc/
+            - link "日本語":
+              - /url: https://www.cbs-consulting.com/jp/careers-at-cbs/vacancies/
+        - link [ref=f70e65] [cursor=pointer]:
+          - /url: https://www.cbs-consulting.com/?s=
+  - generic [ref=f70e68]:
+    - generic [ref=f70e70]:
+      - heading "Are you the NEXT ONE?" [level=1] [ref=f70e72]
+      - generic [ref=f70e73]: Werden Sie Teil unseres Teams bei cbs Consulting und arbeiten Sie als Berater der Weltmarktführer.
+      - generic [ref=f70e76]:
+        - generic [ref=f70e77]: Stellenangebote
+        - generic [ref=f70e78]: "52"
+      - link "Jobs entdecken" [ref=f70e83] [cursor=pointer]:
+        - /url: "#jobs"
+      - generic:
+        - region "Bild Karussell":
+          - generic:
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group "2 / 9":
+              - figure:
+                - img "Studierende"
+            - group "3 / 9":
+              - figure:
+                - img "Trainees"
+            - group "4 / 9":
+              - figure:
+                - img "Professionals"
+            - group "5 / 9":
+              - figure:
+                - img "Selale Deniz"
+            - group "6 / 9":
+              - figure:
+                - img "Direkteinstieg"
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+    - generic [ref=f70e88]:
+      - generic [ref=f70e89]:
+        - group "Search" [ref=f70e93]:
+          - generic [ref=f70e96]:
+            - generic [ref=f70e97]: Search content
+            - searchbox "Search content" [ref=f70e98]
+        - group "Experience" [ref=f70e102]:
+          - generic [ref=f70e104]:
+            - generic: Select content
+            - generic [ref=f70e106] [cursor=pointer]:
+              - combobox [ref=f70e107]:
+                - generic [ref=f70e109]:
+                  - status
+                  - generic: Select content
+                  - textbox "Select content" [ref=f70e110]:
+                    - /placeholder: Berufserfahrung
+              - button "Toggle List" [ref=f70e113]
+        - group "Practise" [ref=f70e117]:
+          - generic [ref=f70e119]:
+            - generic: Select content
+            - generic [ref=f70e121] [cursor=pointer]:
+              - combobox [ref=f70e122]:
+                - generic [ref=f70e124]:
+                  - status
+                  - generic: Select content
+                  - textbox "Select content" [ref=f70e125]:
+                    - /placeholder: Practice
+              - button "Toggle List" [ref=f70e128]
+        - group "Fokus" [ref=f70e132]:
+          - generic [ref=f70e134]:
+            - generic: Select content
+            - generic [ref=f70e136] [cursor=pointer]:
+              - combobox [ref=f70e137]:
+                - generic [ref=f70e139]:
+                  - status
+                  - generic: Select content
+                  - textbox "Select content" [ref=f70e140]:
+                    - /placeholder: Fokus
+              - button "Toggle List" [ref=f70e143]
+        - group "locations-dropdown" [ref=f70e147]:
+          - generic [ref=f70e149]:
+            - generic: Select content
+            - generic [ref=f70e151] [cursor=pointer]:
+              - combobox [ref=f70e152]:
+                - generic [ref=f70e154]:
+                  - status
+                  - generic: Select content
+                  - textbox "Select content" [ref=f70e155]:
+                    - /placeholder: Standorte
+              - button "Toggle List" [ref=f70e158]
+      - list [ref=f70e161]:
+        - generic [ref=f70e164]:
+          - generic [ref=f70e165]:
+            - generic [ref=f70e166]: Senior Consultant SAP Ariba (m/w/d)
+            - generic [ref=f70e167]: Berlin, Dortmund, Düsseldorf, Frankfurt, Freiburg, Hamburg, Heidelberg, Leipzig, München, Raunheim, Stuttgart
+          - link "Mehr erfahren" [ref=f70e174] [cursor=pointer]:
+            - /url: https://www.cbs-consulting.com/career/senior-consultant-sap-ariba-m-w-d/
+        - generic [ref=f70e179]:
+          - generic [ref=f70e180]:
+            - generic [ref=f70e181]: (Senior) SAP Concur Consultant (m/w/d)
+            - generic [ref=f70e182]: Berlin, Dortmund, Düsseldorf, Frankfurt, Freiburg, Hamburg, Heidelberg, Leipzig, München, Raunheim, Stuttgart
+          - link "Mehr erfahren" [ref=f70e189] [cursor=pointer]:
+            - /url: https://www.cbs-consulting.com/career/senior-sap-concur-consultant-m-w-d/
+        - generic [ref=f70e194]:
+          - generic [ref=f70e195]:
+            - generic [ref=f70e196]: SAP Ariba Technical Consultant (m/w/d)
+            - generic [ref=f70e197]: Berlin, Dortmund, Düsseldorf, Frankfurt, Freiburg, Hamburg, Heidelberg, Leipzig, München, Raunheim, Stuttgart
+          - link "Mehr erfahren" [ref=f70e204] [cursor=pointer]:
+            - /url: https://www.cbs-consulting.com/career/sap-ariba-technical-consultant-m-w-d/
+        - generic [ref=f70e209]:
+          - generic [ref=f70e210]:
+            - generic [ref=f70e211]: Solution Architect (m/w/d) SAP Finance S/4HANA Conversion
+            - generic [ref=f70e212]: Berlin, Dortmund, Düsseldorf, Frankfurt, Freiburg, Hamburg, Heidelberg, Leipzig, München, Raunheim, Stuttgart
+          - link "Mehr erfahren" [ref=f70e219] [cursor=pointer]:
+            - /url: https://www.cbs-consulting.com/career/solution-architect-m-w-d-sap-finance-s-4hana-conversion/
+        - generic [ref=f70e224]:
+          - generic [ref=f70e225]:
+            - generic [ref=f70e226]: Senior Consultant (m/w/d) SAP PLM / Support & Projects
+            - generic [ref=f70e227]: Berlin, Dortmund, Düsseldorf, Frankfurt, Freiburg, Hamburg, Heidelberg, Leipzig, München, Raunheim, Stuttgart
+          - link "Mehr erfahren" [ref=f70e234] [cursor=pointer]:
+            - /url: https://www.cbs-consulting.com/career/senior-consultant-m-w-d-sap-plm-support-projects/
+        - generic [ref=f70e239]:
+          - generic [ref=f70e240]:
+            - generic [ref=f70e241]: Senior Consultant (m/w/d) SAP HCM/HR – Schwerpunkt PT oder PY
+            - generic [ref=f70e242]: Berlin, Dortmund, Düsseldorf, Frankfurt, Freiburg, Hamburg, Heidelberg, Leipzig, München, Raunheim, Stuttgart
+          - link "Mehr erfahren" [ref=f70e249] [cursor=pointer]:
+            - /url: https://www.cbs-consulting.com/career/senior-consultant-m-w-d-sap-hcm-hr-schwerpunkt-pt-oder-py/
+        - generic [ref=f70e254]:
+          - generic [ref=f70e255]:
+            - generic [ref=f70e256]: (Senior) Consultant SAP SLT PMO (m/w/d)
+            - generic [ref=f70e257]: Dortmund, Düsseldorf, Frankfurt, Freiburg, Hamburg, Heidelberg, Leipzig, München, Stuttgart
+          - link "Mehr erfahren" [ref=f70e264] [cursor=pointer]:
+            - /url: https://www.cbs-consulting.com/career/senior-consultant-sap-slt-pmo-m-w-d/
+        - generic [ref=f70e269]:
+          - generic [ref=f70e270]:
+            - generic [ref=f70e271]: (Senior) Consultant SAP Authorizations / Berechtigungen (m/w/d)
+            - generic [ref=f70e272]: Linz, Wien
+          - link "Mehr erfahren" [ref=f70e279] [cursor=pointer]:
+            - /url: https://www.cbs-consulting.com/career/senior-consultant-sap-authorizations-berechtigungen-m-w-d/
+        - generic [ref=f70e284]:
+          - generic [ref=f70e285]:
+            - generic [ref=f70e286]: Solution Architect (m/w/d) Data & AI
+            - generic [ref=f70e287]: Berlin, Dortmund, Düsseldorf, Frankfurt, Freiburg, Hamburg, Heidelberg, Leipzig, München, Raunheim, Stuttgart
+          - link "Mehr erfahren" [ref=f70e294] [cursor=pointer]:
+            - /url: https://www.cbs-consulting.com/career/solution-architect-m-w-d-data-ai/
+        - generic [ref=f70e299]:
+          - generic [ref=f70e300]:
+            - generic [ref=f70e301]: (Senior) Communications Manager (m/w/d)
+            - generic [ref=f70e302]: Heidelberg
+          - link "Mehr erfahren" [ref=f70e309] [cursor=pointer]:
+            - /url: https://www.cbs-consulting.com/career/senior-communications-manager-m-w-d/
+        - generic [ref=f70e314]:
+          - generic [ref=f70e315]:
+            - generic [ref=f70e316]: Initiativbewerbung für Young Professionals
+            - generic [ref=f70e317]: Berlin, Dortmund, Düsseldorf, Frankfurt, Freiburg, Hamburg, Heidelberg, Köln, Leipzig, München, Raunheim, Schwerin, Stuttgart
+          - link "Mehr erfahren" [ref=f70e324] [cursor=pointer]:
+            - /url: https://www.cbs-consulting.com/career/initiativbewerbung-fuer-young-professionals/
+        - generic [ref=f70e329]:
+          - generic [ref=f70e330]:
+            - generic [ref=f70e331]: Initiativbewerbung für Professionals
+            - generic [ref=f70e332]: Berlin, Dortmund, Düsseldorf, Frankfurt, Freiburg, Hamburg, Heidelberg, Köln, Leipzig, München, Raunheim, Schwerin, Stuttgart
+          - link "Mehr erfahren" [ref=f70e339] [cursor=pointer]:
+            - /url: https://www.cbs-consulting.com/career/initiativbewerbung-fuer-professionals/
+      - button "Mehr laden (138)" [ref=f70e345] [cursor=pointer]
+  - contentinfo [ref=f70e346]:
+    - generic [ref=f70e348]:
+      - link [ref=f70e350] [cursor=pointer]:
+        - /url: https://partnerfinder.sap.com/profile/0000167549
+      - navigation "Menu" [ref=f70e352]:
+        - list [ref=f70e353]:
+          - listitem [ref=f70e354]:
+            - link "Kontakt" [ref=f70e355] [cursor=pointer]:
+              - /url: https://www.cbs-consulting.com/kontakt/
+          - listitem [ref=f70e356]:
+            - link "Gender-Hinweis" [ref=f70e357] [cursor=pointer]:
+              - /url: https://www.cbs-consulting.com/ueber-cbs/unternehmen/gender-hinweis/
+          - listitem [ref=f70e358]:
+            - link "Impressum" [ref=f70e359] [cursor=pointer]:
+              - /url: https://www.cbs-consulting.com/impressum/
+          - listitem [ref=f70e360]:
+            - link "Datenschutz" [ref=f70e361] [cursor=pointer]:
+              - /url: https://www.cbs-consulting.com/datenschutz/
+          - listitem [ref=f70e362]:
+            - link "Compliance" [ref=f70e363] [cursor=pointer]:
+              - /url: https://www.cbs-consulting.com/compliance/
+          - listitem [ref=f70e364]:
+            - link "AGB" [ref=f70e365] [cursor=pointer]:
+              - /url: https://www.cbs-consulting.com/agb/
+          - listitem [ref=f70e366]:
+            - link "Media Center" [ref=f70e367] [cursor=pointer]:
+              - /url: https://www.cbs-consulting.com/media-center/
+      - list [ref=f70e369]:
+        - listitem [ref=f70e370]:
+          - link [ref=f70e371] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/cbs-corporate-business-solutions
+        - listitem [ref=f70e375]:
+          - link [ref=f70e376] [cursor=pointer]:
+            - /url: https://www.xing.com/pages/cbscorporatebusinesssolutionsunternehmensberatunggmbh
+        - listitem [ref=f70e380]:
+          - link [ref=f70e381] [cursor=pointer]:
+            - /url: https://twitter.com/cbs_consultants?lang=de
+        - listitem [ref=f70e385]:
+          - link [ref=f70e386] [cursor=pointer]:
+            - /url: https://www.youtube.com/@cbsCorporateBusinessSolutions
+        - listitem [ref=f70e390]:
+          - link [ref=f70e391] [cursor=pointer]:
+            - /url: https://de-de.facebook.com/cbsCorporateBusinessSolutions/
+        - listitem [ref=f70e395]:
+          - link [ref=f70e396] [cursor=pointer]:
+            - /url: https://www.instagram.com/cbs_consultants/
+  - button "Den Dialog „Datenschutzeinstellungen“ öffnen" [ref=f70e400] [cursor=pointer]
+  - generic [ref=f70e403]: desktop

@@ -1,0 +1,24 @@
+- generic [active] [ref=f107e1]:
+  - banner [ref=f107e3]:
+    - generic:
+      - link "Skip to main content":
+        - /url: "#skipToMainContent"
+    - generic [ref=f107e7]:
+      - link "Company Logo" [ref=f107e9] [cursor=pointer]:
+        - /url: https://careers.hugoboss.com/global/en/
+        - img "HUGO BOSS Logo" [ref=f107e10]
+      - generic:
+        - list:
+          - listitem
+          - listitem
+          - listitem
+  - main [ref=f107e11]:
+    - generic [ref=f107e12]: "-"
+    - generic [ref=f107e15]:
+      - generic [ref=f107e38]:
+        - heading "JOIN OUR TALENT COMMUNITY" [level=3] [ref=f107e39]
+        - heading "We will notify you about relevant positions, and keep you in mind whenever we have interesting opportunities." [level=6] [ref=f107e41]
+      - generic [ref=f107e47]:
+        - alert "loading" [ref=f107e49]:
+          - img "loading" [ref=f107e50]
+        - paragraph [ref=f107e51]: Loading...

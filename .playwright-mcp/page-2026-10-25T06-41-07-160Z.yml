@@ -1,0 +1,24 @@
+- generic [active] [ref=f2e1]:
+  - link "Zum Hauptinhalt springen" [ref=f2e3] [cursor=pointer]:
+    - /url: "#maincontent"
+  - generic [ref=f2e4]:
+    - generic [ref=f2e5]:
+      - list [ref=f2e8]:
+        - listitem [ref=f2e9]:
+          - link "Lesezeichen" [ref=f2e10] [cursor=pointer]:
+            - /url: "?nosavetokens=true&nojs=true"
+        - listitem [ref=f2e11]:
+          - link "DE-CH - Lokale Einstellungen DE-CH - Lokale Einstellungen" [ref=f2e12] [cursor=pointer]:
+            - /url: /ChangeLocalSettings?ContentOnly=true&SkipContentOnlySession=true
+            - text: 
+            - generic [ref=f2e13]: DE-CH - Lokale Einstellungen
+            - img "DE-CH - Lokale Einstellungen" [ref=f2e15]
+      - list [ref=f2e17]:
+        - listitem [ref=f2e18]:
+          - link "Stellenmarkt" [ref=f2e19] [cursor=pointer]:
+            - /url: /Jobs
+      - generic [ref=f2e21]:
+        - heading "Bestätigung" [level=1] [ref=f2e23]
+        - generic [ref=f2e24]: Wir bedanken uns für die Übersendung Ihrer Bewerbungsunterlagen und Ihr Interesse an einer Mitarbeit in unserem Unternehmen. We would like to thank you for sending your application documents and your interest in our company.
+    - text: 
+    - generic "recruitingapp stable | 2026.32.0 (stable)" [ref=f2e39]: Umantis 

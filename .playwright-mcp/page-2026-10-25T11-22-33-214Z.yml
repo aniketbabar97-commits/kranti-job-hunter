@@ -1,0 +1,216 @@
+- generic [active] [ref=f17e1]:
+  - navigation "Skip links":
+    - list:
+      - listitem:
+        - link "Skip to main content" [ref=f17e2] [cursor=pointer]:
+          - /url: "#main-content"
+      - listitem:
+        - link "Skip to main menu" [ref=f17e3] [cursor=pointer]:
+          - /url: "#main-nav"
+      - listitem:
+        - link "Skip to search form" [ref=f17e4] [cursor=pointer]:
+          - /url: "#search-form"
+  - generic [ref=f17e6]:
+    - banner [ref=f17e7]:
+      - generic [ref=f17e13]:
+        - generic [ref=f17e15]:
+          - link "Link to homepage":
+            - /url: /int-en
+            - img [aria-hidden] [ref=f17e16] [cursor=pointer]
+            - img [aria-hidden] [ref=f17e18] [cursor=pointer]
+        - generic [ref=f17e20]:
+          - generic [ref=f17e21]:
+            - button "Locations" [ref=f17e23] [cursor=pointer]
+            - generic [ref=f17e28]:
+              - link "English" [ref=f17e29] [cursor=pointer]:
+                - /url: /int-en/spontaneous-application
+              - link "French" [ref=f17e30] [cursor=pointer]:
+                - /url: /fr-fr/candidature-spontanee
+          - generic [ref=f17e31]:
+            - navigation [ref=f17e33]:
+              - list [ref=f17e34]:
+                - listitem [ref=f17e35]:
+                  - button "Expertise" [ref=f17e36] [cursor=pointer]
+                - listitem [ref=f17e37]:
+                  - link "Case Studies" [ref=f17e38] [cursor=pointer]:
+                    - /url: /int-en/case-studies
+                - listitem [ref=f17e39]:
+                  - link "Insights" [ref=f17e40] [cursor=pointer]:
+                    - /url: /int-en/insights
+                - listitem [ref=f17e41]:
+                  - button "Careers" [ref=f17e42] [cursor=pointer]
+                - listitem [ref=f17e43]:
+                  - button "About" [ref=f17e44] [cursor=pointer]
+              - link "Contact us" [ref=f17e47] [cursor=pointer]:
+                - /url: /int-en/contact-us
+            - search [ref=f17e48]:
+              - generic [ref=f17e49]:
+                - generic [ref=f17e50]: I am searching for
+                - textbox "I am searching for" [ref=f17e52]
+                - button "Search" [ref=f17e53] [cursor=pointer]:
+                  - img "Search" [ref=f17e54]
+    - main [ref=f17e56]:
+      - article [ref=f17e59]:
+        - generic [ref=f17e61]:
+          - generic [ref=f17e65]:
+            - heading "Spontaneous application" [level=1] [ref=f17e66]
+            - paragraph [ref=f17e68]: Do you want to join a major player in the digital industry?
+          - generic [ref=f17e72]:
+            - heading "Send us your resume" [level=2] [ref=f17e73]
+            - generic [ref=f17e76]:
+              - generic [ref=f17e77]:
+                - generic [ref=f17e78]: Targeted Country *
+                - combobox "Targeted Country *" [ref=f17e79] [cursor=pointer]:
+                  - option "Targeted Country *" [selected]
+                  - option "Global"
+                  - option "France"
+                  - option "Belgium"
+                  - option "Netherlands"
+                  - option "Sweden"
+                  - option "United-Kingdom"
+                  - option "MENA"
+                  - option "Morocco"
+                  - option "Switzerland"
+                  - option "Germany"
+                  - option "Spain"
+              - generic [ref=f17e80]:
+                - generic [ref=f17e81]: Last name *
+                - textbox "Last name *" [ref=f17e82]:
+                  - /placeholder: Your last name *
+              - generic [ref=f17e83]:
+                - generic [ref=f17e84]: First name *
+                - textbox "First name *" [ref=f17e85]:
+                  - /placeholder: Your first name *
+              - generic [ref=f17e86]:
+                - generic [ref=f17e87]: Your email *
+                - textbox "Your email *" [ref=f17e88]:
+                  - /placeholder: Your Email *
+              - generic [ref=f17e89]:
+                - generic [ref=f17e90]: Phone number
+                - textbox "Phone number" [ref=f17e91]
+              - generic [ref=f17e92]:
+                - generic [ref=f17e93]: Zip code *
+                - textbox "Zip code *" [ref=f17e94]:
+                  - /placeholder: Zip Code *
+              - generic [ref=f17e95]:
+                - generic [ref=f17e96]: City *
+                - textbox "City *" [ref=f17e97]:
+                  - /placeholder: Your city *
+              - generic [ref=f17e99]:
+                - generic [ref=f17e100]: File *
+                - generic [ref=f17e101]:
+                  - generic [ref=f17e102]: Join your file
+                  - button "File *" [ref=f17e103]
+                - generic [ref=f17e104]: "One file only.2 MB limit.Allowed types: pdf doc docx."
+              - generic [ref=f17e106]:
+                - generic [ref=f17e107]: Message *
+                - textbox "Message *" [ref=f17e108]:
+                  - /placeholder: Your message *
+                - generic [ref=f17e109]: Do not enter any non-essential personal data, sensitive or confidential data, or data that is offensive or discriminatory in this form.
+              - group "CAPTCHA" [ref=f17e111]:
+                - iframe [ref=f17e117]:
+                  - generic [ref=f32e2]:
+                    - generic [ref=f32e3]:
+                      - checkbox "I'm not a robot" [ref=f32e7]
+                      - generic [aria-hidden] [ref=f32e11]: I'm not a robot
+                    - generic [ref=f32e12]: reCAPTCHA
+              - generic [ref=f17e118]:
+                - checkbox "By checking this box, you declare that you want to receive communications from SQLI."
+                - generic [ref=f17e119] [cursor=pointer]: By checking this box, you declare that you want to receive communications from SQLI.
+                - generic [ref=f17e121]:
+                  - text: "The information completed in the form is intended for SQLI. It is collected and used for recruitment management purposes and to send you the communications you have requested. You have the right to access your personal data, as well as the right to oppose, delete and restrict the processing of your data. You also have the right to withdraw your consent. To exercise these rights, please contact: privacy@sqli.com. If you no longer wish to receive our communications, you can unsubscribe using the link in the footer of our emails."
+                  - link "Our data protection policies" [ref=f17e122] [cursor=pointer]:
+                    - /url: https://www.sqli.com/int-en/privacy-center-hub
+              - button "Submit" [ref=f17e124] [cursor=pointer]
+    - contentinfo [ref=f17e125]:
+      - generic [ref=f17e127]:
+        - list [ref=f17e138]:
+          - listitem [ref=f17e139]:
+            - link [ref=f17e140] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/sqli
+              - img "LinkedIn icon" [ref=f17e142]
+          - listitem [ref=f17e144]:
+            - link [ref=f17e145] [cursor=pointer]:
+              - /url: https://x.com/SQLI_FR
+              - img "X icon" [ref=f17e147]
+          - listitem [ref=f17e149]:
+            - link [ref=f17e150] [cursor=pointer]:
+              - /url: https://www.youtube.com/SQLIGROUP
+              - img "YouTube icon" [ref=f17e152]
+        - list [ref=f17e158]:
+          - listitem [ref=f17e159]:
+            - generic [ref=f17e160]: Expertise
+            - list [ref=f17e161]:
+              - listitem [ref=f17e162]:
+                - link "Experience Strategy, Marketing & Design" [ref=f17e163] [cursor=pointer]:
+                  - /url: /int-en/expertise/experience-strategy-marketing-design
+              - listitem [ref=f17e164]:
+                - link "Customer Activation" [ref=f17e165] [cursor=pointer]:
+                  - /url: /int-en/expertise/customer-activation
+              - listitem [ref=f17e166]:
+                - link "Experience Platform" [ref=f17e167] [cursor=pointer]:
+                  - /url: /int-en/expertise/experience-platform
+              - listitem [ref=f17e168]:
+                - link "Data & AI" [ref=f17e169] [cursor=pointer]:
+                  - /url: /int-en/expertise/data-ai
+              - listitem [ref=f17e170]:
+                - link "Application Engineering" [ref=f17e171] [cursor=pointer]:
+                  - /url: /int-en/expertise/application-engineering
+              - listitem [ref=f17e172]:
+                - link "Digital Continuity" [ref=f17e173] [cursor=pointer]:
+                  - /url: /int-en/expertise/digital-continuity
+          - listitem [ref=f17e174]:
+            - link "Case Studies" [ref=f17e175] [cursor=pointer]:
+              - /url: /int-en/case-studies
+          - listitem [ref=f17e176]:
+            - link "Insights" [ref=f17e177] [cursor=pointer]:
+              - /url: /int-en/insights
+          - listitem [ref=f17e178]:
+            - generic [ref=f17e179]: Careers
+            - list [ref=f17e180]:
+              - listitem [ref=f17e181]:
+                - link "Join SQLI" [ref=f17e182] [cursor=pointer]:
+                  - /url: /int-en/careers
+              - listitem [ref=f17e183]:
+                - link "Jobs" [ref=f17e184] [cursor=pointer]:
+                  - /url: /int-en/careers/our-jobs?f%5B0%5D=
+          - listitem [ref=f17e185]:
+            - generic [ref=f17e186]: About
+            - list [ref=f17e187]:
+              - listitem [ref=f17e188]:
+                - link "SQLI Group" [ref=f17e189] [cursor=pointer]:
+                  - /url: /int-en/sqli-group
+              - listitem [ref=f17e190]:
+                - link "Governance" [ref=f17e191] [cursor=pointer]:
+                  - /url: /int-en/management-committee
+              - listitem [ref=f17e192]:
+                - link "Ethics & Compliance" [ref=f17e193] [cursor=pointer]:
+                  - /url: /int-en/ethics-compliance
+              - listitem [ref=f17e194]:
+                - link "CSR commitments" [ref=f17e195] [cursor=pointer]:
+                  - /url: /int-en/our-csr-policy
+              - listitem [ref=f17e196]:
+                - link "Partners" [ref=f17e197] [cursor=pointer]:
+                  - /url: /int-en/our-partners
+              - listitem [ref=f17e198]:
+                - link "News & Events" [ref=f17e199] [cursor=pointer]:
+                  - /url: /int-en/news-events
+        - generic [ref=f17e203]:
+          - generic [ref=f17e204]: © 2026 SQLI - All rights reserved.
+          - list [ref=f17e205]:
+            - listitem [ref=f17e206]:
+              - link "Legal information" [ref=f17e207] [cursor=pointer]:
+                - /url: /int-en/legal-information
+            - listitem [ref=f17e208]:
+              - link "Privacy center" [ref=f17e209] [cursor=pointer]:
+                - /url: /int-en/privacy-center-hub
+            - listitem [ref=f17e210]:
+              - link "Cookie policy" [ref=f17e211] [cursor=pointer]:
+                - /url: /int-en/cookie-policy
+            - listitem [ref=f17e212]:
+              - 'link "Accessibility : partially-compliant" [ref=f17e213] [cursor=pointer]':
+                - /url: /int-en/accessibility-statement
+            - listitem [ref=f17e214] [cursor=pointer]:
+              - link "Consent choices" [ref=f17e215]:
+                - /url: javascript:Didomi.preferences.show()
+  - status [ref=f17e217]

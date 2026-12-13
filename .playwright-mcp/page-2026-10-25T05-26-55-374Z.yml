@@ -1,0 +1,194 @@
+- generic [active] [ref=e1]:
+  - region "skip navigation":
+    - link "Skip to main content" [ref=e2] [cursor=pointer]:
+      - /url: "#main"
+    - link "Skip to footer" [ref=e3] [cursor=pointer]:
+      - /url: "#footer"
+  - generic [ref=e4]:
+    - banner [ref=e6]:
+      - navigation "global" [ref=e12]:
+        - text: 
+        - link "Accenture Home" [ref=e14] [cursor=pointer]:
+          - /url: /en
+          - img "Accenture" [ref=e15]
+        - toolbar [ref=e17]:
+          - text: 
+          - list [ref=e18]:
+            - listitem [ref=e19]:
+              - button "Services" [ref=e20] [cursor=pointer]:
+                - generic [ref=e22]: 
+            - listitem [ref=e23]:
+              - link "Products" [ref=e24] [cursor=pointer]:
+                - /url: /en/products
+            - listitem [ref=e26]:
+              - link "Insights" [ref=e27] [cursor=pointer]:
+                - /url: /en/insights
+            - listitem [ref=e29]:
+              - button "About Us" [ref=e30] [cursor=pointer]:
+                - generic [ref=e32]: 
+            - listitem [ref=e33]:
+              - button "Careers" [ref=e34] [cursor=pointer]:
+                - generic [ref=e36]: 
+          - text:   
+        - generic [ref=e37]:
+          - link "Search" [ref=e39] [cursor=pointer]:
+            - /url: /en/search
+            - generic [aria-hidden] [ref=e41]: 
+          - generic [ref=e42]:
+            - 'button "Country and language selector. Current Country: India" [ref=e43]':
+              - text: 
+              - generic [ref=e44]: India
+              - generic [ref=e45]: 
+            - text:                                                 
+    - main [ref=e46]:
+      - generic [ref=e47]:
+        - generic [ref=e50]:
+          - link "Composable commerce" [ref=e52] [cursor=pointer]:
+            - /url: "#"
+          - generic [ref=e53]:
+            - navigation "Page" [ref=e54]:
+              - link "The challenge" [ref=e55] [cursor=pointer]:
+                - /url: "#block-the-challenge"
+              - link "How we help" [ref=e57] [cursor=pointer]:
+                - /url: "#block-how-we-help"
+              - link "Reinvention in action" [ref=e59] [cursor=pointer]:
+                - /url: "#block-reinvention-in-action"
+              - link "Start now" [ref=e61] [cursor=pointer]:
+                - /url: "#block-start-now"
+            - text: 
+        - generic [ref=e64]:
+          - link "Sales and commerce" [ref=e65] [cursor=pointer]:
+            - /url: /en/services/sales-commerce
+          - generic [ref=e67]: /
+          - link "Commerce platform design" [ref=e68] [cursor=pointer]:
+            - /url: /en/services/sales-commerce/commerce-platform-design
+          - generic [ref=e70]: /
+          - generic [ref=e71]: Composable commerce
+        - generic [ref=e77]:
+          - heading "Composable commerce solutions" [level=1] [ref=e78]
+          - heading "Accelerate and increase checkouts with flexible and modular digital commerce solutions that respond quickly to market changes and scale seamlessly." [level=2] [ref=e79]
+        - generic [ref=e81]:
+          - heading "The challenge" [level=2] [ref=e82]
+          - heading "All-in-one commerce platforms aren’t built for today’s fast-changing market" [level=5] [ref=e83]
+          - paragraph [ref=e84]: As customer needs evolve and new technologies emerge, businesses are struggling to adapt their commerce systems quickly without disrupting their entire infrastructure. To stay competitive, companies need flexible and scalable solutions to meet customers where they are now and be ready for what’s next. A composable approach transforms commerce platforms into scalable, adaptable ecosystems that enable the flexible and innovative shopping experiences that customers expect and that businesses want to deliver.
+        - generic [ref=e86]:
+          - heading "How we help" [level=3] [ref=e87]
+          - generic [ref=e88]:
+            - generic [ref=e89]:
+              - heading "Modular architecture" [level=4] [ref=e93]
+              - paragraph [ref=e95]: Design adaptable systems with decoupled modules, enabling fast deployment and updates across all commerce touchpoints.
+            - generic [ref=e96]:
+              - heading "API-first approach" [level=4] [ref=e100]
+              - paragraph [ref=e102]: Use API-driven development practices to seamlessly integrate flexible checkout experiences into any channel.
+            - generic [ref=e103]:
+              - heading "Cloud-native infrastructure" [level=4] [ref=e107]
+              - paragraph [ref=e109]: Harness the cost-savings and scalability of the cloud to deploy composable commerce experiences at lower cost and greater scale.
+            - generic [ref=e110]:
+              - heading "Microservices flexibility" [level=4] [ref=e114]
+              - paragraph [ref=e116]: Divide complex business capabilities into microservices to independently scale components of your commerce infrastructure and enhance business agility.
+            - generic [ref=e117]:
+              - heading "Headless architecture" [level=4] [ref=e121]
+              - paragraph [ref=e123]: Decouple frontend and backend code to power and accelerate the evolution of personalized shopping experiences independently from backend systems.
+            - generic [ref=e124]:
+              - heading "Faster time to market" [level=4] [ref=e128]
+              - paragraph [ref=e130]: Implement changes and launch new platform capabilities faster with a composable setup, keeping pace with market demands.
+        - heading "Reinvention in action" [level=2] [ref=e135]
+        - generic [ref=e140]:
+          - heading "Prada Group elevates the shopping experience" [level=3] [ref=e141]
+          - paragraph [ref=e143]: A composable commerce approach enables the company to fulfill its core value to offer the innovative and luxurious shopping experience its customers expect.
+          - 'link "Read more: Prada Group continues to elevate its customer experience" [ref=e144] [cursor=pointer]':
+            - /url: /en/case-studies/retail/prada-group-keeps-customer-experience-fashionable
+            - generic [ref=e145]: Read more
+            - generic [aria-hidden] [ref=e146]: 
+        - generic [ref=e149]:
+          - heading "Our partners" [level=2] [ref=e151]
+          - generic [ref=e152]:
+            - img "Microsoft logo" [ref=e154]
+            - img "AWS logo" [ref=e156]
+            - img "Salesforce logo" [ref=e158]
+            - img "Snowflakes logo" [ref=e160]
+            - img "Databricks logo" [ref=e162]
+            - img "Algolia logo" [ref=e164]
+            - img "Talon.One logo" [ref=e166]
+            - img "VTEX logo" [ref=e168]
+        - generic [ref=e170]:
+          - heading "Our leaders" [level=2] [ref=e172]
+          - generic [ref=e173]:
+            - generic [ref=e174]:
+              - heading "Amjad Liaquat" [level=3] [ref=e177]
+              - paragraph [ref=e178]: Managing Director
+            - generic [ref=e179]:
+              - heading "Markus Tillmann" [level=3] [ref=e182]
+              - paragraph [ref=e183]: Managing Director
+            - generic [ref=e184]:
+              - heading "Jasmin Guthmann" [level=3] [ref=e187]
+              - paragraph [ref=e188]: Senior Manager
+              - link "LinkedIn of Jasmin Guthmann" [ref=e190] [cursor=pointer]:
+                - /url: https://www.linkedin.com/in/jguthmann/
+                - generic [ref=e191]: LinkedIn
+                - generic [aria-hidden] [ref=e192]: 
+            - generic [ref=e193]:
+              - heading "Caroline Krauss" [level=3] [ref=e196]
+              - paragraph [ref=e197]: Managing Director
+        - generic [ref=e201]:
+          - heading "Start now" [level=2] [ref=e202]
+          - heading "Build lasting relationships using your industry knowledge and technology insights to help clients reinvent and grow." [level=3] [ref=e203]
+          - 'button "Search open roles: Sales" [ref=e205] [cursor=pointer]':
+            - generic [ref=e206]: Search open roles
+    - contentinfo [ref=e207]:
+      - generic [ref=e214]:
+        - list [ref=e216]:
+          - listitem [ref=e217]:
+            - link [ref=e218] [cursor=pointer]:
+              - /url: /en
+              - img "Accenture Logo" [ref=e220]
+        - list [ref=e222]:
+          - listitem [ref=e223]:
+            - link "Preference Center" [ref=e224] [cursor=pointer]:
+              - /url: https://privacyportal-de.onetrust.com/ui/#/preferences/multipage/login/74849542-5184-4a3a-8551-7d35999304aa?type=primary
+          - listitem [ref=e225]:
+            - link "Careers" [ref=e226] [cursor=pointer]:
+              - /url: /in-en/careers
+          - listitem [ref=e227]:
+            - link "About Us" [ref=e228] [cursor=pointer]:
+              - /url: /en/about/company-index
+          - listitem [ref=e229]:
+            - link "Contact Us" [ref=e230] [cursor=pointer]:
+              - /url: /en/about/contact-us
+          - listitem [ref=e231]:
+            - link "Locations" [ref=e232] [cursor=pointer]:
+              - /url: /en/about/location
+          - listitem [ref=e233]:
+            - link "Sitemap" [ref=e234] [cursor=pointer]:
+              - /url: /en/support/site-map
+          - listitem [ref=e235]:
+            - link "Privacy Statement" [ref=e236] [cursor=pointer]:
+              - /url: /en/support/privacy-policy
+          - listitem [ref=e237]:
+            - link "Terms & Conditions" [ref=e238] [cursor=pointer]:
+              - /url: /en/support/terms-of-use
+          - listitem [ref=e239]:
+            - link "Cookie Policy & Settings" [ref=e240] [cursor=pointer]:
+              - /url: /en/support/company-cookies-similar-technology
+              - text: Cookie Policy/Settings
+          - listitem [ref=e241]:
+            - link "Accessibility Statement" [ref=e242] [cursor=pointer]:
+              - /url: /en/support/accessibility-statement
+        - paragraph [ref=e243]: © 2026 Accenture. All rights reserved.
+  - region "Cookie banner" [ref=e244]:
+    - dialog "Privacy" [ref=e245]:
+      - generic [ref=e247]:
+        - generic [ref=e250]:
+          - text: Welcome to accenture.com! In order to provide a more relevant experience for you, we use cookies to enable some website functionality. Cookies help us see which articles most interest you; allow you to easily share articles on social media; permit us to deliver content, jobs and ads tailored to your interests and locations; and provide many other site benefits. For more information, please review our
+          - link "Read more about Accenture Cookie Policy" [ref=e251] [cursor=pointer]:
+            - /url: https://www.accenture.com/en/support/company-cookies-similar-technology
+            - text: Cookies Policy
+          - text: and
+          - link "Read more about Accenture Privacy Policy" [ref=e252] [cursor=pointer]:
+            - /url: https://www.accenture.com/en/support/privacy-policy
+            - text: Privacy Statement
+          - text: .
+        - generic [ref=e254]:
+          - button "Cookies Settings, Opens the preference center dialog" [ref=e255] [cursor=pointer]: Cookies Settings
+          - button "Reject All" [ref=e256] [cursor=pointer]
+          - button "Accept All Cookies" [ref=e257] [cursor=pointer]

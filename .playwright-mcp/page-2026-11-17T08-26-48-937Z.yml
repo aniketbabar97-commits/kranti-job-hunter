@@ -1,0 +1,185 @@
+- generic [active] [ref=f24e1]:
+  - link "Skip to content" [ref=f24e2] [cursor=pointer]:
+    - /url: "#content"
+  - banner [ref=f24e3]:
+    - generic [ref=f24e5]:
+      - link [ref=f24e10] [cursor=pointer]:
+        - /url: https://www.solviads.com
+        - img "solvia logo" [ref=f24e11]
+      - generic [ref=f24e13]:
+        - text:  
+        - generic [ref=f24e17]:
+          - link "info@solviads.com" [ref=f24e21] [cursor=pointer]:
+            - /url: mailto:info@solviads.com?subject=Hi
+          - navigation "Menu" [ref=f24e26]:
+            - list [ref=f24e27]:
+              - listitem [ref=f24e28]:
+                - link "Switch to TR" [ref=f24e29] [cursor=pointer]:
+                  - /url: https://www.solviads.com/tr/
+                  - generic [ref=f24e30]: TR
+              - listitem [ref=f24e31]:
+                - link "Switch to DE" [ref=f24e32] [cursor=pointer]:
+                  - /url: https://www.solviads.com/de/
+                  - generic [ref=f24e33]: DE
+          - list [ref=f24e36]:
+            - listitem [ref=f24e37]:
+              - link "Linkedin-in" [ref=f24e38] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/solvia-digital-solutions/
+                - generic [aria-hidden] [ref=f24e40]: 
+            - listitem [ref=f24e41]:
+              - link "Facebook-square" [ref=f24e42] [cursor=pointer]:
+                - /url: https://www.facebook.com/solviads/
+                - generic [aria-hidden] [ref=f24e44]: 
+            - listitem [ref=f24e45]:
+              - link "Twitter" [ref=f24e46] [cursor=pointer]:
+                - /url: https://twitter.com/solviads/
+                - generic [aria-hidden] [ref=f24e48]: 
+            - listitem [ref=f24e49]:
+              - link "Instagram" [ref=f24e50] [cursor=pointer]:
+                - /url: https://www.instagram.com/solviads/
+                - generic [aria-hidden] [ref=f24e52]: 
+            - listitem [ref=f24e53]:
+              - link "Youtube" [ref=f24e54] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UCcuQFxOH8eZTFITOwfABA6A
+                - generic [aria-hidden] [ref=f24e56]: 
+    - navigation "Menu" [ref=f24e67]:
+      - list [ref=f24e68]:
+        - listitem [ref=f24e69]:
+          - link "About Us" [ref=f24e70] [cursor=pointer]:
+            - /url: https://www.solviads.com/about-us/
+        - listitem [ref=f24e71]:
+          - link "Our Expertise" [ref=f24e72] [cursor=pointer]:
+            - /url: https://www.solviads.com/our-expertise/
+        - listitem [ref=f24e73]:
+          - link "Services" [ref=f24e74] [cursor=pointer]:
+            - /url: https://www.solviads.com/services/
+        - listitem [ref=f24e75]:
+          - link "Partners" [ref=f24e76] [cursor=pointer]:
+            - /url: https://www.solviads.com/partners/
+        - listitem [ref=f24e77]:
+          - link "References" [ref=f24e78] [cursor=pointer]:
+            - /url: https://www.solviads.com/references/
+        - listitem [ref=f24e79]:
+          - link "Human Resources" [ref=f24e80] [cursor=pointer]:
+            - /url: https://www.solviads.com/human-resources/
+        - listitem [ref=f24e81]:
+          - link "Resource Center" [ref=f24e82] [cursor=pointer]:
+            - /url: https://www.solviads.com/resource-center/
+        - listitem [ref=f24e83]:
+          - link "Contact" [ref=f24e84] [cursor=pointer]:
+            - /url: https://www.solviads.com/contact/
+  - generic [ref=f24e91]:
+    - heading "Sorry, this page isn't available." [level=2] [ref=f24e94]
+    - generic [ref=f24e95]: The page you requested could not be found. This page is missing or the page may have moved.
+  - contentinfo [ref=f24e99]:
+    - generic [ref=f24e101]:
+      - generic [ref=f24e103]:
+        - link [ref=f24e106] [cursor=pointer]:
+          - /url: https://www.solviads.com
+          - img "solvia logo" [ref=f24e107]
+        - paragraph [ref=f24e110]: Always ready, always creativeLet’s solve together
+        - img "sap gold partner logo" [ref=f24e113]
+      - generic [ref=f24e115]:
+        - heading "About" [level=4] [ref=f24e118]
+        - navigation "Menu" [ref=f24e121]:
+          - list [ref=f24e122]:
+            - listitem [ref=f24e123]:
+              - link "About Us" [ref=f24e124] [cursor=pointer]:
+                - /url: https://www.solviads.com/about-us/
+            - listitem [ref=f24e125]:
+              - link "Our Expertise" [ref=f24e126] [cursor=pointer]:
+                - /url: https://www.solviads.com/our-expertise/
+            - listitem [ref=f24e127]:
+              - link "Services" [ref=f24e128] [cursor=pointer]:
+                - /url: https://www.solviads.com/services/
+            - listitem [ref=f24e129]:
+              - link "Partners" [ref=f24e130] [cursor=pointer]:
+                - /url: https://www.solviads.com/partners/
+            - listitem [ref=f24e131]:
+              - link "References" [ref=f24e132] [cursor=pointer]:
+                - /url: https://www.solviads.com/references/
+            - listitem [ref=f24e133]:
+              - link "Human Resources" [ref=f24e134] [cursor=pointer]:
+                - /url: https://www.solviads.com/human-resources/
+            - listitem [ref=f24e135]:
+              - link "Contact" [ref=f24e136] [cursor=pointer]:
+                - /url: https://www.solviads.com/contact/
+            - listitem [ref=f24e137]:
+              - link "Information Society Services" [ref=f24e138] [cursor=pointer]:
+                - /url: https://www.solviads.com/information-society-services/
+      - generic [ref=f24e140]:
+        - heading "Resources" [level=4] [ref=f24e143]
+        - navigation "Menu" [ref=f24e146]:
+          - list [ref=f24e147]:
+            - listitem [ref=f24e148]:
+              - link "Articles" [ref=f24e149] [cursor=pointer]:
+                - /url: https://www.solviads.com/category/articles/
+            - listitem [ref=f24e150]:
+              - link "News" [ref=f24e151] [cursor=pointer]:
+                - /url: https://www.solviads.com/category/news/
+            - listitem [ref=f24e152]:
+              - link "Videos" [ref=f24e153] [cursor=pointer]:
+                - /url: https://www.solviads.com/category/videos/
+            - listitem [ref=f24e154]:
+              - link "Webinars" [ref=f24e155] [cursor=pointer]:
+                - /url: https://www.solviads.com/category/webinars/
+      - generic [ref=f24e157]:
+        - heading "Subscribe to our Newsletter" [level=4] [ref=f24e160]
+        - generic [ref=f24e163]:
+          - generic [ref=f24e164]:
+            - generic [ref=f24e165]:
+              - generic [ref=f24e166] [cursor=pointer]: Email
+              - textbox "Email" [ref=f24e167]:
+                - /placeholder: Enter your email address
+            - button "Subscribe" [ref=f24e169] [cursor=pointer]
+          - textbox [aria-hidden]
+        - paragraph [ref=f24e174]: By submitting the above information, you accept that Solvia can contact you with any related material.
+        - list [ref=f24e177]:
+          - listitem [ref=f24e178]:
+            - link "Linkedin-in" [ref=f24e179] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/solvia-digital-solutions/
+              - generic [aria-hidden] [ref=f24e181]: 
+          - listitem [ref=f24e182]:
+            - link "Facebook-square" [ref=f24e183] [cursor=pointer]:
+              - /url: https://www.facebook.com/solviads/
+              - generic [aria-hidden] [ref=f24e185]: 
+          - listitem [ref=f24e186]:
+            - link "Twitter" [ref=f24e187] [cursor=pointer]:
+              - /url: https://twitter.com/solviads/
+              - generic [aria-hidden] [ref=f24e189]: 
+          - listitem [ref=f24e190]:
+            - link "Instagram" [ref=f24e191] [cursor=pointer]:
+              - /url: https://www.instagram.com/solviads/
+              - generic [aria-hidden] [ref=f24e193]: 
+          - listitem [ref=f24e194]:
+            - link "Youtube" [ref=f24e195] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCcuQFxOH8eZTFITOwfABA6A
+              - generic [aria-hidden] [ref=f24e197]: 
+    - paragraph [ref=f24e204]:
+      - text: © Copyright 2025 Solvia Digital Solutions. All Rights Reserved.
+      - link "Terms of Use" [ref=f24e205] [cursor=pointer]:
+        - /url: https://www.solviads.com/terms-of-use/
+      - text: •
+      - link "Privacy Policy" [ref=f24e206] [cursor=pointer]:
+        - /url: https://www.solviads.com/privacy-policy/
+      - text: •
+      - link "Code of Conduct" [ref=f24e207] [cursor=pointer]:
+        - /url: https://www.solviads.com/pdf/Solvia-Code-of-Conduct-Policy-2025.pdf
+  - generic [ref=f24e208]: desktop
+  - dialog "Cookie consent dialog" [ref=f24e209]:
+    - generic [ref=f24e210]:
+      - listbox "Language select" [ref=f24e212] [cursor=pointer]:
+        - generic:
+          - option "English" [ref=f24e219]
+          - option "Turkish" [ref=f24e234]
+          - option "German" [ref=f24e244]
+      - button "Close" [ref=f24e255] [cursor=pointer]: ×
+    - generic [ref=f24e256]: This website uses cookies
+    - generic [ref=f24e258]:
+      - text: We use cookies to personalise content, ads and to analyse our traffic. We also share information about your use of our site with our advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services.
+      - link "Privacy Policy" [ref=f24e259] [cursor=pointer]:
+        - /url: https://www.solviads.com/privacy-policy/
+    - generic [ref=f24e260]:
+      - button "Accept all" [ref=f24e261] [cursor=pointer]
+      - button "Decline all" [ref=f24e262] [cursor=pointer]
+    - button "Show details" [ref=f24e263]

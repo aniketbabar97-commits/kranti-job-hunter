@@ -1,0 +1,77 @@
+- generic [active] [ref=f93e1]:
+  - link "Skip to content" [ref=f93e2] [cursor=pointer]:
+    - /url: ""
+  - link "Skip to sidebar" [ref=f93e3] [cursor=pointer]:
+    - /url: ""
+  - generic [ref=f93e5]:
+    - paragraph [ref=f93e6]: This website is also available in your language.
+    - generic [ref=f93e7]:
+      - generic [ref=f93e8]:
+        - combobox "Land wählen" [ref=f93e9]:
+          - option "German"
+          - option "English" [selected]
+        - link "Go" [ref=f93e10] [cursor=pointer]:
+          - /url: https://www.valantic.com/en/careers/vacancies/initiative-application-217/
+      - button "Close" [ref=f93e11] [cursor=pointer]
+  - generic [ref=f93e14]:
+    - generic [ref=f93e15]:
+      - button "Open sidebar" [ref=f93e16] [cursor=pointer]
+      - link "Zur Website" [ref=f93e18] [cursor=pointer]:
+        - /url: https://www.valantic.com/de/
+      - link "Zur Startseite" [ref=f93e21] [cursor=pointer]:
+        - /url: https://www.valantic.com/de/karriere/
+        - text: Jobs
+    - button "Languages" [ref=f93e23] [cursor=pointer]
+  - generic [ref=f93e25]:
+    - generic [ref=f93e26]:
+      - img "Foto von einer glücklichen Frau, die vor einem Laptop sitzt." [ref=f93e28]
+      - generic [ref=f93e29]:
+        - heading "Initiativbewerbung" [level=1] [ref=f93e30]
+        - generic [ref=f93e31]:
+          - generic [ref=f93e32]: München
+          - generic [ref=f93e33]: Berufserfahrene
+      - generic [ref=f93e35]:
+        - heading "Dein Wirkungsfeld" [level=2] [ref=f93e36]
+        - paragraph [ref=f93e37]: Der Tätigkeitsbereich, der dich interessiert ist nicht bei den ausgeschriebenen Stellen zu finden? Dann bist du hier richtig. Du kannst dich bei uns jederzeit initiativ für deinen gewünschten Arbeitsbereich bewerben. Dein tatsächliches Wirkungsfeld stimmen wir dann in einem gemeinsamen Gespräch mit dir ab.
+        - heading "Was Dich auszeichnet" [level=2] [ref=f93e38]
+        - paragraph [ref=f93e39]: Genauso wie dein tatsächliches Wirkungsfeld sind auch unsere Anforderungen an deine Voraussetzungen abhängig von deinem gewünschten Tätigkeitsbereich. Grundsätzlich sollten dich aber mindestens folgende Aspekte auszeichnen
+        - list [ref=f93e40]:
+          - listitem [ref=f93e41]: Leidenschaft bei dem, was du tust
+          - listitem [ref=f93e42]: Hohes Maß an Qualitätsbewusstsein, Engagement und Lernbereitschaft
+          - listitem [ref=f93e43]: Spaß an Teamarbeit
+          - listitem [ref=f93e44]: Sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift
+        - heading "Darauf kannst Du Dich freuen" [level=2] [ref=f93e45]
+        - list [ref=f93e46]:
+          - listitem [ref=f93e47]: Ein professionelles Umfeld mit herausfordernden Digitalen Projekten bei namhaften Kunden und Hidden Champions
+          - listitem [ref=f93e48]: Ein leidenschaftliches Team mit Can-Do Attitude, das dich mit offenen Armen empfängt
+          - listitem [ref=f93e49]: Eine moderne Arbeitsumgebung mit Wohlfühlfaktor
+          - listitem [ref=f93e50]: Weiterentwicklungsmöglichkeiten, die zu dir passen
+          - listitem [ref=f93e51]: Flexible Arbeitszeiten, attraktive Benefits und natürlich jede Menge Spaß
+      - generic [ref=f93e53]:
+        - button "Bewerben" [ref=f93e54] [cursor=pointer]
+        - list [ref=f93e55]:
+          - listitem [ref=f93e56]:
+            - link "valantic Facebook" [ref=f93e57] [cursor=pointer]:
+              - /url: //www.facebook.com/sharer/sharer.php?u=https://www.valantic.com/de/karriere/stellenangebote/initiativbewerbung-217/
+          - listitem [ref=f93e60]:
+            - link "valantic X" [ref=f93e61] [cursor=pointer]:
+              - /url: //twitter.com/share?text=Bewirb Dich als %title% bei valantic und arbeite mit einem tollen Team zusammen!&url=https://www.valantic.com/de/karriere/stellenangebote/initiativbewerbung-217/
+          - listitem [ref=f93e65]:
+            - link "valantic Xing" [ref=f93e66] [cursor=pointer]:
+              - /url: //www.xing.com/spi/shares/new?url=https://www.valantic.com/de/karriere/stellenangebote/initiativbewerbung-217/
+          - listitem [ref=f93e69]:
+            - link "Mail" [ref=f93e70] [cursor=pointer]:
+              - /url: mailto:?subject=Initiativbewerbung&body=https://www.valantic.com/de/karriere/stellenangebote/initiativbewerbung-217/
+          - listitem [ref=f93e74]:
+            - link "valantic LinkedIn" [ref=f93e75] [cursor=pointer]:
+              - /url: //www.linkedin.com/shareArticle?mini=true&url=https://www.valantic.com/de/karriere/stellenangebote/initiativbewerbung-217/&title=&summary=&source=
+    - list [ref=f93e80]:
+      - listitem [ref=f93e81]:
+        - button "Privatsphäre-Einstellungen" [ref=f93e82] [cursor=pointer]
+      - listitem [ref=f93e83]:
+        - link "Datenschutzerklärung" [ref=f93e84] [cursor=pointer]:
+          - /url: https://www.valantic.com/de/datenschutzerklaerung/
+      - listitem [ref=f93e85]:
+        - link "Impressum und Rechtshinweise" [ref=f93e86] [cursor=pointer]:
+          - /url: https://www.valantic.com/de/impressum-und-rechtshinweise/
+  - contentinfo

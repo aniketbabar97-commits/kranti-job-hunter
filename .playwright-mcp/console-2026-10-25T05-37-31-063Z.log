@@ -1,0 +1,5 @@
+[    2183ms] [WARNING] A speculation rule set was inserted into the document but will be ignored. This might happen, for example, if it was previously inserted into another document, or if it was created using the innerHTML setter. @ https://www.google.com/search?q=Krones+Initiativbewerbung+karriere:40
+[    5987ms] [LOG]  Initializing Smart Data Protector @ https://privacy-proxy.usercentrics.eu/latest/uc-block.bundle.js:0
+[    7885ms] [WARNING] cookie name for favourites ("fav-undefined") does not match allowed values. @ https://www.krones.com/js/script.js:0
+[    8739ms] Uncaught (in promise) TypeError: Cannot read properties of undefined (reading 'POWERED_BY')
+    at fetchTranslation (https://privacy-proxy.usercentrics.eu/latest/uc-block.bundle.js:0:79041)

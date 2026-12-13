@@ -1,0 +1,102 @@
+- generic [active] [ref=f61e1]:
+  - generic [ref=f61e2]:
+    - banner [ref=f61e3]:
+      - generic:
+        - link "Zum Hauptinhalt":
+          - /url: "#content"
+      - text: 
+      - navigation "Header" [ref=f61e4]:
+        - generic [ref=f61e11]:
+          - link [ref=f61e14] [cursor=pointer]:
+            - /url: https://jobs.vorwerkgroup.com//?locale=de_DE
+            - img "Vorwerk" [ref=f61e15]
+          - list [ref=f61e21]:
+            - listitem [ref=f61e22]:
+              - link "Das sind wir" [ref=f61e23] [cursor=pointer]:
+                - /url: /content/dassindwir/?locale=de_DE
+            - listitem [ref=f61e24]:
+              - link "Wen wir suchen" [ref=f61e25] [cursor=pointer]:
+                - /url: /content/wenwirsuchen/?locale=de_DE
+            - listitem [ref=f61e26]:
+              - link "Unsere Angebote für dich" [ref=f61e27] [cursor=pointer]:
+                - /url: /content/unserangebote/?locale=de_DE
+            - listitem [ref=f61e28]:
+              - link "Alle Jobs" [ref=f61e29] [cursor=pointer]:
+                - /url: https://jobs.vorwerkgroup.com/search
+            - listitem [ref=f61e30]:
+              - link "Vorwerk Group" [ref=f61e31] [cursor=pointer]:
+                - /url: https://www.vorwerk-group.com/de/home
+          - list [ref=f61e34]:
+            - listitem [ref=f61e35]:
+              - button "Sprache" [ref=f61e36] [cursor=pointer]
+            - listitem [ref=f61e38]:
+              - link "Kandidatenprofil" [ref=f61e40] [cursor=pointer]:
+                - /url: "#"
+    - main [ref=f61e48]:
+      - generic [ref=f61e49]:
+        - navigation "Breadcrumb" [ref=f61e51]:
+          - list [ref=f61e52]:
+            - listitem [ref=f61e53]:
+              - link "Startseite" [ref=f61e54] [cursor=pointer]:
+                - /url: /
+            - listitem [aria-hidden] [ref=f61e55]: "|"
+            - listitem [ref=f61e56]:
+              - text: Commerce bei Vorwerk
+              - generic [ref=f61e57]: (aktuelle Seite)
+        - heading "Suchergebnisse für \"Commerce\"." [level=1] [ref=f61e58]
+        - generic [ref=f61e59]:
+          - generic [ref=f61e60]: Es sind momentan keine passenden Stellen offen für "Commerce".
+          - generic [ref=f61e62]: Die 0 letzten von Vorwerk veröffentlichten Stellen sind nachfolgend aufgeführt.
+        - generic [ref=f61e64]:
+          - search [ref=f61e66]:
+            - generic [ref=f61e68]:
+              - generic [ref=f61e69]:
+                - generic [ref=f61e70]:
+                  - generic [ref=f61e71]:
+                    - generic [aria-hidden] [ref=f61e72]: Nach Stichwort suchen
+                    - textbox "Nach Stichwort suchen" [ref=f61e73]: Commerce
+                  - generic [ref=f61e74]:
+                    - generic [aria-hidden] [ref=f61e75]: Nach Standort suchen
+                    - textbox "Nach Standort suchen" [ref=f61e76]
+                - button "Mehr Optionen anzeigen" [ref=f61e79] [cursor=pointer]
+              - button "Stellen suchen" [ref=f61e84] [cursor=pointer]
+          - generic [ref=f61e89]:
+            - text: 
+            - generic [ref=f61e90]:
+              - generic [aria-hidden] [ref=f61e91]: "Wähle aus, wie oft (in Tagen) du eine Benachrichtigung erhalten möchtest:"
+              - spinbutton "Wähle aus, wie oft (in Tagen) du eine Benachrichtigung erhalten möchtest:" [ref=f61e92]: "7"
+            - button "Benachrichtigung erstellen" [ref=f61e94] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f61e95]: ✉
+              - text: Benachrichtigung erstellen
+    - contentinfo [ref=f61e97]:
+      - generic [ref=f61e100]:
+        - list [ref=f61e101]:
+          - listitem [ref=f61e102]:
+            - link "Nutzungsbedingungen/Datenschutzerklärung" [ref=f61e103] [cursor=pointer]:
+              - /url: /content/Data-Privacy/?locale=en_US
+          - listitem [ref=f61e104]:
+            - link "Legal Disclaimer" [ref=f61e105] [cursor=pointer]:
+              - /url: https://www.vorwerk-group.com/de/home/meta/disclaimer
+          - listitem [ref=f61e106]:
+            - link "Impressum" [ref=f61e107] [cursor=pointer]:
+              - /url: https://www.vorwerk-group.com/de/home/meta/impressum
+          - listitem [ref=f61e108]:
+            - button "Cookies" [ref=f61e109] [cursor=pointer]
+        - list [ref=f61e111]:
+          - listitem [ref=f61e112]:
+            - link "Folgen Sie uns auf LinkedIn" [ref=f61e113] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/vorwerk-&-co--kg
+              - generic [ref=f61e114]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f61e117]:
+            - link "Folgen Sie uns auf Instagram" [ref=f61e118] [cursor=pointer]:
+              - /url: https://www.instagram.com/vorwerk_gruppe/
+              - generic [ref=f61e119]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f61e123]:
+            - link "Besuchen Sie unsere Facebook-Seite" [ref=f61e124] [cursor=pointer]:
+              - /url: https://www.facebook.com/vorwerkgroup
+              - generic [ref=f61e125]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f61e128]:
+            - link "Besuchen Sie unseren YouTube-Kanal" [ref=f61e129] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/VorwerkGroup
+              - generic [ref=f61e130]: Wird auf einer neuen Registerkarte geöffnet.
+  - generic: Ja Nein   Ja Nein Ja Nein   Ja Nein

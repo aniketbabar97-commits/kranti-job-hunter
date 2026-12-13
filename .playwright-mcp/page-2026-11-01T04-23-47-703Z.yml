@@ -1,0 +1,513 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - navigation [ref=e5]:
+        - link "Für Fachpartner" [ref=e7] [cursor=pointer]:
+          - /url: https://pro.hansgrohe.de/
+          - figure [ref=e8]:
+            - img "Für Fachpartner" [ref=e9]
+        - link " Merkliste" [ref=e12] [cursor=pointer]:
+          - /url: "#notepad"
+          - text: 
+          - generic [ref=e13]: Merkliste
+        - link "Produktvergleich" [ref=e15] [cursor=pointer]:
+          - /url: "#product-comparison"
+          - text: 
+        - generic: 
+        - list [ref=e18]:
+          - listitem [ref=e19]:
+            - link " Kontakt" [ref=e20] [cursor=pointer]:
+              - /url: /contact
+              - generic [ref=e21]: 
+              - generic [ref=e22]: Kontakt
+          - listitem [ref=e23]:
+            - link "Login" [ref=e24] [cursor=pointer]:
+              - /url: /login
+        - link " Händler finden" [ref=e27] [cursor=pointer]:
+          - /url: "#partner-finder"
+          - text: 
+          - generic [ref=e28]: Händler finden
+      - generic [ref=e30]:
+        - link [ref=e33] [cursor=pointer]:
+          - /url: /
+          - img "hansgrohe Badarmatur, Küchenarmatur, Duschkopf & Wasserhahn." [ref=e34]
+        - generic [ref=e35]:
+          - navigation "navigation.labels.level1" [ref=e36]:
+            - tablist [ref=e38] [cursor=pointer]:
+              - tab "Bad" [ref=e40]
+              - tab "Küche" [ref=e42]
+              - tab "Inspiration" [ref=e44]
+              - tab "Service" [ref=e46]
+              - tab "Über uns" [ref=e48]
+          - text: 
+          - link "Bad-Planer" [ref=e49] [cursor=pointer]:
+            - /url: /badplaner
+            - figure [ref=e50]:
+              - img "Bad-Planer" [ref=e51]
+          - link "" [ref=e52] [cursor=pointer]:
+            - /url: "#"
+  - main [ref=e53]:
+    - generic [ref=e56]:
+      - generic [ref=e57]:
+        - generic [ref=e58] [cursor=pointer]
+        - generic [ref=e59] [cursor=pointer]
+        - generic [ref=e60] [cursor=pointer]
+        - generic [ref=e61] [cursor=pointer]
+      - generic [ref=e62]:
+        - generic [ref=e63]:
+          - figure [ref=e64]:
+            - img "Rebris Waschtischmischer in Funktion." [ref=e65]
+          - generic [ref=e66]:
+            - paragraph [ref=e67]: Jetzt mit hansgrohe Wasser und Energie sparen
+            - link "hier Sparpotenzial berechnen" [ref=e68] [cursor=pointer]:
+              - /url: /service/wassersparrechner
+        - generic [ref=e69]:
+          - figure [ref=e70]:
+            - 'img "125 Jahre hansgrohe: Produkte, Menschen, Leidenschaft." [ref=e71]'
+          - generic [ref=e72]:
+            - paragraph [ref=e73]: Cashback sichern
+            - link "hier mehr erfahren" [ref=e74] [cursor=pointer]:
+              - /url: /cashback
+        - generic [ref=e75]:
+          - figure [ref=e76]:
+            - img "Frau und Mann geben sich einen Handschlag im hansgrohe Badezimmer." [ref=e77]
+          - generic [ref=e78]:
+            - paragraph [ref=e79]: Verwirklichen Sie Ihr Traumbad mit dem hansgrohe Badplaner
+            - link "Jetzt Planung starten" [ref=e80] [cursor=pointer]:
+              - /url: /badplaner
+        - generic [ref=e81]:
+          - figure [ref=e82]:
+            - img "Frau duscht unter Raindance Alive Kopfbrause" [ref=e83]
+          - img "if Gold Award 2025" [ref=e87]
+          - generic [ref=e88]:
+            - paragraph [ref=e89]: "Bringt Ihre Sinne zum Klingen: Raindance Alive"
+            - link "jetzt entdecken" [ref=e90] [cursor=pointer]:
+              - /url: /bad/linien/raindance-alive
+        - generic [ref=e91]:
+          - figure [ref=e92]:
+            - img "Rebris Waschtischmischer in Funktion." [ref=e93]
+          - generic [ref=e94]:
+            - paragraph [ref=e95]: Jetzt mit hansgrohe Wasser und Energie sparen
+            - link "hier Sparpotenzial berechnen" [ref=e96] [cursor=pointer]:
+              - /url: /service/wassersparrechner
+        - generic [ref=e97]:
+          - figure [ref=e98]:
+            - 'img "125 Jahre hansgrohe: Produkte, Menschen, Leidenschaft." [ref=e99]'
+          - generic [ref=e100]:
+            - paragraph [ref=e101]: Cashback sichern
+            - link "hier mehr erfahren" [ref=e102] [cursor=pointer]:
+              - /url: /cashback
+      - group "Slide controls":
+        - button "Previous media item" [ref=e103] [cursor=pointer]: 
+        - button "Next media item" [ref=e104] [cursor=pointer]: 
+    - generic [ref=e107]:
+      - generic [ref=e108]: hansgrohe. Life is waterful.
+      - heading "Ihre Premium-Marke für Bad & Küche." [level=1] [ref=e109]
+    - generic [ref=e112]:
+      - generic [ref=e114]:
+        - paragraph
+        - paragraph [ref=e115]: Tag für Tag setzen wir mit Leidenschaft und Präzision alles daran, unvergleichliche Wassererlebnisse zu schaffen, die nicht nur Standards erfüllen, sondern echte Begeisterung wecken. Für uns ist das Bad ein Ort, der Ihr Leben bereichert und voller Emotionen und außergewöhnlicher Momente steckt. Erwecken Sie Ihre Badezimmerträume zum Leben!
+        - paragraph
+      - generic [ref=e117]:
+        - heading "Entdecken Sie unsere Produktkategorien" [level=2] [ref=e119]
+        - generic [ref=e120]:
+          - generic [ref=e122]:
+            - link [ref=e123] [cursor=pointer]:
+              - /url: /bad/produkte/duschen
+              - img "Duschplatz" [ref=e125]
+              - heading "Duschplatz" [level=4] [ref=e126]
+            - link [ref=e127] [cursor=pointer]:
+              - /url: /bad/produkte/waschplatz
+              - img "Waschplatz" [ref=e129]
+              - heading "Waschplatz" [level=4] [ref=e130]
+            - link [ref=e131] [cursor=pointer]:
+              - /url: /bad/produkte/toilettenplatz
+              - heading "WC-Bereich" [level=4] [ref=e133]
+            - link [ref=e134] [cursor=pointer]:
+              - /url: /bad/produkte/baden
+              - img "Baden" [ref=e136]
+              - heading "Baden" [level=4] [ref=e137]
+          - generic: 
+          - generic: 
+        - text: 
+      - heading "Erwecken Sie Ihr persönliches Traumbad zum Leben." [level=2] [ref=e140]
+      - generic [ref=e142]:
+        - figure [ref=e143]:
+          - img "Älteres Ehepaar genießt die Zeit im hansgrohe Xevolos Bad" [ref=e144]
+        - paragraph [ref=e146]:
+          - text: Bei hansgrohe stehen Ihre individuellen Wünsche im Mittelpunkt. Unsere mehrfach ausgezeichneten und aufeinander abgestimmten Designprodukte bieten Ihnen die Möglichkeit, Ihre Badezimmerträume Wirklichkeit werden zu lassen. Damit
+          - link "Waschtischarmaturen" [ref=e147] [cursor=pointer]:
+            - /url: /bad/produkte/waschplatz/waschtischarmaturen
+          - text: und
+          - link "Waschbecken" [ref=e148] [cursor=pointer]:
+            - /url: /bad/produkte/waschplatz/waschbecken
+          - text: harmonisch zusammenpassen, haben wir in unserem Technischen Service Center über 12.000 Kombinationen getestet und für Sie den
+          - link "hansgrohe ExcellentFit" [ref=e149] [cursor=pointer]:
+            - /url: /bad/ratgeber/produktberatung/kombination-armatur-waschbecken
+          - text: gefunden. Diese Expertise fließt auch in unsere Empfehlungen für die perfekte Abstimmung mit
+          - link "Duscharmaturen" [ref=e150] [cursor=pointer]:
+            - /url: /bad/produkte/duschen/duscharmaturen
+          - text: ","
+          - link "Wannenarmaturen" [ref=e151] [cursor=pointer]:
+            - /url: /bad/produkte/baden/wannenarmaturen
+          - text: ", sowie"
+          - link "Hand-" [ref=e152] [cursor=pointer]:
+            - /url: /bad/produkte/duschen/handbrausen
+          - text: und
+          - link "Kopfbrausen" [ref=e153] [cursor=pointer]:
+            - /url: /bad/produkte/duschen/kopfbrausen
+          - text: ein. All das basiert auf unserer 120-jährigen Erfahrung als Pionier in der Herstellung von Armaturen,
+          - link "Badausstattungen" [ref=e154] [cursor=pointer]:
+            - /url: /bad/produkte/badaccessoires
+          - text: und Brausen.
+      - paragraph [ref=e158]:
+        - text: Mit unseren
+        - link "FinishPlus Oberflächen" [ref=e159] [cursor=pointer]:
+          - /url: /bad/inspiration/trends/oberflaechen
+        - text: setzen Sie individuelle Akzente und gestalten Ihr Badezimmer ganz nach Ihrem persönlichen Stil. Unser breites Portfolio an
+        - link "Badmöbeln" [ref=e160] [cursor=pointer]:
+          - /url: /bad/produkte/waschplatz/badmoebel
+        - text: ","
+        - link "Waschbecken" [ref=e161] [cursor=pointer]:
+          - /url: /bad/produkte/waschplatz/waschbecken
+        - text: und
+        - link "Toiletten" [ref=e162] [cursor=pointer]:
+          - /url: /bad/produkte/toilettenplatz/toiletten
+        - text: ermöglicht Ihnen eine ganzheitliche Badgestaltung – perfekt aufeinander abgestimmt und in höchster Qualität.
+      - generic [ref=e164]:
+        - heading "Warum hansgrohe?" [level=2] [ref=e165]
+        - generic [ref=e166]: Seit über 120 Jahren verbinden wir höchste Qualität mit innovativen Lösungen - für ein Erlebnis, das begeistert.
+        - generic [ref=e167]:
+          - generic [ref=e168]:
+            - img "Design & Innovation" [ref=e169]
+            - heading "Design & Innovation" [level=4] [ref=e170]
+            - paragraph [ref=e172]:
+              - text: Wir revolutionieren Armaturen, Brausen & Bäder mit innovativem
+              - link "Design" [ref=e173] [cursor=pointer]:
+                - /url: /ueber-uns/werte/design
+              - text: ", exzellenter Funktion und Qualität – dafür wurden wir bereits mit über 700 Awards ausgezeichnet."
+          - generic [ref=e174]:
+            - img "Verantwortung bei hansgrohe" [ref=e175]
+            - heading "Verantwortung bei hansgrohe" [level=4] [ref=e176]
+            - paragraph [ref=e178]:
+              - text: Wir entwickeln Produkte für begeisternde Wassererlebnisse und einen
+              - link "effizienten Umgang mit Wasser" [ref=e179] [cursor=pointer]:
+                - /url: /ueber-uns/werte/engagement-verantwortung
+              - text: . Damit Design, Komfort und Funktion optimal zusammenspielen.
+          - generic [ref=e180]:
+            - img "Garantierte Qualität" [ref=e181]
+            - heading "Garantierte Qualität" [level=4] [ref=e182]
+            - paragraph [ref=e184]:
+              - text: Höchste Produktqualität gehört zur hansgrohe DNA. Profitieren Sie von 5 Jahre
+              - link "Herstellergarantie" [ref=e185] [cursor=pointer]:
+                - /url: /service
+              - text: ", bei hansgrohe Keramik Produkte sogar 20 Jahre Herstellergarantie."
+      - heading "Bester Service auch nach dem Kauf" [level=3] [ref=e188]
+      - generic [ref=e191]:
+        - img "Danny Stahl, Leitung Technisches Service Center" [ref=e192]
+        - generic [ref=e194]:
+          - paragraph [ref=e195]: "„Auch im Service denken wir bei hansgrohe in Lösungen und haben ein Ziel: Wir wollen Kunden zu Fans unserer Marke machen. Deshalb betreuen wir sie über alle Kanäle schnell und umfassend.“"
+          - paragraph [ref=e196]: Danny Stahl, Leitung Technisches Service Center
+      - generic [ref=e199]:
+        - heading "Machen Sie Ihr Traumbad zur Realität" [level=2] [ref=e200]
+        - paragraph [ref=e201]: Jede Wohlfühl-Oase beginnt mit einer Vision – und einem Plan, der funktioniert. Unser 3D Tool hilft Ihnen, Ihr perfektes Bad in Ruhe zu gestalten. Ohne Stress, Schritt für Schritt - von der kostenfreien Inspiration bis zur Installation über einen zertifizierten Fachpartner in Ihrer Nähe. Starten Sie jetzt und machen Sie Ihr Bad zu Ihrem Lieblingsort.
+      - generic [ref=e205] [cursor=pointer]:
+        - link "Ihr 3D-Gestaltungs-Tool fürs Badezimmer Gestalten Sie Ihr Traumbad mit hansgrohe jetzt gestalten":
+          - /url: https://inspirator.hansgrohe.com/de-DE/
+          - generic [ref=e206]:
+            - figure:
+              - img "Gestalten Sie Ihr Traumbad mit hansgrohe" [ref=e207]
+            - generic [ref=e208]:
+              - generic [ref=e209]:
+                - generic [ref=e210]: Ihr 3D-Gestaltungs-Tool fürs Badezimmer
+                - heading "Gestalten Sie Ihr Traumbad mit hansgrohe" [level=2] [ref=e211]
+              - generic [ref=e212]: jetzt gestalten
+      - generic [ref=e215]:
+        - heading "Inspiration und Wissen mit hansgrohe" [level=2] [ref=e216]
+        - paragraph [ref=e217]: "Tauchen Sie ein in die hansgrohe Welt und lassen Sie sich inspirieren: Entdecken Sie neue Produkte, kreative Ideen und hilfreiches Wissen für Ihr Traumbad. Erfahren Sie, welche Designs, Maße, Farben und Funktionen perfekt zu Ihren Vorlieben passen – für eine Gestaltung, die Sie täglich aufs Neue begeistert!"
+      - list [ref=e220]:
+        - listitem [ref=e221]:
+          - img "hier hansgrohe Badbroschüre herunterladen" [ref=e223]
+          - generic [ref=e224]:
+            - heading "hansgrohe Badbroschüre" [level=4] [ref=e225]
+            - paragraph [ref=e226]: "In unserer Badbroschüre erfahren Sie alles zu unserem Produktsortiment. Von Brausen über Möbel und WCs bis hin zu den Accessoires: Lassen Sie sich von den verschiedenen Farben, Formen und Oberflächen inspirieren und entdecken Ihr Traumbadezimmer."
+            - link "🌢 hier durchblättern" [ref=e227] [cursor=pointer]:
+              - /url: "https://online.flippingbook.com/view/101019768/ "
+      - generic [ref=e230]:
+        - heading "Trends & Neuheiten approved by hansgrohe" [level=2] [ref=e231]
+        - paragraph [ref=e232]: Bereit für das Bad von morgen? Die neuesten Trends setzen auf intelligente Lösungen und vereinen Komfort, Funktionalität und Ästhetik. Ob innovative Oberflächen-Finishes oder hochwertige Materialien – mit hansgrohe können Sie ihr Badezimmer ganz nach Ihrem Stil gestalten.
+      - generic [ref=e234]:
+        - generic [ref=e235]:
+          - generic [ref=e236]:
+            - link "Moodboard einer Armatur" [ref=e237] [cursor=pointer]:
+              - /url: /bad/inspiration/trends/oberflaechen-old
+            - figure [ref=e238]:
+              - img "Moodboard einer Armatur" [ref=e239]
+            - generic [ref=e240]:
+              - heading "Mehr Farbe im Bad" [level=3] [ref=e241]
+              - text: Gestalten Sie Ihr Wohlfühlbad durchgehend nach eigenem Geschmack. Mit hansgrohe FinishPlus Farben und Oberflächen wie Mattschwarz setzen Sie Akzente.
+          - generic [ref=e242]:
+            - link "Reinigungstipp für die Dusche" [ref=e243] [cursor=pointer]:
+              - /url: /bad/ratgeber/pflege-wartung/duschkopf-entkalken
+            - figure [ref=e244]:
+              - img "Reinigungstipp für die Dusche" [ref=e245]
+            - generic [ref=e246]:
+              - heading "Reinigungstipp für die Dusche" [level=3] [ref=e247]
+              - text: Mit dieser einfachen Anleitung halten Sie Ihre Brause(n) zuhause sauber und kalkfrei und erhöhen somit deren Lebensdauer.
+        - generic [ref=e248]:
+          - link "Nachhaltigkeit" [ref=e249] [cursor=pointer]:
+            - /url: /bad/ratgeber/technologie/wassersparen
+          - figure [ref=e250]:
+            - img "Nachhaltigkeit" [ref=e251]
+          - generic [ref=e252]:
+            - heading "Verbrauchspotenziale berechnen" [level=3] [ref=e253]
+            - text: Unsere EcoSmart-Technologie reduziert den Wasserverbrauch auf 8 bzw. 6 l/min (bei 3 bar) und unterstützt einen effizienten Umgang mit Wasser.
+      - generic [ref=e256]:
+        - generic [ref=e257]: "Starten Sie Ihre Badplanung:"
+        - heading "hansgrohe gibt Orientierung, Inspirationen, nützliche Tipps" [level=2] [ref=e258]
+      - generic [ref=e260]:
+        - figure "hansgrohe bietet Ihnen wertvolle Tipps und andere Inhalte zu Ihren Produkten." [ref=e261]:
+          - img "Collage aus verschiedenen Magazinartikeln" [ref=e262]
+        - paragraph [ref=e265]:
+          - text: "Das Badezimmer ist heute einer der wichtigsten Räume in unserem Zuhause. Wie Architektur, Design und moderne Badgestaltung zusammenwirken: Dazu lesen Sie mehr in unserem"
+          - link "Magazin" [ref=e266] [cursor=pointer]:
+            - /url: /magazin
+          - text: . Konkrete Tipps zur Badplanung, egal ob für das neue Bad, das
+          - link "barrierefreie Bad" [ref=e267] [cursor=pointer]:
+            - /url: /bad/ratgeber/badplanung/generationenbad
+          - text: oder in der
+          - link "Renovierung" [ref=e268] [cursor=pointer]:
+            - /url: /magazin/living/bad-renovieren-idee
+          - text: ", gibt der Bereich"
+          - link "Ratgeber" [ref=e269] [cursor=pointer]:
+            - /url: /inspiration-ratgeber
+          - text: ", wo Sie nicht zuletzt Informationen zu Pflege, Wartung, und auch zu den"
+          - link "Kosten einer Badrenovierung" [ref=e270] [cursor=pointer]:
+            - /url: /magazin/architektur/badsanierung-kosten
+          - text: finden. Sie wünschen sich eine Komfortdusche mit effizienter
+          - link "Duschrinne" [ref=e271] [cursor=pointer]:
+            - /url: /bad/produkte/duschen/duschablaeufe
+          - text: ", suchen das passende"
+          - link "Thermostat" [ref=e272] [cursor=pointer]:
+            - /url: /bad/produkte/duschen/duschthermostate
+          - text: für Ihren Duschplatz oder ein neues
+          - link "WC" [ref=e273] [cursor=pointer]:
+            - /url: /bad/produkte/toilettenplatz/toiletten
+          - text: "? Ihr Wohlfühlbad ist ein Ort voller Ästhetik und Komfort. Lernen Sie unsere modernen Spiegel mit LED-Beleuchtung und die breite Auswahl geschmackvoller"
+          - link "Bad-Accessoires" [ref=e274] [cursor=pointer]:
+            - /url: /bad/produkte/badaccessoires
+          - text: kennen.Auf unserer Website entdecken Sie Premium-Produkte für Ihr ganz persönliches Traumbadezimmer.
+      - generic [ref=e276]:
+        - generic [ref=e278] [cursor=pointer]:
+          - link "Hansgrohe Aquademie Produkte live erleben 🌢 Rundgang starten":
+            - /url: https://www.hansgrohe-group.com/de/ueber-uns/erlebniswelt/ausstellungen
+            - generic [ref=e279]:
+              - figure:
+                - img "Hansgrohe Aquademie" [ref=e280]
+              - generic [ref=e281]:
+                - generic [ref=e282]:
+                  - generic [ref=e283]: Hansgrohe Aquademie
+                  - heading "Produkte live erleben" [level=2] [ref=e284]
+                - generic [ref=e285]: 🌢 Rundgang starten
+        - generic [ref=e287] [cursor=pointer]:
+          - link "Vielfalt, die begeistert Badezimmerträume Badezimmer entdecken":
+            - /url: /bad/traumbadezimmer
+            - generic [ref=e288]:
+              - figure:
+                - img "Badezimmerträume" [ref=e289]
+              - generic [ref=e290]:
+                - generic [ref=e291]:
+                  - generic [ref=e292]: Vielfalt, die begeistert
+                  - heading "Badezimmerträume" [level=2] [ref=e293]
+                - generic [ref=e294]: Badezimmer entdecken
+      - 'link "Perfekt beraten, planen & installieren hansgrohePRO Die Service-Website für Fachpartner: Hier finden Sie das Handwerkszeug für Ihre Arbeit mit unseren Produkten. 🌢 zum hansgrohe Profi-Portal" [ref=e297] [cursor=pointer]':
+        - /url: https://pro.hansgrohe.de/
+        - generic [ref=e298]:
+          - generic [ref=e299]: Perfekt beraten, planen & installieren
+          - heading "hansgrohePRO" [level=2] [ref=e300]
+        - paragraph [ref=e301]: "Die Service-Website für Fachpartner: Hier finden Sie das Handwerkszeug für Ihre Arbeit mit unseren Produkten."
+        - generic [ref=e302]: 🌢 zum hansgrohe Profi-Portal
+    - generic [ref=e303]:
+      - generic [ref=e306]:
+        - generic [ref=e307]: Immer gut beraten
+        - heading "Fachpartner in Ihrer Nähe" [level=2] [ref=e308]
+      - generic [ref=e312]:
+        - textbox "Ihr nächster Fachhändler (Ort, PLZ)" [disabled] [ref=e313]
+        - text: 
+        - generic [ref=e314]: 
+  - contentinfo [ref=e316]:
+    - generic [ref=e318]:
+      - navigation [ref=e320]:
+        - list [ref=e321]:
+          - listitem [ref=e322]:
+            - text: Home
+            - generic [ref=e323]: 
+          - listitem [ref=e324]: Wasserhahn & Armaturen für Bad, Dusche und Küche
+      - generic [ref=e326]:
+        - button "Open share options" [ref=e327] [cursor=pointer]:
+          - generic "Open share options" [ref=e328]: 
+          - text: 
+        - button "Print page" [ref=e329] [cursor=pointer]:
+          - generic [ref=e330]: 
+    - text:       
+    - generic [ref=e332]:
+      - generic [ref=e333]:
+        - link "" [ref=e335] [cursor=pointer]:
+          - /url: https://www.facebook.com/hansgrohe
+        - link "" [ref=e338] [cursor=pointer]:
+          - /url: https://www.instagram.com/hansgrohe
+        - link "" [ref=e341] [cursor=pointer]:
+          - /url: https://www.youtube.com/hansgrohe
+        - link "" [ref=e344] [cursor=pointer]:
+          - /url: https://www.pinterest.com/hansgrohe/
+      - button "Subscribe to Newsletter" [ref=e347] [cursor=pointer]:  Newsletter
+    - generic [ref=e349]:
+      - navigation [ref=e350]:
+        - list [ref=e351]:
+          - listitem [ref=e352]:
+            - heading "Produkte" [level=3] [ref=e353]
+            - list [ref=e354]:
+              - listitem [ref=e355]:
+                - link [ref=e356] [cursor=pointer]:
+                  - /url: /bad/produkte/duschen
+                  - heading "Duschplatz" [level=4] [ref=e357]
+              - listitem [ref=e358]:
+                - link [ref=e359] [cursor=pointer]:
+                  - /url: /bad/produkte/waschplatz
+                  - heading "Waschplatz" [level=4] [ref=e360]
+              - listitem [ref=e361]:
+                - link [ref=e362] [cursor=pointer]:
+                  - /url: /bad/produkte/toilettenplatz
+                  - heading "WC-Bereich" [level=4] [ref=e363]
+              - listitem [ref=e364]:
+                - link [ref=e365] [cursor=pointer]:
+                  - /url: /bad/produkte/baden
+                  - heading "Baden" [level=4] [ref=e366]
+              - listitem [ref=e367]:
+                - link [ref=e368] [cursor=pointer]:
+                  - /url: /kueche
+                  - heading "Küche" [level=4] [ref=e369]
+          - listitem [ref=e370]:
+            - heading "Inspiration" [level=3] [ref=e371]
+            - list [ref=e372]:
+              - listitem [ref=e373]:
+                - link [ref=e374] [cursor=pointer]:
+                  - /url: /badplaner
+                  - heading "Bad-Planer" [level=4] [ref=e375]
+              - listitem [ref=e376]:
+                - link [ref=e377] [cursor=pointer]:
+                  - /url: /magazin
+                  - heading "Magazin" [level=4] [ref=e378]
+              - listitem [ref=e379]:
+                - link [ref=e380] [cursor=pointer]:
+                  - /url: /bad/traumbadezimmer
+                  - heading "Traumbäder" [level=4] [ref=e381]
+              - listitem [ref=e382]:
+                - link [ref=e383] [cursor=pointer]:
+                  - /url: /service/wassersparrechner
+                  - heading "Wassersparrechner" [level=4] [ref=e384]
+          - listitem [ref=e385]:
+            - heading "Service" [level=3] [ref=e386]
+            - list [ref=e387]:
+              - listitem [ref=e388]:
+                - link [ref=e389] [cursor=pointer]:
+                  - /url: /service/ersatzteilsuche
+                  - heading "Ersatzteile" [level=4] [ref=e390]
+              - listitem [ref=e391]:
+                - link [ref=e392] [cursor=pointer]:
+                  - /url: /service/hansgrohe-live
+                  - heading "Badausstellung" [level=4] [ref=e393]
+              - listitem [ref=e394]:
+                - link [ref=e395] [cursor=pointer]:
+                  - /url: /service/broschueren-und-prospekte
+                  - heading "Broschüren" [level=4] [ref=e396]
+              - listitem [ref=e397]:
+                - link [ref=e398] [cursor=pointer]:
+                  - /url: /service/garantie
+                  - heading "Garantie" [level=4] [ref=e399]
+              - listitem [ref=e400]:
+                - link [ref=e401] [cursor=pointer]:
+                  - /url: /service/faq-new
+                  - heading "FAQ" [level=4] [ref=e402]
+              - listitem [ref=e403]:
+                - link [ref=e404] [cursor=pointer]:
+                  - /url: /contact
+                  - heading "Service-Anfragen" [level=4] [ref=e405]
+          - listitem [ref=e406]:
+            - heading "Über uns" [level=3] [ref=e407]
+            - list [ref=e408]:
+              - listitem [ref=e409]:
+                - link [ref=e410] [cursor=pointer]:
+                  - /url: /ueber-uns/aktuelles
+                  - heading "Aktuelles & Presse" [level=4] [ref=e411]
+              - listitem [ref=e412]:
+                - link [ref=e413] [cursor=pointer]:
+                  - /url: /ueber-uns/hansgrohe-group
+                  - heading "Die Hansgrohe Group" [level=4] [ref=e414]
+              - listitem [ref=e415]:
+                - link [ref=e416] [cursor=pointer]:
+                  - /url: /ueber-uns/hansgrohe-deutschland
+                  - heading "Hansgrohe in Deutschland" [level=4] [ref=e417]
+              - listitem [ref=e418]:
+                - link [ref=e419] [cursor=pointer]:
+                  - /url: https://www.hansgrohe-group.com/de/karriere
+                  - heading "Karriere" [level=4] [ref=e420]
+              - listitem [ref=e421]:
+                - link [ref=e422] [cursor=pointer]:
+                  - /url: /ueber-uns/sportsponsoring
+                  - heading "Sportsponsoring" [level=4] [ref=e423]
+              - listitem [ref=e424]:
+                - link [ref=e425] [cursor=pointer]:
+                  - /url: /ueber-uns/werte
+                  - heading "Werte" [level=4] [ref=e426]
+      - generic [ref=e427]:
+        - generic [ref=e428]: Alle Produkte unterliegen der Verfügbarkeit. Die Verfügbarkeit kann vorübergehend durch Materialengpässe, Unterbrechungen der Lieferkette oder andere Ereignisse höherer Gewalt beeinträchtigt werden. Bitte kontaktieren Sie uns für weitere Details.
+        - link "Vertrag widerrufen" [ref=e430] [cursor=pointer]:
+          - /url: /contact?topic=revocationDE
+    - generic [ref=e433]:
+      - generic [ref=e434]: © Hansgrohe 2026
+      - navigation [ref=e435]:
+        - list [ref=e436]:
+          - listitem [ref=e437]: Revoke Consent
+          - listitem [ref=e438]:
+            - link "Impressum" [ref=e439] [cursor=pointer]:
+              - /url: /impressum
+          - listitem [ref=e440]:
+            - link "Datenschutz" [ref=e441] [cursor=pointer]:
+              - /url: /datenschutz
+          - listitem [ref=e442]:
+            - link "Rechtliche Hinweise" [ref=e443] [cursor=pointer]:
+              - /url: /rechtliche-hinweise
+          - listitem [ref=e444]:
+            - link "Cookie Richtlinien" [ref=e445] [cursor=pointer]:
+              - /url: /cookie-richtlinien
+  - region "Cookie Banner" [ref=e446]:
+    - generic [ref=e450]:
+      - generic: 
+      - heading "Cookie Einstellungen" [level=2] [ref=e452]
+      - generic [ref=e454]:
+        - generic [ref=e455]:
+          - paragraph [ref=e456]:
+            - text: Indem Sie auf den Button "Zustimmen" klicken, werden alle Kategorien von Cookies aktiviert. In den "
+            - link "Cookie-Einstellungen" [ref=e457] [cursor=pointer]:
+              - /url: "#"
+            - text: "\" können Sie Ihre Einstellungen bearbeiten und nicht erforderliche Cookies"
+            - link "ablehnen" [ref=e458] [cursor=pointer]:
+              - /url: "#"
+            - text: . Weitere Informationen zu unseren Cookies erhalten Sie unter
+            - link "Cookie-Richtlinien" [ref=e459] [cursor=pointer]:
+              - /url: /cookie-richtlinien
+            - text: ","
+            - link "Datenschutz" [ref=e460] [cursor=pointer]:
+              - /url: /datenschutz
+            - text: und
+            - link "Impressum" [ref=e461] [cursor=pointer]:
+              - /url: /impressum
+            - text: .
+          - generic [ref=e462]:
+            - 'button "Cookie Einstellungen: Zustimmen" [ref=e463] [cursor=pointer]':
+              - generic [ref=e464]: Zustimmen
+            - 'button "Cookie Einstellungen: Alles ablehnen" [ref=e465] [cursor=pointer]':
+              - generic [ref=e466]: Alles ablehnen
+        - text: 
+  - status

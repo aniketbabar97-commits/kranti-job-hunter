@@ -1,0 +1,278 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - dialog "Datenschutz" [ref=e5]:
+        - generic [ref=e7]:
+          - generic [ref=e10]:
+            - text: Wir verwenden Cookies, um Inhalte und Anzeigen zu personalisieren, den Traffic zu analysieren sowie um unsere Dienstleistungen zu verbessern. Darüber hinaus verwenden wir notwendige Cookies, um Arbeitgeber darüber zu informieren, wie viele Klicks ihre Stellenanzeigen erhalten haben. Sie erkennen an, dass Ihre Nutzung von Indeed unseren
+            - link "Richtlinien zur Verwendung von Cookies" [ref=e11] [cursor=pointer]:
+              - /url: https://hrtechprivacy.com/de/brands/about-indeed
+            - text: unterliegt und empfehlen Ihnen, diese zu lesen.
+          - generic [ref=e13]:
+            - button "Cookie-Einstellungen, Öffnet das Einstellungscenter-Dialogfeld" [ref=e14] [cursor=pointer]: Cookie-Einstellungen
+            - button "Alle ablehnen" [ref=e15] [cursor=pointer]
+            - button "Alle Cookies akzeptieren" [ref=e16] [cursor=pointer]
+      - navigation "Primär" [ref=e17]:
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - generic [ref=e21]:
+              - button "Weiter zur Übersicht" [ref=e22] [cursor=pointer]
+              - link "Indeed-Startseite" [ref=e24] [cursor=pointer]:
+                - /url: /?from=gnav-viewjob
+              - list [ref=e28]:
+                - listitem [ref=e29]:
+                  - link "Startseite" [ref=e31] [cursor=pointer]:
+                    - /url: https://de.indeed.com/
+                - listitem [ref=e32]:
+                  - link "Unternehmensbewertungen" [ref=e34] [cursor=pointer]:
+                    - /url: https://de.indeed.com/companies
+                - listitem [ref=e35]:
+                  - link "Gehälter finden" [ref=e37] [cursor=pointer]:
+                    - /url: https://de.indeed.com/career/salaries
+            - generic [ref=e38]:
+              - list [ref=e39]:
+                - listitem [ref=e40]:
+                  - link "Anmelden" [ref=e43] [cursor=pointer]:
+                    - /url: https://secure.indeed.com/auth?hl=de_DE&co=DE&continue=https%3A%2F%2Fde.indeed.com%2Fviewjob%3Fjk%3D85d596ec0f5fa787&tmpl=desktop&from=gnav-util-viewjob&jsContinue=https%3A%2F%2Fde.indeed.com%2Fonboarding%3Fhl%3Dde_DE%26co%3DDE%26from%3Dgnav-viewjob&empContinue=https%3A%2F%2Faccount.indeed.com%2Fmyaccess
+                - listitem [ref=e44]:
+                  - link "Deutschland (Deutsch)" [ref=e48] [cursor=pointer]:
+                    - /url: https://de.indeed.com/countries
+                    - generic [aria-hidden] [ref=e49]: 🇩🇪
+                    - text: Land und Sprache
+              - link "Arbeitgeber/Jobschaltung" [ref=e54] [cursor=pointer]:
+                - /url: https://de.indeed.com/hire?co=DE&hl=de
+          - generic [ref=e55]: Beginn des Hauptinhalts
+    - generic [ref=e65]:
+      - generic [ref=e69]:
+        - textbox "Was" [ref=e73]:
+          - /placeholder: Jobtitel, Keywords oder Unternehmen
+        - textbox "Wo" [ref=e78]:
+          - /placeholder: Ort, Bundesland, PLZ oder „Homeoffice“
+        - button "Suchen" [ref=e80] [cursor=pointer]
+      - generic [ref=e87]:
+        - heading "Contentstack / Headless CMS Architects - 100% remote, ASAP, 6+ months" [level=5] [ref=e89]
+        - generic [ref=e91]:
+          - link "wynwood tech LLC (Wird in einem neuen Tab geöffnet)" [ref=e93] [cursor=pointer]:
+            - /url: https://de.indeed.com/cmp/Wynwood-Tech-LLC?campaignid=mobvjcmp&from=mobviewjob&tk=1k7kaee8i25gc000&fromjk=85d596ec0f5fa787
+            - text: wynwood tech LLC
+          - generic [ref=e97]: Home Office
+          - generic [ref=e98]: Homeoffice
+        - generic [ref=e99]: Vollzeit
+        - generic [ref=e102]:
+          - link "Schnellbewerbung" [ref=e105] [cursor=pointer]:
+            - /url: https://smartapply.indeed.com/beta/indeedapply/applybyapplyablejobid?indeedApplyableJobId=8d7de651-b22e-43ae-852f-2f2a354f0cc2-ZnJhcHJvZDE&iaUid=1k7kaee9nha8v801&pingbackUrl=https%3A%2F%2Fgdc.indeed.com%2Fconv%2ForgIndApp%3Fco%3DDE%26vjtk%3D1k7kaee8i25gc000%26jk%3D85d596ec0f5fa787%26mvj%3D0%26asub%3Dmob-norsvp-noapply%26astse%3D3b46f8d098cc4481%26assa%3D5851&spn=0
+          - button "Job speichern" [ref=e110] [cursor=pointer]
+          - button "Job teilen" [ref=e113] [cursor=pointer]
+      - generic [ref=e116]:
+        - generic [ref=e117]:
+          - heading "Stellenbeschreibung" [level=4] [ref=e118]
+          - generic [ref=e119]: Keine Gehaltsinformationen angegeben
+          - generic [ref=e127]: Vollzeit
+          - generic [ref=e135]: Homeoffice
+        - generic [ref=e145]:
+          - heading "Vollständige Stellenbeschreibung" [level=4] [ref=e146]
+          - generic [ref=e148]:
+            - generic [ref=e149]: Dear Contentstack / Headless CMS Architects,
+            - generic [ref=e150]: We are currently looking for multiple Contentstack / Headless CMS Architects for one of the leading digital agencies in the US. The position is 100% remote and long-term.
+            - generic [ref=e151]: "QUICK FACTS:"
+            - list [ref=e152]:
+              - listitem [ref=e153]: Freelancing/Contracting
+            - list [ref=e154]:
+              - listitem [ref=e155]: "Start: ASAP"
+            - list [ref=e156]:
+              - listitem [ref=e157]: 100% remote
+            - list [ref=e158]:
+              - listitem [ref=e159]: "Duration: long-term 6+ months"
+            - list [ref=e160]:
+              - listitem [ref=e161]: "Capacity: full-time, part-time also possible"
+            - list [ref=e162]:
+              - listitem [ref=e163]: "Language: English"
+            - list [ref=e164]:
+              - listitem [ref=e165]: Eastern Standard Time
+            - generic [ref=e166]: "REQUIREMENTS:"
+            - list [ref=e167]:
+              - listitem [ref=e168]: Experience in solution architecture for enterprise content management or digital experience platforms.
+            - list [ref=e169]:
+              - listitem [ref=e170]: Hands-on experience with Contentstack or other headless CMS platforms, including content modeling, workflows, APIs, and webhooks.
+            - list [ref=e171]:
+              - listitem [ref=e172]: Experience with .NET and modern web technologies such as JavaScript, TypeScript, React, or Next.js.
+            - list [ref=e173]:
+              - listitem [ref=e174]: Knowledge of REST APIs, GraphQL, cloud platforms, and integrations with commerce, DAM, PIM, or search systems.
+            - list [ref=e175]:
+              - listitem [ref=e176]: Experience in agency or consulting environments, ideally with MACH and composable architectures.
+            - generic [ref=e177]: Are you interested?
+            - generic [ref=e178]: If so, please send your most recent CV to recruiting@wynwd.com as well as your earliest possible starting date.
+            - generic [ref=e179]: "When sending over your details, please include a self-assessment (0-10, 10 = expert level) in the following areas:"
+            - list [ref=e180]:
+              - listitem [ref=e181]: Headless CMS Solution Architecture
+            - list [ref=e182]:
+              - listitem [ref=e183]: Contentstack Solution Architecture & Administration
+            - list [ref=e184]:
+              - listitem [ref=e185]: Other Headless CMS Experience (list and rate)
+            - list [ref=e186]:
+              - listitem [ref=e187]: .NET / C#
+            - list [ref=e188]:
+              - listitem [ref=e189]: JavaScript / TypeScript & Frontend Frameworks
+            - list [ref=e190]:
+              - listitem [ref=e191]: REST APIs / GraphQL / Webhooks
+            - list [ref=e192]:
+              - listitem [ref=e193]: CMS Integrations, Extensions & Customization
+            - list [ref=e194]:
+              - listitem [ref=e195]: MACH Architecture
+            - list [ref=e196]:
+              - listitem [ref=e197]: Cloud Platforms (AWS, Azure, GCP – list and rate)
+            - list [ref=e198]:
+              - listitem [ref=e199]: CI/CD, Source Control & Release Management
+            - list [ref=e200]:
+              - listitem [ref=e201]: CDN & Caching
+            - list [ref=e202]:
+              - listitem [ref=e203]: E-commerce / Composable Commerce
+            - list [ref=e204]:
+              - listitem [ref=e205]: DAM / PIM / CRM / CDP Systems
+            - list [ref=e206]:
+              - listitem [ref=e207]: Search & Discovery (Algolia, Coveo, Constructor)
+            - list [ref=e208]:
+              - listitem [ref=e209]: Personalization & Analytics Platforms
+            - list [ref=e210]:
+              - listitem [ref=e211]: Solution Design & Technical Problem-Solving
+            - list [ref=e212]:
+              - listitem [ref=e213]: Technical Documentation & Architecture Design
+            - list [ref=e214]:
+              - listitem [ref=e215]: Stakeholder Management
+            - list [ref=e216]:
+              - listitem [ref=e217]: Agency / Consulting & Client-facing Experience
+            - generic [ref=e218]: We are looking forward to hearing back from you. Have a great day!
+            - generic [ref=e219]: Your wynwood tech Recruiting Team ;-)
+      - generic [ref=e222]:
+        - generic [ref=e224]:
+          - button [ref=e225] [cursor=pointer]:
+            - heading "Fügen Sie Gehaltsangaben hinzu" [level=3] [ref=e226]
+          - generic [ref=e232]:
+            - link [ref=e234] [cursor=pointer]:
+              - /url: /cmp/Wynwood-Tech-LLC/salaries
+              - text: Gehaltslink für wynwood tech LLC
+            - link [ref=e236] [cursor=pointer]:
+              - /url: /cmp/Wynwood-Tech-LLC/salaries?location=Home+Office
+              - text: Salaries for wynwood tech LLC, Home Office
+            - link [ref=e238] [cursor=pointer]:
+              - /url: /cmp/Wynwood-Tech-LLC/salaries/Cms+Architect
+              - text: Salaries for Cms Architect at wynwood tech LLC
+            - link [ref=e240] [cursor=pointer]:
+              - /url: /cmp/Wynwood-Tech-LLC/salaries/Cms+Architect/Home+Office
+              - text: Salaries for Cms Architect at wynwood tech LLC, Home Office
+            - link [ref=e242] [cursor=pointer]:
+              - /url: /career/cms-architect/salaries
+              - text: Gehaltslink für Cms Architect
+            - link [ref=e244] [cursor=pointer]:
+              - /url: /career/cms-architect/salaries/Home Office
+              - text: Salaries for Cms Architect, Home Office
+        - generic [ref=e246]:
+          - button [ref=e247] [cursor=pointer]:
+            - heading "Karriere-Guide-Artikel" [level=3] [ref=e248]
+          - generic [ref=e254]:
+            - link [ref=e256] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/projektassistenz-aufgaben?from=viewjob
+              - text: "Aufgaben als Projektassistenz: Was erwartet Sie?"
+            - link [ref=e258] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/bwl-berufe-mit-zukunft?from=viewjob
+              - text: "BWL-Berufe mit Zukunft: Aussichten und Jobs"
+            - link [ref=e260] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/ohne-bewerbung-zu-neuen-karrierechancen?from=viewjob
+              - text: "Gefunden werden, statt zu suchen: Ohne Bewerbung zu neuen Karrierechancen"
+            - link [ref=e262] [cursor=pointer]:
+              - /url: /career-advice/gehalt/head-of-communications-gehalt?from=viewjob
+              - text: "Gehalt als Head of Communications (m/w/d): Einflussfaktoren"
+            - link [ref=e264] [cursor=pointer]:
+              - /url: /career-advice/gehalt/head-finance-gehalt?from=viewjob
+              - text: "Gehalt als Head of Finance (m/w/d): Einflussfaktoren und Perspektiven"
+            - link [ref=e266] [cursor=pointer]:
+              - /url: /career-advice/vorstellungsgespraech/vorstellungsgespraech-controller?from=viewjob
+              - text: "Vorstellungsgespräch als Controller (m/w/d): Fragen und Antworten"
+            - link [ref=e268] [cursor=pointer]:
+              - /url: /career-advice/vorstellungsgespraech/vorstellungsgespraech-einkaeufer?from=viewjob
+              - text: "Vorstellungsgespräch als Einkäufer (m/w/d): Fragen und Antworten"
+            - link [ref=e270] [cursor=pointer]:
+              - /url: /career-advice/vorstellungsgespraech/vorstellungsgespraech-einkauf?from=viewjob
+              - text: "Vorstellungsgespräch im Einkauf: Vorbereitung und Tipps"
+            - link [ref=e272] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/was-ist-indeed-career-scout?from=viewjob
+              - text: Was ist Indeed Career Scout?
+            - link [ref=e274] [cursor=pointer]:
+              - /url: /career-advice/bewerbung/lebenslauf-fuer-bewerbermanagementsysteme?from=viewjob
+              - text: Wie Sie Ihren Lebenslauf für Bewerbermanagementsysteme (ATS) optimieren
+      - button "Diesen Job melden" [ref=e279] [cursor=pointer]
+  - contentinfo [ref=e287]:
+    - generic [ref=e288]:
+      - list [ref=e289]:
+        - listitem [ref=e290]:
+          - link "Hiring Lab" [ref=e292] [cursor=pointer]:
+            - /url: https://www.hiringlab.org/de/
+        - listitem [ref=e293]:
+          - link "Karriere-Guide" [ref=e295] [cursor=pointer]:
+            - /url: https://de.indeed.com/karriere-guide
+        - listitem [ref=e296]:
+          - link "Jobs finden" [ref=e298] [cursor=pointer]:
+            - /url: https://de.indeed.com/browsejobs
+        - listitem [ref=e299]:
+          - link "Unternehmen suchen" [ref=e301] [cursor=pointer]:
+            - /url: https://de.indeed.com/companies/browse-companies
+        - listitem [ref=e302]:
+          - link "Gehalt" [ref=e304] [cursor=pointer]:
+            - /url: https://de.indeed.com/career/salaries
+        - listitem [ref=e305]:
+          - link "Indeed Events" [ref=e307] [cursor=pointer]:
+            - /url: https://www.indeedevents.com/de-de/
+        - listitem [ref=e308]:
+          - link "Karriere bei Indeed" [ref=e310] [cursor=pointer]:
+            - /url: https://de.indeed.com/cmp/Indeed/about
+        - listitem [ref=e311]:
+          - link "Länder" [ref=e313] [cursor=pointer]:
+            - /url: https://de.indeed.com/countries
+        - listitem [ref=e314]:
+          - link "Über uns" [ref=e316] [cursor=pointer]:
+            - /url: https://de.indeed.com/about
+        - listitem [ref=e317]:
+          - link "Hilfe" [ref=e319] [cursor=pointer]:
+            - /url: https://de.indeed.com/help/job-seekers?hl=de&co=de
+      - list [ref=e320]:
+        - listitem [ref=e321]: © 2026 Indeed
+        - listitem [ref=e322]:
+          - link "Impressum" [ref=e324] [cursor=pointer]:
+            - /url: https://de.indeed.com/about/our-company
+        - listitem [ref=e325]:
+          - link "Barrierefreiheit bei Indeed" [ref=e327] [cursor=pointer]:
+            - /url: https://de.indeed.com/esg/accessibility?hl=de
+        - listitem [ref=e328]:
+          - link "Datenschutzzentrum und Ad Choices" [ref=e330] [cursor=pointer]:
+            - /url: https://hrtechprivacy.com/de/brands/about-indeed#privacypolicy
+        - listitem [ref=e331]:
+          - link "Meldung gemäß dem Gesetz über digitale Dienste" [ref=e333] [cursor=pointer]:
+            - /url: https://dsa-reporting-and-appeals.indeed.com/
+        - listitem [ref=e334]:
+          - link "Seite zur Online-Sicherheit" [ref=e336] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal/online-safety-page
+        - listitem [ref=e337]:
+          - link "Cookies" [ref=e339] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal/cookies?hl=de&showOneTrustModal=true
+        - listitem [ref=e340]:
+          - link "Nutzungsbedingungen" [ref=e342] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal?hl=de
+      - list:
+        - listitem
+  - generic [ref=e343]:
+    - generic [ref=e344]:
+      - generic [ref=e350]: Mit Google bei Indeed anmelden
+      - button "Close" [ref=e351] [cursor=pointer]:
+        - img "Close" [ref=e352]
+    - button "Weiter mit Google" [ref=e354] [cursor=pointer]
+    - generic [ref=e365]:
+      - text: Indem Sie auf „Weiter mit Google“ klicken, stimmen Sie den
+      - link "Nutzungsbedingungen" [ref=e366] [cursor=pointer]:
+        - /url: https://de.indeed.com/legal?hl=de_DE#tos
+      - text: sowie den
+      - link "Richtlinien zur Verwendung von Cookies" [ref=e367] [cursor=pointer]:
+        - /url: https://de.indeed.com/legal?hl=de_DE#cookies
+      - text: und der
+      - link "Datenschutzerklärung" [ref=e368] [cursor=pointer]:
+        - /url: https://de.indeed.com/legal?hl=de_DE#privacy
+      - text: von Indeed zu. Mit derselben E-Mail-Adresse, die Sie für Ihr Google-Konto verwenden, wird für Sie ein Indeed-Konto erstellt, wenn unter dieser E-Mail-Adresse noch kein Konto existiert. Indeed sendet Ihnen Marketing-E-Mails, sofern Sie nicht widersprechen. Sie können diese jederzeit abbestellen.

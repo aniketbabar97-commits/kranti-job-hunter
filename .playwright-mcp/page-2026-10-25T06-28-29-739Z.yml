@@ -1,0 +1,291 @@
+- generic [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - generic [ref=f1e4]:
+      - link "Menü überspringen" [ref=f1e5] [cursor=pointer]:
+        - /url: "#greyd_main"
+      - generic [ref=f1e8]:
+        - link [ref=f1e12] [cursor=pointer]:
+          - /url: https://karriere.cancom.de/
+          - img "CANCOM Karriere" [ref=f1e13]
+        - generic [ref=f1e14]:
+          - navigation [ref=f1e15]:
+            - list [ref=f1e17]:
+              - listitem [ref=f1e18]:
+                - button "Zeige Menü-Unterpunkte von 'ÜBER UNS'" [ref=f1e19] [cursor=pointer]:
+                  - text: ÜBER UNS
+                  - generic [aria-hidden]: C
+              - listitem [ref=f1e20]:
+                - button "Zeige Menü-Unterpunkte von 'DU BEI CANCOM'" [ref=f1e21] [cursor=pointer]:
+                  - text: DU BEI CANCOM
+                  - generic [aria-hidden]: C
+              - listitem [ref=f1e22]:
+                - button "Zeige Menü-Unterpunkte von 'EINSTIEGSLEVEL'" [ref=f1e23] [cursor=pointer]:
+                  - text: EINSTIEGSLEVEL
+                  - generic [aria-hidden]: C
+              - listitem [ref=f1e24]:
+                - link "MOST WANTED" [ref=f1e25] [cursor=pointer]:
+                  - /url: https://karriere.cancom.de/most-wanted/
+              - listitem [ref=f1e26]:
+                - link "ALLE JOBS" [ref=f1e27] [cursor=pointer]:
+                  - /url: /jobs/
+              - listitem [ref=f1e28]:
+                - link "EVENTS" [ref=f1e29] [cursor=pointer]:
+                  - /url: https://karriere.cancom.de/events/
+              - listitem [ref=f1e30]:
+                - link "BLOG" [ref=f1e31] [cursor=pointer]:
+                  - /url: https://karriere.cancom.de/karriere-blog/
+          - button "Offmenü öffnen" [ref=f1e33] [cursor=pointer]
+  - main [ref=f1e36]:
+    - generic [ref=f1e37]:
+      - generic [ref=f1e41]:
+        - search [ref=f1e60]:
+          - generic [ref=f1e62]:
+            - searchbox "Jobsuche" [ref=f1e63]
+            - generic [ref=f1e64] [cursor=pointer]: U
+          - generic [ref=f1e66]:
+            - generic [ref=f1e68]:
+              - generic [ref=f1e69] [cursor=pointer]:
+                - generic [ref=f1e70]: Standort
+                - text: C
+              - text: V V V V V V V V V V V V V V V V V V V V V V V V V V V V V V V V V V V V
+            - generic [ref=f1e72]:
+              - generic [ref=f1e73] [cursor=pointer]:
+                - generic [ref=f1e74]: Einstiegslevel
+                - text: C
+              - text: V V V V V
+            - generic [ref=f1e76]:
+              - generic [ref=f1e77] [cursor=pointer]:
+                - generic [ref=f1e78]: Job-Kategorie
+                - text: C
+              - text: V V V V V V V V V V V V V V V V V V V V
+          - button "suchen" [ref=f1e81] [cursor=pointer]:
+            - text: suchen
+            - generic [aria-hidden] [ref=f1e82]: $
+        - generic [ref=f1e90]: U Standort C V V V V V V V V V V V V V V V V V V V V V V V V V V V V V V V V V V V V Einstiegslevel C V V V V V Job-Kategorie C V V V V V V V V V V V V V V V V V V V V $
+      - heading "0 Jobs gefunden" [level=3] [ref=f1e110]:
+        - strong [ref=f1e112]:
+          - generic [ref=f1e113]: 0 Jobs gefunden
+      - generic [ref=f1e119]:
+        - generic [ref=f1e120]:
+          - generic [ref=f1e131] [cursor=pointer]:
+            - generic [ref=f1e133]:
+              - heading "Network Transmission Engineer m/w/d" [level=2] [ref=f1e140]
+              - heading "Professional" [level=4] [ref=f1e141]
+            - generic [ref=f1e142]: Košice
+          - generic [ref=f1e161] [cursor=pointer]:
+            - generic [ref=f1e163]:
+              - heading "Senior Network Engineer m/w/d" [level=2] [ref=f1e170]
+              - heading "Professional" [level=4] [ref=f1e171]
+            - generic [ref=f1e172]: Košice
+          - generic [ref=f1e191] [cursor=pointer]:
+            - generic [ref=f1e193]:
+              - heading "Senior System Engineer Active Directory m/w/d" [level=2] [ref=f1e200]
+              - heading "Professional" [level=4] [ref=f1e201]
+            - generic [ref=f1e202]: Košice
+          - generic [ref=f1e221] [cursor=pointer]:
+            - generic [ref=f1e223]:
+              - heading "Manager International Customer Support & Technical Services" [level=2] [ref=f1e230]
+              - heading "Professional" [level=4] [ref=f1e231]
+            - generic [ref=f1e232]: Košice
+          - generic [ref=f1e251] [cursor=pointer]:
+            - generic [ref=f1e253]:
+              - heading "Inhouse SAP Consultant - Logistik SupplyChain m/w/d" [level=2] [ref=f1e260]
+              - heading "Professional" [level=4] [ref=f1e261]
+            - generic [ref=f1e262]: Jettingen-Scheppach, München
+          - generic [ref=f1e281] [cursor=pointer]:
+            - generic [ref=f1e283]:
+              - heading "Inhouse SAP Developer - ERP Platforms m/w/d" [level=2] [ref=f1e290]
+              - heading "Professional" [level=4] [ref=f1e291]
+            - generic [ref=f1e292]: Jettingen-Scheppach, München
+          - generic [ref=f1e311] [cursor=pointer]:
+            - generic [ref=f1e313]:
+              - heading "PSC Service Manager m/w/d" [level=2] [ref=f1e320]
+              - heading "Professional" [level=4] [ref=f1e321]
+            - generic [ref=f1e322]: Košice
+          - generic [ref=f1e341] [cursor=pointer]:
+            - generic [ref=f1e343]:
+              - heading "Werkstudent - Legal m/w/d" [level=2] [ref=f1e350]
+              - heading "Praktikum" [level=4] [ref=f1e351]
+            - generic [ref=f1e352]: München
+          - generic [ref=f1e371] [cursor=pointer]:
+            - generic [ref=f1e373]:
+              - heading "Service Desk Agent m/w/d - 1st & 2nd Level Support" [level=2] [ref=f1e380]
+              - heading "Professional" [level=4] [ref=f1e381]
+            - generic [ref=f1e382]: Nürnberg
+          - generic [ref=f1e401] [cursor=pointer]:
+            - generic [ref=f1e403]:
+              - heading "Senior Manager Security & Connectivity m/w/d" [level=2] [ref=f1e410]
+              - heading "Professional" [level=4] [ref=f1e411]
+            - generic [ref=f1e412]: Berlin, Dresden, Leipzig, Magdeburg
+        - generic [ref=f1e421]:
+          - generic "zum vorherigen Slide" [ref=f1e422] [cursor=pointer]:
+            - generic [aria-hidden]: "#"
+          - generic [ref=f1e423]:
+            - generic "zu Slide 1" [ref=f1e424] [cursor=pointer]: "1"
+            - link "zu Slide 2" [ref=f1e426] [cursor=pointer]:
+              - /url: https://karriere.cancom.de/jobs/page/2/
+              - generic [ref=f1e427]: "2"
+            - link "zu Slide 3" [ref=f1e428] [cursor=pointer]:
+              - /url: https://karriere.cancom.de/jobs/page/3/
+              - generic [ref=f1e429]: "3"
+            - generic [ref=f1e430]: …
+            - link "zu Slide 15" [ref=f1e431] [cursor=pointer]:
+              - /url: https://karriere.cancom.de/jobs/page/15/
+              - generic [ref=f1e432]: "15"
+          - link "zum nächsten Slide" [ref=f1e433] [cursor=pointer]:
+            - /url: https://karriere.cancom.de/jobs/page/2/
+            - generic [aria-hidden] [ref=f1e434]: $
+      - generic [ref=f1e438]:
+        - generic [ref=f1e453]:
+          - generic [ref=f1e460]: Keinen passenden Job gefunden?
+          - paragraph [ref=f1e463]: Dann bewirb dich initiativ oder bleibe über unseren Job Alert in Kontakt mit uns.
+          - link "Job Alert abonnieren" [ref=f1e471] [cursor=pointer]:
+            - /url: https://karriere.cancom.de/jobalert/
+            - text: Job Alert abonnieren
+            - generic [aria-hidden] [ref=f1e472]: $
+          - link "Initiativbewerbung" [ref=f1e474] [cursor=pointer]:
+            - /url: https://karriere.cancom.de/initiativbewerbung/
+            - text: Initiativbewerbung
+            - generic [aria-hidden] [ref=f1e475]: $
+        - generic [ref=f1e500]:
+          - heading "CANCOM Recruitment" [level=3] [ref=f1e507]
+          - generic [ref=f1e514]:
+            - generic [ref=f1e518]:
+              - img "Claudia Ade" [ref=f1e528]
+              - generic [ref=f1e538]:
+                - paragraph [ref=f1e539]:
+                  - generic [ref=f1e540]:
+                    - strong [ref=f1e541]: Claudia Ade
+                    - text: Senior Manager Trainees and Talents
+                - paragraph [ref=f1e542]:
+                  - generic [ref=f1e543]: "Unsere Hotline für Praktikanten, Auszubildende und Studierende:"
+                  - text: +49 89 540 54-5757
+            - generic [ref=f1e553]:
+              - img "Carolin Hanisch-Heindl" [ref=f1e563]
+              - generic [ref=f1e573]:
+                - paragraph [ref=f1e574]:
+                  - generic [ref=f1e575]:
+                    - strong [ref=f1e576]: Carolin Hanisch-Heindl
+                    - text: Director Recruiting and Employer Branding
+                - paragraph [ref=f1e577]:
+                  - generic [ref=f1e578]: "Unsere Hotline für (Young) Professionals:"
+                  - text: +49 89 540 54-5454
+    - region "Footer" [ref=f1e593]:
+      - generic [ref=f1e601]:
+        - link "© CANCOM 2026" [ref=f1e607] [cursor=pointer]:
+          - /url: https://karriere.cancom.de/
+        - navigation [ref=f1e610]:
+          - list [ref=f1e612]:
+            - listitem [ref=f1e613]:
+              - link "CANCOM.de" [ref=f1e614] [cursor=pointer]:
+                - /url: https://www.cancom.de
+            - listitem [ref=f1e615]:
+              - link "Kontakt" [ref=f1e616] [cursor=pointer]:
+                - /url: https://karriere.cancom.de/kontakt/
+            - listitem [ref=f1e617]:
+              - link "Impressum" [ref=f1e618] [cursor=pointer]:
+                - /url: https://www.cancom.de/impressum-cancom/
+            - listitem [ref=f1e619]:
+              - link "Datenschutz" [ref=f1e620] [cursor=pointer]:
+                - /url: https://www.cancom.de/datenschutz-cancom/
+            - listitem [ref=f1e621]:
+              - link "Cookie Einstellungen" [ref=f1e622] [cursor=pointer]:
+                - /url: https://karriere.cancom.de/cookie-einstellungen/
+  - region "Popups":
+    - text: $
+    - navigation [ref=f1e634]:
+      - list [ref=f1e636]:
+        - listitem [ref=f1e637]:
+          - link [ref=f1e638] [cursor=pointer]:
+            - /url: https://karriere.cancom.de/kontakt/
+            - img "KONTAKT" [ref=f1e639]
+        - listitem [ref=f1e640]:
+          - link [ref=f1e641] [cursor=pointer]:
+            - /url: https://karriere.cancom.de/jobalert/
+            - img "JOBALERT" [ref=f1e642]
+  - generic:
+    - dialog:
+      - generic [ref=f1e647]:
+        - generic [ref=f1e650]:
+          - generic [ref=f1e653]:
+            - paragraph [ref=f1e654]:
+              - generic [ref=f1e655]: Diese Webseite verwendet neben technisch notwendigen Cookies auch solche, deren Zweck die Analyse von Webseitenzugriffen oder die Personalisierung Ihrer Nutzererfahrung ist. Wir würden uns freuen, wenn Sie durch Ihre bewusste Einwilligung zur Verarbeitung der ausschließlich pseudonym erhobenen Daten helfen würden, unser Angebot für Sie und andere Datenschutzinteressierte zu verbessern. Nähere Informationen dazu finden Sie in unserer Datenschutzerklärung und in unserem Cookiehinweis. Sie finden diese am Ende unserer Webseite in der Fußleiste. Im Cookiehinweis können Sie auch jederzeit Ihre Einwilligung in die Verwendung einsehen und diese ändern oder mit nur einem Klick widerrufen.
+              - generic [ref=f1e656]: Wenn Sie unter 16 Jahre alt sind und Ihre Zustimmung zu freiwilligen Diensten geben möchten, müssen Sie Ihre Erziehungsberechtigten um Erlaubnis bitten.
+              - text: Wir verwenden Cookies und andere Technologien auf unserer Website. Einige von ihnen sind essenziell, während andere uns helfen, diese Website und Ihre Erfahrung zu verbessern. Personenbezogene Daten können verarbeitet werden (z. B. IP-Adressen), z. B. für personalisierte Anzeigen und Inhalte oder Anzeigen- und Inhaltsmessung.
+              - generic [ref=f1e657]:
+                - text: Weitere Informationen über die Verwendung Ihrer Daten finden Sie in unserer
+                - link "Datenschutzerklärung" [ref=f1e658] [cursor=pointer]:
+                  - /url: https://www.cancom.de/datenschutz-cancom/
+                - text: .
+              - generic [ref=f1e659]:
+                - text: Sie können Ihre Auswahl jederzeit unter
+                - link "Einstellungen" [ref=f1e660] [cursor=pointer]:
+                  - /url: "#"
+                - text: widerrufen oder anpassen.
+            - paragraph [ref=f1e661]
+          - generic [ref=f1e662]:
+            - paragraph [ref=f1e663]:
+              - button "Alle Cookies akzeptieren" [active] [ref=f1e664] [cursor=pointer]
+            - paragraph [ref=f1e665]:
+              - button "Individuelle Cookie Einstellungen" [ref=f1e666] [cursor=pointer]
+        - generic [ref=f1e668]:
+          - generic [ref=f1e670]:
+            - heading [level=3] [ref=f1e673]: Datenschutzeinstellungen
+            - paragraph [ref=f1e674]:
+              - generic [ref=f1e675]: Wenn Sie unter 16 Jahre alt sind und Ihre Zustimmung zu freiwilligen Diensten geben möchten, müssen Sie Ihre Erziehungsberechtigten um Erlaubnis bitten.
+              - text: Wir verwenden Cookies und andere Technologien auf unserer Website. Einige von ihnen sind essenziell, während andere uns helfen, diese Website und Ihre Erfahrung zu verbessern. Personenbezogene Daten können verarbeitet werden (z. B. IP-Adressen), z. B. für personalisierte Anzeigen und Inhalte oder Anzeigen- und Inhaltsmessung.
+              - generic [ref=f1e676]:
+                - text: Weitere Informationen über die Verwendung Ihrer Daten finden Sie in unserer
+                - link [ref=f1e677] [cursor=pointer]:
+                  - /url: https://www.cancom.de/datenschutz-cancom/
+                  - text: Datenschutzerklärung
+                - text: .
+              - generic [ref=f1e678]: Hier finden Sie eine Übersicht über alle verwendeten Cookies. Sie können Ihre Zustimmung zu ganzen Kategorien geben oder sich weitere Informationen anzeigen lassen und so nur bestimmte Cookies auswählen.
+            - generic [ref=f1e679]:
+              - paragraph [ref=f1e681]:
+                - button [ref=f1e682] [cursor=pointer]: Alle akzeptieren
+                - button [ref=f1e683] [cursor=pointer]: Einstellungen speichern & schließen
+              - paragraph [ref=f1e685]:
+                - button [ref=f1e686] [cursor=pointer]: Zurück
+          - group [ref=f1e688]:
+            - generic [ref=f1e689]: Datenschutzeinstellungen
+            - generic [ref=f1e690]:
+              - heading [level=4] [ref=f1e693] [cursor=pointer]: Essenziell (2)
+              - generic [ref=f1e695]:
+                - paragraph [ref=f1e696]: Essenzielle Cookies ermöglichen grundlegende Funktionen und sind für die einwandfreie Funktion der Website erforderlich.
+                - paragraph [ref=f1e697]:
+                  - button [ref=f1e698] [cursor=pointer]: Cookie Informationen anzeigen
+            - generic [ref=f1e699]:
+              - generic [ref=f1e700]:
+                - heading [level=4] [ref=f1e702] [cursor=pointer]: Statistiken (1)
+                - generic [ref=f1e704] [cursor=pointer]:
+                  - generic [ref=f1e705]: Statistiken
+                  - checkbox [checked] [ref=f1e706]
+                  - generic [ref=f1e708]: An
+              - generic [ref=f1e709]:
+                - paragraph [ref=f1e710]: Statistik Cookies erfassen Informationen anonym. Diese Informationen helfen uns zu verstehen, wie unsere Besucher unsere Website nutzen.
+                - paragraph [ref=f1e711]:
+                  - button [ref=f1e712] [cursor=pointer]: Cookie Informationen anzeigen
+              - text: An
+            - generic [ref=f1e713]:
+              - generic [ref=f1e714]:
+                - heading [level=4] [ref=f1e716] [cursor=pointer]: Externe Medien (9)
+                - generic [ref=f1e718] [cursor=pointer]:
+                  - generic [ref=f1e719]: Externe Medien
+                  - checkbox [checked] [ref=f1e720]
+                  - generic [ref=f1e722]: An
+              - generic [ref=f1e723]:
+                - paragraph [ref=f1e724]: Inhalte von Videoplattformen und Social Media Plattformen werden standardmäßig blockiert. Wenn Cookies von externen Medien akzeptiert werden, bedarf der Zugriff auf diese Inhalte keiner manuellen Zustimmung mehr.
+                - paragraph [ref=f1e725]:
+                  - button [ref=f1e726] [cursor=pointer]: Cookie Informationen anzeigen
+              - text: An An An An An An An An An
+          - generic [ref=f1e727]:
+            - paragraph [ref=f1e728]
+            - paragraph [ref=f1e729]:
+              - link [ref=f1e730] [cursor=pointer]:
+                - /url: https://www.cancom.de/datenschutz-cancom/
+                - text: Datenschutzerklärung
+              - generic [ref=f1e731]: "|"
+              - link [ref=f1e732] [cursor=pointer]:
+                - /url: https://www.cancom.de/impressum-cancom/
+                - text: Impressum

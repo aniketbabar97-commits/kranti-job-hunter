@@ -1,0 +1,89 @@
+- generic [active] [ref=f21e1]:
+  - generic [ref=f21e2]:
+    - link "Zum Hauptinhalt springen" [ref=f21e3] [cursor=pointer]:
+      - /url: "#main-content"
+    - generic [ref=f21e4]:
+      - banner [ref=f21e6]:
+        - link "NETFORMIC GmbH" [ref=f21e9] [cursor=pointer]:
+          - /url: https://netformic.jobs.personio.de
+          - img "NETFORMIC GmbH" [ref=f21e10]
+      - main [ref=f21e11]:
+        - link "Zurück zur Stelle" [ref=f21e15] [cursor=pointer]:
+          - /url: /job/288131?display=de
+        - generic [ref=f21e20]:
+          - generic [ref=f21e21]:
+            - heading "Shopify Developer m/w/d" [level=1] [ref=f21e22]
+            - generic [ref=f21e23]:
+              - generic [ref=f21e24]: Remote / Deutschlandweit
+              - generic [ref=f21e29]: Vollzeit
+              - generic [ref=f21e33]: Festanstellung
+          - generic [ref=f21e37]:
+            - heading "Deine Bewerbung" [level=2] [ref=f21e38]
+            - generic [ref=f21e39]: Wir freuen uns über Dein Interesse an NETFORMIC GmbH. Bitte fülle das folgende kurze Formular aus. Solltest Du Schwierigkeiten mit dem Upload Deiner Daten haben, wende dich gerne per Email an job@netformic.com.
+            - group [ref=f21e42]:
+              - generic [ref=f21e43]:
+                - group "Name (erforderlich)" [ref=f21e44]:
+                  - generic [ref=f21e45]:
+                    - text: Name*
+                    - generic [ref=f21e46]: (erforderlich)
+                  - generic [ref=f21e47]:
+                    - generic [ref=f21e48]:
+                      - generic [ref=f21e49]: Vorname
+                      - textbox "Vorname" [ref=f21e50]
+                    - generic [ref=f21e52]:
+                      - generic [ref=f21e53]: Nachname
+                      - textbox "Nachname" [ref=f21e54]
+                - generic [ref=f21e57]:
+                  - generic [ref=f21e58]:
+                    - text: E-Mail*
+                    - generic [ref=f21e59]: (erforderlich)
+                  - textbox "E-Mail (erforderlich)" [ref=f21e61]:
+                    - /placeholder: yourmail@domain.com
+                - generic [ref=f21e64]:
+                  - generic [ref=f21e65]: Telefon
+                  - textbox "Telefon" [ref=f21e67]:
+                    - /placeholder: +49 176 123 4455
+                - generic [ref=f21e70]:
+                  - generic [ref=f21e71]: Ort
+                  - textbox "Ort" [ref=f21e73]
+                - generic [ref=f21e76]:
+                  - generic [ref=f21e77]: Verfügbar ab
+                  - textbox "Verfügbar ab" [ref=f21e79]
+                - generic [ref=f21e82]:
+                  - generic [ref=f21e83]: Gehaltsvorstellung
+                  - textbox "Gehaltsvorstellung" [ref=f21e85]
+              - generic [ref=f21e87]:
+                - generic [ref=f21e88]:
+                  - heading "Dokumente" [level=3] [ref=f21e89]
+                  - generic [ref=f21e90]: Bitte lade hier die für die Stelle benötigten Bewerbungsunterlagen hoch (z.B. Lebenslauf, Anschreiben, Zeugnisse, Gehaltsvorstellung etc.).
+                - group "Anschreiben (Optional)" [ref=f21e91]:
+                  - generic [ref=f21e92]:
+                    - text: Anschreiben
+                    - generic [ref=f21e93]: (Optional)
+                  - button "Datei hinzufügen" [ref=f21e95] [cursor=pointer]
+                - group "Lebenslauf (erforderlich)" [ref=f21e98]:
+                  - generic [ref=f21e99]:
+                    - text: Lebenslauf*
+                    - generic [ref=f21e100]: (erforderlich)
+                  - button "Datei hinzufügen" [ref=f21e102] [cursor=pointer]
+                - group "Andere (Optional)" [ref=f21e105]:
+                  - generic [ref=f21e106]:
+                    - text: Andere
+                    - generic [ref=f21e107]: (Optional)
+                  - button "Datei hinzufügen" [ref=f21e109] [cursor=pointer]
+              - button "Bewerbung senden" [disabled] [ref=f21e113]
+      - contentinfo [ref=f21e114]:
+        - generic [ref=f21e115]:
+          - generic [ref=f21e118]:
+            - img "Powered by Personio" [ref=f21e119]
+            - generic [ref=f21e120]:
+              - text: Powered by
+              - link [ref=f21e121] [cursor=pointer]:
+                - /url: https://www.personio.com
+                - strong [ref=f21e122]: Personio
+          - generic [ref=f21e123]:
+            - link "Datenschutzerklärung" [ref=f21e124] [cursor=pointer]:
+              - /url: /privacy-policy?language=de
+            - link "Impressum" [ref=f21e125] [cursor=pointer]:
+              - /url: https://netformic.com/impressum/
+  - alert [ref=f21e126]

@@ -1,0 +1,651 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#content"
+  - banner [ref=e3]:
+    - generic [ref=e5]:
+      - link [ref=e8] [cursor=pointer]:
+        - /url: https://www.pikon.com/en/
+      - generic [ref=e9]:
+        - generic:
+          - text: 
+          - navigation [ref=e10]:
+            - list [ref=e11]:
+              - listitem [ref=e12]:
+                - link "Services " [ref=e13] [cursor=pointer]:
+                  - /url: https://www.pikon.com/en/services/
+                  - generic [ref=e14]: Services
+                  - generic [ref=e15]: 
+                  - text: 
+              - listitem [ref=e16]:
+                - link "Solutions " [ref=e17] [cursor=pointer]:
+                  - /url: https://www.pikon.com/en/solutions/
+                  - generic [ref=e18]: Solutions
+                  - generic [ref=e19]: 
+                  - text: 
+              - listitem [ref=e20]:
+                - link "SAP Add-Ons " [ref=e21] [cursor=pointer]:
+                  - /url: https://www.pikon.com/en/services/sap-add-ons/
+                  - generic [ref=e22]: SAP Add-Ons
+                  - generic [ref=e23]: 
+                  - text: 
+              - listitem [ref=e24]:
+                - link "Success Stories " [ref=e25] [cursor=pointer]:
+                  - /url: /en/case-studies/
+                  - generic [ref=e26]: Success Stories
+                  - generic [ref=e27]: 
+                  - text: 
+              - listitem [ref=e28]:
+                - link "Downloads" [ref=e29] [cursor=pointer]:
+                  - /url: https://www.pikon.com/en/downloads/
+              - listitem [ref=e31]:
+                - link "Company" [ref=e32] [cursor=pointer]:
+                  - /url: https://www.pikon.com/en/company/
+              - listitem [ref=e34]:
+                - link "Career" [ref=e35] [cursor=pointer]:
+                  - /url: https://www.pikon.com/en/hiring-sap-consultants-pikon-benelux/
+              - text:  
+            - text: 
+      - generic [ref=e37] [cursor=pointer]
+      - generic [aria-hidden] [ref=e49] [cursor=pointer]: 
+      - link "PIKON Blog" [ref=e53] [cursor=pointer]:
+        - /url: https://www.pikon.com/en/blog/
+  - generic [ref=e58]:
+    - generic [ref=e61]:
+      - region "Carousel" [ref=e62]:
+        - generic [ref=e63]:
+          - group [aria-hidden] [ref=e64]:
+            - generic [ref=e66]:
+              - heading [level=2] [ref=e69]: OPTIMIZED SAP PROJECT PREPARATION
+              - heading [level=2] [ref=e72]: Identify your Change Readiness
+              - link [ref=e76] [cursor=pointer]:
+                - /url: https://www.pikon.com/en/doc/pikon-change-readiness-check-for-sap-projects/
+                - generic [ref=e77]: Do the check
+          - group "1 / 4" [ref=e79]:
+            - generic [ref=e81]:
+              - heading "SAP CONSULTING" [level=2] [ref=e84]
+              - heading "In expert hands, from start to success" [level=2] [ref=e87]
+              - link "How we support you" [ref=e91] [cursor=pointer]:
+                - /url: https://www.pikon.com/en/services/consulting/erp/
+          - group [aria-hidden] [ref=e94]:
+            - generic [ref=e96]:
+              - heading [level=2] [ref=e99]: S/4HANA Public Cloud Edition
+              - heading [level=2] [ref=e102]: Practical Guide for the Implementation
+              - link [ref=e106] [cursor=pointer]:
+                - /url: https://www.pikon.com/en/doc/practical-guide-to-your-journey-to-sap-s-4hana-cloud-public-edition/
+                - generic [ref=e107]: Whitepaper Download
+          - group [aria-hidden] [ref=e109]:
+            - generic [ref=e111]:
+              - heading [level=2] [ref=e114]: E-INVOICING & TAX-REPORTING
+              - heading [level=2] [ref=e117]: Stay compliant - worldwide
+              - link [ref=e121] [cursor=pointer]:
+                - /url: https://www.pikon.com/en/services/consulting/competence-center-for-legal-requirements/
+                - generic [ref=e122]: Find out more
+          - group [aria-hidden] [ref=e124]:
+            - generic [ref=e126]:
+              - heading [level=2] [ref=e129]: OPTIMIZED SAP PROJECT PREPARATION
+              - heading [level=2] [ref=e132]: Identify your Change Readiness
+              - link [ref=e136] [cursor=pointer]:
+                - /url: https://www.pikon.com/en/doc/pikon-change-readiness-check-for-sap-projects/
+                - generic [ref=e137]: Do the check
+          - group [aria-hidden] [ref=e139]:
+            - generic [ref=e141]:
+              - heading [level=2] [ref=e144]: SAP CONSULTING
+              - heading [level=2] [ref=e147]: In expert hands, from start to success
+              - link [ref=e151] [cursor=pointer]:
+                - /url: https://www.pikon.com/en/services/consulting/erp/
+                - generic [ref=e152]: How we support you
+      - button "Previous slide" [ref=e154] [cursor=pointer]
+      - button "Next slide" [ref=e157] [cursor=pointer]
+      - generic [ref=e160]:
+        - button "Go to slide 1" [ref=e161] [cursor=pointer]
+        - button "Go to slide 2" [ref=e162] [cursor=pointer]
+        - button "Go to slide 3" [ref=e163] [cursor=pointer]
+        - button "Go to slide 4" [ref=e164] [cursor=pointer]
+    - generic [ref=e166]:
+      - generic [ref=e167]:
+        - generic [ref=e168]:
+          - heading "Your partner in digitalisation" [level=2] [ref=e171]
+          - generic [ref=e173]:
+            - paragraph [ref=e174]:
+              - text: PIKON has been advising and supporting customers from SMEs to large corporations with analysing their current situation, the
+              - strong [ref=e175]: strategic
+              - text: development of their digital roadmap, optimising and standardising
+              - link "processes" [ref=e176] [cursor=pointer]:
+                - /url: https://www.pikon.com/en/services/consulting/erp/
+              - text: ", selecting and implementing the IT system,"
+              - link "reporting" [ref=e177] [cursor=pointer]:
+                - /url: https://www.pikon.com/en/services/consulting/analytics-reporting/
+              - text: ","
+              - link "planning" [ref=e178] [cursor=pointer]:
+                - /url: https://www.pikon.com/en/services/consulting/planning/
+              - text: ","
+              - link "support" [ref=e179] [cursor=pointer]:
+                - /url: https://www.pikon.com/en/services/support-application-management/
+              - text: and
+              - link "training" [ref=e180] [cursor=pointer]:
+                - /url: https://www.pikon.com/en/services/workshops-and-trainings/
+              - text: for
+              - strong [ref=e181]: 30 years
+              - text: .
+            - paragraph
+            - paragraph [ref=e182]:
+              - text: When it comes to points which are critical for competitiveness, we offer custom support through our own fully-integrated
+              - link "add-ons" [ref=e183] [cursor=pointer]:
+                - /url: https://www.pikon.com/en/services/sap-add-ons/
+              - text: with a team of developers. Our
+              - link "Data Science" [ref=e184] [cursor=pointer]:
+                - /url: https://www.pikon.com/en/services/consulting/data-science/
+              - text: team gives customers a competitive edge with artificial intelligence. Our
+              - link "Competence Center for Legal Requirements" [ref=e185] [cursor=pointer]:
+                - /url: https://www.pikon.com/en/services/consulting/competence-center-for-legal-requirements/
+              - text: tackles the legal requirements with sound knowledge and solutions. Furthermore our consultants advise on and support the
+              - link "change process" [ref=e186] [cursor=pointer]:
+                - /url: https://www.pikon.com/en/?page_id=11003
+              - text: associated with major IT projects, creating user acceptance and ensuring that IT projects are a complete success.
+            - paragraph [ref=e187]:
+              - text: Process orientation,
+              - link "industry expertise" [ref=e188] [cursor=pointer]:
+                - /url: https://www.pikon.com/en/industry/
+              - text: ", interdisciplinary knowledge and our"
+              - strong [ref=e189]: 3-Point-Consulting-Approach
+              - text: ", which pays special attention to the user, guarantee inspirational and sustainable workable solutions."
+          - generic [ref=e190]:
+            - link "More about PIKON" [ref=e194] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/company/
+            - link "Video PIKON 3-Point-Consulting-Approach" [ref=e200] [cursor=pointer]:
+              - /url: "#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJ0eXBlIjoidmlkZW8iLCJ2aWRlb1R5cGUiOiJ5b3V0dWJlIiwidXJsIjoiaHR0cHM6XC9cL3d3dy55b3V0dWJlLmNvbVwvZW1iZWRcLzExUGdwVUdnLXRjP2ZlYXR1cmU9b2VtYmVkIn0%3D"
+              - generic [ref=e201]:
+                - generic [aria-hidden] [ref=e203]: 
+                - generic [ref=e204]: Video PIKON 3-Point-Consulting-Approach
+        - img "3-Point_Strategy_PIKON" [ref=e207]
+      - generic [ref=e208]:
+        - generic [ref=e211]:
+          - generic [ref=e212]: Years
+          - generic [ref=e213]: "0"
+        - generic [ref=e219]:
+          - generic [ref=e220]: Subsidiaries
+          - generic [ref=e221]: "0"
+        - generic [ref=e227]:
+          - generic [ref=e228]: Satisfied Customers
+          - generic [ref=e229]:
+            - generic [ref=e231]: "0"
+            - generic [ref=e232]: +
+    - generic [ref=e234]:
+      - heading "Our references" [level=2] [ref=e237]
+      - paragraph [ref=e240]: We have supported our customers on their path to digitisation in many different kinds of projects from a wide range of industries. Many of them have remained loyal to us to this day and we have a valuable partnership on equal terms. Our aim is to offer individual and sustainable workable solutions.
+      - generic [ref=e242]:
+        - generic [ref=e243]: "\""
+        - generic [ref=e246]:
+          - list [ref=e247]:
+            - generic [ref=e248]:
+              - group [aria-hidden] [ref=e249]:
+                - generic [ref=e254]:
+                  - paragraph [ref=e257]: With its courteous service and on-time deliveries, PIKON is one of our most important business partners. The reliable cooperation consistently makes a valuable contribution to our success.
+                  - heading [level=2] [ref=e260]: Franz Josef Niedermeier
+                  - heading [level=2] [ref=e263]: Managing Director, Erhard GmbH
+              - group "1 / 6" [ref=e264]:
+                - generic [ref=e269]:
+                  - paragraph [ref=e272]: After evaluating several possible approaches, the PIKON ELSTER Connector for SAP proved to be the ideal solution for connecting our highly customised processes and system landscape with the German tax authorities, enabling us to meet all statutory reporting requirements.
+                  - heading "Lena Kiel" [level=2] [ref=e275]
+                  - heading "Project Manager, Informations-Verarbeitungs-Zentrum (IVZ)" [level=2] [ref=e278]
+              - group "2 / 6" [ref=e279]:
+                - generic [ref=e282]:
+                  - paragraph [ref=e285]: With the ELSTER Connector for SAP, we were able to efficiently integrate the requirements of the “Mitteilungsverordnung” (German Notification Regulation) into our existing SAP programs and create a reliable foundation for digital transmission that works right out of the box.
+                  - heading "Sandra Duelli-Bretzinger" [level=2] [ref=e288]
+                  - heading "SAP Application Administrator, Karlsruher Institut für Technologie (KIT)" [level=2] [ref=e291]
+              - group "3 / 6" [ref=e292]:
+                - generic [ref=e295]:
+                  - paragraph [ref=e298]: With the PIKON ELSTER Connector for SAP and the expertise of PIKON consultants and developers, we managed to solve a problem in just three weeks that had seemed much bigger a few months earlier. This takes the pressure off our accounting department and allows us to benefit from the experiences of other customers in the future.
+                  - heading "Guido Schöpp" [level=2] [ref=e301]
+                  - heading "SAP Application Administrator, Universität Bonn" [level=2] [ref=e304]
+              - group "4 / 6" [ref=e305]:
+                - generic [ref=e310]:
+                  - paragraph [ref=e313]: "We chose the empty shell approach for our S/4HANA migration. Despite careful planning, the project brought with it some unexpected challenges – particularly in the area of data migration. Thanks to their professional and technical expertise and their strong hands-on mentality, PIKON’s consultants mastered the challenges with aplomb. They are actively involved, solution-oriented and go the extra mile when it counts. Their commitment was particularly evident during the go-live: despite final adjustments under high pressure, the changeover went smoothly – without any days of downtime. A complete success!"
+                  - heading "Markus Trapp" [level=2] [ref=e316]
+                  - heading "Head of IT" [level=2] [ref=e319]
+              - group "5 / 6" [ref=e320]:
+                - generic [ref=e325]:
+                  - paragraph [ref=e328]: We have been successfully working with PIKON in S/4HANA projects worldwide for years. I particularly appreciate the consultants’ high level of IT and process expertise, which goes far beyond the scope of the respective SAP module. With PIKON, we have a committed, reliable and pragmatic partner with whom we are always happy to work.
+                  - heading "Heiko Eberle" [level=2] [ref=e331]
+                  - heading "CIO and Managing Director, Busch Group IT Solutions GmbH, Busch Group" [level=2] [ref=e334]
+              - group "6 / 6" [ref=e335]:
+                - generic [ref=e340]:
+                  - paragraph [ref=e343]: With its courteous service and on-time deliveries, PIKON is one of our most important business partners. The reliable cooperation consistently makes a valuable contribution to our success.
+                  - heading "Franz Josef Niedermeier" [level=2] [ref=e346]
+                  - heading "Managing Director, Erhard GmbH" [level=2] [ref=e349]
+              - group "1 / 6" [ref=e350]:
+                - generic [ref=e355]:
+                  - paragraph [ref=e358]: After evaluating several possible approaches, the PIKON ELSTER Connector for SAP proved to be the ideal solution for connecting our highly customised processes and system landscape with the German tax authorities, enabling us to meet all statutory reporting requirements.
+                  - heading "Lena Kiel" [level=2] [ref=e361]
+                  - heading "Project Manager, Informations-Verarbeitungs-Zentrum (IVZ)" [level=2] [ref=e364]
+          - button "Previous slide" [ref=e365] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e366]: 
+          - button "Next slide" [ref=e367] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e368]: 
+          - generic [ref=e369]:
+            - button "Go to slide 1" [ref=e370] [cursor=pointer]
+            - button "Go to slide 2" [ref=e371] [cursor=pointer]
+            - button "Go to slide 3" [ref=e372] [cursor=pointer]
+            - button "Go to slide 4" [ref=e373] [cursor=pointer]
+            - button "Go to slide 5" [ref=e374] [cursor=pointer]
+            - button "Go to slide 6" [ref=e375] [cursor=pointer]
+      - list [ref=e378]:
+        - generic [ref=e379]:
+          - group [aria-hidden] [ref=e380]
+          - group [aria-hidden] [ref=e385]
+          - group [aria-hidden] [ref=e390]
+          - group [aria-hidden] [ref=e395]
+          - group [aria-hidden] [ref=e400]
+          - group [aria-hidden] [ref=e405]
+          - group "2 / 30" [ref=e410]
+          - group "3 / 30" [ref=e415]
+          - group "4 / 30" [ref=e420]
+          - group "5 / 30" [ref=e425]
+          - group "6 / 30" [ref=e430]
+          - group "7 / 30" [ref=e435]
+          - group "8 / 30" [ref=e440]
+          - group "9 / 30" [ref=e445]
+          - group "10 / 30" [ref=e450]
+          - group "11 / 30" [ref=e455]
+          - group "12 / 30" [ref=e460]
+          - group "13 / 30" [ref=e465]
+          - group "14 / 30" [ref=e470]
+          - group "15 / 30" [ref=e475]
+          - group "16 / 30" [ref=e480]
+          - group "17 / 30" [ref=e485]
+          - group "18 / 30" [ref=e490]
+          - group "19 / 30" [ref=e495]
+          - group "20 / 30" [ref=e500]
+          - group "21 / 30" [ref=e505]
+          - group "22 / 30" [ref=e510]
+          - group "23 / 30" [ref=e515]
+          - group "24 / 30" [ref=e520]
+          - group "25 / 30" [ref=e525]
+          - group "26 / 30" [ref=e530]
+          - group "27 / 30" [ref=e535]
+          - group "28 / 30" [ref=e540]
+          - group "29 / 30" [ref=e545]
+          - group "30 / 30" [ref=e550]
+          - group "1 / 30" [ref=e555]
+          - group "2 / 30" [ref=e560]
+          - group "3 / 30" [ref=e565]
+          - group "4 / 30" [ref=e570]
+          - group "5 / 30" [ref=e575]
+      - link "All Case Studies" [ref=e583] [cursor=pointer]:
+        - /url: https://www.pikon.com/en/case-studies/
+    - generic [ref=e587]:
+      - heading "Overview of our services" [level=2] [ref=e590]
+      - generic [ref=e591]:
+        - generic [ref=e592]:
+          - link "Visit link" [ref=e593] [cursor=pointer]:
+            - /url: https://www.pikon.com/en/services/consulting/analytics-reporting/
+          - generic [ref=e594]:
+            - link "Visit link" [ref=e595] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/consulting/analytics-reporting/
+            - heading "Analytics & Reporting" [level=2] [ref=e597]
+        - generic [ref=e604]:
+          - link "Visit link" [ref=e605] [cursor=pointer]:
+            - /url: https://www.pikon.com/en/services/custom-development/
+          - generic [ref=e606]:
+            - link "Visit link" [ref=e607] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/custom-development/
+            - heading "Custom Development" [level=2] [ref=e609]
+        - generic [ref=e616]:
+          - link "Visit link" [ref=e617] [cursor=pointer]:
+            - /url: https://www.pikon.com/en/services/consulting/data-science/
+          - generic [ref=e618]:
+            - link "Visit link" [ref=e619] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/consulting/data-science/
+            - heading "Data Science & AI" [level=2] [ref=e621]
+        - generic [ref=e628]:
+          - link "Visit link" [ref=e629] [cursor=pointer]:
+            - /url: https://www.pikon.com/en/services/consulting/competence-center-for-legal-requirements/
+          - generic [ref=e630]:
+            - link "Visit link" [ref=e631] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/consulting/competence-center-for-legal-requirements/
+            - heading "E-Invoicing & Tax Reporting" [level=2] [ref=e633]
+        - generic [ref=e640]:
+          - link "Visit link" [ref=e641] [cursor=pointer]:
+            - /url: https://www.pikon.com/en/services/consulting/erp/
+          - generic [ref=e642]:
+            - link "Visit link" [ref=e643] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/consulting/erp/
+            - heading "Enterprise Resource Planning" [level=2] [ref=e645]
+        - generic [ref=e652]:
+          - link "Visit link" [ref=e653] [cursor=pointer]:
+            - /url: https://www.pikon.com/en/services/consulting/intercompany-billing-of-services/
+          - generic [ref=e654]:
+            - link "Visit link" [ref=e655] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/consulting/intercompany-billing-of-services/
+            - heading "Intercompany" [level=2] [ref=e657]
+        - generic [ref=e664]:
+          - link "Visit link" [ref=e665] [cursor=pointer]:
+            - /url: https://www.pikon.com/en/services/consulting/planning/
+          - generic [ref=e666]:
+            - link "Visit link" [ref=e667] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/consulting/planning/
+            - heading "Business Planning" [level=2] [ref=e669]
+        - generic [ref=e676]:
+          - link "Visit link" [ref=e677] [cursor=pointer]:
+            - /url: https://www.pikon.com/en/services/consulting/project-change-management/
+          - generic [ref=e678]:
+            - link "Visit link" [ref=e679] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/consulting/project-change-management/
+            - heading "Project & Change Management" [level=2] [ref=e681]
+        - generic [ref=e688]:
+          - link "Visit link" [ref=e689] [cursor=pointer]:
+            - /url: https://www.pikon.com/en/services/sap-add-ons/
+          - generic [ref=e690]:
+            - link "Visit link" [ref=e691] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/sap-add-ons/
+            - heading "Products & SAP Add-ons" [level=2] [ref=e693]
+        - generic [ref=e700]:
+          - link "Visit link" [ref=e701] [cursor=pointer]:
+            - /url: https://www.pikon.com/en/services/support-application-management/
+          - generic [ref=e702]:
+            - link "Visit link" [ref=e703] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/support-application-management/
+            - heading "Support" [level=2] [ref=e705]
+        - generic [ref=e712]:
+          - link "Visit link" [ref=e713] [cursor=pointer]:
+            - /url: https://www.pikon.com/en/services/workshops-and-trainings/
+          - generic [ref=e714]:
+            - link "Visit link" [ref=e715] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/workshops-and-trainings/
+            - heading "Workshops & Trainings" [level=2] [ref=e717]
+        - link "Meeting Request" [ref=e727] [cursor=pointer]:
+          - /url: https://www.pikon.com/en/contact/
+    - generic [ref=e737]:
+      - generic [aria-hidden] [ref=e742]: 
+      - generic [ref=e744]:
+        - paragraph [ref=e745]: "The starting point and core of our company is the 3-Point-Approach: Technology is the key driver for simplifying and speeding up business processes. We have to create conditions for people to become involved in change projects for these effects to actually show and be felt. That’s what PIKON is all about."
+        - paragraph [ref=e746]:
+          - generic [ref=e747]: Jochen Scheibler
+          - text: Co-founder PIKON Deutschland AG
+    - generic [ref=e751]:
+      - heading "Interesting facts on current topics" [level=2] [ref=e754]
+      - paragraph [ref=e757]: Our experts from the departments regularly share their knowledge on our blog and provide updates on relevant topics relating to SAP.
+      - link "PIKON blog" [ref=e761] [cursor=pointer]:
+        - /url: https://www.pikon.com/en/blog/
+      - generic [ref=e765]:
+        - text: 
+        - generic [ref=e767]:
+          - article [ref=e768]:
+            - generic [ref=e775] [cursor=pointer]:
+              - generic [ref=e779]:
+                - img "e-invoicing Slovakia" [ref=e781]
+                - list [ref=e784]:
+                  - listitem [ref=e785]:
+                    - generic [ref=e786]: von Bram Laczewny
+                - img "Picture of Bram Laczewny" [ref=e791]
+              - generic [ref=e795]:
+                - heading [level=3] [ref=e798]:
+                  - 'link "B2B E-Invoicing Slovakia: Timeline, Peppol & Mandate Requirements" [ref=e799]':
+                    - /url: https://www.pikon.com/en/blog/b2b-e-invoicing-slovakia-timeline-peppol-mandate-requirements/
+                - generic [ref=e800]: Slovakia’s B2B E-Invoicing mandate starts in 2027, with voluntary adoption beginning in 2026. Learn more.
+              - generic [ref=e805]:
+                - list [ref=e808]:
+                  - listitem [ref=e809]:
+                    - time [ref=e811]: 19. October 2026
+                  - listitem [ref=e812]:
+                    - generic [ref=e813]: 10 Minutes
+                - link "Mehr lesen" [ref=e817]:
+                  - /url: https://www.pikon.com/en/blog/b2b-e-invoicing-slovakia-timeline-peppol-mandate-requirements/
+          - article [ref=e820]:
+            - generic [ref=e827] [cursor=pointer]:
+              - generic [ref=e831]:
+                - img "Modular abstract data platform architecture business solution concept 3d rendering background. Digital infrastructure and technology foundation." [ref=e833]
+                - list [ref=e836]:
+                  - listitem [ref=e837]:
+                    - generic [ref=e838]: By Dušan Dokić
+                - img "Picture of Dušan Dokić" [ref=e843]
+              - heading [level=2] [ref=e850]:
+                - 'link "7 SAP BDC Use Cases: Practical examples for your day-to-day business" [ref=e851]':
+                  - /url: https://www.pikon.com/en/blog/7-sap-bdc-use-cases-practical-examples-for-your-day-to-day-business/
+              - generic [ref=e855]:
+                - list [ref=e858]:
+                  - listitem [ref=e859]:
+                    - time [ref=e861]: September 23, 2026
+                  - listitem [ref=e862]:
+                    - generic [ref=e863]: 15 Minutes
+                - link "Read more" [ref=e867]:
+                  - /url: https://www.pikon.com/en/blog/7-sap-bdc-use-cases-practical-examples-for-your-day-to-day-business/
+          - article [ref=e870]:
+            - generic [ref=e877] [cursor=pointer]:
+              - generic [ref=e881]:
+                - img "VIDA Blog (1)" [ref=e883]
+                - list [ref=e886]:
+                  - listitem [ref=e887]:
+                    - generic [ref=e888]: By Julie Wyninckx
+                - img "Picture of Julie Wyninckx" [ref=e893]
+              - heading [level=2] [ref=e900]:
+                - 'link "VAT in the Digital Age (ViDA): The EU’s Roadmap to a Digital VAT System" [ref=e901]':
+                  - /url: https://www.pikon.com/en/blog/vat-in-the-digital-age-vida-the-eus-roadmap-to-a-digital-vat-system/
+              - generic [ref=e905]:
+                - list [ref=e908]:
+                  - listitem [ref=e909]:
+                    - time [ref=e911]: September 21, 2026
+                  - listitem [ref=e912]:
+                    - generic [ref=e913]: 8 Minutes
+                - link "Read more" [ref=e917]:
+                  - /url: https://www.pikon.com/en/blog/vat-in-the-digital-age-vida-the-eus-roadmap-to-a-digital-vat-system/
+          - article [ref=e920]:
+            - generic [ref=e927] [cursor=pointer]:
+              - generic [ref=e931]:
+                - img "Margenanalyse_Ergebnisrechnung-S4HANA_(c)memyjo_AdobeStock_172852621" [ref=e933]
+                - list [ref=e936]:
+                  - listitem [ref=e937]:
+                    - generic [ref=e938]: By Sarah Leichtweis
+                - img "Picture of Sarah Leichtweis" [ref=e943]
+              - heading [level=2] [ref=e950]:
+                - 'link "Margin Analysis in SAP S/4HANA: Analysing Profitability transparently" [ref=e951]':
+                  - /url: https://www.pikon.com/en/blog/margin-analysis-in-sap-s-4hana/
+              - generic [ref=e955]:
+                - list [ref=e958]:
+                  - listitem [ref=e959]:
+                    - time [ref=e961]: September 18, 2026
+                  - listitem [ref=e962]:
+                    - generic [ref=e963]: 11 Minutes
+                - link "Read more" [ref=e967]:
+                  - /url: https://www.pikon.com/en/blog/margin-analysis-in-sap-s-4hana/
+          - article [ref=e970]:
+            - generic [ref=e977] [cursor=pointer]:
+              - generic [ref=e981]:
+                - img "Bildvorschläge-Blog" [ref=e983]
+                - list [ref=e986]:
+                  - listitem [ref=e987]:
+                    - generic [ref=e988]: By Frank Schwab
+                - img "Picture of Frank Schwab" [ref=e993]
+              - heading [level=2] [ref=e1000]:
+                - 'link "SAP S/4HANA Embedded Analytics: Best Practices & Tips" [ref=e1001]':
+                  - /url: https://www.pikon.com/en/blog/sap-s-4hana-embedded-analytics-best-practices-tips/
+              - generic [ref=e1005]:
+                - list [ref=e1008]:
+                  - listitem [ref=e1009]:
+                    - time [ref=e1011]: September 11, 2026
+                  - listitem [ref=e1012]:
+                    - generic [ref=e1013]: 10 Minutes
+                - link "Read more" [ref=e1017]:
+                  - /url: https://www.pikon.com/en/blog/sap-s-4hana-embedded-analytics-best-practices-tips/
+    - generic [ref=e1024]:
+      - heading "Your career at PIKON" [level=2] [ref=e1027]
+      - generic [ref=e1029]:
+        - paragraph [ref=e1030]: “Why you should apply for a job at PIKON? We have interesting projects, we are in a growing market, our future perspective is great, You will be formed and trained and you have the possibility to spend your whole worklife here, if you want to.”
+        - paragraph [ref=e1031]:
+          - generic [ref=e1032]: Jörg Hofmann
+          - text: CEO
+      - link "Jobs Belgium" [ref=e1036] [cursor=pointer]:
+        - /url: https://www.pikon.com/en/hiring-sap-consultants-pikon-benelux/
+      - link "Jobs Germany" [ref=e1042] [cursor=pointer]:
+        - /url: https://www.pikon.com/de/karriere/
+    - generic [ref=e1046]:
+      - heading "Do you have questions? We have the answers." [level=2] [ref=e1049]
+      - generic [ref=e1050]:
+        - generic [ref=e1058]:
+          - generic [ref=e1059]:
+            - paragraph [ref=e1060]:
+              - text: You are currently viewing a placeholder content from
+              - strong [ref=e1061]: Active Campaign
+              - text: . To access the actual content, click the button below. Please note that doing so will share data with third-party providers.
+            - button "More Information" [ref=e1062] [cursor=pointer]
+          - generic [ref=e1063]:
+            - button "Unblock content" [ref=e1064] [cursor=pointer]
+            - button "Accept required service and unblock content" [ref=e1065] [cursor=pointer]
+        - generic [ref=e1069]:
+          - figure:
+            - img "Tommy Beckers"
+          - generic [ref=e1070]:
+            - generic [ref=e1071]: Tommy Beckers
+            - generic [ref=e1072]: Managing Partner PIKON Benelux NV
+            - link " +32 (0) 89 722910" [ref=e1074] [cursor=pointer]:
+              - /url: tel:+3289722910
+              - generic [ref=e1075]: 
+              - text: +32 (0) 89 722910
+            - link " tommy.beckers@pikon.com" [ref=e1077] [cursor=pointer]:
+              - /url: mailto:tommy.beckers@pikon.com
+              - generic [ref=e1078]: 
+              - text: tommy.beckers@pikon.com
+  - contentinfo [ref=e1080]:
+    - generic [ref=e1082]:
+      - generic [ref=e1084]:
+        - link "Services" [ref=e1088] [cursor=pointer]:
+          - /url: https://www.pikon.com/en/services/
+        - list [ref=e1091]:
+          - listitem [ref=e1092]:
+            - link "Consulting" [ref=e1093] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/consulting/
+          - listitem [ref=e1095]:
+            - link "Development" [ref=e1096] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/custom-development/
+          - listitem [ref=e1098]:
+            - link "Support & Application Management" [ref=e1099] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/support-application-management/
+          - listitem [ref=e1101]:
+            - link "Workshop & Trainings" [ref=e1102] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/workshops-and-trainings/
+        - link "About Pikon" [ref=e1107] [cursor=pointer]:
+          - /url: https://www.pikon.com/en/company/
+        - list [ref=e1110]:
+          - listitem [ref=e1111]:
+            - link "About us" [ref=e1112] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/company/
+          - listitem [ref=e1114]:
+            - link "3-Point-Consulting" [ref=e1115] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/company/#3-point-consulting
+          - listitem [ref=e1117]:
+            - link "Case Studies" [ref=e1118] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/case-studies/
+          - listitem [ref=e1120]:
+            - link "Downloads" [ref=e1121] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/insights/
+          - listitem [ref=e1123]:
+            - link "Career" [ref=e1124] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/hiring-sap-consultants-pikon-benelux/
+          - listitem [ref=e1126]:
+            - link "Contact" [ref=e1127] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/contact/
+      - generic [ref=e1130]:
+        - link "SAP Add-Ons" [ref=e1134] [cursor=pointer]:
+          - /url: https://www.pikon.com/en/services/sap-add-ons/
+        - list [ref=e1137]:
+          - listitem [ref=e1138]:
+            - link "SAP Integrated MTD-VAT Connector" [ref=e1139] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/sap-add-ons/add-on-integrated-mtd-vat-connector-for-sap/
+          - listitem [ref=e1141]:
+            - link "SAP Buyer's Cockpit" [ref=e1142] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/sap-add-ons/add-on-buyers-cockpit/
+          - listitem [ref=e1144]:
+            - link "SAP Audit Optimizer" [ref=e1145] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/sap-add-ons/add-on-sap-audit-optimizer/
+          - listitem [ref=e1147]:
+            - link "SAP ELSTER Connector" [ref=e1148] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/sap-add-ons/add-on-elster-connector-for-sap/
+          - listitem [ref=e1150]:
+            - link "SAP Material Master Data Cockpit" [ref=e1151] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/sap-add-ons/add-on-sap-material-master-data-cockpit/
+          - listitem [ref=e1153]:
+            - link "SAP RRICB Optimizer" [ref=e1154] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/sap-add-ons/add-on-sap-rricb-optimizer/
+          - listitem [ref=e1156]:
+            - link "SAP Password Self-Service" [ref=e1157] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/sap-add-ons/add-on-pikon-password-self-service/
+          - listitem [ref=e1159]:
+            - link "SAP FI Postings Uploader" [ref=e1160] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/sap-add-ons/add-on-sap-fi-postings-uploader/
+          - listitem [ref=e1162]:
+            - link "SAP VAT Poland Whitelist Check" [ref=e1163] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/services/sap-add-ons/add-on-vat-poland-whitelist-check-for-sap/
+      - generic [ref=e1166]:
+        - link "Solutions" [ref=e1170] [cursor=pointer]:
+          - /url: https://www.pikon.com/en/solutions/
+        - list [ref=e1173]:
+          - listitem [ref=e1174]:
+            - link "SAP S/4HANA On-Premise" [ref=e1175] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/solutions/sap-s-4hana-on-premise/
+          - listitem [ref=e1177]:
+            - generic [ref=e1178]: SAP S/4HANA Private Cloud
+          - listitem [ref=e1179]:
+            - link "SAP S/4HANA Public Cloud" [ref=e1180] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/solutions/sap-s4hana-cloud-public-edition/
+          - listitem [ref=e1182]:
+            - link "SAP BW/4HANA" [ref=e1183] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/solutions/sap-bw-4hana/
+          - listitem [ref=e1185]:
+            - link "SAP Analytics Cloud" [ref=e1186] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/solutions/sap-analytics-cloud/
+          - listitem [ref=e1188]:
+            - link "SAP Business Objects" [ref=e1189] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/solutions/sap-business-objects/
+          - listitem [ref=e1191]:
+            - link "SAP Datashpere" [ref=e1192] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/solutions/sap-datasphere/
+          - listitem [ref=e1194]:
+            - link "SAP Business Data Cloud" [ref=e1195] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/solutions/sap-business-data-cloud/
+          - listitem [ref=e1197]:
+            - link "SAP S/4HANA Embedded Analytics" [ref=e1198] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/solutions/sap-s4hana-embedded-analytics/
+          - listitem [ref=e1200]:
+            - link "Microsoft Power BI" [ref=e1201] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/solutions/microsoft-power-bi/
+          - listitem [ref=e1203]:
+            - link "SAP DRC" [ref=e1204] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/solutions/sap-drc/
+          - listitem [ref=e1206]:
+            - link "SAP RRICB" [ref=e1207] [cursor=pointer]:
+              - /url: https://www.pikon.com/en/solutions/sap-rricb/
+      - generic [ref=e1210]:
+        - generic [ref=e1211]: Follow us
+        - link [ref=e1217] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/pikon-benelux-nv/
+          - generic [aria-hidden] [ref=e1218]: 
+        - generic [ref=e1220]:
+          - img "Silber-Partner-Essential"
+        - text: 
+    - generic [ref=e1222]:
+      - generic [ref=e1224]:
+        - text: 
+        - generic [ref=e1225]: Copyright © 2026 PIKON International Consulting Group GmbH
+      - generic [ref=e1231]:
+        - link "Imprint" [ref=e1235] [cursor=pointer]:
+          - /url: https://www.pikon.com/en/imprint/
+        - link "Privacy Policy" [ref=e1239] [cursor=pointer]:
+          - /url: https://www.pikon.com/en/privacy-policy/
+        - link "Terms & Conditions" [ref=e1243] [cursor=pointer]:
+          - /url: https://www.pikon.com/en/terms-and-conditions/
+        - link "Cookies & Tracking" [ref=e1247] [cursor=pointer]:
+          - /url: "#"
+  - generic [ref=e1248]: desktop
+  - generic:
+    - region "PIKON´s Virtual Assistant":
+      - generic [ref=e1249]:
+        - generic [ref=e1250]:
+          - button "Close" [ref=e1251] [cursor=pointer]
+          - button "Open chat" [ref=e1254] [cursor=pointer]:
+            - paragraph [ref=e1255]: Can I help you?
+        - button "Open chat" [ref=e1257] [cursor=pointer]:
+          - img "Bot Avatar" [ref=e1258]
+  - iframe [ref=e1261]:
+    - generic [ref=f1e6]:
+      - text: protected by
+      - strong [ref=f1e7]: reCAPTCHA

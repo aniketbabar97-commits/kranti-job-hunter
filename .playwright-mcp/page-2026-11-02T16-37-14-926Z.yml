@@ -1,0 +1,54 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - banner [ref=f2e3]:
+      - generic:
+        - link "Zum Hauptinhalt":
+          - /url: "#content"
+      - navigation "Header" [ref=f2e4]:
+        - generic [ref=f2e6]:
+          - link [ref=f2e9] [cursor=pointer]:
+            - /url: /
+            - img "Bechtle AG" [ref=f2e10]
+          - list [ref=f2e15]:
+            - listitem [ref=f2e16]:
+              - button "SPRACHE" [ref=f2e17] [cursor=pointer]
+            - listitem [ref=f2e19]:
+              - link "ACCOUNT" [ref=f2e21] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f2e22]:
+              - link "Mitarbeiter-Anmeldung" [ref=f2e24] [cursor=pointer]:
+                - /url: javascript:;
+    - main [ref=f2e27]
+    - contentinfo [ref=f2e28]:
+      - generic [ref=f2e31]:
+        - list [ref=f2e32]:
+          - listitem [ref=f2e33]:
+            - link "Über Bechtle" [ref=f2e34] [cursor=pointer]:
+              - /url: https://www.bechtle.com/ueber-bechtle
+          - listitem [ref=f2e35]:
+            - link "Impressum" [ref=f2e36] [cursor=pointer]:
+              - /url: https://www.bechtle.com/impressum
+          - listitem [ref=f2e37]:
+            - link "Datenschutzerklärung" [ref=f2e38] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/lp/Cookies_de/94c4c2dc7f51137f/?locale=de_DE
+          - listitem [ref=f2e39]:
+            - button "Cookie Consent Manager" [ref=f2e40] [cursor=pointer]
+        - list [ref=f2e42]:
+          - listitem [ref=f2e43]:
+            - link "Folgen Sie uns auf Instagram" [ref=f2e44] [cursor=pointer]:
+              - /url: https://www.instagram.com/bechtlekarriere/
+              - generic [ref=f2e45]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f2e49]:
+            - link "Folgen Sie uns auf LinkedIn" [ref=f2e50] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/bechtle
+              - generic [ref=f2e51]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f2e54]:
+            - link "Finden Sie uns auf Xing" [ref=f2e55] [cursor=pointer]:
+              - /url: https://www.xing.com/companies/bechtleag
+              - generic [ref=f2e56]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f2e59]:
+            - link "Besuchen Sie unseren YouTube-Kanal" [ref=f2e60] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/BechtleAG
+              - generic [ref=f2e61]: Wird auf einer neuen Registerkarte geöffnet.
+      - paragraph [ref=f2e66]: © 2026 - Bechtle AG
+  - generic: Ja Nein   Ja Nein Ja Nein   Ja Nein Ja Nein   Ja Nein Ja Nein

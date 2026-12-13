@@ -1,0 +1,92 @@
+- generic [active] [ref=f47e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=f47e2] [cursor=pointer]
+      - link "Accessibility help" [ref=f47e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+  - generic [ref=f47e8]:
+    - search [ref=f47e9]:
+      - generic [ref=f47e11]:
+        - link "Go to Google Home" [ref=f47e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwjsrq_Xyo6YAxW7VusIHb9TCiMQPHoECAYQBA
+        - generic [ref=f47e22]:
+          - combobox "Search" [ref=f47e24]: site:jobs.orbis.de SAP CX CPQ Service Support site:jobs.orbis.de SAP CX CPQ Service Support
+          - generic [ref=f47e25]:
+            - button "Clear" [ref=f47e29] [cursor=pointer]
+            - generic [ref=f47e34]:
+              - button "Search by voice" [ref=f47e37] [cursor=pointer]
+              - button "Search by image" [ref=f47e42] [cursor=pointer]
+    - generic [ref=f47e45]:
+      - button "Settings" [ref=f47e47] [cursor=pointer]
+      - button "Share" [ref=f47e52] [cursor=pointer]
+      - generic [ref=f47e58]:
+        - button "Google apps" [ref=f47e60] [cursor=pointer]
+        - link "Sign in" [ref=f47e65] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3Dsite%253Ajobs.orbis.de%2BSAP%2BCX%2BCPQ%2BService%2BSupport&ec=futura_srp_og_si_72236_p
+  - generic [ref=f47e67]:
+    - navigation [ref=f47e73]:
+      - generic [ref=f47e79]:
+        - list [ref=f47e80]:
+          - listitem [ref=f47e81]:
+            - link "AI Mode" [ref=f47e84] [cursor=pointer]:
+              - /url: /search?q=site:jobs.orbis.de+SAP+CX+CPQ+Service+Support&sca_esv=d787a1adcb000f38&sxsrf=AKL5yDgnm21o2Dhs8uLn3aPDuxxrVzYqfA:1794904060326&udm=50&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVZDZF6PLqjBqiyCm_MjjbQnwi-NdWDbZaBF5uyyu7i4ZLIqN5ZVtM4akgfovwIVFXW5pQ5ri95F4nhLgau-LC2xRzNOkUYeTE7KJbkTSywKPZ-lJBw8RTHd1ag1xwbUb_Jvher4U6erQB2Q6Wb1cjoNBwmBa1xuYUKoA8IpBrMh6Oir1EA&vsint=&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwjsrq_Xyo6YAxW7VusIHb9TCiMQ2J8OegQIEhAD
+          - listitem [ref=f47e88]:
+            - link "All" [disabled] [ref=f47e89]
+          - listitem [ref=f47e92]:
+            - link "Images" [ref=f47e93] [cursor=pointer]:
+              - /url: /search?sca_esv=d787a1adcb000f38&sxsrf=AKL5yDgnm21o2Dhs8uLn3aPDuxxrVzYqfA:1794904060326&udm=2&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVZDZF6PLqjBqiyCm_MjjbQnwi-NdWDbZaBF5uyyu7i4ZLIqN5ZVtM4akgfovwIVFXW5pQ5ri95F4nhLgau-LC2xRzNOkUYeTE7KJbkTSywKPZ-lJBw8RTHd1ag1xwbUb_Jvher4U6erQB2Q6Wb1cjoNBwmBa1xuYUKoA8IpBrMh6Oir1EA&q=site:jobs.orbis.de+SAP+CX+CPQ+Service+Support&sa=X&ved=2ahUKEwjsrq_Xyo6YAxW7VusIHb9TCiMQtKgLegQIFhAB
+          - listitem [ref=f47e96]:
+            - link "Forums" [ref=f47e97] [cursor=pointer]:
+              - /url: /search?sca_esv=d787a1adcb000f38&sxsrf=AKL5yDgnm21o2Dhs8uLn3aPDuxxrVzYqfA:1794904060326&udm=forums&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVZDZF6PLqjBqiyCm_MjjbQnwi-NdWDbZaBF5uyyu7i4ZLIqN5ZVtM4akgfovwIVFXW5pQ5ri95F4nhLgau-LC2xRzNOkUYeTE7KJbkTSywKPZ-lJBw8RTHd1ag1xwbUb_Jvher4U6erQB2Q6Wb1cjoNBwmBa1xuYUKoA8IpBrMh6Oir1EA&q=site:jobs.orbis.de+SAP+CX+CPQ+Service+Support&sa=X&ved=2ahUKEwjsrq_Xyo6YAxW7VusIHb9TCiMQs6gLegQIFxAB
+          - listitem [ref=f47e100]:
+            - link "Videos" [ref=f47e101] [cursor=pointer]:
+              - /url: /search?sca_esv=d787a1adcb000f38&sxsrf=AKL5yDgnm21o2Dhs8uLn3aPDuxxrVzYqfA:1794904060326&udm=vids&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVZDZF6PLqjBqiyCm_MjjbQnwi-NdWDbZaBF5uyyu7i4ZLIqN5ZVtM4akgfovwIVFXW5pQ5ri95F4nhLgau-LC2xRzNOkUYeTE7KJbkTSywKPZ-lJBw8RTHd1ag1xwbUb_Jvher4U6erQB2Q6Wb1cjoNBwmBa1xuYUKoA8IpBrMh6Oir1EA&q=site:jobs.orbis.de+SAP+CX+CPQ+Service+Support&sa=X&ved=2ahUKEwjsrq_Xyo6YAxW7VusIHb9TCiMQtKgLegQIGBAB
+          - listitem [ref=f47e104]:
+            - link "Shopping" [ref=f47e105] [cursor=pointer]:
+              - /url: /search?sca_esv=d787a1adcb000f38&sxsrf=AKL5yDgnm21o2Dhs8uLn3aPDuxxrVzYqfA:1794904060326&udm=28&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVZDZF6PLqjBqiyCm_MjjbQnwi-NdWDbZaBF5uyyu7i4ZLIqN5ZVtM4akgfovwIVFXW5pQ5ri95F4nhLgau-LC2xRzNOkUYeTE7KJbkTSywKPZ-lJBw8RTHd1ag1xwbUb_Jvher4U6erQB2Q6Wb1cjoNBwmBa1xuYUKoA8IpBrMh6Oir1EA&q=site:jobs.orbis.de+SAP+CX+CPQ+Service+Support&ved=1t:220175&ictx=111
+          - listitem [ref=f47e108]:
+            - link "Short videos" [ref=f47e109] [cursor=pointer]:
+              - /url: /search?sca_esv=d787a1adcb000f38&sxsrf=AKL5yDgnm21o2Dhs8uLn3aPDuxxrVzYqfA:1794904060326&udm=short_vids&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVZDZF6PLqjBqiyCm_MjjbQnwi-NdWDbZaBF5uyyu7i4ZLIqN5ZVtM4akgfovwIVFXW5pQ5ri95F4nhLgau-LC2xRzNOkUYeTE7KJbkTSywKPZ-lJBw8RTHd1ag1xwbUb_Jvher4U6erQB2Q6Wb1cjoNBwmBa1xuYUKoA8IpBrMh6Oir1EA&q=site:jobs.orbis.de+SAP+CX+CPQ+Service+Support&sa=X&ved=2ahUKEwjsrq_Xyo6YAxW7VusIHb9TCiMQs6gLegQIFRAB
+          - listitem [ref=f47e112]:
+            - button [ref=f47e113] [cursor=pointer]:
+              - generic "More filters" [ref=f47e114]: More
+        - button "Tools" [ref=f47e121] [cursor=pointer]
+    - heading "Search Results" [level=1] [ref=f47e128]
+    - main [ref=f47e134]:
+      - generic [ref=f47e135]:
+        - generic [ref=f47e137]:
+          - generic [ref=f47e139]:
+            - heading [level=3] [ref=f47e140]:
+              - text: Your search -
+              - emphasis [ref=f47e142]: site:jobs.orbis.de SAP CX CPQ Service Support
+              - text: "- did not match any documents."
+            - paragraph [ref=f47e143]: "Suggestions:"
+            - list [ref=f47e144]:
+              - listitem [ref=f47e145]: Make sure that all words are spelled correctly.
+              - listitem [ref=f47e146]: Try different keywords.
+              - listitem [ref=f47e147]: Try more general keywords.
+              - listitem [ref=f47e148]: Try fewer keywords.
+            - img "An image of a yeti fishing for something in the ice" [ref=f47e152]
+          - navigation
+        - navigation
+    - contentinfo [ref=f47e444]:
+      - heading "Footer links" [level=1] [ref=f47e445]
+      - generic [ref=f47e449]:
+        - generic [ref=f47e451]:
+          - text: India
+          - generic [ref=f47e453]:
+            - button "Chinchwad, Pimpri-Chinchwad, Maharashtra - From your IP address" [ref=f47e455] [cursor=pointer]:
+              - generic [ref=f47e456]: Chinchwad, Pimpri-Chinchwad, Maharashtra
+              - generic [ref=f47e458]:
+                - text: "-"
+                - generic [ref=f47e459]: From your IP address
+            - text: "-"
+            - button "Update location" [ref=f47e461] [cursor=pointer]
+        - generic [ref=f47e464]:
+          - link "Help" [ref=f47e465] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1
+          - button "Send feedback" [ref=f47e467] [cursor=pointer]
+          - link "Privacy" [ref=f47e469] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+          - link "Terms" [ref=f47e470] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en-IN&fg=1

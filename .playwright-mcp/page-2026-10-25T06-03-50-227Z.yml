@@ -1,0 +1,358 @@
+- generic [active] [ref=f42e1]:
+  - region [ref=f42e2]:
+    - generic [ref=f42e3]:
+      - generic [ref=f42e5]:
+        - img "logo" [ref=f42e7]
+        - link "Cookiebot by Usercentrics - opens in a new window" [ref=f42e8] [cursor=pointer]:
+          - /url: https://www.cookiebot.com/en/what-is-behind-powered-by-cookiebot/?utm_source=banner_cb&utm_medium=referral&utm_content=v2
+      - tablist [ref=f42e36]:
+        - tab "Consent" [selected] [ref=f42e37] [cursor=pointer]
+        - tab "Details" [ref=f42e38] [cursor=pointer]
+        - tab "About" [ref=f42e39] [cursor=pointer]
+      - tabpanel "Consent" [ref=f42e41]:
+        - generic [ref=f42e43]:
+          - heading "This website uses cookies" [level=2] [ref=f42e44]
+          - generic [ref=f42e45]: We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services.
+        - group "Consent Selection" [ref=f42e52]:
+          - generic [ref=f42e54]:
+            - generic [ref=f42e55]:
+              - strong [ref=f42e57]: Necessary
+              - generic [ref=f42e58]:
+                - checkbox "Necessary" [checked] [disabled]
+            - generic [ref=f42e59]:
+              - strong [ref=f42e61] [cursor=pointer]: Preferences
+              - switch "Preferences" [ref=f42e63] [cursor=pointer]
+            - generic [ref=f42e64]:
+              - strong [ref=f42e66] [cursor=pointer]: Statistics
+              - switch "Statistics" [ref=f42e68] [cursor=pointer]
+            - generic [ref=f42e69]:
+              - strong [ref=f42e71] [cursor=pointer]: Marketing
+              - switch "Marketing" [ref=f42e73] [cursor=pointer]
+      - generic [ref=f42e77]:
+        - button "Deny" [ref=f42e78] [cursor=pointer]
+        - button "Allow selection" [ref=f42e79] [cursor=pointer]
+        - button "Allow all" [ref=f42e80] [cursor=pointer]
+  - link "Skip to content" [ref=f42e81] [cursor=pointer]:
+    - /url: "#content"
+  - banner [ref=f42e82]:
+    - generic [ref=f42e84]:
+      - link [ref=f42e87] [cursor=pointer]:
+        - /url: https://evora.group
+        - img "evora group logo black" [ref=f42e88]
+      - generic [ref=f42e89]:
+        - navigation "Menu" [ref=f42e92]:
+          - list [ref=f42e93]:
+            - listitem [ref=f42e94]:
+              - link [ref=f42e95] [cursor=pointer]:
+                - /url: https://evora.group/about/
+            - listitem [ref=f42e99]:
+              - link [ref=f42e100] [cursor=pointer]:
+                - /url: https://evora.group/portfolio/
+            - listitem [ref=f42e104]:
+              - link [ref=f42e105] [cursor=pointer]:
+                - /url: https://evora.group/portfolio/industries-overview/
+            - listitem [ref=f42e109]:
+              - link "Case Studies" [ref=f42e110] [cursor=pointer]:
+                - /url: https://evora.group/case-studies/
+            - listitem [ref=f42e111]:
+              - link "Careers" [ref=f42e112] [cursor=pointer]:
+                - /url: https://evora.group/careers/
+        - generic [ref=f42e113]:
+          - text: 
+          - button "Change language" [ref=f42e116] [cursor=pointer]:
+            - generic [ref=f42e117]: EN
+            - img "EN" [ref=f42e118]
+          - link "Contact" [ref=f42e120] [cursor=pointer]:
+            - /url: https://evora.group/contact/
+            - generic [ref=f42e121]:
+              - generic [aria-hidden] [ref=f42e123]: 
+              - generic [ref=f42e124]: Contact
+  - generic [ref=f42e125]:
+    - generic [ref=f42e126]:
+      - paragraph [ref=f42e132]:
+        - generic [ref=f42e133]:
+          - link "Evora.group" [ref=f42e135] [cursor=pointer]:
+            - /url: https://evora.group/
+          - text: "> Careers"
+      - generic [ref=f42e136]:
+        - generic [ref=f42e139]:
+          - paragraph [ref=f42e141]: Your next Step
+          - heading "We transform. You grow." [level=1] [ref=f42e143]
+          - link "Explore Careers" [ref=f42e145] [cursor=pointer]:
+            - /url: "#jobs"
+            - generic [ref=f42e146]:
+              - generic [aria-hidden] [ref=f42e148]: 
+              - generic [ref=f42e149]: Explore Careers
+        - img "Evora global team group photo at a company event celebrating collaboration, culture, and customer success." [ref=f42e152]
+      - generic [ref=f42e154]:
+        - heading "Proven Great Place to Work" [level=4] [ref=f42e157]
+        - region "Carousel" [ref=f42e160]:
+          - generic [ref=f42e161]:
+            - group [aria-hidden] [ref=f42e162]
+            - group [aria-hidden] [ref=f42e167]
+            - group [aria-hidden] [ref=f42e172]
+            - group [aria-hidden] [ref=f42e177]
+            - group [aria-hidden] [ref=f42e182]
+            - group [aria-hidden] [ref=f42e187]
+            - group "1 / 9" [ref=f42e192]:
+              - img "Kununu Top Company 2026 employer rating award badge" [ref=f42e196]
+            - group "2 / 9" [ref=f42e197]:
+              - img "Great Place to Work Certified India employer certification badge 2023 to 2024" [ref=f42e201]
+            - group "3 / 9" [ref=f42e202]:
+              - img "Great Place to Work Certified Germany employer certification badge 2024 to 2025" [ref=f42e206]
+            - group "4 / 9" [ref=f42e207]:
+              - img "Great Place to Work Great Mid-size Workplaces India 2023 award badge" [ref=f42e211]
+            - group "5 / 9" [ref=f42e212]:
+              - img "Great Place to Work Best Workplaces Germany 2024 employer award badge" [ref=f42e216]
+            - group "6 / 9" [ref=f42e217]:
+              - img "Great Place to Work Best Workplaces Baden-Württemberg 2024 employer award badge" [ref=f42e221]
+            - group [aria-hidden] [ref=f42e222]
+            - group [aria-hidden] [ref=f42e227]
+            - group [aria-hidden] [ref=f42e232]
+            - group [aria-hidden] [ref=f42e237]
+            - group [aria-hidden] [ref=f42e242]
+            - group [aria-hidden] [ref=f42e247]
+            - group [aria-hidden] [ref=f42e252]
+            - group [aria-hidden] [ref=f42e257]
+            - group [aria-hidden] [ref=f42e262]
+    - generic [ref=f42e269]:
+      - paragraph [ref=f42e271]: Why Evora?
+      - heading "Why work at Evora Group?" [level=3] [ref=f42e273]
+    - generic [ref=f42e276]:
+      - generic [ref=f42e277]:
+        - paragraph [ref=f42e279]: How we hire
+        - heading "Hired for personality, not just a CV." [level=2] [ref=f42e281]
+        - paragraph [ref=f42e283]: We’re not solely focused on formal education. A general understanding of IT, curiosity, and a good portion of creativity matter more than a perfect résumé. If you’re an open, positive personality who wants real ownership, you’ll fit in.
+      - generic [ref=f42e285]:
+        - heading "550+" [level=3] [ref=f42e287]
+        - paragraph [ref=f42e289]: specialists across 12 countries
+    - generic [ref=f42e292]:
+      - paragraph [ref=f42e294]: Our Values
+      - heading "The Evora Way" [level=2] [ref=f42e296]
+      - paragraph [ref=f42e298]: Our employee-defined core values have stood the test of time. After their definition years ago, we continue to live the values by sharing them during new team member onboarding, using them to guide decision-making, and celebrating them with our annual core value awards recognizing the impact we make when we realize our individual and collective potential.
+    - generic [ref=f42e303]:
+      - paragraph [ref=f42e305]: Evorians at work
+      - heading "People stories" [level=2] [ref=f42e307]
+      - region "People stories" [ref=f42e309]:
+        - generic [ref=f42e310]:
+          - group [aria-hidden] [ref=f42e311]:
+            - generic [ref=f42e313]:
+              - button [ref=f42e318] [cursor=pointer]
+              - heading [level=4] [ref=f42e322]: Culture in the Evora America’s Team
+              - paragraph [ref=f42e324]: Looking to join a welcoming team that is collaborative, fun, and diverse? Watch this video and hear firsthand from several employees at Evora located in the United States, Canada and Brazil describe the culture of the team.
+          - group [aria-hidden] [ref=f42e325]:
+            - generic [ref=f42e327]:
+              - button [ref=f42e332] [cursor=pointer]
+              - heading [level=4] [ref=f42e336]: Feeling passionate and committed at work
+              - paragraph [ref=f42e338]: At Evora we strongly encourage everyone to have the attitude that Evora is your company. We want employees to feel empowered to share their thoughts, experiences, and learnings to make this the best Evora possible. Let’s hear from Evora India and US team members about the communications and the passion for their jobs, and what does makes Evora special.
+          - group [aria-hidden] [ref=f42e339]:
+            - generic [ref=f42e341]:
+              - button [ref=f42e346] [cursor=pointer]
+              - heading [level=4] [ref=f42e350]: Caring for employees’ wellbeing
+              - paragraph [ref=f42e352]: Evora strives to be competitive employer and a great place to work. The benefits differ from region to region but there is also common ground for all Evorians such as our International Co-Working week. Find out what Evorians from India, USA and Brazil share about how Evora cares for its employees and foster team spirit. Learn more about our benefits, perks and team events.
+          - group "1 / 8" [ref=f42e353]:
+            - generic [ref=f42e355]:
+              - generic [ref=f42e358] [cursor=pointer]:
+                - img "Evora team member speaking outdoors during a company interview about digital transformation and consulting culture." [ref=f42e359]
+                - button "Play Video" [ref=f42e360]
+              - heading "Joining the Evora Team in the America’s" [level=4] [ref=f42e364]
+              - paragraph [ref=f42e366]: Thinking about joining the team? Changing careers can be a stressful transition. Evora America’s employees share their reasons as to why they decided to join the team at Evora and why they do not regret it!
+          - group "2 / 8" [ref=f42e367]:
+            - generic [ref=f42e369]:
+              - generic [ref=f42e372] [cursor=pointer]:
+                - img "Evora employee seated outdoors by a pond during a team interview on workplace culture and collaboration." [ref=f42e373]
+                - button "Play Video" [ref=f42e374]
+              - heading "Discover Your Future at Evora India" [level=4] [ref=f42e378]
+              - paragraph [ref=f42e380]: At Evora India, we’re proud to share the incredible journeys and experiences of our team members. Our workplace is not just about work; it’s about growth, innovation and community. Hear from our talented professionals as they share their stories, achievements and the unique culture that makes Evora India a fantastic place to build your career.
+          - group "3 / 8" [ref=f42e381]:
+            - generic [ref=f42e383]:
+              - button "Play Video" [ref=f42e387] [cursor=pointer]
+              - heading "America’s Team Members Discuss Evora’s Values" [level=4] [ref=f42e391]
+              - paragraph [ref=f42e393]: Our values at Evora are not just words on our website; we truly live our values and employees connect with them day in and day out. Watch this video to hear which value our America’s employees identify with best.
+          - group [aria-hidden] [ref=f42e394]:
+            - generic [ref=f42e396]:
+              - button [ref=f42e401] [cursor=pointer]
+              - heading [level=4] [ref=f42e405]: Working at Evora in the America’s Team
+              - paragraph [ref=f42e407]: We asked many employees on the Evora America’s team what they liked best about working at Evora. Watch to learn more about the wonderful opportunities Evora creates.
+          - group [aria-hidden] [ref=f42e408]:
+            - generic [ref=f42e410]:
+              - button [ref=f42e415] [cursor=pointer]
+              - heading [level=4] [ref=f42e419]: Smooth start and personal development at Evora
+              - paragraph [ref=f42e421]: Joining a new company is an exciting experience, and both employer and employee want to make it a success. Evora is really engaged to make it happen. It includes a solid onboarding process, putting energy into making new hires feel welcome and having the future success in mind right from the beginning.
+          - group [aria-hidden] [ref=f42e422]:
+            - generic [ref=f42e424]:
+              - button [ref=f42e429] [cursor=pointer]
+              - heading [level=4] [ref=f42e433]: Culture in the Evora America’s Team
+              - paragraph [ref=f42e435]: Looking to join a welcoming team that is collaborative, fun, and diverse? Watch this video and hear firsthand from several employees at Evora located in the United States, Canada and Brazil describe the culture of the team.
+          - group [aria-hidden] [ref=f42e436]:
+            - generic [ref=f42e438]:
+              - button [ref=f42e443] [cursor=pointer]
+              - heading [level=4] [ref=f42e447]: Feeling passionate and committed at work
+              - paragraph [ref=f42e449]: At Evora we strongly encourage everyone to have the attitude that Evora is your company. We want employees to feel empowered to share their thoughts, experiences, and learnings to make this the best Evora possible. Let’s hear from Evora India and US team members about the communications and the passion for their jobs, and what does makes Evora special.
+          - group [aria-hidden] [ref=f42e450]:
+            - generic [ref=f42e452]:
+              - button [ref=f42e457] [cursor=pointer]
+              - heading [level=4] [ref=f42e461]: Caring for employees’ wellbeing
+              - paragraph [ref=f42e463]: Evora strives to be competitive employer and a great place to work. The benefits differ from region to region but there is also common ground for all Evorians such as our International Co-Working week. Find out what Evorians from India, USA and Brazil share about how Evora cares for its employees and foster team spirit. Learn more about our benefits, perks and team events.
+          - group [aria-hidden] [ref=f42e464]:
+            - generic [ref=f42e466]:
+              - button [ref=f42e471] [cursor=pointer]
+              - heading [level=4] [ref=f42e475]: Joining the Evora Team in the America’s
+              - paragraph [ref=f42e477]: Thinking about joining the team? Changing careers can be a stressful transition. Evora America’s employees share their reasons as to why they decided to join the team at Evora and why they do not regret it!
+          - group [aria-hidden] [ref=f42e478]:
+            - generic [ref=f42e480]:
+              - button [ref=f42e485] [cursor=pointer]
+              - heading [level=4] [ref=f42e489]: Discover Your Future at Evora India
+              - paragraph [ref=f42e491]: At Evora India, we’re proud to share the incredible journeys and experiences of our team members. Our workplace is not just about work; it’s about growth, innovation and community. Hear from our talented professionals as they share their stories, achievements and the unique culture that makes Evora India a fantastic place to build your career.
+          - group [aria-hidden] [ref=f42e492]:
+            - generic [ref=f42e494]:
+              - button [ref=f42e498] [cursor=pointer]
+              - heading [level=4] [ref=f42e502]: America’s Team Members Discuss Evora’s Values
+              - paragraph [ref=f42e504]: Our values at Evora are not just words on our website; we truly live our values and employees connect with them day in and day out. Watch this video to hear which value our America’s employees identify with best.
+    - generic [ref=f42e506]:
+      - generic [ref=f42e509]:
+        - paragraph [ref=f42e511]: Roles & candidate paths
+        - heading "What roles can I apply for?" [level=4] [ref=f42e513]
+        - generic [ref=f42e514]:
+          - paragraph [ref=f42e516]: Find the path that fits how you want to take responsibility — whether you work in consulting, SAP, architecture, development, support, or are starting your career.
+          - generic [ref=f42e519]:
+            - generic [ref=f42e520]: Occupation Category
+            - combobox "Occupation Category" [ref=f42e521] [cursor=pointer]:
+              - option "Occupation Category" [selected]
+              - option "Accounting And Finance"
+              - option "Human Resources"
+              - option "It Software"
+              - option "Marketing And Product"
+              - option "Sales And Business Development"
+            - generic [ref=f42e522]: Region
+            - combobox "Region" [ref=f42e523] [cursor=pointer]:
+              - option "Region" [selected]
+              - option "AU Hybrid"
+              - option "Germany, Remote"
+              - option "Germany, Walldorf"
+              - option "India, Bangalore"
+              - option "India, Chennai"
+              - option "India, Hyderabad"
+              - option "India, Noida"
+              - option "India, Pune"
+              - option "Remote"
+              - option "United States, Remote"
+            - button "Search jobs" [ref=f42e524] [cursor=pointer]
+          - list [ref=f42e531]:
+            - link [ref=f42e533] [cursor=pointer]:
+              - /url: https://evora.group/jobs/servicenow-senior-developer-lead/
+              - heading "ServiceNow Senior Lead/Architect" [level=5] [ref=f42e537]
+            - link [ref=f42e546] [cursor=pointer]:
+              - /url: https://evora.group/jobs/servicenow-senior-implementation-lead-fsm-csm/
+              - heading "ServiceNow Senior Implementation Lead – FSM/CSM" [level=5] [ref=f42e550]
+            - link [ref=f42e559] [cursor=pointer]:
+              - /url: https://evora.group/jobs/servicenow-qa-engineer/
+              - heading "ServiceNow QA Engineer" [level=5] [ref=f42e563]
+            - link [ref=f42e572] [cursor=pointer]:
+              - /url: https://evora.group/jobs/servicenow-developer-fsm-csm/
+              - heading "ServiceNow Developer – FSM/CSM" [level=5] [ref=f42e576]
+            - link [ref=f42e585] [cursor=pointer]:
+              - /url: https://evora.group/jobs/senior-sales-manager-sap-public-cloud-supply-chain-management/
+              - heading "Senior Sales Manager – SAP Public Cloud & Supply Chain Management" [level=5] [ref=f42e589]
+            - link [ref=f42e598] [cursor=pointer]:
+              - /url: https://evora.group/jobs/sap-abap-technical-lead-sap-cx-sales-service-cloud/
+              - heading "SAP ABAP Technical Lead – SAP CX, Sales/Service Cloud" [level=5] [ref=f42e602]
+          - text: 
+      - generic [ref=f42e618]:
+        - generic [ref=f42e620]:
+          - paragraph [ref=f42e622]: How we start
+          - heading "How you start your journey at Evora" [level=2] [ref=f42e624]
+        - generic [ref=f42e628]:
+          - generic [ref=f42e629]:
+            - generic [ref=f42e630]:
+              - heading "1. Short intro call with HR" [level=2] [ref=f42e632]
+              - generic [aria-hidden] [ref=f42e636]: 󰏲
+            - paragraph [ref=f42e638]: A first Conversation to understand your background, motivation, and what kind of responsibility you want to take on Evora.
+          - generic [ref=f42e639]:
+            - heading "2. Skill interview with the team" [level=2] [ref=f42e642]
+            - paragraph [ref=f42e654]: A practical exchange with future colleagues about your expertise, your way of working, and how you approach real client challenges.
+          - generic [ref=f42e655]:
+            - heading "3. Meet management, culture & contract" [level=2] [ref=f42e658]
+            - paragraph [ref=f42e665]: A final conversation to align on mutual fit, expectations, role details, and the next steps toward joining Evora.
+    - generic [ref=f42e669]:
+      - paragraph [ref=f42e671]: Frequently asked questions
+      - heading "Curious about Evora? Start here." [level=2] [ref=f42e673]
+      - generic "Accordion. Open links with Enter or Space, close with Escape, and navigate with Arrow Keys" [ref=f42e675]:
+        - group [ref=f42e676]:
+          - generic "What is it like to work at Evora Group?" [ref=f42e677] [cursor=pointer]:
+            - generic [ref=f42e680]:
+              - text: "3"
+              - generic [aria-hidden] [ref=f42e682]: "3"
+        - group [ref=f42e683]:
+          - generic "What kind of people thrive at Evora?" [ref=f42e684] [cursor=pointer]:
+            - generic [ref=f42e687]:
+              - text: "3"
+              - generic [aria-hidden] [ref=f42e689]: "3"
+        - group [ref=f42e690]:
+          - generic "Do I need a perfect CV to apply?" [ref=f42e691] [cursor=pointer]:
+            - generic [ref=f42e694]:
+              - text: "3"
+              - generic [aria-hidden] [ref=f42e696]: "3"
+        - group [ref=f42e697]:
+          - generic "Which career paths does Evora Group offer?" [ref=f42e698] [cursor=pointer]:
+            - generic [ref=f42e701]:
+              - text: "3"
+              - generic [aria-hidden] [ref=f42e703]: "3"
+        - group [ref=f42e704]:
+          - generic "Where does Evora Group hire?" [ref=f42e705] [cursor=pointer]:
+            - generic [ref=f42e708]:
+              - text: "3"
+              - generic [aria-hidden] [ref=f42e710]: "3"
+  - contentinfo [ref=f42e711]:
+    - generic [ref=f42e713]:
+      - generic [ref=f42e714]:
+        - heading "Responsible end-to-end digital transformation" [level=2] [ref=f42e716]
+        - navigation "Menu" [ref=f42e718]:
+          - list [ref=f42e719]:
+            - listitem [ref=f42e720]:
+              - link "About" [ref=f42e721] [cursor=pointer]:
+                - /url: https://evora.group/about/
+            - listitem [ref=f42e722]:
+              - link "Portfolio" [ref=f42e723] [cursor=pointer]:
+                - /url: https://evora.group/portfolio/
+            - listitem [ref=f42e724]:
+              - link "Case Studies" [ref=f42e725] [cursor=pointer]:
+                - /url: https://evora.group/case-studies/
+            - listitem [ref=f42e726]:
+              - link "Careers" [ref=f42e727] [cursor=pointer]:
+                - /url: https://evora.group/careers/
+            - listitem [ref=f42e728]:
+              - link "Contact" [ref=f42e729] [cursor=pointer]:
+                - /url: https://evora.group/contact/
+      - generic [ref=f42e730]:
+        - link [ref=f42e733] [cursor=pointer]:
+          - /url: https://evora.group/
+          - img "evora group logo white" [ref=f42e734]
+        - generic [ref=f42e735]:
+          - generic [ref=f42e737]:
+            - paragraph [ref=f42e739]:
+              - link "Privacy Policy" [ref=f42e740] [cursor=pointer]:
+                - /url: https://evora.group/privacy-policy/
+            - paragraph [ref=f42e742]:
+              - link "Imprint & Legal Notice" [ref=f42e743] [cursor=pointer]:
+                - /url: https://evora.group/imprint/
+          - generic [ref=f42e744]:
+            - generic [ref=f42e745]:
+              - link [ref=f42e748] [cursor=pointer]:
+                - /url: https://www.facebook.com/evorait/
+              - link [ref=f42e753] [cursor=pointer]:
+                - /url: https://www.instagram.com/evora_it/
+                - generic [aria-hidden] [ref=f42e754]: 
+              - link [ref=f42e757] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UCQfxmQOlWPz_20tnI1fsSnw
+            - generic [ref=f42e760]:
+              - link [ref=f42e763] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/evorait
+              - link [ref=f42e768] [cursor=pointer]:
+                - /url: https://www.xing.com/pages/evoraitsolutionsgmbh
+              - link [ref=f42e773] [cursor=pointer]:
+                - /url: https://www.glassdoor.com/Overview/Working-at-Evora-IT-Solutions-EI_IE1507751.11,29.htm
+              - link [ref=f42e778] [cursor=pointer]:
+                - /url: https://www.kununu.com/de/evora-it-solutions1
+  - generic [ref=f42e781]: desktop
+  - iframe [aria-hidden] [ref=f42e782]

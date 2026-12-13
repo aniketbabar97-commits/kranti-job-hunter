@@ -1,0 +1,738 @@
+- generic [active] [ref=e1]:
+  - banner "Top bar menu" [ref=e2]:
+    - generic:
+      - link "Skip to main content" [ref=e3] [cursor=pointer]:
+        - /url: "#start-content"
+      - link [ref=e6] [cursor=pointer]:
+        - /url: https://www.cgi.com/en
+        - img "CGI official logo" [ref=e7]
+      - button "Access to main navigation" [ref=e14] [cursor=pointer]
+  - generic [ref=e17]:
+    - banner [ref=e18]:
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - heading "Suche" [level=1] [ref=e21]
+          - heading "Stellenangebote durchsuchen" [level=2] [ref=e22]
+        - img "Careers" [ref=e24]
+    - region "Main content" [ref=e27]:
+      - generic [ref=e36]:
+        - list [ref=e38]:
+          - listitem [ref=e39]:
+            - link "Profil anlegen | Anmelden" [ref=e40] [cursor=pointer]:
+              - /url: xweb.asp?NTKN=c&clid=21001&page=login
+          - listitem [ref=e41]:
+            - link "Karriere-Newsletter aktivieren" [ref=e42] [cursor=pointer]:
+              - /url: xweb.asp?NTKN=c&clid=21001&page=JobMatchSubscription
+        - generic [ref=e44]:
+          - generic [ref=e46]:
+            - heading "Aktuelle Stellenangebote" [level=3] [ref=e47]
+            - generic [ref=e50]:
+              - generic [ref=e53]:
+                - generic [ref=e54]:
+                  - text: Suchbegriffe
+                  - textbox "Suchbegriffe" [ref=e55]
+                - generic [ref=e56]:
+                  - text: Standort
+                  - textbox "Standort" [ref=e57]
+                - generic [ref=e58]:
+                  - button [ref=e59] [cursor=pointer]:
+                    - link "Weitere Suchkriterien " [ref=e60]:
+                      - /url: "#"
+                  - generic [ref=e61]:
+                    - generic [ref=e62]:
+                      - listbox [aria-hidden] [ref=e63]:
+                        - option [ref=e64]: Afghanistan
+                        - option [ref=e65]: Australien
+                        - option [ref=e66]: Belgien
+                        - option [ref=e67]: Brasilien
+                        - option [ref=e68]: Bulgaria
+                        - option [ref=e69]: Chile
+                        - option [ref=e70]: Dänemark
+                        - option [selected] [ref=e71]: Deutschland
+                        - option [ref=e72]: Estland
+                        - option [ref=e73]: Finnland
+                        - option [ref=e74]: Frankreich
+                        - option [ref=e75]: Großbritannien
+                        - option [ref=e76]: Indien
+                        - option [ref=e77]: Indonesien
+                        - option [ref=e78]: Irak
+                        - option [ref=e79]: Ireland
+                        - option [ref=e80]: Italien
+                        - option [ref=e81]: Japan
+                        - option [ref=e82]: Jordan
+                        - option [ref=e83]: Kanada
+                        - option [ref=e84]: Kolumbien
+                        - option [ref=e85]: Korea, Democratic People's Republic of
+                        - option [ref=e86]: Korea, Republic of
+                        - option [ref=e87]: Kuwait
+                        - option [ref=e88]: Lettland
+                        - option [ref=e89]: Litauen
+                        - option [ref=e90]: Luxembourg
+                        - option [ref=e91]: Malaisia
+                        - option [ref=e92]: Marokko
+                        - option [ref=e93]: Niederlande
+                        - option [ref=e94]: Nigeria
+                        - option [ref=e95]: Norwegen
+                        - option [ref=e96]: Peru
+                        - option [ref=e97]: Philippinen
+                        - option [ref=e98]: Poland
+                        - option [ref=e99]: Portugal
+                        - option [ref=e100]: Qatar
+                        - option [ref=e101]: Romania
+                        - option [ref=e102]: Russland
+                        - option [ref=e103]: Schweden
+                        - option [ref=e104]: Schweiz
+                        - option [ref=e105]: Singapur
+                        - option [ref=e106]: Slowakei
+                        - option [ref=e107]: Spanien
+                        - option [ref=e108]: Tschechische Republik
+                        - option [ref=e109]: Türkei
+                        - option [ref=e110]: Ungarn
+                        - option [ref=e111]: United States
+                        - option [ref=e112]: Venezuela
+                      - combobox [ref=e115]:
+                        - list [ref=e116]:
+                          - listitem "Deutschland" [ref=e117]: × Deutschland
+                          - listitem [ref=e118]:
+                            - textbox [ref=e119]
+                    - generic [ref=e120]:
+                      - listbox [aria-hidden] [ref=e121]:
+                        - option [ref=e122]: "-- bitte auswählen --"
+                        - option [ref=e123]: Communications and media
+                        - option [ref=e124]: Banking and capital markets
+                        - option [ref=e125]: Insurance
+                        - option [ref=e126]: "Government: Central and federal government"
+                        - option [ref=e127]: "Government: Defense and intelligence"
+                        - option [ref=e128]: "Government: Health and human services"
+                        - option [ref=e129]: "Government: Public safety and justice"
+                        - option [ref=e130]: Space
+                        - option [ref=e131]: "Government: State, provincial and local government"
+                        - option [ref=e132]: "Government: Tax, revenue and collections"
+                        - option [ref=e133]: Health
+                        - option [ref=e134]: Manufacturing
+                        - option [ref=e135]: Oil and gas
+                        - option [ref=e136]: Transportation and logistics
+                        - option [ref=e137]: Retail, consumer and services
+                        - option [ref=e138]: Utilities
+                      - combobox [ref=e141]:
+                        - list [ref=e142]:
+                          - listitem [ref=e143]:
+                            - textbox "Branche" [ref=e144]
+                    - generic [ref=e145]:
+                      - listbox [aria-hidden] [ref=e146]:
+                        - option [ref=e147]: Baden-Württemberg
+                        - option [ref=e148]: Bayern
+                        - option [ref=e149]: Berlin
+                        - option [ref=e150]: Brandenburg
+                        - option [ref=e151]: Bremen
+                        - option [ref=e152]: Bundesweit
+                        - option [ref=e153]: Hamburg
+                        - option [ref=e154]: Hessen
+                        - option [ref=e155]: Mecklenburg-Vorpommern
+                        - option [ref=e156]: Mehrere Bundesländer
+                        - option [ref=e157]: Niedersachsen
+                        - option [ref=e158]: Nordrhein-Westfalen
+                        - option [ref=e159]: Rheinland-Pfalz
+                        - option [ref=e160]: Saarland
+                        - option [ref=e161]: Sachsen
+                        - option [ref=e162]: Sachsen-Anhalt
+                        - option [ref=e163]: Schleswig-Holstein
+                        - option [ref=e164]: Thüringen
+                      - combobox [ref=e167]:
+                        - list [ref=e168]:
+                          - listitem [ref=e169]:
+                            - textbox "Bundesland" [ref=e170]
+                    - generic [ref=e171]:
+                      - listbox [aria-hidden] [ref=e172]:
+                        - option [ref=e173]: "-- bitte auswählen --"
+                        - option [ref=e174]: Weniger als ein Jahr
+                        - option [ref=e175]: 1-2 Jahre
+                        - option [ref=e176]: 3-5 Jahre
+                        - option [ref=e177]: 6-10 Jahre
+                        - option [ref=e178]: Mehr als 10 Jahre
+                      - combobox [ref=e181]:
+                        - list [ref=e182]:
+                          - listitem [ref=e183]:
+                            - textbox "Berufserfahrung" [ref=e184]
+                    - generic [ref=e185]:
+                      - listbox [aria-hidden] [ref=e186]:
+                        - option [ref=e187]: Geschäftsprozessberatung, Strategie und Digitale Transformation
+                        - option [ref=e188]: Management und Leadership Positionen
+                        - option [ref=e189]: Projektmanagement
+                        - option [ref=e190]: Service Desk / End User Services
+                        - group [ref=e191]:
+                          - option [ref=e192]: Analytics and Emerging Digital Technologies
+                          - option [ref=e193]: Architektur
+                          - option [ref=e194]: Business Analyse (funktional und technisch)
+                          - option [ref=e195]: Cyber Security
+                          - option [ref=e196]: Datenbankadministration
+                          - option [ref=e197]: Softwareentwicklung / Programmierung
+                          - option [ref=e198]: Digital Customer Experience
+                          - option [ref=e199]: ERP/CRM/Tools
+                          - option [ref=e200]: Infrastruktur/Cloud
+                          - option [ref=e201]: Test/Qualitätssicherung
+                        - group [ref=e202]:
+                          - option [ref=e203]: Verwaltung
+                          - option [ref=e204]: Kommunikation & Investor Relations
+                          - option [ref=e205]: Finanzwesen
+                          - option [ref=e206]: Personalwesen
+                          - option [ref=e207]: Rechtsabteilung
+                          - option [ref=e208]: Marketing
+                      - combobox [ref=e211]:
+                        - list [ref=e212]:
+                          - listitem [ref=e213]:
+                            - textbox "Kategorie" [ref=e214]
+                    - generic [ref=e215]:
+                      - listbox [aria-hidden] [ref=e216]:
+                        - option [ref=e217]: Vollzeit
+                        - option [ref=e218]: Teilzeit
+                        - option [ref=e219]: Vertrag
+                        - option [ref=e220]: Absolvent/in
+                        - option [ref=e221]: Ausbildung, Studium, Werkstudierende
+                      - combobox [ref=e224]:
+                        - list [ref=e225]:
+                          - listitem [ref=e226]:
+                            - textbox "Anstellungsart" [ref=e227]
+                    - generic [ref=e228]:
+                      - generic [ref=e229] [cursor=pointer]: Stellen ID
+                      - textbox "Stellen ID" [ref=e230]
+                    - generic [ref=e231]:
+                      - checkbox "Beliebiger CGI-Standort" [ref=e232]
+                      - text: Beliebiger CGI-Standort
+                - generic:
+                  - button "Suche" [ref=e233] [cursor=pointer]
+                  - button "Reset" [ref=e234] [cursor=pointer]
+              - generic [ref=e235]:
+                - generic [ref=e236]: Suchergebnisse (225)
+                - table [ref=e238]:
+                  - rowgroup [ref=e239]:
+                    - row [ref=e240]:
+                      - columnheader [ref=e241]:
+                        - link "Stellen ID" [ref=e242] [cursor=pointer]:
+                          - /url: javascript:sortby('jobid ')
+                      - columnheader [ref=e243]:
+                        - link "Title" [ref=e244] [cursor=pointer]:
+                          - /url: javascript:sortby('title ')
+                      - columnheader [ref=e245]:
+                        - link "Kategorie" [ref=e246] [cursor=pointer]:
+                          - /url: javascript:sortby('categoryname ')
+                      - columnheader [ref=e247]:
+                        - link "Standort" [ref=e248] [cursor=pointer]:
+                          - /url: javascript:sortby('cityname ')
+                      - columnheader [ref=e249]:
+                        - link "Land" [ref=e250] [cursor=pointer]:
+                          - /url: javascript:sortby('CountryName ')
+                  - rowgroup [ref=e251]:
+                    - row [ref=e252]:
+                      - cell [ref=e253]:
+                        - link "J1026-2234" [ref=e254] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2234&BRID=1343467&lang=4
+                      - cell "Context Engineer - Business Functional Analyst Banking (m/w/d)" [ref=e255]
+                      - cell "Business Analyse (funktional und technisch)" [ref=e256]
+                      - cell "Eschborn" [ref=e257]
+                      - cell "Deutschland" [ref=e258]
+                    - row [ref=e259]:
+                      - cell [ref=e260]:
+                        - link "J1026-2230" [ref=e261] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2230&BRID=1343465&lang=4
+                      - cell "Value Engineer - GenAI Engineer Banking (m/w/d)" [ref=e262]
+                      - cell "Softwareentwicklung / Programmierung" [ref=e263]
+                      - cell "Eschborn" [ref=e264]
+                      - cell "Deutschland" [ref=e265]
+                    - row [ref=e266]:
+                      - cell [ref=e267]:
+                        - link "J1026-2217" [ref=e268] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2217&BRID=1343408&lang=4
+                      - cell "Intent Lead - IT-Projektleiter Banking (m/w/d)" [ref=e269]
+                      - cell "Projektmanagement" [ref=e270]
+                      - cell "Eschborn" [ref=e271]
+                      - cell "Deutschland" [ref=e272]
+                    - row [ref=e273]:
+                      - cell [ref=e274]:
+                        - link "J1026-2216" [ref=e275] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2216&BRID=1343403&lang=4
+                      - cell "Intent & Alignment Lead - IT-Projektleiter Banking (m/w/d)" [ref=e276]
+                      - cell "Projektmanagement" [ref=e277]
+                      - cell "Eschborn" [ref=e278]
+                      - cell "Deutschland" [ref=e279]
+                    - row [ref=e280]:
+                      - cell [ref=e281]:
+                        - link "J1026-2207" [ref=e282] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2207&BRID=1343398&lang=4
+                      - cell "Context & Orchestration Architect - AI Architect Banking (m/w/d)" [ref=e283]
+                      - cell "Architektur" [ref=e284]
+                      - cell "Eschborn" [ref=e285]
+                      - cell "Deutschland" [ref=e286]
+                    - row [ref=e287]:
+                      - cell [ref=e288]:
+                        - link "J1026-2198" [ref=e289] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-2198&BRID=1343300&lang=4
+                      - cell "Context & Alignment Engineer - Senior Business Functional Analyst Banking (m/w/d)" [ref=e290]
+                      - cell "Business Analyse (funktional und technisch)" [ref=e291]
+                      - cell "Eschborn" [ref=e292]
+                      - cell "Deutschland" [ref=e293]
+                    - row [ref=e294]:
+                      - cell [ref=e295]:
+                        - link "J1026-0059" [ref=e296] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-0059&BRID=1337677&lang=4
+                      - cell "Werkstudent Empfang & Standortorganisation (m/w/d)" [ref=e297]
+                      - cell "Verwaltung" [ref=e298]
+                      - cell "Erfurt" [ref=e299]
+                      - cell "Deutschland" [ref=e300]
+                    - row [ref=e301]:
+                      - cell [ref=e302]:
+                        - link "J1026-1944" [ref=e303] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1944&BRID=1342557&lang=4
+                      - cell "Consultant - Agentic AI & AI Engineering (m/w/d)" [ref=e304]
+                      - cell "Softwareentwicklung / Programmierung" [ref=e305]
+                      - cell "Hamburg" [ref=e306]
+                      - cell "Deutschland" [ref=e307]
+                    - row [ref=e308]:
+                      - cell [ref=e309]:
+                        - link "J1026-1943" [ref=e310] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1943&BRID=1342555&lang=4
+                      - cell "Werkstudent für die Assistenz der Geschäftsleitung (m/w/d)" [ref=e311]
+                      - cell "Verwaltung" [ref=e312]
+                      - cell "Düsseldorf" [ref=e313]
+                      - cell "Deutschland" [ref=e314]
+                    - row [ref=e315]:
+                      - cell [ref=e316]:
+                        - link "J1026-1752" [ref=e317] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1752&BRID=1341935&lang=4
+                      - cell "Projektmanager SAP S/4HANA (m/w/d)" [ref=e318]
+                      - cell "ERP/CRM/Tools" [ref=e319]
+                      - cell "Eschborn, Kaiserslautern" [ref=e320]
+                      - cell "Deutschland" [ref=e321]
+                    - row [ref=e322]:
+                      - cell [ref=e323]:
+                        - link "J1026-1742" [ref=e324] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1742&BRID=1341895&lang=4
+                      - cell "GenAI / AI Solution Architect (m/w/d)" [ref=e325]
+                      - cell "Infrastruktur/Cloud" [ref=e326]
+                      - cell "Düsseldorf, Köln oder Bochum" [ref=e327]
+                      - cell "Deutschland" [ref=e328]
+                    - row [ref=e329]:
+                      - cell [ref=e330]:
+                        - link "J1026-1741" [ref=e331] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1741&BRID=1341893&lang=4
+                      - cell "Senior Cloud & DevOps Consultant (m/w/d)" [ref=e332]
+                      - cell "Infrastruktur/Cloud" [ref=e333]
+                      - cell "Düsseldorf, Köln oder Bochum" [ref=e334]
+                      - cell "Deutschland" [ref=e335]
+                    - row [ref=e336]:
+                      - cell [ref=e337]:
+                        - link "J1225-1266" [ref=e338] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1225-1266&BRID=1255683&lang=4
+                      - cell "Business Consultant (m/f/d)" [ref=e339]
+                      - cell "Geschäftsprozessberatung, Strategie und Digitale Transformation" [ref=e340]
+                      - cell "Hamburg" [ref=e341]
+                      - cell "Deutschland" [ref=e342]
+                    - row [ref=e343]:
+                      - cell [ref=e344]:
+                        - link "J1026-1688" [ref=e345] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1688&BRID=1341787&lang=4
+                      - cell "KI Architekt / AI Architect (m/w/d)" [ref=e346]
+                      - cell "Analytics and Emerging Digital Technologies" [ref=e347]
+                      - cell "Leipzig, Dresden" [ref=e348]
+                      - cell "Deutschland" [ref=e349]
+                    - row [ref=e350]:
+                      - cell [ref=e351]:
+                        - link "J1026-1638" [ref=e352] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1638&BRID=1341567&lang=4
+                      - cell "Junior SAP Consultant (m/w/d)" [ref=e353]
+                      - cell "ERP/CRM/Tools" [ref=e354]
+                      - cell "Eschborn, Kaiserslautern" [ref=e355]
+                      - cell "Deutschland" [ref=e356]
+                    - row [ref=e357]:
+                      - cell [ref=e358]:
+                        - link "J1026-1631" [ref=e359] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1631&BRID=1341558&lang=4
+                      - cell "Senior Consultant SAP S/4HANA Migration (m/w/d)" [ref=e360]
+                      - cell "ERP/CRM/Tools" [ref=e361]
+                      - cell "Eschborn, Kaiserslautern" [ref=e362]
+                      - cell "Deutschland" [ref=e363]
+                    - row [ref=e364]:
+                      - cell [ref=e365]:
+                        - link "J1026-1578" [ref=e366] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1578&BRID=1341543&lang=4
+                      - cell "Senior SAP CMS Consultant (m/w/d)" [ref=e367]
+                      - cell "ERP/CRM/Tools" [ref=e368]
+                      - cell "Eschborn, Kaiserslautern" [ref=e369]
+                      - cell "Deutschland" [ref=e370]
+                    - row [ref=e371]:
+                      - cell [ref=e372]:
+                        - link "J1026-1576" [ref=e373] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1576&BRID=1341542&lang=4
+                      - cell "Senior SAP CML Consultant (m/w/d)" [ref=e374]
+                      - cell "ERP/CRM/Tools" [ref=e375]
+                      - cell "Eschborn, Kaiserslautern" [ref=e376]
+                      - cell "Deutschland" [ref=e377]
+                    - row [ref=e378]:
+                      - cell [ref=e379]:
+                        - link "J1026-1577" [ref=e380] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1577&BRID=1341541&lang=4
+                      - cell "Senior Consultant iBS-BASS (m/w/d)" [ref=e381]
+                      - cell "ERP/CRM/Tools" [ref=e382]
+                      - cell "Eschborn, Kaiserslautern" [ref=e383]
+                      - cell "Deutschland" [ref=e384]
+                    - row [ref=e385]:
+                      - cell [ref=e386]:
+                        - link "J1026-1571" [ref=e387] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1571&BRID=1341507&lang=4
+                      - cell "SAP Consultant Kredit und Hypotheken (m/w/d)" [ref=e388]
+                      - cell "ERP/CRM/Tools" [ref=e389]
+                      - cell "Eschborn, Kaiserslautern" [ref=e390]
+                      - cell "Deutschland" [ref=e391]
+                    - row [ref=e392]:
+                      - cell [ref=e393]:
+                        - link "J1026-1533" [ref=e394] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1533&BRID=1341506&lang=4
+                      - cell "Consultant Trade Finance – Financial Services (m/w/d)" [ref=e395]
+                      - cell "Geschäftsprozessberatung, Strategie und Digitale Transformation" [ref=e396]
+                      - cell "Eschborn" [ref=e397]
+                      - cell "Deutschland" [ref=e398]
+                    - row [ref=e399]:
+                      - cell [ref=e400]:
+                        - link "J1026-1318" [ref=e401] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1318&BRID=1341015&lang=4
+                      - cell "SAP EWM Key User (m/w/d)" [ref=e402]
+                      - cell "ERP/CRM/Tools" [ref=e403]
+                      - cell "Eschborn, Mannheim" [ref=e404]
+                      - cell "Deutschland" [ref=e405]
+                    - row [ref=e406]:
+                      - cell [ref=e407]:
+                        - link "J0926-1708" [ref=e408] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-1708&BRID=1335199&lang=4
+                      - cell "Werkstudent (m/f/d) im Bereich Management- und Cluster Unterstützung" [ref=e409]
+                      - cell "ERP/CRM/Tools" [ref=e410]
+                      - cell "Bremen" [ref=e411]
+                      - cell "Deutschland" [ref=e412]
+                    - row [ref=e413]:
+                      - cell [ref=e414]:
+                        - link "J0726-0055" [ref=e415] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0726-0055&BRID=1312883&lang=4
+                      - cell "SAP BTP Consultant (m/w/d)" [ref=e416]
+                      - cell "ERP/CRM/Tools" [ref=e417]
+                      - cell "Deutschlandweit" [ref=e418]
+                      - cell "Deutschland" [ref=e419]
+                    - row [ref=e420]:
+                      - cell [ref=e421]:
+                        - link "J1225-1090" [ref=e422] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1225-1090&BRID=1255532&lang=4
+                      - cell "Duales Masterstudium Applied Data Science (m/f/d)" [ref=e423]
+                      - cell "Softwareentwicklung / Programmierung" [ref=e424]
+                      - cell "Hamburg, Berlin, Bielefeld, Braunschweig, Bremen, Hannover, Leipzig" [ref=e425]
+                      - cell "Deutschland" [ref=e426]
+                    - row [ref=e427]:
+                      - cell [ref=e428]:
+                        - link "J1026-1075" [ref=e429] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1075&BRID=1340455&lang=4
+                      - 'cell "Duales Bachelor-Studium: Wirtschaftsinformatik mit wählbarem Schwerpunkt - Start September 2027" [ref=e430]'
+                      - cell "Cyber Security" [ref=e431]
+                      - cell "Köln" [ref=e432]
+                      - cell "Deutschland" [ref=e433]
+                    - row [ref=e434]:
+                      - cell [ref=e435]:
+                        - link "J1026-0890" [ref=e436] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-0890&BRID=1340167&lang=4
+                      - cell "Senior Testmanager (m/w/d) – SAP Testing Fokus" [ref=e437]
+                      - cell "Test/Qualitätssicherung" [ref=e438]
+                      - cell "Erfurt, Leipzig, Dresden" [ref=e439]
+                      - cell "Deutschland" [ref=e440]
+                    - row [ref=e441]:
+                      - cell [ref=e442]:
+                        - link "J1026-0889" [ref=e443] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-0889&BRID=1340166&lang=4
+                      - cell "Infra / DevOps Lead - eCommerce (m/w/d)" [ref=e444]
+                      - cell "Infrastruktur/Cloud" [ref=e445]
+                      - cell "Düsseldorf, Köln oder Bochum" [ref=e446]
+                      - cell "Deutschland" [ref=e447]
+                    - row [ref=e448]:
+                      - cell [ref=e449]:
+                        - link "J1026-0891" [ref=e450] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-0891&BRID=1340165&lang=4
+                      - cell "Security & Compliance Officer (m/w/d)" [ref=e451]
+                      - cell "Cyber Security" [ref=e452]
+                      - cell "Düsseldorf, Köln oder Bochum" [ref=e453]
+                      - cell "Deutschland" [ref=e454]
+                    - row [ref=e455]:
+                      - cell [ref=e456]:
+                        - link "J1225-1087" [ref=e457] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1225-1087&BRID=1255528&lang=4
+                      - cell "Duales Masterstudium IT-Management (m/f/d)" [ref=e458]
+                      - cell "Infrastruktur/Cloud" [ref=e459]
+                      - cell "Hamburg, Berlin, Bielefeld, Braunschweig, Bremen, Hannover, Leipzig" [ref=e460]
+                      - cell "Deutschland" [ref=e461]
+                    - row [ref=e462]:
+                      - cell [ref=e463]:
+                        - link "J0926-1806" [ref=e464] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-1806&BRID=1339708&lang=4
+                      - cell "Executive Assistant (m/f/d)" [ref=e465]
+                      - cell "Verwaltung" [ref=e466]
+                      - cell "Hamburg" [ref=e467]
+                      - cell "Deutschland" [ref=e468]
+                    - row [ref=e469]:
+                      - cell [ref=e470]:
+                        - link "J1026-0668" [ref=e471] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-0668&BRID=1339401&lang=4
+                      - cell "Software-Tester (m/w/d) – Schwerpunkt Testautomatisierung" [ref=e472]
+                      - cell "Test/Qualitätssicherung" [ref=e473]
+                      - cell "Köln" [ref=e474]
+                      - cell "Deutschland" [ref=e475]
+                    - row [ref=e476]:
+                      - cell [ref=e477]:
+                        - link "J1225-1245" [ref=e478] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1225-1245&BRID=1255665&lang=4
+                      - cell "Quality Engineer – Test Automation (Transport & Logistics) (m/w/d)" [ref=e479]
+                      - cell "Test/Qualitätssicherung" [ref=e480]
+                      - cell "Eschborn" [ref=e481]
+                      - cell "Deutschland" [ref=e482]
+                    - row [ref=e483]:
+                      - cell [ref=e484]:
+                        - link "J0326-2252" [ref=e485] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0326-2252&BRID=1284549&lang=4
+                      - cell "Senior Space Systems Engineer - End-to-End Space Systems (m/f/d)" [ref=e486]
+                      - cell "Infrastruktur/Cloud" [ref=e487]
+                      - cell "Bochum, Darmstadt" [ref=e488]
+                      - cell "Deutschland" [ref=e489]
+                    - row [ref=e490]:
+                      - cell [ref=e491]:
+                        - link "J1026-0477" [ref=e492] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-0477&BRID=1338990&lang=4
+                      - cell "IT-Systemadministrator / Windows & Virtualization Engineer (m/w/d) – Defence, 100% vor Ort" [ref=e493]
+                      - cell "Infrastruktur/Cloud" [ref=e494]
+                      - cell "Geilenkirchen" [ref=e495]
+                      - cell "Deutschland" [ref=e496]
+                    - row [ref=e497]:
+                      - cell [ref=e498]:
+                        - link "J1026-0474" [ref=e499] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-0474&BRID=1338986&lang=4
+                      - cell "Network Security Engineer / Netzwerkadministrator (m/w/d) – Defence, 100% vor Ort" [ref=e500]
+                      - cell "Infrastruktur/Cloud" [ref=e501]
+                      - cell "Rheinbach" [ref=e502]
+                      - cell "Deutschland" [ref=e503]
+                    - row [ref=e504]:
+                      - cell [ref=e505]:
+                        - link "J1026-0218" [ref=e506] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-0218&BRID=1338209&lang=4
+                      - cell "Vice President Expert (m/w/d) – Digitalisierung & Resilienz in der öffentlichen Verwaltung" [ref=e507]
+                      - cell "Management und Leadership Positionen" [ref=e508]
+                      - cell "Eschborn, Mannheim" [ref=e509]
+                      - cell "Deutschland" [ref=e510]
+                    - row [ref=e511]:
+                      - cell [ref=e512]:
+                        - link "J1026-0044" [ref=e513] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-0044&BRID=1337675&lang=4
+                      - cell "Projektkoordinator / PMO Telekommunikation - IT, Digitalisierung & Infrastruktur (m/w/d)" [ref=e514]
+                      - cell "Projektmanagement" [ref=e515]
+                      - cell "Erfurt, Dresden, Leipzig" [ref=e516]
+                      - cell "Deutschland" [ref=e517]
+                    - row [ref=e518]:
+                      - cell [ref=e519]:
+                        - link "J1026-0041" [ref=e520] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-0041&BRID=1337669&lang=4
+                      - cell "Werkstudent Artificial Intelligence / AI & Data (m/w/d)" [ref=e521]
+                      - cell "Business Analyse (funktional und technisch)" [ref=e522]
+                      - cell "Erfurt, Dresden, Leipzig" [ref=e523]
+                      - cell "Deutschland" [ref=e524]
+                    - row [ref=e525]:
+                      - cell [ref=e526]:
+                        - link "J1026-0039" [ref=e527] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-0039&BRID=1337667&lang=4
+                      - cell "AI / KI Solution Engineer (m/w/d)" [ref=e528]
+                      - cell "Analytics and Emerging Digital Technologies" [ref=e529]
+                      - cell "Erfurt, Dresden, Leipzig" [ref=e530]
+                      - cell "Deutschland" [ref=e531]
+                    - row [ref=e532]:
+                      - cell [ref=e533]:
+                        - link "J1026-0037" [ref=e534] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-0037&BRID=1337665&lang=4
+                      - cell "Machine Learning Operations Engineer (m/w/d)" [ref=e535]
+                      - cell "Analytics and Emerging Digital Technologies" [ref=e536]
+                      - cell "Erfurt, Dresden, Leipzig" [ref=e537]
+                      - cell "Deutschland" [ref=e538]
+                    - row [ref=e539]:
+                      - cell [ref=e540]:
+                        - link "J1026-0035" [ref=e541] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-0035&BRID=1337663&lang=4
+                      - cell "Solution Architect - ServiceNow (w/m/d)" [ref=e542]
+                      - cell "Architektur" [ref=e543]
+                      - cell "Deutschlandweit" [ref=e544]
+                      - cell "Deutschland" [ref=e545]
+                    - row [ref=e546]:
+                      - cell [ref=e547]:
+                        - link "J1026-0033" [ref=e548] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-0033&BRID=1337661&lang=4
+                      - cell "ServiceNow Consultant - GRC / SecOps (m/w/d)" [ref=e549]
+                      - cell "Geschäftsprozessberatung, Strategie und Digitale Transformation" [ref=e550]
+                      - cell "Deutschlandweit" [ref=e551]
+                      - cell "Deutschland" [ref=e552]
+                    - row [ref=e553]:
+                      - cell [ref=e554]:
+                        - link "J1026-0031" [ref=e555] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-0031&BRID=1337658&lang=4
+                      - cell "ServiceNow Consultant ITSM / ITOM / ITAM / HRSD (w/m/d)" [ref=e556]
+                      - cell "Geschäftsprozessberatung, Strategie und Digitale Transformation" [ref=e557]
+                      - cell "Deutschlandweit" [ref=e558]
+                      - cell "Deutschland" [ref=e559]
+                    - row [ref=e560]:
+                      - cell [ref=e561]:
+                        - link "J0126-1852" [ref=e562] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0126-1852&BRID=1264141&lang=4
+                      - cell "Business Analyst Energiewirtschaft (m/w/d)" [ref=e563]
+                      - cell "Geschäftsprozessberatung, Strategie und Digitale Transformation" [ref=e564]
+                      - cell "Leinfelden-Echterdingen (Stuttgart), Karlsruhe, Aalen, München" [ref=e565]
+                      - cell "Deutschland" [ref=e566]
+                    - row [ref=e567]:
+                      - cell [ref=e568]:
+                        - link "J0126-1853" [ref=e569] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0126-1853&BRID=1264143&lang=4
+                      - cell "Senior Business Architekt Energiewirtschaft (m/w/d)" [ref=e570]
+                      - cell "Architektur" [ref=e571]
+                      - cell "Leinfelden-Echterdingen (Stuttgart), Karlsruhe, Zweibrücken, Mannheim, Aalen, München" [ref=e572]
+                      - cell "Deutschland" [ref=e573]
+                    - row [ref=e574]:
+                      - cell [ref=e575]:
+                        - link "J1026-0005" [ref=e576] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-0005&BRID=1337638&lang=4
+                      - cell "Ausbildung 2027 - Fachinformatiker für Systemintegration (m/w/d)" [ref=e577]
+                      - cell "Infrastruktur/Cloud" [ref=e578]
+                      - cell "Bremen" [ref=e579]
+                      - cell "Deutschland" [ref=e580]
+                    - row [ref=e581]:
+                      - cell [ref=e582]:
+                        - link "J0226-0082" [ref=e583] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0226-0082&BRID=1268302&lang=4
+                      - cell "Business Development Manager Mittelstand Baden-Württemberg (m/w/d)" [ref=e584]
+                      - cell "Geschäftsprozessberatung, Strategie und Digitale Transformation" [ref=e585]
+                      - cell "Leinfelden-Echterdingen (Stuttgart), Mannheim, Karlsruhe, Aalen" [ref=e586]
+                      - cell "Deutschland" [ref=e587]
+                    - row [ref=e588]:
+                      - cell [ref=e589]:
+                        - link "J0326-1008" [ref=e590] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0326-1008&BRID=1281212&lang=4
+                      - cell "Business Development Manager Automotive Baden-Württemberg (m/w/d)" [ref=e591]
+                      - cell "Geschäftsprozessberatung, Strategie und Digitale Transformation" [ref=e592]
+                      - cell "Leinfelden-Echterdingen (Stuttgart)" [ref=e593]
+                      - cell "Deutschland" [ref=e594]
+                    - row [ref=e595]:
+                      - cell [ref=e596]:
+                        - link "J1125-1336" [ref=e597] [cursor=pointer]:
+                          - /url: xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1125-1336&BRID=1249486&lang=4
+                      - cell "MS SQL Server Experte (m/w/d)" [ref=e598]
+                      - cell "Infrastruktur/Cloud" [ref=e599]
+                      - cell "Eschborn, Alsfeld, Kassel, Kaiserslautern, Mannheim" [ref=e600]
+                      - cell "Deutschland" [ref=e601]
+                - generic [ref=e602]:
+                  - text: Seite 1 von 5
+                  - link "Weitere Job-Vorschläge" [ref=e603] [cursor=pointer]:
+                    - /url: javascript:gotopage(2)
+          - paragraph [ref=e604]: Das CGI-Recruiting Team steht dir bei Rückfragen oder für ein telefonisches Erstgespräch gerne zur Verfügung. Du erreichst uns unter 06196 / 77 42 420. Wir freuen uns auf deine Bewerbung!
+    - contentinfo [ref=e605]:
+      - generic [ref=e607]:
+        - generic [ref=e610]:
+          - heading "Fragen? Gerne helfen wir weiter." [level=2] [ref=e611]
+          - link "Kontakt" [ref=e613] [cursor=pointer]:
+            - /url: https://www.cgi.com/de/de/kontakt
+        - generic [ref=e616]:
+          - generic [ref=e618]:
+            - img "CGI official logo" [ref=e620]
+            - heading "Insights you can act on" [level=2] [ref=e626]
+            - paragraph [ref=e627]: CGI wurde 1976 gegründet und gehört zu den größten Unternehmen für IT und Business Consulting weltweit. Wir kennen Ihre Branche, handeln ergebnisorientiert und helfen Ihnen so, den ROI zu steigern.
+            - paragraph [ref=e628]: © 2026 CGI Inc.
+          - generic [ref=e629]:
+            - heading "Unternehmen" [level=2] [ref=e630]
+            - navigation [ref=e632]:
+              - heading "Useful links GERMANY" [level=2] [ref=e633]
+              - list [ref=e634]:
+                - listitem [ref=e635]:
+                  - link "Über uns" [ref=e636] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/unternehmen
+                - listitem [ref=e637]:
+                  - link "Verantwortung" [ref=e638] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/verantwortung
+                - listitem [ref=e639]:
+                  - link "Management" [ref=e640] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/management-team-deutschland
+                - listitem [ref=e641]:
+                  - link "Standorte" [ref=e642] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/Lokationen
+                - listitem [ref=e643]:
+                  - link "Allianzen" [ref=e644] [cursor=pointer]:
+                    - /url: https://www.cgi.com/en/alliances
+                - listitem [ref=e645]:
+                  - link "Merger" [ref=e646] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/merger
+          - generic [ref=e647]:
+            - heading "Mediathek" [level=2] [ref=e648]
+            - navigation [ref=e650]:
+              - heading "Library Links GERMANY" [level=2] [ref=e651]
+              - list [ref=e652]:
+                - listitem [ref=e653]:
+                  - link "Aktuelles" [ref=e654] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter
+                - listitem [ref=e655]:
+                  - link "Artikel" [ref=e656] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/articles
+                - listitem [ref=e657]:
+                  - link "Blogs" [ref=e658] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/blogs
+                - listitem [ref=e659]:
+                  - link "Events" [ref=e660] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/events
+                - listitem [ref=e661]:
+                  - link "Podcasts" [ref=e662] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/podcasts
+                - listitem [ref=e663]:
+                  - link "Presse" [ref=e664] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/press-releases
+                - listitem [ref=e665]:
+                  - link "Standpunkt" [ref=e666] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/standpunkte
+          - generic [ref=e667]:
+            - heading "Rechtliches" [level=2] [ref=e668]
+            - navigation [ref=e670]:
+              - heading "Legal GERMANY" [level=2] [ref=e671]
+              - list [ref=e672]:
+                - listitem [ref=e673]:
+                  - link "Beschwerden/Hinweise" [ref=e674] [cursor=pointer]:
+                    - /url: https://app.convercent.com/de-de/Anonymous/IssueIntake/LandingPage/c430ea19-76ad-e911-a96a-000d3ab9f062?_=1571951870663
+                - listitem [ref=e675]:
+                  - link "Compliance" [ref=e676] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/verantwortung/unternehmensfuehrung
+                - listitem [ref=e677]:
+                  - link "Datenschutz" [ref=e678] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/datenschutz
+                - listitem [ref=e679]:
+                  - link "Impressum" [ref=e680] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/impressum
+                - listitem [ref=e681]:
+                  - link "Cookie-Einstellungen" [ref=e682] [cursor=pointer]
+          - generic [ref=e683]:
+            - generic [ref=e687]:
+              - heading "CGI abonnieren" [level=2] [ref=e688]
+              - heading "Wir informieren Sie" [level=3] [ref=e689]
+              - link "Abonnieren" [ref=e690] [cursor=pointer]:
+                - /url: https://www.cgi.com/de/de/content-subscription
+            - generic [ref=e691]:
+              - heading "Folgen Sie uns" [level=2] [ref=e692]
+              - navigation [ref=e694]:
+                - heading "Social Media GERMANY" [level=2] [ref=e695]
+                - generic [ref=e696]:
+                  - list:
+                    - listitem [ref=e697]:
+                      - link " Xing" [ref=e698] [cursor=pointer]:
+                        - /url: https://www.xing.com/companies/cgi
+                    - listitem [ref=e699]:
+                      - link " LinkedIn" [ref=e700] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/cgi/?originalSubdomain=de
+                    - listitem [ref=e701]:
+                      - link " Twitter" [ref=e702] [cursor=pointer]:
+                        - /url: https://twitter.com/cgi_de?lang=de
+                    - listitem [ref=e703]:
+                      - link " Facebook" [ref=e704] [cursor=pointer]:
+                        - /url: https://www.facebook.com/CGIDeutschland/
+                    - listitem [ref=e705]:
+                      - link " Youtube" [ref=e706] [cursor=pointer]:
+                        - /url: https://www.youtube.com/channel/UCGQHK_7t782ivIcar8PIsTw
+  - text: 

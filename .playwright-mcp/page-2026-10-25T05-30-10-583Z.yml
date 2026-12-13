@@ -1,0 +1,132 @@
+- generic [ref=f16e4]:
+  - link "Skip to main content" [ref=f16e5] [cursor=pointer]:
+    - /url: ""
+  - banner [ref=f16e8]:
+    - generic [ref=f16e10]:
+      - link [ref=f16e13] [cursor=pointer]:
+        - /url: https://www.melitta-group.com/de/karriere
+        - img "careers home" [ref=f16e14]
+      - generic [ref=f16e15]:
+        - heading [level=1]
+      - generic [ref=f16e17]:
+        - generic [ref=f16e18]:
+          - button "English" [ref=f16e20] [cursor=pointer]
+          - button "Sign In" [ref=f16e26] [cursor=pointer]
+        - navigation [ref=f16e32]:
+          - button "Careers Home" [ref=f16e33] [cursor=pointer]
+          - button "Search for Jobs" [ref=f16e34] [cursor=pointer]
+  - generic [ref=f16e39]:
+    - generic [ref=f16e40]:
+      - search [ref=f16e41]:
+        - generic [ref=f16e42]:
+          - generic [ref=f16e43]:
+            - textbox "Search" [ref=f16e48]:
+              - /placeholder: Search for jobs or keywords
+              - text: initiativ
+            - button "Reset Search Input" [ref=f16e49] [cursor=pointer]
+          - status [ref=f16e53]
+        - button "Search" [ref=f16e56] [cursor=pointer]
+      - group "Filters" [ref=f16e57]:
+        - button [ref=f16e60] [cursor=pointer]
+        - button [ref=f16e65] [cursor=pointer]
+        - button [ref=f16e70] [cursor=pointer]
+        - button [ref=f16e75] [cursor=pointer]
+      - group "Filters Applied" [ref=f16e80]:
+        - list [ref=f16e82]:
+          - listitem [ref=f16e83]:
+            - 'button "Search: \"initiativ\" clear filter" [ref=f16e84]': "Search: \"initiativ\""
+          - listitem [ref=f16e88]:
+            - button "Clear All (1)" [ref=f16e90] [cursor=pointer]
+    - generic [ref=f16e92]:
+      - alert [ref=f16e93]: Search for Jobs page is loaded
+      - region "Search Results" [ref=f16e94]:
+        - paragraph [ref=f16e95]: 4 JOBS FOUND
+        - list "Page 1 of 1" [ref=f16e96]:
+          - listitem [ref=f16e97]:
+            - heading [level=3] [ref=f16e101]:
+              - link "Category & Shopper Insights Manager (m/w/d)" [ref=f16e102] [cursor=pointer]:
+                - /url: /en-US/recruiting/melittagroup/MelittaCareers/job/DE-Bremen/Category---Shopper-Insights-Manager--m-w-d-_R100730-1?q=initiativ
+            - generic [ref=f16e103]:
+              - generic [ref=f16e111]:
+                - term [ref=f16e112]: locations
+                - definition [ref=f16e113]: DE Bremen
+              - generic [ref=f16e122]:
+                - term [ref=f16e123]: time type
+                - definition [ref=f16e124]: Full time
+            - generic [ref=f16e134]:
+              - term [ref=f16e135]: posted on
+              - definition [ref=f16e136]: Posted Yesterday
+            - list [ref=f16e137]:
+              - listitem [ref=f16e138]: R100730
+          - listitem [ref=f16e139]:
+            - heading [level=3] [ref=f16e143]:
+              - link "Servicetechniker/Mitarbeiter im technischen Kundendienst (m/w/d) deutschlandweit - auch Quereinsteiger willkommen!" [ref=f16e144] [cursor=pointer]:
+                - /url: /en-US/recruiting/melittagroup/MelittaCareers/job/DE-Witten/Servicetechniker-Mitarbeiter-im-technischen-Kundendienst--m-w-d--deutschlandweit---auch-Quereinsteiger-willkommen-_R100724?q=initiativ
+            - generic [ref=f16e145]:
+              - generic [ref=f16e153]:
+                - term [ref=f16e154]: locations
+                - definition [ref=f16e155]: 139 Locations
+              - generic [ref=f16e164]:
+                - term [ref=f16e165]: time type
+                - definition [ref=f16e166]: Full time
+            - generic [ref=f16e176]:
+              - term [ref=f16e177]: posted on
+              - definition [ref=f16e178]: Posted 25 Days Ago
+            - list [ref=f16e179]:
+              - listitem [ref=f16e180]: R100724
+          - listitem [ref=f16e181]:
+            - heading [level=3] [ref=f16e185]:
+              - link "Senior Service Technician" [ref=f16e186] [cursor=pointer]:
+                - /url: /en-US/recruiting/melittagroup/MelittaCareers/job/AU-Alexandria/Senior-Service-Technician_R100597?q=initiativ
+            - generic [ref=f16e187]:
+              - generic [ref=f16e195]:
+                - term [ref=f16e196]: locations
+                - definition [ref=f16e197]: AU Alexandria
+              - generic [ref=f16e206]:
+                - term [ref=f16e207]: time type
+                - definition [ref=f16e208]: Full time
+            - generic [ref=f16e218]:
+              - term [ref=f16e219]: posted on
+              - definition [ref=f16e220]: Posted 30+ Days Ago
+            - list [ref=f16e221]:
+              - listitem [ref=f16e222]: R100597
+          - listitem [ref=f16e223]:
+            - heading [level=3] [ref=f16e227]:
+              - link "Initiativbewerbung / Unsolicited Application (m/w/d)" [ref=f16e228] [cursor=pointer]:
+                - /url: /en-US/recruiting/melittagroup/MelittaCareers/job/Initiativbewerbung---Unsolicited-Application--m-w-d-_R100164?q=initiativ
+            - generic [ref=f16e238]:
+              - term [ref=f16e239]: time type
+              - definition [ref=f16e240]: Full time
+            - generic [ref=f16e250]:
+              - term [ref=f16e251]: posted on
+              - definition [ref=f16e252]: Posted 30+ Days Ago
+            - list [ref=f16e253]:
+              - listitem [ref=f16e254]: R100164
+        - generic [ref=f16e255]:
+          - navigation "pagination" [ref=f16e256]:
+            - list [ref=f16e259]:
+              - listitem [ref=f16e260]:
+                - button "page 1" [ref=f16e261] [cursor=pointer]: "1"
+          - paragraph [ref=f16e263]: 1 - 4 of 4 jobs
+      - generic [ref=f16e267]:
+        - generic [ref=f16e268]:
+          - heading "Welcome" [level=3] [ref=f16e269]
+          - generic [ref=f16e271]:
+            - generic [aria-hidden] [ref=f16e273]:
+              - paragraph [ref=f16e274]: Welcome to Melitta!
+              - paragraph [ref=f16e275]
+              - paragraph [aria-hidden] [ref=f16e276]: You want to make a difference, actively and sustainably shape the world and have the courage to take initiative? Then you are in the right place with us. As a family business in its fourth generation, we offer you a stable, trusting environment and the opportunity to develop yourself within the Melitta Group.
+            - generic [ref=f16e277] [cursor=pointer]
+            - button "Read More" [ref=f16e279] [cursor=pointer]
+        - generic [ref=f16e285]:
+          - heading "About Us" [level=3] [ref=f16e286]
+          - img "Melitta Logo" [ref=f16e287]
+          - generic [ref=f16e289]:
+            - generic [aria-hidden] [ref=f16e291]:
+              - paragraph [ref=f16e292]: Melitta Bentz - not only did she invent the world's first coffee filter, she is also the founder of our family-run company, currently in its fourth generation.
+              - paragraph [aria-hidden] [ref=f16e293]: Our team, which comprises over 6,000 colleagues worldwide, is just as diverse as our brand and product world. Together, we work with enthusiasm and passion to create a world that we can be proud of. You can expect an environment that is based on trust, appreciation and cooperation. We build on colleagues who, with their experience, skills and mindset, continue to drive the innovative spirit of our founder and shape the future of our company.
+              - paragraph [aria-hidden] [ref=f16e294]
+              - paragraph [aria-hidden] [ref=f16e295]: Let's make a difference together - make it happen!
+            - generic [ref=f16e296] [cursor=pointer]
+            - button "Read More" [ref=f16e298] [cursor=pointer]
+  - generic [ref=f16e303]: © 2026 Workday, Inc. All rights reserved.

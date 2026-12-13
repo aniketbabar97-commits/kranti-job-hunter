@@ -135,7 +135,8 @@ def next_jobs(n=1, peek=False):
             continue
         with _locked():  # claim it, so a parallel worker takes the next one
             s = _state()
-            if s.get(_id(kit), {}).get("status") == "working" and _id(kit) not in done:
+            c = s.get(_id(kit), {})
+            if c.get("status") == "working" and c.get("ts", "") >= time.strftime("%Y-%m-%d %H:%M", time.localtime(time.time() - 2700)):
                 continue
             s[_id(kit)] = {"status": "working", "note": "claimed", "ts": time.strftime("%Y-%m-%d %H:%M")}
             _save(s)

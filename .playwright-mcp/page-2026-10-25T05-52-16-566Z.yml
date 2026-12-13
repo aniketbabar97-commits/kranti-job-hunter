@@ -1,0 +1,133 @@
+- generic [ref=f112e3]:
+  - banner [ref=f112e5]:
+    - list "Eingabehilfen" [ref=f112e6]:
+      - listitem [ref=f112e7]:
+        - button "Schrift verkleinern" [ref=f112e8] [cursor=pointer]
+      - listitem [ref=f112e9]:
+        - button "Schrift vergrößern" [ref=f112e10] [cursor=pointer]
+      - listitem [ref=f112e11]:
+        - button "Zum hellen Farbschema wechseln" [ref=f112e12] [cursor=pointer]
+      - listitem [ref=f112e13]:
+        - button "Zum dunklen Farbschema wechseln" [ref=f112e14] [cursor=pointer]
+      - listitem [ref=f112e15]:
+        - button "Zum hellen Hohen Kontrast Farbschema wechseln" [ref=f112e16] [cursor=pointer]
+    - heading "Herzlich willkommen in unserem Bewerbungsportal!" [level=3] [ref=f112e17]
+    - generic [ref=f112e18]: In nur wenigen Schritten können Sie sich bei uns bewerben. Bitte nehmen Sie sich 5 Minuten Zeit, um das Kontaktformular auszufüllen und Ihre Bewerbungsunterlagen hochzuladen. Unmittelbar nach dem Absenden des Formulars erhalten Sie eine Eingangsbestätigung. Wir freuen uns auf Ihre Bewerbung!
+    - heading "Initiativbewerbung (m/w/d)" [level=1] [ref=f112e19]
+  - main [ref=f112e21]:
+    - region "Startseite" [ref=f112e22]:
+      - heading "Datenschutzhinweise" [level=3] [ref=f112e23]
+      - generic [ref=f112e24]:
+        - paragraph [ref=f112e25]: Um mit der Bewerbung fortfahren zu können, müssen Sie die Datenschutzhinweise gelesen haben.
+        - button "Datenschutzhinweise" [ref=f112e28] [cursor=pointer]
+        - generic [ref=f112e30]:
+          - generic [ref=f112e31]:
+            - text: Ich habe die Datenschutzhinweise gelesen und nehme sie zur Kenntnis
+            - generic [ref=f112e32]: (Pflichtfeld)
+          - checkbox "Ich habe die Datenschutzhinweise gelesen und nehme sie zur Kenntnis (Pflichtfeld)" [ref=f112e34]
+    - region "Persönliche Angaben" [ref=f112e35]:
+      - heading "Bewerbung automatisch ausfüllen" [level=3] [ref=f112e36]
+      - generic [ref=f112e37]:
+        - paragraph [ref=f112e38]: Besitzen Sie bereits eine Datei mit Ihrem Lebenslauf, können Sie diesen nutzen, um das Bewerbungsformular soweit möglich automatisch ausfüllen zu lassen.
+        - button "Lebenslauf hochladen" [disabled] [ref=f112e40]
+      - heading "Persönliche Angaben" [level=3] [ref=f112e41]
+      - generic [ref=f112e42]:
+        - generic [ref=f112e43]:
+          - text: Anrede
+          - generic [ref=f112e44]: (Pflichtfeld)
+        - combobox "Anrede (Pflichtfeld)" [disabled] [ref=f112e47]:
+          - option [selected]
+          - option "Herr"
+          - option "Frau"
+          - option "Divers"
+      - generic [ref=f112e48]:
+        - text: Titel
+        - textbox "Titel" [disabled] [ref=f112e50]
+      - generic [ref=f112e51]:
+        - generic [ref=f112e52]:
+          - text: Vorname
+          - generic [ref=f112e53]: (Pflichtfeld)
+        - textbox "Vorname (Pflichtfeld)" [disabled] [ref=f112e55]
+      - generic [ref=f112e56]:
+        - generic [ref=f112e57]:
+          - text: Nachname
+          - generic [ref=f112e58]: (Pflichtfeld)
+        - textbox "Nachname (Pflichtfeld)" [disabled] [ref=f112e60]
+      - generic [ref=f112e61]:
+        - generic [ref=f112e62]:
+          - text: Straße
+          - generic [ref=f112e63]: (Pflichtfeld)
+        - textbox "Straße (Pflichtfeld)" [disabled] [ref=f112e65]
+      - generic [ref=f112e66]:
+        - generic [ref=f112e67]:
+          - text: Hausnummer
+          - generic [ref=f112e68]: (Pflichtfeld)
+        - textbox "Hausnummer (Pflichtfeld)" [disabled] [ref=f112e70]
+      - generic [ref=f112e71]:
+        - generic [ref=f112e72]:
+          - text: Postleitzahl
+          - generic [ref=f112e73]: (Pflichtfeld)
+        - textbox "Postleitzahl (Pflichtfeld)" [disabled] [ref=f112e75]
+      - generic [ref=f112e76]:
+        - generic [ref=f112e77]:
+          - text: Wohnort
+          - generic [ref=f112e78]: (Pflichtfeld)
+        - textbox "Wohnort (Pflichtfeld)" [disabled] [ref=f112e80]
+      - generic [ref=f112e81]:
+        - text: Geburtsdatum
+        - textbox "Geburtsdatum" [disabled] [ref=f112e83]
+      - generic [ref=f112e84]:
+        - generic [ref=f112e85]:
+          - text: Privat Telefon
+          - generic [ref=f112e86]: (Pflichtfeld)
+        - textbox "Privat Telefon (Pflichtfeld)" [disabled] [ref=f112e88]
+      - generic [ref=f112e89]:
+        - text: Soll in diesem Verfahren eine Schwerbehinderung oder Gleichstellung von Ihnen berücksichtigt werden, falls vorhanden?
+        - generic [ref=f112e90]:
+          - combobox "Soll in diesem Verfahren eine Schwerbehinderung oder Gleichstellung von Ihnen berücksichtigt werden, falls vorhanden?" [disabled] [ref=f112e92]:
+            - option [selected]
+            - option "Ja"
+            - option "keine Angabe"
+            - option "Nein"
+          - generic [ref=f112e93]: Falls ja, senden Sie bitte einen Nachweis mit!
+      - generic [ref=f112e94]:
+        - generic [ref=f112e95]:
+          - text: E-Mail
+          - generic [ref=f112e96]: (Pflichtfeld)
+        - textbox "E-Mail (Pflichtfeld)" [disabled] [ref=f112e98]
+      - generic [ref=f112e99]:
+        - generic [ref=f112e100]:
+          - text: Verfügbarkeit ab
+          - generic [ref=f112e101]: (Pflichtfeld)
+        - textbox "Verfügbarkeit ab (Pflichtfeld)" [disabled] [ref=f112e103]
+      - generic [ref=f112e105]:
+        - text: In den Bewerbungspool aufnehmen
+        - generic [ref=f112e106]:
+          - button "Inhalt anzeigen" [disabled] [ref=f112e107]
+          - generic [ref=f112e108]:
+            - checkbox "In den Bewerbungspool aufnehmen" [disabled] [ref=f112e109]
+            - generic [ref=f112e110]: In den Bewerbungspool aufnehmen
+      - generic [ref=f112e111]:
+        - text: "Ihre Wunscharbeitszeit / Woche beträgt:"
+        - textbox "Ihre Wunscharbeitszeit / Woche beträgt:" [disabled] [ref=f112e113]
+    - region "Anhänge" [ref=f112e114]:
+      - heading "Anhänge" [level=3] [ref=f112e115]
+      - paragraph [ref=f112e116]: Um einen ersten Eindruck von Ihnen zu erhalten, können Sie uns hier eine Nachricht hinterlassen und Ihre Bewerbungsunterlagen hochladen.
+      - generic [ref=f112e117]:
+        - text: Nachricht
+        - textbox "Nachricht" [disabled] [ref=f112e119]
+      - generic [ref=f112e120]:
+        - paragraph [ref=f112e121]:
+          - text: Lebenslauf - Keine Dateien angehängt.
+          - generic [ref=f112e122]: (Pflichtfeld)
+        - button "Dateien hochladen" [disabled] [ref=f112e124]
+      - generic [ref=f112e125]:
+        - paragraph [ref=f112e126]: Weiteres - Keine Dateien angehängt.
+        - button "Dateien hochladen" [disabled] [ref=f112e128]
+  - generic [ref=f112e130]:
+    - button "Überprüfen & Abschicken" [disabled] [ref=f112e132]
+    - button "Pausieren" [disabled] [ref=f112e134]
+    - button "Hilfe" [ref=f112e136] [cursor=pointer]
+  - contentinfo [ref=f112e138]:
+    - link "Impressum" [ref=f112e139] [cursor=pointer]:
+      - /url: https://www.hugendubel.de/de/shortcut/impressum

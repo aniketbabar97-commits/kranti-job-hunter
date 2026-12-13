@@ -1,0 +1,300 @@
+- generic [active] [ref=f37e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=f37e2] [cursor=pointer]
+      - link "Accessibility help" [ref=f37e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+  - generic [ref=f37e8]:
+    - search [ref=f37e9]:
+      - generic [ref=f37e11]:
+        - link "Go to Google Home" [ref=f37e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQPHoECAYQBA
+        - generic [ref=f37e22]:
+          - combobox "Search" [ref=f37e24]: Kärcher Karriere Initiativbewerbung Kärcher Karriere Initiativbewerbung
+          - generic [ref=f37e25]:
+            - button "Clear" [ref=f37e29] [cursor=pointer]
+            - generic [ref=f37e34]:
+              - button "Search by voice" [ref=f37e37] [cursor=pointer]
+              - button "Search by image" [ref=f37e42] [cursor=pointer]
+    - generic [ref=f37e45]:
+      - button "Settings" [ref=f37e47] [cursor=pointer]
+      - button "Share" [ref=f37e52] [cursor=pointer]
+      - generic [ref=f37e58]:
+        - button "Google apps" [ref=f37e60] [cursor=pointer]
+        - link "Sign in" [ref=f37e65] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3DK%25C3%25A4rcher%2BKarriere%2BInitiativbewerbung&ec=futura_srp_og_si_72236_p
+  - generic [ref=f37e67]:
+    - navigation [ref=f37e73]:
+      - generic [ref=f37e79]:
+        - list [ref=f37e80]:
+          - listitem [ref=f37e81]:
+            - link "AI Mode" [ref=f37e84] [cursor=pointer]:
+              - /url: /search?q=K%C3%A4rcher+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&udm=50&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2no1YAFtlsByIZaJlK7yr6gIQnNXX16KI5TUYfGThGd0K097pW4Dj3_IIWo33KfHmQNYkgS9X-wU_4gmVK1qshAi-7vKgupr4bF6yF9ZXgFrTHMujoju_kSF4psc2eH9LjSdRmlgSgIeaXw33ZrOYurmmxhGaA&vsint=&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQ2J8OegQIFBAD
+          - listitem [ref=f37e88]:
+            - link "All" [disabled] [ref=f37e89]
+          - listitem [ref=f37e92]:
+            - link "Images" [ref=f37e93] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2no1YAFtlsByIZaJlK7yr6gIQnNXX16KI5TUYfGThGd0K097pW4Dj3_IIWo33KfHmQNYkgS9X-wU_4gmVK1qshAi-7vKgupr4bF6yF9ZXgFrTHMujoju_kSF4psc2eH9LjSdRmlgSgIeaXw33ZrOYurmmxhGaA&q=K%C3%A4rcher+Karriere+Initiativbewerbung&sa=X&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQtKgLegQIFhAB
+          - listitem [ref=f37e96]:
+            - link "Videos" [ref=f37e97] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&udm=vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2no1YAFtlsByIZaJlK7yr6gIQnNXX16KI5TUYfGThGd0K097pW4Dj3_IIWo33KfHmQNYkgS9X-wU_4gmVK1qshAi-7vKgupr4bF6yF9ZXgFrTHMujoju_kSF4psc2eH9LjSdRmlgSgIeaXw33ZrOYurmmxhGaA&q=K%C3%A4rcher+Karriere+Initiativbewerbung&sa=X&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQtKgLegQIGRAB
+          - listitem [ref=f37e100]:
+            - link "Shopping" [ref=f37e101] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&udm=28&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2no1YAFtlsByIZaJlK7yr6gIQnNXX16KI5TUYfGThGd0K097pW4Dj3_IIWo33KfHmQNYkgS9X-wU_4gmVK1qshAi-7vKgupr4bF6yF9ZXgFrTHMujoju_kSF4psc2eH9LjSdRmlgSgIeaXw33ZrOYurmmxhGaA&q=K%C3%A4rcher+Karriere+Initiativbewerbung&ved=1t:220175&ictx=111
+          - listitem [ref=f37e104]:
+            - link "Short videos" [ref=f37e105] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&udm=short_vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2no1YAFtlsByIZaJlK7yr6gIQnNXX16KI5TUYfGThGd0K097pW4Dj3_IIWo33KfHmQNYkgS9X-wU_4gmVK1qshAi-7vKgupr4bF6yF9ZXgFrTHMujoju_kSF4psc2eH9LjSdRmlgSgIeaXw33ZrOYurmmxhGaA&q=K%C3%A4rcher+Karriere+Initiativbewerbung&sa=X&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQs6gLegQIGBAB
+          - listitem [ref=f37e108]:
+            - link "News" [ref=f37e109] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&q=K%C3%A4rcher+Karriere+Initiativbewerbung&tbm=nws&source=lnms&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2no1YAFtlsByIZaJlK7yr6gIQnNXX16KI5TUYfGThGd0K097pW4Dj3_IIWo33KfHmQNYkgS9X-wU_4gmVK1qshAi-7vKgupr4bF6yF9ZXgFrTHMujoju_kSF4psc2eH9LjSdRmlgSgIeaXw33ZrOYurmmxhGaA&sa=X&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQ0pQJegQIFRAB
+          - listitem [ref=f37e112]:
+            - button [ref=f37e113] [cursor=pointer]:
+              - generic "More filters" [ref=f37e114]: More
+        - button "Tools" [ref=f37e121] [cursor=pointer]
+    - heading "Search Results" [level=1] [ref=f37e128]
+    - main [ref=f37e134]:
+      - generic [ref=f37e138]:
+        - generic [ref=f37e141]:
+          - heading "Webergebnisse" [level=2] [ref=f37e142]
+          - generic [ref=f37e143]:
+            - generic [ref=f37e146]:
+              - link "Initiativbewerbung Festanstellung Job Details Kärcher https://careers.kaercher.com › job" [ref=f37e148] [cursor=pointer]:
+                - /url: /goto?url=CAESmQEB6zswFY1MOiP3Abk47NfesjuZyIXmr8m-K8gfQpinwa94fUG-KQtD2-Yxak1zneJqNiw9U_7VWV0-KL-wNPMTyYekzCbU7DdCJAdryrvUcbqUliOW7_Q3zchyVveaUtnZPiGlLBY0LtfEsSya0qUJNXkPSoUMFrOT1od3Z6Q24gsRNgTOO1e-e2W_TktpwMPgbyIZ85ZHxsc
+                - heading "Initiativbewerbung Festanstellung Job Details" [level=3] [ref=f37e149]
+                - generic [ref=f37e155]:
+                  - generic [ref=f37e156]: Kärcher
+                  - generic [ref=f37e158]: https://careers.kaercher.com › job
+              - generic [ref=f37e160]:
+                - generic [ref=f37e161]: ·
+                - link "Translate this page" [ref=f37e162] [cursor=pointer]:
+                  - /url: /goto?url=CAES4wEB6zswFd3Of5ZWbyN42USad7xxMdmCqRPOI8jPlVO_qm9QleadXC1UsIn18878HOGra7g4-IjDFRyxPRxcUDTPH0gA5ypvA_pyurDgJPV5bCF4Rn6hHkfTt43T_cl-vRHK0SGfXkps5m3brJPCipQoiy_vZi0G8CLeXcl3YR0gs7m90fxpjHYhNWKmGS2I3Cvjkh3-aYc32U7XOKwKHdBnK6CL4PVun0bCdq_N-SLb9SDKp_m7v_hIeTkyDTKClVYMjL9XFxkQxCVa8k4W_lVzutmUEPwzJeY96t3ehNTfwpz2lw
+              - button "About this result" [ref=f37e167] [cursor=pointer]
+            - generic [ref=f37e174]:
+              - emphasis [ref=f37e175]: Initiativbewerbung
+              - text: und erzählen Sie uns, wo bei Kärcher Sie. Patricia Beyer | Recruiterin recruiting.center@karcher.com I +49 (0) 7195 14 5440 Winnenden, DE, ...
+        - generic [ref=f37e179]:
+          - generic [ref=f37e182]:
+            - link "Karriere Kärcher https://www.karcher.com › karriere" [ref=f37e184] [cursor=pointer]:
+              - /url: /goto?url=CAESogEB6zswFYIc0dEs0tGcjVwN9tdoklELkPPO1Lf1GY5a8-MMBbOSo0PEVrAv9zqZ1D1HlGA_skPYfBhFbQnOA1dMEVLb-Rz8lpWHekbag7TB6NjVTmH4Bib5dKeLvNPv7ghTua-DqTk-YfG8hBZeT0VYwwU5SXrOc_dNubJ98Y7G2Aq2BNX2mRjOuhBSTRkAOCz2qlO3ZaONAKvNThsfnvDKlS0
+              - heading "Karriere" [level=3] [ref=f37e185]
+              - generic [ref=f37e191]:
+                - generic [ref=f37e192]: Kärcher
+                - generic [ref=f37e194]: https://www.karcher.com › karriere
+            - generic [ref=f37e196]:
+              - generic [ref=f37e197]: ·
+              - link "Translate this page" [ref=f37e198] [cursor=pointer]:
+                - /url: /goto?url=CAESqgEB6zswFSTSrSA858w_H6BysbDTnO_kqxa9IH3KzjwsSkefIaqVyDwjmsWXdckJTQUdTPfG_Hi2sq5k7kiQcwmS0FDZcyvCx1QeqwDIPXUMoG4aDtv82hODi4rObYIOszKk5QQKmSFow5EDoC4cYGsh78MNbGQHu6mP9x-nicqX3QrVMOtEdn_rchDILOHDtMa9hVaATiEDos4EJI8Zh-PSAKEC5Ufx6muXKQ
+            - button "About this result" [ref=f37e203] [cursor=pointer]
+          - generic [ref=f37e209]:
+            - generic [ref=f37e210]:
+              - text: WOW-
+              - emphasis [ref=f37e211]: JOBS
+              - text: · BENEFITS · KULTUR & EINBLICKE · Schulpraktikum · Ausbildung & DH-Studium · Studentische Tätigkeiten · Newsletter-Anmeldebanner.
+            - link "Read more" [ref=f37e212] [cursor=pointer]:
+              - /url: /goto?url=CAES8gIB6zswFb_sLrIooi8CcMkJZOScq6ywQLfTPtdVTSW7XvQxyt98sYvz_f7xD8m3Opc_E9DpKCvtSqm2Wuw-tG_n8p8K0s2Faeke-etUzbdTsGbFkQCeKrND4-JsUrw1Rfr9fDIpihqHKyAJnUw2kVq9jqygPS0ETCVUWc4eH9uKAQRx0I1FLy3Wt-H6eYd8OxEB32FoG4MQCmfWUBG1rgUHioIWFZMsC2MXWYG2F2CwK14OmZJxwWjecHjWpVG2K8C_eG0CPrsSETEb82uq7DdIDlXFV_85SQRy3aMvkW2Q62LXtamg0BZoXUyLiWe_G36iG11TM0VxBzi_TtpL71zs_-qBUz7t9fpCjmXxFdio-1mZ5FXCnWDMz6e8DVCtQt-As-SQu9Cb-pVRtWXp4mRQJkC85QYgqwnEDpSR4hufgmzyVYxIRHDJTQvLDw90d8K3Az7EB40RDLWVSOqVVK0EYnv4bz6qTBYq42Op9F30KyEP
+        - generic [ref=f37e216]:
+          - generic [ref=f37e219]:
+            - link "Jobs at Kärcher Kärcher https://careers.kaercher.com" [ref=f37e221] [cursor=pointer]:
+              - /url: /goto?url=CAESWAHrOzAVA4MNYjU0dYt21X5fu-Y4BcFzZR1dL5gIKEon1VlVT8UqaykBB5TzjiLVEjEX8-nYl6IS8_hQEWzq_MpTkljnJYEmWwJwIcQJOvWMQalNNk3WztQ
+              - heading "Jobs at Kärcher" [level=3] [ref=f37e222]
+              - generic [ref=f37e228]:
+                - generic [ref=f37e229]: Kärcher
+                - generic [ref=f37e231]: https://careers.kaercher.com
+            - button "About this result" [ref=f37e237] [cursor=pointer]
+          - generic [ref=f37e244]:
+            - emphasis [ref=f37e245]: Apply online for jobs at Kärcher
+            - text: . Follow this link to reach our Job Search page to search for available jobs. Kärcher SE & Co.
+          - generic [ref=f37e247]:
+            - text: "Missing: Initiativbewerbung ‎| Show results with:"
+            - link "Initiativbewerbung" [ref=f37e248] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&q=K%C3%A4rcher+Karriere+%22Initiativbewerbung%22&sa=X&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQ5t4CegQIIRAB
+        - generic [ref=f37e252]:
+          - generic [ref=f37e255]:
+            - link "Initiativbewerbung Stellendetails | Alfred Kärcher SE & Co. ... Kärcher https://careers.kaercher.com › job" [ref=f37e257] [cursor=pointer]:
+              - /url: /goto?url=CAESjAEB6zswFcuw8d5hNYyk6GPdFmHvPPpC-FCB1I4wPgNN2kzIE2mxvjGNsPXAKrH5KIH5vZgac4VCs6PUhD2cQJ2UDED4xfRHYcTKMZk1ZeeKkAx2u4WqVHgeEYQ-jBV-uoA6w3pEMy-Dc45Egkk7lkodJhWYcmx1XSobZbXEvhU62FAobzstYFLxCNwmQw
+              - heading "Initiativbewerbung Stellendetails | Alfred Kärcher SE & Co. ..." [level=3] [ref=f37e258]
+              - generic [ref=f37e264]:
+                - generic [ref=f37e265]: Kärcher
+                - generic [ref=f37e267]: https://careers.kaercher.com › job
+            - generic [ref=f37e269]:
+              - generic [ref=f37e270]: ·
+              - link "Translate this page" [ref=f37e271] [cursor=pointer]:
+                - /url: /goto?url=CAES2gEB6zswFXVIRg7s_ZZmVXLSN4iifyoSFGjscpCF6vpqbQEEyOKpZOfAMAUUrm9VEm0Ci9Ofc_F0DZUvYPOtmCmtC0frbqpWS3ntSVj0h1Dgl3omqsrT6CFHnv4KOBdw78nH8Xg1lA7J2mpWfA5iySz3LaLawvYgfhXbG8XdgjfQLqOMzRIkJ3dr8Bt-Cq-aGtiyMwOEzRWQksXJjztTHLm4ojN-xbA1bAASCyvoNBwfLzC1A7IdELo-NRzATooqIwfELmI-l_CN9pxaNcjssKPAv6iK3slI9ad47g
+            - button "About this result" [ref=f37e276] [cursor=pointer]
+          - generic [ref=f37e283]:
+            - text: Dällikon
+            - emphasis [ref=f37e284]: Initiativbewerbung
+            - text: ", 8108. Job Level Alle Tätigkeitsbereich Alle Land/Region Alle."
+            - emphasis [ref=f37e285]: Initiativbewerbung
+            - text: Dällikon, CH, 8108. Abteilungen Fach- & Fü ...
+        - generic [ref=f37e289]:
+          - generic [ref=f37e292]:
+            - link "Initiativbewerbung für Kärcher in Österreich Stellendetails Kärcher https://careers.kaercher.com › job" [ref=f37e294] [cursor=pointer]:
+              - /url: /goto?url=CAESrAEB6zswFVGsFMmYP8bnYQTuI2MuDgQ-oKx2Yx2lRkdltoUjUsuX4GWlR4ir--apt0WiMNKS9YD7iChlYTEpWfjGRAn5KKEAL4SK1iKghaHFWl_R-HYz4WlEfm3-TZ_1Js2cKuOD-pQucEyyAID05n7YtdMZ_K00OPdU5EZEnldnFYyFKEtWXLVhyj1SRbegHK5G2E9FcA4qZv5xg2eqVbTkilSSxjKWdXkkh_oX
+              - heading "Initiativbewerbung für Kärcher in Österreich Stellendetails" [level=3] [ref=f37e295]
+              - generic [ref=f37e301]:
+                - generic [ref=f37e302]: Kärcher
+                - generic [ref=f37e304]: https://careers.kaercher.com › job
+            - generic [ref=f37e306]:
+              - generic [ref=f37e307]: ·
+              - link "Translate this page" [ref=f37e308] [cursor=pointer]:
+                - /url: /goto?url=CAESggIB6zswFdHi8WCPFVd2-OUaIRpKulxMW5aVNCdii44giMf2D482uWY4fIRHGjt6ULAHuRlfqOHDNTLUq6qfpXDyXnKP_Tc-rSelpEsBYSSufRfq-8_FVJQZwp0m9hdPU9vF_EbmI10TxTbvshmRmv3HZKwQeC40jFhQUFsdwsu1e08ei2sRjDivEBQDdx2RT_vzh_4aCmnPoAh3wx2MKxJQs_daVCILR2r254vB1Jk4gsgwlQnw_R6wJqO2WLWXjlFMuniIfxz4xOEVPb8tebtO2MvVhO_rqg6B39l5fYV6nbzcfXz68KJQJ8MOQxmBmzAcZly208CEmtEmA9-AQZvkEso
+            - button "About this result" [ref=f37e313] [cursor=pointer]
+          - generic [ref=f37e319]:
+            - text: Flexible Arbeitszeiten und für viele Positionen die Möglichkeit zu Home Office und Mobile Working im Ausland; Zusätzliche freie Tage, z.B. am Geburtstag und ...
+            - link "Read more" [ref=f37e320] [cursor=pointer]:
+              - /url: /goto?url=CAESzwEB6zswFRiugye3sInD6oNzqd7aJ0yIuUUzzRKenMiGu-Durupbyy5c_yRuXDeJvtfnmjZL9Ax_VnXvUWmjlIMVHHgjlBBUBhwykns6ApwU7pFqE3rHFibDrZKsWDw6QDiSgII5kYBNKfSGT7qVLVB3KOWNIbXRmxP1_A9D2h2MSTPal4HK79xv3CXet430o4dDnMb5FzefEIdmnwYQnKM9rMgmRrqNXHej6470-8pS8VgNXQCDF9layh8ewEgcipUtMVNjATWHl4ZXeQ7la1Q
+        - generic [ref=f37e331]:
+          - heading "Searching Thinking a little longer" [level=2] [ref=f37e335]:
+            - generic [ref=f37e336]:
+              - generic [ref=f37e337]: Searching
+              - generic [ref=f37e347]: Thinking a little longer
+          - progressbar "Generating" [ref=f37e350]
+        - generic [ref=f37e403]:
+          - heading "Webergebnisse" [level=2] [ref=f37e404]
+          - generic [ref=f37e405]:
+            - generic [ref=f37e408]:
+              - link "Unsere Stellenangebote Kärcher Futuretech https://www.karcher-futuretech.com › ..." [ref=f37e410] [cursor=pointer]:
+                - /url: /goto?url=CAESmQEB6zswFX3VjcSAeG3lERX-Wjb3RA-GSfEW_6Oec1o887s6vDoSjStW1jGRnOpsU3kcKJWtmDMcE2pA6NAAPDHQMZqxkHDAHcSI1IE196Y6tSleeT1chKHcchdz_bY4YaU9D_UHrx71nNYclTda-4ZteEUm02EhJoevE8Co5vbUw5pryRFUhiqfyjkX4DXFjQ9MZzovWD3SNIg
+                - heading "Unsere Stellenangebote" [level=3] [ref=f37e411]
+                - generic [ref=f37e417]:
+                  - generic [ref=f37e418]: Kärcher Futuretech
+                  - generic [ref=f37e420]: https://www.karcher-futuretech.com › ...
+              - generic [ref=f37e422]:
+                - generic [ref=f37e423]: ·
+                - link "Translate this page" [ref=f37e424] [cursor=pointer]:
+                  - /url: /goto?url=CAES4wEB6zswFd-OiXvwJKfdKl9USVHd5jHtQySUqaQMgGoWK9lWDKv2i5uSdFljwB7h6hgwJePaWzGU8t1_Bl36sfUz3_xV1APrRJYfyCCvZpb0Vs6Ra42lqs6zZTPHcXpGCq9EXoZk6lt2m4Cl8sKXxvWS_MXem7_y2lKWZRIfONvvJefBQ5psuq0v1NHJs5cfKt2F6xaDNaTtOxWdgCR49a3bFPynxAEtQTCg4V2tR7Rwf1LvOV5ru2nXY9GZNyyRjVScs9ylzpL-zzTXBGqAxTfYt12nBVZFU3D_9AmbqRbS_ZQPVg
+              - button "About this result" [ref=f37e429] [cursor=pointer]
+            - generic [ref=f37e436]:
+              - text: In unserem Karriereportal finden Sie die aktuellsten Jobangebote.
+              - emphasis [ref=f37e437]: Initiativbewerbung
+              - text: ". Kärcher Futuretech GmbH. Service-Hotline Telefon: +49 7195 1433 00"
+        - generic [ref=f37e441]:
+          - generic [ref=f37e444]:
+            - link "Careers | Kärcher India Kärcher https://www.kaercher.com › Home › Inside Kärcher" [ref=f37e446] [cursor=pointer]:
+              - /url: /goto?url=CAEScwHrOzAVWqJn__Br7I9jsD5YNH-nXFxDMOO5aejn-EuVoRMC87COxoInE5ERAKfzY8z_tqobauczGBux0nZBROTjV8qGzNDmLdfiWNRI6A51O-WDClFqWlbMyH6iS3jU45LZdm9biBM4AC4yuqPkzqW2QIU
+              - heading "Careers | Kärcher India" [level=3] [ref=f37e447]
+              - generic [ref=f37e453]:
+                - generic [ref=f37e454]: Kärcher
+                - generic [ref=f37e456]: https://www.kaercher.com › Home › Inside Kärcher
+            - button "About this result" [ref=f37e462] [cursor=pointer]
+          - generic [ref=f37e469]:
+            - emphasis [ref=f37e470]: Kärcher is the world&#39;s leading solution provider for cleaning and maintenance
+            - text: with products and services for leisure, household, trade and industry. ...
+          - generic [ref=f37e472]:
+            - text: "Missing: Initiativbewerbung ‎| Show results with:"
+            - link "Initiativbewerbung" [ref=f37e473] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&q=K%C3%A4rcher+Karriere+%22Initiativbewerbung%22&sa=X&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQ5t4CegQITRAB
+        - generic [ref=f37e477]:
+          - generic [ref=f37e480]:
+            - link "Studentische Tätigkeiten Kärcher https://www.karcher.com › karriere" [ref=f37e482] [cursor=pointer]:
+              - /url: /goto?url=CAESvQEB6zswFW0mwCDp0H6aV0YJUDOdLwb9ZB_8cM3Jpa_vFrFitqfeLHuUA-tmn2iS9A3MdibEZiUkHaywoxbu5_37v3x6Tu5qRkUJ3SHZRisZ815bUOLXitibOKUdj2RaxTq2rxZgMcWp8TrlmVVQJZ6Di8c3j0_WchQRDL4qqzpB6FkTpyCP0on536Kp_WLu8M7rS7AY4DqSjpVkFHzi8L29xP_iFpKLKxR3Q_dsBuKuPKmHyE0eK45xddT2LnQ
+              - heading "Studentische Tätigkeiten" [level=3] [ref=f37e483]
+              - generic [ref=f37e489]:
+                - generic [ref=f37e490]: Kärcher
+                - generic [ref=f37e492]: https://www.karcher.com › karriere
+            - generic [ref=f37e494]:
+              - generic [ref=f37e495]: ·
+              - link "Translate this page" [ref=f37e496] [cursor=pointer]:
+                - /url: /goto?url=CAESxQEB6zswFfgL_MdIpLiMkgnBPWDnL0F146jJc8wJfKBpgAksBozlLV33InHiXsQloL12y5cy_y2JlZRpSORY18JU-0qyRMpkum6WYRWkPY9AFiCVhvL3T8XSo0YUfBHiI73qBpqZwXwNTRc97Lrh7Ju-9UMy2FYD8D49chrIRcaw8PTNgLaJqny-NCXrK2BBexm65TgEvAAUll8cLUdxMUYaiXE5c-0JiKsEG65tuo6F5cfUInNYxYke8kziKTy9HnY38SIN2g
+            - button "About this result" [ref=f37e501] [cursor=pointer]
+          - generic [ref=f37e508]:
+            - text: Mach dir die Welt, wie sie dir gefällt – wir freuen uns über deine
+            - emphasis [ref=f37e509]: Initiativbewerbung
+            - text: und deine außergewöhnlichen Ideen.
+            - emphasis [ref=f37e510]: KÄRCHER
+            - text: Unternehmen
+            - emphasis [ref=f37e511]: Karriere
+            - text: ...
+        - generic [ref=f37e515]:
+          - generic [ref=f37e518]:
+            - link "Alfred Kärcher GmbH (Österreich) Kärcher https://careers.kaercher.com › Alfre..." [ref=f37e520] [cursor=pointer]:
+              - /url: /goto?url=CAESkgEB6zswFWPpMj-C98OKq3uJn-ICXSCLZqdGHLIVazp12cHCDIAdYJDWynMBO49a1asNIysM--n29K2NMNEPG2LcRXaQc-90Z6i-3Hv8CyC7IaeVCYgV2odHmR03-H3aQxfWqHOvxYrOz8yo56eNppEz8-NHVT2Uw1clhbQa4Ikb0-n_etu1IHIP8FeFXOG8tQUJPQ
+              - heading "Alfred Kärcher GmbH (Österreich)" [level=3] [ref=f37e521]
+              - generic [ref=f37e527]:
+                - generic [ref=f37e528]: Kärcher
+                - generic [ref=f37e530]: https://careers.kaercher.com › Alfre...
+            - generic [ref=f37e532]:
+              - generic [ref=f37e533]: ·
+              - link "Translate this page" [ref=f37e534] [cursor=pointer]:
+                - /url: /goto?url=CAES6AEB6zswFTw1cPpDjutb2MfiP1w59g_T7vtlWi9ifvNOE0wackkQoAh4YLEhsPlMr7m3HO4Bioq-Sk1lLfCkG03Yh6gSjzOC_TeSPLEZe0BZgax8dVApz3sKn9UJIo-Kjns5D1BW00Wb4NHRAGoiD0Xh07lgGt6_XKSBdIbpT0AyMyiWDm0UoA3XzrdvQQ0b4eIBxe_wTc7LQzs4GI_ZnKBSWvIFoY6yko3QTCukFJUbNJmiW5WX3ThcA1WW_F-rFYS87F00b2pHwy6whcYqJPQH5_H-jwLSU9m9ZsEEiPxAhwx-fJELPoOT
+            - button "About this result" [ref=f37e539] [cursor=pointer]
+          - generic [ref=f37e545]:
+            - generic [ref=f37e546]:
+              - text: Together towards a clean world.
+              - emphasis [ref=f37e547]: Starten Sie Ihre Karriere jetzt
+              - text: und werden Sie Teil des WOW-Teams von Kärcher Österreich! · Initiativbewerbung.
+            - link "Read more" [ref=f37e548] [cursor=pointer]:
+              - /url: /goto?url=CAESlQIB6zswFefkeSH0Py43mLDra6xyGo_G51iEKc1yIe4wf2VyS2MSkOnI0ssPUYOgcCbYyWLEo3XmsdcE9QywGSJJFyZXeBYD4coyaVvU0dr3zr70VIzJgRHuavl7meMzVSL9iHfZyfgiF_BVf4HwFT7CKuh7CrCGCRQDeMtCwK7wrftnFFHSV4zcyaWhXV0lBF0HLOOvtQ8L9ES7WjVb1KDcs9dIrGLmR2ZTK5Jyjyrz4Yels5-uW1wQPlUlpOSHf0cYTxSINFR5o2A-POk23wmtvT5Ufaa3AIU_3Q_P-NktcEWcFc9fdp4hS5jIeb4haJ8rsTiHlrYbSzCfWxY36IwyCgVCYnCW4tsgxlNXXfwaIbkZgdps
+      - generic [ref=f37e550]:
+        - generic [ref=f37e555]:
+          - heading "People also search for" [level=2] [ref=f37e557]
+          - generic [ref=f37e559]:
+            - generic [ref=f37e560]:
+              - link "Kärcher karriere initiativbewerbung contact number" [ref=f37e564] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&q=K%C3%A4rcher+karriere+initiativbewerbung+contact+number&sa=X&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQ1QJ6BAg1EAE
+              - link "Kärcher karriere initiativbewerbung login" [ref=f37e578] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&q=K%C3%A4rcher+karriere+initiativbewerbung+login&sa=X&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQ1QJ6BAg2EAE
+              - link "Initiativbewerbung Kärcher Winnenden" [ref=f37e592] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&q=Initiativbewerbung+K%C3%A4rcher+Winnenden&sa=X&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQ1QJ6BAg-EAE
+              - link "Kärcher Winnenden Karriere" [ref=f37e606] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&q=K%C3%A4rcher+Winnenden+Karriere&sa=X&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQ1QJ6BAhCEAE
+            - generic [ref=f37e617]:
+              - link "Kärcher Jobs Deutschland" [ref=f37e621] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&q=K%C3%A4rcher+Jobs+Deutschland&sa=X&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQ1QJ6BAhAEAE
+              - link "Kärcher Karriere login" [ref=f37e635] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&q=K%C3%A4rcher+Karriere+login&sa=X&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQ1QJ6BAg_EAE
+              - link "Kärcher Obersontheim Jobs" [ref=f37e649] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&q=K%C3%A4rcher+Obersontheim+Jobs&sa=X&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQ1QJ6BAg7EAE
+              - link "STIHL Karriere" [ref=f37e663] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&q=STIHL+Karriere&sa=X&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQ1QJ6BAg3EAE
+        - navigation [ref=f37e674]:
+          - heading "Page navigation" [level=1] [ref=f37e675]
+          - text: "1"
+          - link "Page 2" [ref=f37e678] [cursor=pointer]:
+            - /url: /search?q=K%C3%A4rcher+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&ei=B5bdaoL6LbqZseMP663CuA0&start=10&sa=N&sstk=AS6-VmIe7xh8avucPuqPljVmwfNtyxYpXzrfm7zSCHAJFEmISUcI8t5imppW6x_8OHCHT_fiP9_hTh4pFN_-IDVj5X2Og95fJT7faA&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQ8tMDegQIMhAE
+            - text: "2"
+          - link "Page 3" [ref=f37e680] [cursor=pointer]:
+            - /url: /search?q=K%C3%A4rcher+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&ei=B5bdaoL6LbqZseMP663CuA0&start=20&sa=N&sstk=AS6-VmIe7xh8avucPuqPljVmwfNtyxYpXzrfm7zSCHAJFEmISUcI8t5imppW6x_8OHCHT_fiP9_hTh4pFN_-IDVj5X2Og95fJT7faA&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQ8tMDegQIMhAG
+            - text: "3"
+          - link "Page 4" [ref=f37e682] [cursor=pointer]:
+            - /url: /search?q=K%C3%A4rcher+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&ei=B5bdaoL6LbqZseMP663CuA0&start=30&sa=N&sstk=AS6-VmIe7xh8avucPuqPljVmwfNtyxYpXzrfm7zSCHAJFEmISUcI8t5imppW6x_8OHCHT_fiP9_hTh4pFN_-IDVj5X2Og95fJT7faA&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQ8tMDegQIMhAI
+            - text: "4"
+          - link "Page 5" [ref=f37e684] [cursor=pointer]:
+            - /url: /search?q=K%C3%A4rcher+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&ei=B5bdaoL6LbqZseMP663CuA0&start=40&sa=N&sstk=AS6-VmIe7xh8avucPuqPljVmwfNtyxYpXzrfm7zSCHAJFEmISUcI8t5imppW6x_8OHCHT_fiP9_hTh4pFN_-IDVj5X2Og95fJT7faA&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQ8tMDegQIMhAK
+            - text: "5"
+          - link "Page 6" [ref=f37e686] [cursor=pointer]:
+            - /url: /search?q=K%C3%A4rcher+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&ei=B5bdaoL6LbqZseMP663CuA0&start=50&sa=N&sstk=AS6-VmIe7xh8avucPuqPljVmwfNtyxYpXzrfm7zSCHAJFEmISUcI8t5imppW6x_8OHCHT_fiP9_hTh4pFN_-IDVj5X2Og95fJT7faA&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQ8tMDegQIMhAM
+            - text: "6"
+          - link "Page 7" [ref=f37e688] [cursor=pointer]:
+            - /url: /search?q=K%C3%A4rcher+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&ei=B5bdaoL6LbqZseMP663CuA0&start=60&sa=N&sstk=AS6-VmIe7xh8avucPuqPljVmwfNtyxYpXzrfm7zSCHAJFEmISUcI8t5imppW6x_8OHCHT_fiP9_hTh4pFN_-IDVj5X2Og95fJT7faA&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQ8tMDegQIMhAO
+            - text: "7"
+          - link "Page 8" [ref=f37e690] [cursor=pointer]:
+            - /url: /search?q=K%C3%A4rcher+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&ei=B5bdaoL6LbqZseMP663CuA0&start=70&sa=N&sstk=AS6-VmIe7xh8avucPuqPljVmwfNtyxYpXzrfm7zSCHAJFEmISUcI8t5imppW6x_8OHCHT_fiP9_hTh4pFN_-IDVj5X2Og95fJT7faA&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQ8tMDegQIMhAQ
+            - text: "8"
+          - heading [level=2] [ref=f37e692]:
+            - link "Next" [ref=f37e693] [cursor=pointer]:
+              - /url: /search?q=K%C3%A4rcher+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntwHYOfCFBVnmql7qeMT18Zyk5L6g:1792906759759&ei=B5bdaoL6LbqZseMP663CuA0&start=10&sa=N&sstk=AS6-VmIe7xh8avucPuqPljVmwfNtyxYpXzrfm7zSCHAJFEmISUcI8t5imppW6x_8OHCHT_fiP9_hTh4pFN_-IDVj5X2Og95fJT7faA&ved=2ahUKEwjCmZ-UutSXAxW6TGwGHeuWENcQ8NMDegQIMhAS
+      - navigation
+    - contentinfo [ref=f37e696]:
+      - heading "Footer links" [level=1] [ref=f37e697]
+      - generic [ref=f37e701]:
+        - generic [ref=f37e703]:
+          - text: India
+          - generic [ref=f37e705]:
+            - button "Konappana Agrahara, Karnataka - Based on your past activity" [ref=f37e707] [cursor=pointer]:
+              - generic [ref=f37e708]: Konappana Agrahara, Karnataka
+              - generic [ref=f37e710]:
+                - text: "-"
+                - generic [ref=f37e711]: Based on your past activity
+            - text: "-"
+            - button "Update location" [ref=f37e713] [cursor=pointer]
+        - generic [ref=f37e716]:
+          - link "Help" [ref=f37e717] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1
+          - link "Send feedback" [ref=f37e718] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy" [ref=f37e719] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+          - link "Terms" [ref=f37e720] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en-IN&fg=1

@@ -1,0 +1,58 @@
+- generic [ref=f55e3]:
+  - generic [ref=f55e4]:
+    - banner [ref=f55e5]:
+      - generic:
+        - link "Skip to main content":
+          - /url: "#skipContent"
+      - navigation "Header" [ref=f55e6]:
+        - generic [ref=f55e13]:
+          - link [ref=f55e16] [cursor=pointer]:
+            - /url: https://careers.kaercher.com/
+          - list [ref=f55e21]:
+            - listitem
+            - listitem [ref=f55e22]:
+              - link "Employee Login" [ref=f55e24] [cursor=pointer]:
+                - /url: "#"
+    - main [ref=f55e27]:
+      - generic [ref=f55e28]:
+        - region "Skip to Main Content"
+        - generic [ref=f55e30]:
+          - alert [ref=f55e32]:
+            - generic [ref=f55e33]: Invalid email address or password. Please re-enter your login info.
+            - generic [ref=f55e36]:
+              - definition [ref=f55e37]: 
+              - definition [ref=f55e38]:
+                - strong [ref=f55e40]: Invalid email address or password. Please re-enter your login info.
+          - region "Career Opportunities:Sign In" [ref=f55e43]:
+            - generic [ref=f55e45]:
+              - 'heading "Career Opportunities: Sign In" [level=1] [ref=f55e47]'
+              - generic [ref=f55e50]:
+                - generic [ref=f55e51]:
+                  - heading "Already have an account?" [level=2] [ref=f55e52]
+                  - paragraph [ref=f55e53]: Enter your email address and password (Credentials are case sensitive).
+                  - generic [ref=f55e54]: "*indicates a required field."
+                - generic "Required" [ref=f55e55]: Email Address:*
+                - textbox "Email Address:" [ref=f55e56]
+                - generic "Required" [ref=f55e57]: Password:*
+                - generic [ref=f55e58]:
+                  - textbox "Password:" [ref=f55e59]
+                  - button "Show" [ref=f55e60] [cursor=pointer]
+                - button "Sign In" [ref=f55e63] [cursor=pointer]
+                - link "Forgot your password?" [ref=f55e65] [cursor=pointer]:
+                  - /url: /career?company=C0001089410P&site=&lang=en_US&requestParams=7YaDzdPkqx2SWMpYQ9bd%2b%2fzPz1R42m1R3UpCQRCeNFNTSgm66xXk%2bHPIQxclgiYUCGI3XZzWcyZd%0d%0a2XaPu2MaQU9UDxE9QV32AtFF79BqQR5sYRZ2vm9nvm%2fm8QtSRkNxzG5ZaUpclE6ZGZ2zKJV%2bf37Z%0d%0av3pNQqIF20KxsMUCUroDWRppNCMlwnl0fAKLk59l7F2wkSPYNJxwqmHv8mxZVTA5LPVIczk8enq7%0d%0a%2bPg8uG8nAOaRpW8QAEEmEBwldcLpBB4g%2bZPPjNXAVGY4ICgGTCNq32Z8jROfx4ipaq1e9QhyRgWc%0d%0aiUYUibsYfs2EQYvb710eoeASV%2fGttlJDYQk7gdIaBSOupB8Xkyu79Zp3WHE917VEbjqSUEsm%2bgb1%0d%0af83SgbqJmPwTkiDINx3HKTt1r1Z2umvP7K9JaVbr7S48M2uJB0tddryLecZaovT7PYKC3cmsIVBT%0d%0aUyMjDNd1zb8BfKSJKg%3d%3d&login_ns=forgot_pwd&career_ns=job%5fapplication&career_job_req_id=34839&jobPipeline=Google&clientId=jobs2web&navBarLevel=JOB%5fSEARCH&_s.crb=kaRB7AphIDh53oz3qMjkgaoOtvymkuWWF4PfhLWfAmk%3d
+                - paragraph
+                - heading "Not a registered user yet?" [level=2] [ref=f55e66]
+                - generic [ref=f55e67]:
+                  - link "Create an account" [ref=f55e68] [cursor=pointer]:
+                    - /url: /career?company=C0001089410P&site=&lang=en_US&requestParams=7YaDzdPkqx2SWMpYQ9bd%2b%2fzPz1R42m1R3UpCQRCeNFNTSgm66xXk%2bHPIQxclgiYUCGI3XZzWcyZd%0d%0a2XaPu2MaQU9UDxE9QV32AtFF79BqQR5sYRZ2vm9nvm%2fm8QtSRkNxzG5ZaUpclE6ZGZ2zKJV%2bf37Z%0d%0av3pNQqIF20KxsMUCUroDWRppNCMlwnl0fAKLk59l7F2wkSPYNJxwqmHv8mxZVTA5LPVIczk8enq7%0d%0a%2bPg8uG8nAOaRpW8QAEEmEBwldcLpBB4g%2bZPPjNXAVGY4ICgGTCNq32Z8jROfx4ipaq1e9QhyRgWc%0d%0aiUYUibsYfs2EQYvb710eoeASV%2fGttlJDYQk7gdIaBSOupB8Xkyu79Zp3WHE917VEbjqSUEsm%2bgb1%0d%0af83SgbqJmPwTkiDINx3HKTt1r1Z2umvP7K9JaVbr7S48M2uJB0tddryLecZaovT7PYKC3cmsIVBT%0d%0aUyMjDNd1zb8BfKSJKg%3d%3d&login_ns=register&career_ns=job%5fapplication&career_job_req_id=34839&jobPipeline=Google&clientId=jobs2web&navBarLevel=JOB%5fSEARCH&_s.crb=kaRB7AphIDh53oz3qMjkgaoOtvymkuWWF4PfhLWfAmk%3d
+                  - text: to apply for our career opportunities.
+                  - paragraph
+  - contentinfo [ref=f55e71]:
+    - list [ref=f55e75]:
+      - listitem [ref=f55e76]:
+        - link "Data Privacy" [ref=f55e77] [cursor=pointer]:
+          - /url: https://careers.kaercher.com/content/Data-Privacy-EN/?locale=en_US
+      - listitem [ref=f55e78]:
+        - link "Imprint" [ref=f55e79] [cursor=pointer]:
+          - /url: https://careers.kaercher.com/content/Imprint/?locale=de_DE
+    - paragraph [ref=f55e82]: © 2026 Alfred Kärcher SE & Co. KG

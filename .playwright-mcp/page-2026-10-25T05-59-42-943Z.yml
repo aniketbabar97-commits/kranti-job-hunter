@@ -1,0 +1,76 @@
+- generic [ref=e9]:
+  - img "Passion for HR" [ref=e10]
+  - generic [ref=e11]:
+    - heading "Initiativbewerbung" [level=1] [ref=e17]
+    - generic [ref=e21]:
+      - heading "Bereits registriert?" [level=2] [ref=e24]
+      - button "Einloggen" [ref=e26] [cursor=pointer]
+  - generic [ref=e29]:
+    - generic [ref=e33]:
+      - heading "Geberit e-Recruiting" [level=2] [ref=e35]
+      - generic [ref=e37]:
+        - paragraph [ref=e38]: "Schnell und einfach bewerben:"
+        - list [ref=e39]:
+          - listitem [ref=e40]: Lebenslauf, Anschreiben und weitere Dokumente hochladen
+          - listitem [ref=e41]: Persönliche Daten eingeben und überprüfen
+          - listitem [ref=e42]: Bewerbung abschicken, automatisch wird ein Profil für dich erstellt
+        - paragraph [ref=e43]: Wir freuen uns auf deine Bewerbung!
+    - generic [ref=e47]:
+      - generic [ref=e48]:
+        - generic [ref=e49]: "1"
+        - generic [ref=e51]: 1. Dokumente hochladen
+      - generic [ref=e53]:
+        - generic [ref=e54]: "2"
+        - generic [ref=e56]: 2. Überprüfen
+      - generic [ref=e58]:
+        - generic [ref=e59]: "3"
+        - generic [ref=e61]: 3. Versendet
+    - generic [ref=e67]:
+      - generic [ref=e68]:
+        - generic [ref=e114]:
+          - generic [ref=e115]:
+            - generic [ref=e116]:
+              - text: Füge bitte deinen
+              - strong [ref=e117]: Lebenslauf
+              - paragraph [ref=e118]
+              - text: und optional dein Anschreiben sowie weitere Dokumente hinzu. Bitte gib an, welche Dateien du hochgeladen hast und fahre fort mit "weiter".
+            - button "Dateien hochladen" [ref=e119] [cursor=pointer]
+          - list [ref=e122]:
+            - listitem [ref=e123]:
+              - generic [ref=e124]:
+                - text: 
+                - generic [ref=e125]:
+                  - generic [ref=e126]: CV_Kranti_Chavan.pdf
+                  - generic [ref=e128]:
+                    - generic [ref=e129]:
+                      - button "Anschreiben" [disabled] [ref=e131]
+                      - button "Lebenslauf" [pressed] [ref=e135] [cursor=pointer]
+                      - button "Sonstiges" [ref=e139] [cursor=pointer]
+                    - button "Entfernen" [ref=e143] [cursor=pointer]:
+                      - generic [ref=e144]:
+                        - generic [aria-hidden] [ref=e145]: 
+                        - generic [ref=e146]: Entfernen
+            - listitem [ref=e147]:
+              - generic [ref=e148]:
+                - text: 
+                - generic [ref=e149]:
+                  - generic [ref=e150]: Anschreiben_Kranti_Chavan.pdf
+                  - generic [ref=e152]:
+                    - generic [ref=e153]:
+                      - button "Anschreiben" [active] [pressed] [ref=e155] [cursor=pointer]
+                      - button "Lebenslauf" [disabled] [ref=e159]
+                      - button "Sonstiges" [ref=e163] [cursor=pointer]
+                    - button "Entfernen" [ref=e167] [cursor=pointer]:
+                      - generic [ref=e168]:
+                        - generic [aria-hidden] [ref=e169]: 
+                        - generic [ref=e170]: Entfernen
+        - button "Dokumente hinzufügen" [ref=e175] [cursor=pointer]:
+          - generic [ref=e176]:
+            - generic [aria-hidden] [ref=e177]: 
+            - generic [ref=e178]: Dokumente hinzufügen
+      - button "Weiter" [ref=e91] [cursor=pointer]
+      - generic [ref=e94]:
+        - generic [ref=e96]: "Folgende Dokumenttypen können verwendet werden: pdf,gif,jpg,jpeg,bmp,doc,docx."
+        - generic [ref=e98]: Die Gesamtgrösse darf maximal 10 MB betragen.
+        - link "Datenschutzhinweise" [ref=e101] [cursor=pointer]:
+          - /url: https://jobs.geberit.com/content/Datenschutz/?locale=de_DE

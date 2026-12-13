@@ -1,0 +1,16 @@
+[    2231ms] [LOG]  Initializing Smart Data Protector @ https://privacy-proxy.usercentrics.eu/latest/uc-block.bundle.js:0
+[    3018ms] [LOG] TypeError: e.setAttribute is not a function
+    at Utils.addEventListener (https://jpzd5dg6o0.kameleoon.eu/engine.js:1:63384)
+    at Object.addEventListener (https://jpzd5dg6o0.kameleoon.eu/engine.js:1:35896)
+    at common (kameleoonActionJavaScriptCode-346618.js:2:545)
+    at eval (kameleoonActionJavaScriptCode-346618.js:2:672)
+    at eval (kameleoonActionJavaScriptCode-346618.js:3:3)
+    at eval (<anonymous>)
+    at Utils.runProtectedScript (https://jpzd5dg6o0.kameleoon.eu/engine.js:1:61931)
+    at Actions.process (https://jpzd5dg6o0.kameleoon.eu/engine.js:1:98856)
+    at Actions.processAllActions (https://jpzd5dg6o0.kameleoon.eu/engine.js:1:99457)
+    at Runtime.setup (https://jpzd5dg6o0.kameleoon.eu/engine.js:1:45241) @ https://jpzd5dg6o0.kameleoon.eu/engine.js:0
+[    3969ms] [LOG] Call to dtrum.enable() had no effect since RUM JavaScript agent was already enabled or opt-in mode was not active! @ https://shop.berner.eu/de-de/ruxitagentjs_ICA7NQVfgqrux_10345260810170330.js:176
+[    4475ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://shop.berner.eu/de-de/ajax/cookieconsent:0
+[    4573ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://shop.berner.eu/de-de/ajax/productcomparison/fill:0
+[    4645ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://shop.berner.eu/de-de/ajax/datalayer/productimpression:0

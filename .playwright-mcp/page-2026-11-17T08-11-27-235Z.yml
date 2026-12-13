@@ -1,0 +1,107 @@
+- generic [ref=f49e1]:
+  - main [ref=f49e3]:
+    - generic [ref=f49e5]:
+      - heading "Ooops! Seems like you have ended up in vacuum." [level=1] [ref=f49e7]
+      - img "picture of the lettering 404" [ref=f49e10]
+      - generic [ref=f49e11]:
+        - paragraph [ref=f49e12]:
+          - text: It seems this page is no longer available, or the URL is incorrect.
+          - generic [ref=f49e13]: Don't worry, we can suction you out of this!
+        - list [ref=f49e15]:
+          - listitem [ref=f49e16]:
+            - text: ■
+            - link "Contact us" [ref=f49e17] [cursor=pointer]:
+              - /url: https://www.pfeiffervacuum.com/contact/
+            - text: via your preferred channel
+          - listitem [ref=f49e18]:
+            - text: ■ Use our
+            - link "site search" [ref=f49e19] [cursor=pointer]:
+              - /url: https://www.pfeiffervacuum.com/search/?query=
+          - listitem [ref=f49e20]: "■ Or visit our most popular pages:"
+        - paragraph
+    - generic [ref=f49e23]:
+      - heading [level=2]
+      - generic [ref=f49e24]:
+        - link "Homepage " [ref=f49e26] [cursor=pointer]:
+          - /url: https://www.pfeiffervacuum.com/
+          - paragraph [ref=f49e27]: Homepage
+          - generic [ref=f49e28]: 
+        - link "Product Finder " [ref=f49e30] [cursor=pointer]:
+          - /url: https://www.pfeiffervacuum.com/products/product-finder/
+          - paragraph [ref=f49e31]: Product Finder
+          - generic [ref=f49e32]: 
+        - link "Product portfolio " [ref=f49e34] [cursor=pointer]:
+          - /url: https://www.pfeiffervacuum.com/products/product-portfolio/
+          - paragraph [ref=f49e35]: Product portfolio
+          - generic [ref=f49e36]: 
+        - link "Turbopumps " [ref=f49e38] [cursor=pointer]:
+          - /url: https://www.pfeiffervacuum.com/products/vacuum-pumps/turbomolecular/turbomolecular-technology/
+          - paragraph [ref=f49e39]: Turbopumps
+          - generic [ref=f49e40]: 
+        - link "Leak detectors " [ref=f49e42] [cursor=pointer]:
+          - /url: https://www.pfeiffervacuum.com/products/leak-detectors/leak-detector-technology/
+          - paragraph [ref=f49e43]: Leak detectors
+          - generic [ref=f49e44]: 
+        - link "Vacuum valves " [ref=f49e46] [cursor=pointer]:
+          - /url: https://www.pfeiffervacuum.com/products/vacuum-valves/
+          - paragraph [ref=f49e47]: Vacuum valves
+          - generic [ref=f49e48]: 
+        - link "Service " [ref=f49e50] [cursor=pointer]:
+          - /url: https://www.pfeiffervacuum.com/service/service-portfolio/
+          - paragraph [ref=f49e51]: Service
+          - generic [ref=f49e52]: 
+    - generic [ref=f49e55]:
+      - link "Privacy policy " [ref=f49e56] [cursor=pointer]:
+        - /url: https://www.pfeiffervacuum.com/privacy-policy/
+        - text: Privacy policy
+        - generic [ref=f49e57]: 
+      - link "Legal notice " [ref=f49e58] [cursor=pointer]:
+        - /url: https://www.pfeiffervacuum.com/legal-notice/
+        - text: Legal notice
+        - generic [ref=f49e59]: 
+    - generic [ref=f49e61]:
+      - generic [ref=f49e64]:
+        - paragraph [ref=f49e65]: How can we assist you?
+        - paragraph [ref=f49e66]: We would be pleased to help you.
+        - link "Contact us " [ref=f49e68] [cursor=pointer]:
+          - /url: https://www.pfeiffervacuum.com/contact/
+          - generic [ref=f49e69]: Contact us
+          - generic [ref=f49e70]: 
+      - img "pvweb_12_11_telefon_operator_767x430_v2" [ref=f49e72]
+  - complementary [active]:
+    - group "Consent Management Platform Interface":
+      - dialog "Privacy Settings" [ref=f49e75]:
+        - generic [ref=f49e77]:
+          - button "Select language" [ref=f49e79] [cursor=pointer]
+          - img "Company logo Pfeiffer Vacuum+Fab Solutions" [ref=f49e80]
+          - generic [ref=f49e81]:
+            - heading "Privacy Settings" [level=2] [ref=f49e82]
+            - generic: Our website uses cookies and technologies to provide you with convenient functions, ensure the security of our website, display optimized content, perform analyses to measure reach, and display ads from relevant networks. We explain details on the use and, if applicable, the transfer of data in our "Privacy policy". You can agree to the use of your data for the above-mentioned purposes in their entirety, decide on each purpose individually or reject everything. You can change your decision at any time via the "Privacy settings" link at the bottom of the website.
+          - navigation "Header including language selection and external links" [ref=f49e83]:
+            - link "Open Data Protection" [ref=f49e84] [cursor=pointer]:
+              - /url: https://www.pfeiffervacuum.com/global/en/privacy-policy/
+              - text: Data Protection
+            - link "Open Legal Notice" [ref=f49e85] [cursor=pointer]:
+              - /url: https://www.pfeiffervacuum.com/global/en/legal-notice
+              - text: Legal Notice
+            - button "Manage preferences" [ref=f49e86] [cursor=pointer]
+          - generic [ref=f49e87]:
+            - generic [ref=f49e88] [cursor=pointer]:
+              - generic: Marketing
+              - switch "Marketing" [ref=f49e89]
+            - generic [ref=f49e90] [cursor=pointer]:
+              - generic: Functional
+              - switch "Functional" [ref=f49e91]
+            - generic [aria-hidden] [ref=f49e92]:
+              - generic: Essential
+              - switch [checked] [disabled] [aria-hidden] [ref=f49e93]
+            - generic [ref=f49e94] [cursor=pointer]:
+              - generic: Analysis
+              - switch "Analysis" [ref=f49e95]
+        - generic [ref=f49e96]:
+          - generic [ref=f49e98]:
+            - button "Save settings" [ref=f49e99] [cursor=pointer]
+            - button "Reject all cookies" [ref=f49e100] [cursor=pointer]
+            - button "Accept all cookies" [ref=f49e101] [cursor=pointer]
+          - link "Powered by Usercentrics Consent Management" [ref=f49e103] [cursor=pointer]:
+            - /url: https://usercentrics.com/consent-management-platform-powered-by-usercentrics/?utm_source=banner_uc&utm_medium=referral&utm_content=v3

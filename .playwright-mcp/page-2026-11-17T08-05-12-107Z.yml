@@ -1,0 +1,1382 @@
+- generic [ref=f44e1]:
+  - generic [ref=f44e4]:
+    - img "Konecranes Logo" [ref=f44e6]
+    - generic [ref=f44e7]:
+      - paragraph [ref=f44e8]: AI Engineer, SAP Commerce
+      - paragraph [ref=f44e9]:
+        - generic "Location" [ref=f44e10]
+        - text: Flexible, Poland
+  - generic [ref=f44e16]:
+    - generic:
+      - generic:
+        - generic [ref=f44e20]:
+          - banner:
+            - heading "AI Engineer, SAP Commerce" [level=1] [ref=f44e21]
+          - main [ref=f44e22]:
+            - generic [ref=f44e23]:
+              - generic [ref=f44e24]:
+                - generic [ref=f44e26]:
+                  - heading "Easy Apply" [level=3] [ref=f44e28]
+                  - paragraph [ref=f44e30]:
+                    - generic: Choose an option to autocomplete your application. You can still fill your profile manually.
+                  - generic [ref=f44e31]:
+                    - generic [ref=f44e35]:
+                      - generic [ref=f44e37]:
+                        - generic [ref=f44e38]:
+                          - generic [ref=f44e39]: Choose a file
+                          - generic [ref=f44e40]: or drop it here
+                        - button "Choose a file or drop it here" [ref=f44e41] [cursor=pointer]
+                        - generic [ref=f44e42]: 10MB size limit
+                      - generic:
+                        - paragraph
+                    - generic [ref=f44e43]:
+                      - separator [ref=f44e45]
+                      - paragraph [ref=f44e47]:
+                        - generic: or
+                      - separator [ref=f44e49]
+                    - generic [ref=f44e52]:
+                      - iframe [ref=f44e254]:
+                        - main [ref=f47e2]:
+                          - button "Apply With LinkedIn" [ref=f47e3] [cursor=pointer]
+                      - button "Apply With Indeed" [ref=f44e57] [cursor=pointer]
+                - generic [ref=f44e59]:
+                  - heading "Personal information" [level=3] [ref=f44e61]
+                  - paragraph [ref=f44e63]:
+                    - generic: Fields marked with * are required.
+                  - generic [ref=f44e64]:
+                    - generic [ref=f44e69]:
+                      - generic: First name*
+                      - textbox "First name" [ref=f44e77]:
+                        - /placeholder: ""
+                        - text: Kranti
+                      - generic [ref=f44e78]:
+                        - paragraph
+                    - generic [ref=f44e83]:
+                      - generic: Last name*
+                      - textbox "Last name" [ref=f44e91]:
+                        - /placeholder: ""
+                        - text: Chavan
+                      - generic [ref=f44e92]:
+                        - paragraph
+                  - generic [ref=f44e93]:
+                    - generic [ref=f44e98]:
+                      - generic: Email*
+                      - textbox "Email" [ref=f44e106]:
+                        - /placeholder: ""
+                        - text: krantichavan198@gmail.com
+                      - generic [ref=f44e107]:
+                        - paragraph
+                    - generic [ref=f44e112]:
+                      - generic: Confirm your email*
+                      - textbox "Confirm your email" [ref=f44e120]:
+                        - /placeholder: ""
+                        - text: krantichavan198@gmail.com
+                      - generic [ref=f44e121]:
+                        - paragraph
+                  - generic [ref=f44e122]:
+                    - generic [ref=f44e129]:
+                      - generic:
+                        - status [ref=f44e130]
+                        - generic [ref=f44e132]:
+                          - generic [ref=f44e134]:
+                            - generic [ref=f44e137]:
+                              - generic: City*
+                              - combobox "City" [ref=f44e145]: Karlsruhe, Baden-Wurttemberg, Germany
+                            - button "Clear City value" [ref=f44e297] [cursor=pointer]
+                          - generic: Karlsruhe, Baden-Wurttemberg, Germany
+                          - generic: Cannot find your city? Click here to fill in manually
+                          - status [ref=f44e152]
+                      - generic [ref=f44e153]:
+                        - paragraph
+                    - generic [ref=f44e160]:
+                      - generic: Phone number*
+                      - group "Phone number" [ref=f44e166]:
+                        - generic [ref=f44e168]:
+                          - generic [ref=f44e172]:
+                            - generic [ref=f44e174]:
+                              - combobox "Country code" [expanded] [ref=f44e176] [cursor=pointer]:
+                                - generic [ref=f44e179]:
+                                  - img "Poland" [ref=f44e181]
+                                  - paragraph [ref=f44e183]:
+                                    - generic: "+48"
+                              - generic [ref=f44e302]:
+                                - generic:
+                                  - combobox "Search by country/region or code" [expanded] [ref=f44e305]
+                                  - listbox [ref=f44e310]:
+                                    - generic:
+                                      - option "Afghanistan +93" [ref=f44e313] [cursor=pointer]:
+                                        - paragraph [ref=f44e315]:
+                                          - generic [ref=f44e316]:
+                                            - generic [ref=f44e318]: Afghanistan
+                                            - generic [ref=f44e319]: "+93"
+                                      - option "Åland Islands +358" [ref=f44e322] [cursor=pointer]:
+                                        - paragraph [ref=f44e324]:
+                                          - generic [ref=f44e325]:
+                                            - generic [ref=f44e327]: Åland Islands
+                                            - generic [ref=f44e328]: "+358"
+                                      - option "Albania +355" [ref=f44e331] [cursor=pointer]:
+                                        - paragraph [ref=f44e333]:
+                                          - generic [ref=f44e334]:
+                                            - generic [ref=f44e336]: Albania
+                                            - generic [ref=f44e337]: "+355"
+                                      - option "Algeria +213" [ref=f44e340] [cursor=pointer]:
+                                        - paragraph [ref=f44e342]:
+                                          - generic [ref=f44e343]:
+                                            - generic [ref=f44e345]: Algeria
+                                            - generic [ref=f44e346]: "+213"
+                                      - option "American Samoa +1" [ref=f44e349] [cursor=pointer]:
+                                        - paragraph [ref=f44e351]:
+                                          - generic [ref=f44e352]:
+                                            - generic [ref=f44e354]: American Samoa
+                                            - generic [ref=f44e355]: "+1"
+                                      - option "Andorra +376" [ref=f44e358] [cursor=pointer]:
+                                        - paragraph [ref=f44e360]:
+                                          - generic [ref=f44e361]:
+                                            - generic [ref=f44e363]: Andorra
+                                            - generic [ref=f44e364]: "+376"
+                                      - option "Angola +244" [ref=f44e367] [cursor=pointer]:
+                                        - paragraph [ref=f44e369]:
+                                          - generic [ref=f44e370]:
+                                            - generic [ref=f44e372]: Angola
+                                            - generic [ref=f44e373]: "+244"
+                                      - option "Anguilla +1" [ref=f44e376] [cursor=pointer]:
+                                        - paragraph [ref=f44e378]:
+                                          - generic [ref=f44e379]:
+                                            - generic [ref=f44e381]: Anguilla
+                                            - generic [ref=f44e382]: "+1"
+                                      - option "Antigua & Barbuda +1" [ref=f44e385] [cursor=pointer]:
+                                        - paragraph [ref=f44e387]:
+                                          - generic [ref=f44e388]:
+                                            - generic [ref=f44e390]: Antigua & Barbuda
+                                            - generic [ref=f44e391]: "+1"
+                                      - option "Argentina +54" [ref=f44e394] [cursor=pointer]:
+                                        - paragraph [ref=f44e396]:
+                                          - generic [ref=f44e397]:
+                                            - generic [ref=f44e399]: Argentina
+                                            - generic [ref=f44e400]: "+54"
+                                      - option "Armenia +374" [ref=f44e403] [cursor=pointer]:
+                                        - paragraph [ref=f44e405]:
+                                          - generic [ref=f44e406]:
+                                            - generic [ref=f44e408]: Armenia
+                                            - generic [ref=f44e409]: "+374"
+                                      - option "Aruba +297" [ref=f44e412] [cursor=pointer]:
+                                        - paragraph [ref=f44e414]:
+                                          - generic [ref=f44e415]:
+                                            - generic [ref=f44e417]: Aruba
+                                            - generic [ref=f44e418]: "+297"
+                                      - option "Ascension Island +247" [ref=f44e421] [cursor=pointer]:
+                                        - paragraph [ref=f44e423]:
+                                          - generic [ref=f44e424]:
+                                            - generic [ref=f44e426]: Ascension Island
+                                            - generic [ref=f44e427]: "+247"
+                                      - option "Australia +61" [ref=f44e430] [cursor=pointer]:
+                                        - paragraph [ref=f44e432]:
+                                          - generic [ref=f44e433]:
+                                            - generic [ref=f44e435]: Australia
+                                            - generic [ref=f44e436]: "+61"
+                                      - option "Austria +43" [ref=f44e439] [cursor=pointer]:
+                                        - paragraph [ref=f44e441]:
+                                          - generic [ref=f44e442]:
+                                            - generic [ref=f44e444]: Austria
+                                            - generic [ref=f44e445]: "+43"
+                                      - option "Azerbaijan +994" [ref=f44e448] [cursor=pointer]:
+                                        - paragraph [ref=f44e450]:
+                                          - generic [ref=f44e451]:
+                                            - generic [ref=f44e453]: Azerbaijan
+                                            - generic [ref=f44e454]: "+994"
+                                      - option "Bahamas +1" [ref=f44e457] [cursor=pointer]:
+                                        - paragraph [ref=f44e459]:
+                                          - generic [ref=f44e460]:
+                                            - generic [ref=f44e462]: Bahamas
+                                            - generic [ref=f44e463]: "+1"
+                                      - option "Bahrain +973" [ref=f44e466] [cursor=pointer]:
+                                        - paragraph [ref=f44e468]:
+                                          - generic [ref=f44e469]:
+                                            - generic [ref=f44e471]: Bahrain
+                                            - generic [ref=f44e472]: "+973"
+                                      - option "Bangladesh +880" [ref=f44e475] [cursor=pointer]:
+                                        - paragraph [ref=f44e477]:
+                                          - generic [ref=f44e478]:
+                                            - generic [ref=f44e480]: Bangladesh
+                                            - generic [ref=f44e481]: "+880"
+                                      - option "Barbados +1" [ref=f44e484] [cursor=pointer]:
+                                        - paragraph [ref=f44e486]:
+                                          - generic [ref=f44e487]:
+                                            - generic [ref=f44e489]: Barbados
+                                            - generic [ref=f44e490]: "+1"
+                                      - option "Belarus +375" [ref=f44e493] [cursor=pointer]:
+                                        - paragraph [ref=f44e495]:
+                                          - generic [ref=f44e496]:
+                                            - generic [ref=f44e498]: Belarus
+                                            - generic [ref=f44e499]: "+375"
+                                      - option "Belgium +32" [ref=f44e502] [cursor=pointer]:
+                                        - paragraph [ref=f44e504]:
+                                          - generic [ref=f44e505]:
+                                            - generic [ref=f44e507]: Belgium
+                                            - generic [ref=f44e508]: "+32"
+                                      - option "Belize +501" [ref=f44e511] [cursor=pointer]:
+                                        - paragraph [ref=f44e513]:
+                                          - generic [ref=f44e514]:
+                                            - generic [ref=f44e516]: Belize
+                                            - generic [ref=f44e517]: "+501"
+                                      - option "Benin +229" [ref=f44e520] [cursor=pointer]:
+                                        - paragraph [ref=f44e522]:
+                                          - generic [ref=f44e523]:
+                                            - generic [ref=f44e525]: Benin
+                                            - generic [ref=f44e526]: "+229"
+                                      - option "Bermuda +1" [ref=f44e529] [cursor=pointer]:
+                                        - paragraph [ref=f44e531]:
+                                          - generic [ref=f44e532]:
+                                            - generic [ref=f44e534]: Bermuda
+                                            - generic [ref=f44e535]: "+1"
+                                      - option "Bhutan +975" [ref=f44e538] [cursor=pointer]:
+                                        - paragraph [ref=f44e540]:
+                                          - generic [ref=f44e541]:
+                                            - generic [ref=f44e543]: Bhutan
+                                            - generic [ref=f44e544]: "+975"
+                                      - option "Bolivia +591" [ref=f44e547] [cursor=pointer]:
+                                        - paragraph [ref=f44e549]:
+                                          - generic [ref=f44e550]:
+                                            - generic [ref=f44e552]: Bolivia
+                                            - generic [ref=f44e553]: "+591"
+                                      - option "Bosnia & Herzegovina +387" [ref=f44e556] [cursor=pointer]:
+                                        - paragraph [ref=f44e558]:
+                                          - generic [ref=f44e559]:
+                                            - generic [ref=f44e561]: Bosnia & Herzegovina
+                                            - generic [ref=f44e562]: "+387"
+                                      - option "Botswana +267" [ref=f44e565] [cursor=pointer]:
+                                        - paragraph [ref=f44e567]:
+                                          - generic [ref=f44e568]:
+                                            - generic [ref=f44e570]: Botswana
+                                            - generic [ref=f44e571]: "+267"
+                                      - option "Brazil +55" [ref=f44e574] [cursor=pointer]:
+                                        - paragraph [ref=f44e576]:
+                                          - generic [ref=f44e577]:
+                                            - generic [ref=f44e579]: Brazil
+                                            - generic [ref=f44e580]: "+55"
+                                      - option "British Indian Ocean Territory +246" [ref=f44e583] [cursor=pointer]:
+                                        - paragraph [ref=f44e585]:
+                                          - generic [ref=f44e586]:
+                                            - generic [ref=f44e588]: British Indian Ocean Territory
+                                            - generic [ref=f44e589]: "+246"
+                                      - option "British Virgin Islands +1" [ref=f44e592] [cursor=pointer]:
+                                        - paragraph [ref=f44e594]:
+                                          - generic [ref=f44e595]:
+                                            - generic [ref=f44e597]: British Virgin Islands
+                                            - generic [ref=f44e598]: "+1"
+                                      - option "Brunei +673" [ref=f44e601] [cursor=pointer]:
+                                        - paragraph [ref=f44e603]:
+                                          - generic [ref=f44e604]:
+                                            - generic [ref=f44e606]: Brunei
+                                            - generic [ref=f44e607]: "+673"
+                                      - option "Bulgaria +359" [ref=f44e610] [cursor=pointer]:
+                                        - paragraph [ref=f44e612]:
+                                          - generic [ref=f44e613]:
+                                            - generic [ref=f44e615]: Bulgaria
+                                            - generic [ref=f44e616]: "+359"
+                                      - option "Burkina Faso +226" [ref=f44e619] [cursor=pointer]:
+                                        - paragraph [ref=f44e621]:
+                                          - generic [ref=f44e622]:
+                                            - generic [ref=f44e624]: Burkina Faso
+                                            - generic [ref=f44e625]: "+226"
+                                      - option "Burundi +257" [ref=f44e628] [cursor=pointer]:
+                                        - paragraph [ref=f44e630]:
+                                          - generic [ref=f44e631]:
+                                            - generic [ref=f44e633]: Burundi
+                                            - generic [ref=f44e634]: "+257"
+                                      - option "Cambodia +855" [ref=f44e637] [cursor=pointer]:
+                                        - paragraph [ref=f44e639]:
+                                          - generic [ref=f44e640]:
+                                            - generic [ref=f44e642]: Cambodia
+                                            - generic [ref=f44e643]: "+855"
+                                      - option "Cameroon +237" [ref=f44e646] [cursor=pointer]:
+                                        - paragraph [ref=f44e648]:
+                                          - generic [ref=f44e649]:
+                                            - generic [ref=f44e651]: Cameroon
+                                            - generic [ref=f44e652]: "+237"
+                                      - option "Canada +1" [ref=f44e655] [cursor=pointer]:
+                                        - paragraph [ref=f44e657]:
+                                          - generic [ref=f44e658]:
+                                            - generic [ref=f44e660]: Canada
+                                            - generic [ref=f44e661]: "+1"
+                                      - option "Cape Verde +238" [ref=f44e664] [cursor=pointer]:
+                                        - paragraph [ref=f44e666]:
+                                          - generic [ref=f44e667]:
+                                            - generic [ref=f44e669]: Cape Verde
+                                            - generic [ref=f44e670]: "+238"
+                                      - option "Caribbean Netherlands +599" [ref=f44e673] [cursor=pointer]:
+                                        - paragraph [ref=f44e675]:
+                                          - generic [ref=f44e676]:
+                                            - generic [ref=f44e678]: Caribbean Netherlands
+                                            - generic [ref=f44e679]: "+599"
+                                      - option "Cayman Islands +1" [ref=f44e682] [cursor=pointer]:
+                                        - paragraph [ref=f44e684]:
+                                          - generic [ref=f44e685]:
+                                            - generic [ref=f44e687]: Cayman Islands
+                                            - generic [ref=f44e688]: "+1"
+                                      - option "Central African Republic +236" [ref=f44e691] [cursor=pointer]:
+                                        - paragraph [ref=f44e693]:
+                                          - generic [ref=f44e694]:
+                                            - generic [ref=f44e696]: Central African Republic
+                                            - generic [ref=f44e697]: "+236"
+                                      - option "Chad +235" [ref=f44e700] [cursor=pointer]:
+                                        - paragraph [ref=f44e702]:
+                                          - generic [ref=f44e703]:
+                                            - generic [ref=f44e705]: Chad
+                                            - generic [ref=f44e706]: "+235"
+                                      - option "Chile +56" [ref=f44e709] [cursor=pointer]:
+                                        - paragraph [ref=f44e711]:
+                                          - generic [ref=f44e712]:
+                                            - generic [ref=f44e714]: Chile
+                                            - generic [ref=f44e715]: "+56"
+                                      - option "China +86" [ref=f44e718] [cursor=pointer]:
+                                        - paragraph [ref=f44e720]:
+                                          - generic [ref=f44e721]:
+                                            - generic [ref=f44e723]: China
+                                            - generic [ref=f44e724]: "+86"
+                                      - option "Christmas Island +61" [ref=f44e727] [cursor=pointer]:
+                                        - paragraph [ref=f44e729]:
+                                          - generic [ref=f44e730]:
+                                            - generic [ref=f44e732]: Christmas Island
+                                            - generic [ref=f44e733]: "+61"
+                                      - option "Cocos (Keeling) Islands +61" [ref=f44e736] [cursor=pointer]:
+                                        - paragraph [ref=f44e738]:
+                                          - generic [ref=f44e739]:
+                                            - generic [ref=f44e741]: Cocos (Keeling) Islands
+                                            - generic [ref=f44e742]: "+61"
+                                      - option "Colombia +57" [ref=f44e745] [cursor=pointer]:
+                                        - paragraph [ref=f44e747]:
+                                          - generic [ref=f44e748]:
+                                            - generic [ref=f44e750]: Colombia
+                                            - generic [ref=f44e751]: "+57"
+                                      - option "Comoros +269" [ref=f44e754] [cursor=pointer]:
+                                        - paragraph [ref=f44e756]:
+                                          - generic [ref=f44e757]:
+                                            - generic [ref=f44e759]: Comoros
+                                            - generic [ref=f44e760]: "+269"
+                                      - option "Congo - Brazzaville +242" [ref=f44e763] [cursor=pointer]:
+                                        - paragraph [ref=f44e765]:
+                                          - generic [ref=f44e766]:
+                                            - generic [ref=f44e768]: Congo - Brazzaville
+                                            - generic [ref=f44e769]: "+242"
+                                      - option "Congo - Kinshasa +243" [ref=f44e772] [cursor=pointer]:
+                                        - paragraph [ref=f44e774]:
+                                          - generic [ref=f44e775]:
+                                            - generic [ref=f44e777]: Congo - Kinshasa
+                                            - generic [ref=f44e778]: "+243"
+                                      - option "Cook Islands +682" [ref=f44e781] [cursor=pointer]:
+                                        - paragraph [ref=f44e783]:
+                                          - generic [ref=f44e784]:
+                                            - generic [ref=f44e786]: Cook Islands
+                                            - generic [ref=f44e787]: "+682"
+                                      - option "Costa Rica +506" [ref=f44e790] [cursor=pointer]:
+                                        - paragraph [ref=f44e792]:
+                                          - generic [ref=f44e793]:
+                                            - generic [ref=f44e795]: Costa Rica
+                                            - generic [ref=f44e796]: "+506"
+                                      - option "Côte d’Ivoire +225" [ref=f44e799] [cursor=pointer]:
+                                        - paragraph [ref=f44e801]:
+                                          - generic [ref=f44e802]:
+                                            - generic [ref=f44e804]: Côte d’Ivoire
+                                            - generic [ref=f44e805]: "+225"
+                                      - option "Croatia +385" [ref=f44e808] [cursor=pointer]:
+                                        - paragraph [ref=f44e810]:
+                                          - generic [ref=f44e811]:
+                                            - generic [ref=f44e813]: Croatia
+                                            - generic [ref=f44e814]: "+385"
+                                      - option "Cuba +53" [ref=f44e817] [cursor=pointer]:
+                                        - paragraph [ref=f44e819]:
+                                          - generic [ref=f44e820]:
+                                            - generic [ref=f44e822]: Cuba
+                                            - generic [ref=f44e823]: "+53"
+                                      - option "Curaçao +599" [ref=f44e826] [cursor=pointer]:
+                                        - paragraph [ref=f44e828]:
+                                          - generic [ref=f44e829]:
+                                            - generic [ref=f44e831]: Curaçao
+                                            - generic [ref=f44e832]: "+599"
+                                      - option "Cyprus +357" [ref=f44e835] [cursor=pointer]:
+                                        - paragraph [ref=f44e837]:
+                                          - generic [ref=f44e838]:
+                                            - generic [ref=f44e840]: Cyprus
+                                            - generic [ref=f44e841]: "+357"
+                                      - option "Czech Republic +420" [ref=f44e844] [cursor=pointer]:
+                                        - paragraph [ref=f44e846]:
+                                          - generic [ref=f44e847]:
+                                            - generic [ref=f44e849]: Czech Republic
+                                            - generic [ref=f44e850]: "+420"
+                                      - option "Denmark +45" [ref=f44e853] [cursor=pointer]:
+                                        - paragraph [ref=f44e855]:
+                                          - generic [ref=f44e856]:
+                                            - generic [ref=f44e858]: Denmark
+                                            - generic [ref=f44e859]: "+45"
+                                      - option "Djibouti +253" [ref=f44e862] [cursor=pointer]:
+                                        - paragraph [ref=f44e864]:
+                                          - generic [ref=f44e865]:
+                                            - generic [ref=f44e867]: Djibouti
+                                            - generic [ref=f44e868]: "+253"
+                                      - option "Dominica +1" [ref=f44e871] [cursor=pointer]:
+                                        - paragraph [ref=f44e873]:
+                                          - generic [ref=f44e874]:
+                                            - generic [ref=f44e876]: Dominica
+                                            - generic [ref=f44e877]: "+1"
+                                      - option "Dominican Republic +1" [ref=f44e880] [cursor=pointer]:
+                                        - paragraph [ref=f44e882]:
+                                          - generic [ref=f44e883]:
+                                            - generic [ref=f44e885]: Dominican Republic
+                                            - generic [ref=f44e886]: "+1"
+                                      - option "Ecuador +593" [ref=f44e889] [cursor=pointer]:
+                                        - paragraph [ref=f44e891]:
+                                          - generic [ref=f44e892]:
+                                            - generic [ref=f44e894]: Ecuador
+                                            - generic [ref=f44e895]: "+593"
+                                      - option "Egypt +20" [ref=f44e898] [cursor=pointer]:
+                                        - paragraph [ref=f44e900]:
+                                          - generic [ref=f44e901]:
+                                            - generic [ref=f44e903]: Egypt
+                                            - generic [ref=f44e904]: "+20"
+                                      - option "El Salvador +503" [ref=f44e907] [cursor=pointer]:
+                                        - paragraph [ref=f44e909]:
+                                          - generic [ref=f44e910]:
+                                            - generic [ref=f44e912]: El Salvador
+                                            - generic [ref=f44e913]: "+503"
+                                      - option "Equatorial Guinea +240" [ref=f44e916] [cursor=pointer]:
+                                        - paragraph [ref=f44e918]:
+                                          - generic [ref=f44e919]:
+                                            - generic [ref=f44e921]: Equatorial Guinea
+                                            - generic [ref=f44e922]: "+240"
+                                      - option "Eritrea +291" [ref=f44e925] [cursor=pointer]:
+                                        - paragraph [ref=f44e927]:
+                                          - generic [ref=f44e928]:
+                                            - generic [ref=f44e930]: Eritrea
+                                            - generic [ref=f44e931]: "+291"
+                                      - option "Estonia +372" [ref=f44e934] [cursor=pointer]:
+                                        - paragraph [ref=f44e936]:
+                                          - generic [ref=f44e937]:
+                                            - generic [ref=f44e939]: Estonia
+                                            - generic [ref=f44e940]: "+372"
+                                      - option "Ethiopia +251" [ref=f44e943] [cursor=pointer]:
+                                        - paragraph [ref=f44e945]:
+                                          - generic [ref=f44e946]:
+                                            - generic [ref=f44e948]: Ethiopia
+                                            - generic [ref=f44e949]: "+251"
+                                      - option "Falkland Islands +500" [ref=f44e952] [cursor=pointer]:
+                                        - paragraph [ref=f44e954]:
+                                          - generic [ref=f44e955]:
+                                            - generic [ref=f44e957]: Falkland Islands
+                                            - generic [ref=f44e958]: "+500"
+                                      - option "Faroe Islands +298" [ref=f44e961] [cursor=pointer]:
+                                        - paragraph [ref=f44e963]:
+                                          - generic [ref=f44e964]:
+                                            - generic [ref=f44e966]: Faroe Islands
+                                            - generic [ref=f44e967]: "+298"
+                                      - option "Fiji +679" [ref=f44e970] [cursor=pointer]:
+                                        - paragraph [ref=f44e972]:
+                                          - generic [ref=f44e973]:
+                                            - generic [ref=f44e975]: Fiji
+                                            - generic [ref=f44e976]: "+679"
+                                      - option "Finland +358" [ref=f44e979] [cursor=pointer]:
+                                        - paragraph [ref=f44e981]:
+                                          - generic [ref=f44e982]:
+                                            - generic [ref=f44e984]: Finland
+                                            - generic [ref=f44e985]: "+358"
+                                      - option "France +33" [ref=f44e988] [cursor=pointer]:
+                                        - paragraph [ref=f44e990]:
+                                          - generic [ref=f44e991]:
+                                            - generic [ref=f44e993]: France
+                                            - generic [ref=f44e994]: "+33"
+                                      - option "French Guiana +594" [ref=f44e997] [cursor=pointer]:
+                                        - paragraph [ref=f44e999]:
+                                          - generic [ref=f44e1000]:
+                                            - generic [ref=f44e1002]: French Guiana
+                                            - generic [ref=f44e1003]: "+594"
+                                      - option "French Polynesia +689" [ref=f44e1006] [cursor=pointer]:
+                                        - paragraph [ref=f44e1008]:
+                                          - generic [ref=f44e1009]:
+                                            - generic [ref=f44e1011]: French Polynesia
+                                            - generic [ref=f44e1012]: "+689"
+                                      - option "Gabon +241" [ref=f44e1015] [cursor=pointer]:
+                                        - paragraph [ref=f44e1017]:
+                                          - generic [ref=f44e1018]:
+                                            - generic [ref=f44e1020]: Gabon
+                                            - generic [ref=f44e1021]: "+241"
+                                      - option "Gambia +220" [ref=f44e1024] [cursor=pointer]:
+                                        - paragraph [ref=f44e1026]:
+                                          - generic [ref=f44e1027]:
+                                            - generic [ref=f44e1029]: Gambia
+                                            - generic [ref=f44e1030]: "+220"
+                                      - option "Georgia +995" [ref=f44e1033] [cursor=pointer]:
+                                        - paragraph [ref=f44e1035]:
+                                          - generic [ref=f44e1036]:
+                                            - generic [ref=f44e1038]: Georgia
+                                            - generic [ref=f44e1039]: "+995"
+                                      - option "Germany +49" [ref=f44e1042] [cursor=pointer]:
+                                        - paragraph [ref=f44e1044]:
+                                          - generic [ref=f44e1045]:
+                                            - generic [ref=f44e1047]: Germany
+                                            - generic [ref=f44e1048]: "+49"
+                                      - option "Ghana +233" [ref=f44e1051] [cursor=pointer]:
+                                        - paragraph [ref=f44e1053]:
+                                          - generic [ref=f44e1054]:
+                                            - generic [ref=f44e1056]: Ghana
+                                            - generic [ref=f44e1057]: "+233"
+                                      - option "Gibraltar +350" [ref=f44e1060] [cursor=pointer]:
+                                        - paragraph [ref=f44e1062]:
+                                          - generic [ref=f44e1063]:
+                                            - generic [ref=f44e1065]: Gibraltar
+                                            - generic [ref=f44e1066]: "+350"
+                                      - option "Greece +30" [ref=f44e1069] [cursor=pointer]:
+                                        - paragraph [ref=f44e1071]:
+                                          - generic [ref=f44e1072]:
+                                            - generic [ref=f44e1074]: Greece
+                                            - generic [ref=f44e1075]: "+30"
+                                      - option "Greenland +299" [ref=f44e1078] [cursor=pointer]:
+                                        - paragraph [ref=f44e1080]:
+                                          - generic [ref=f44e1081]:
+                                            - generic [ref=f44e1083]: Greenland
+                                            - generic [ref=f44e1084]: "+299"
+                                      - option "Grenada +1" [ref=f44e1087] [cursor=pointer]:
+                                        - paragraph [ref=f44e1089]:
+                                          - generic [ref=f44e1090]:
+                                            - generic [ref=f44e1092]: Grenada
+                                            - generic [ref=f44e1093]: "+1"
+                                      - option "Guadeloupe +590" [ref=f44e1096] [cursor=pointer]:
+                                        - paragraph [ref=f44e1098]:
+                                          - generic [ref=f44e1099]:
+                                            - generic [ref=f44e1101]: Guadeloupe
+                                            - generic [ref=f44e1102]: "+590"
+                                      - option "Guam +1" [ref=f44e1105] [cursor=pointer]:
+                                        - paragraph [ref=f44e1107]:
+                                          - generic [ref=f44e1108]:
+                                            - generic [ref=f44e1110]: Guam
+                                            - generic [ref=f44e1111]: "+1"
+                                      - option "Guatemala +502" [ref=f44e1114] [cursor=pointer]:
+                                        - paragraph [ref=f44e1116]:
+                                          - generic [ref=f44e1117]:
+                                            - generic [ref=f44e1119]: Guatemala
+                                            - generic [ref=f44e1120]: "+502"
+                                      - option "Guernsey +44" [ref=f44e1123] [cursor=pointer]:
+                                        - paragraph [ref=f44e1125]:
+                                          - generic [ref=f44e1126]:
+                                            - generic [ref=f44e1128]: Guernsey
+                                            - generic [ref=f44e1129]: "+44"
+                                      - option "Guinea +224" [ref=f44e1132] [cursor=pointer]:
+                                        - paragraph [ref=f44e1134]:
+                                          - generic [ref=f44e1135]:
+                                            - generic [ref=f44e1137]: Guinea
+                                            - generic [ref=f44e1138]: "+224"
+                                      - option "Guinea-Bissau +245" [ref=f44e1141] [cursor=pointer]:
+                                        - paragraph [ref=f44e1143]:
+                                          - generic [ref=f44e1144]:
+                                            - generic [ref=f44e1146]: Guinea-Bissau
+                                            - generic [ref=f44e1147]: "+245"
+                                      - option "Guyana +592" [ref=f44e1150] [cursor=pointer]:
+                                        - paragraph [ref=f44e1152]:
+                                          - generic [ref=f44e1153]:
+                                            - generic [ref=f44e1155]: Guyana
+                                            - generic [ref=f44e1156]: "+592"
+                                      - option "Haiti +509" [ref=f44e1159] [cursor=pointer]:
+                                        - paragraph [ref=f44e1161]:
+                                          - generic [ref=f44e1162]:
+                                            - generic [ref=f44e1164]: Haiti
+                                            - generic [ref=f44e1165]: "+509"
+                                      - option "Honduras +504" [ref=f44e1168] [cursor=pointer]:
+                                        - paragraph [ref=f44e1170]:
+                                          - generic [ref=f44e1171]:
+                                            - generic [ref=f44e1173]: Honduras
+                                            - generic [ref=f44e1174]: "+504"
+                                      - option "Hong Kong +852" [ref=f44e1177] [cursor=pointer]:
+                                        - paragraph [ref=f44e1179]:
+                                          - generic [ref=f44e1180]:
+                                            - generic [ref=f44e1182]: Hong Kong
+                                            - generic [ref=f44e1183]: "+852"
+                                      - option "Hungary +36" [ref=f44e1186] [cursor=pointer]:
+                                        - paragraph [ref=f44e1188]:
+                                          - generic [ref=f44e1189]:
+                                            - generic [ref=f44e1191]: Hungary
+                                            - generic [ref=f44e1192]: "+36"
+                                      - option "Iceland +354" [ref=f44e1195] [cursor=pointer]:
+                                        - paragraph [ref=f44e1197]:
+                                          - generic [ref=f44e1198]:
+                                            - generic [ref=f44e1200]: Iceland
+                                            - generic [ref=f44e1201]: "+354"
+                                      - option "India +91" [ref=f44e1204] [cursor=pointer]:
+                                        - paragraph [ref=f44e1206]:
+                                          - generic [ref=f44e1207]:
+                                            - generic [ref=f44e1209]: India
+                                            - generic [ref=f44e1210]: "+91"
+                                      - option "Indonesia +62" [ref=f44e1213] [cursor=pointer]:
+                                        - paragraph [ref=f44e1215]:
+                                          - generic [ref=f44e1216]:
+                                            - generic [ref=f44e1218]: Indonesia
+                                            - generic [ref=f44e1219]: "+62"
+                                      - option "Iran +98" [ref=f44e1222] [cursor=pointer]:
+                                        - paragraph [ref=f44e1224]:
+                                          - generic [ref=f44e1225]:
+                                            - generic [ref=f44e1227]: Iran
+                                            - generic [ref=f44e1228]: "+98"
+                                      - option "Iraq +964" [ref=f44e1231] [cursor=pointer]:
+                                        - paragraph [ref=f44e1233]:
+                                          - generic [ref=f44e1234]:
+                                            - generic [ref=f44e1236]: Iraq
+                                            - generic [ref=f44e1237]: "+964"
+                                      - option "Ireland +353" [ref=f44e1240] [cursor=pointer]:
+                                        - paragraph [ref=f44e1242]:
+                                          - generic [ref=f44e1243]:
+                                            - generic [ref=f44e1245]: Ireland
+                                            - generic [ref=f44e1246]: "+353"
+                                      - option "Isle of Man +44" [ref=f44e1249] [cursor=pointer]:
+                                        - paragraph [ref=f44e1251]:
+                                          - generic [ref=f44e1252]:
+                                            - generic [ref=f44e1254]: Isle of Man
+                                            - generic [ref=f44e1255]: "+44"
+                                      - option "Israel +972" [ref=f44e1258] [cursor=pointer]:
+                                        - paragraph [ref=f44e1260]:
+                                          - generic [ref=f44e1261]:
+                                            - generic [ref=f44e1263]: Israel
+                                            - generic [ref=f44e1264]: "+972"
+                                      - option "Italy +39" [ref=f44e1267] [cursor=pointer]:
+                                        - paragraph [ref=f44e1269]:
+                                          - generic [ref=f44e1270]:
+                                            - generic [ref=f44e1272]: Italy
+                                            - generic [ref=f44e1273]: "+39"
+                                      - option "Jamaica +1" [ref=f44e1276] [cursor=pointer]:
+                                        - paragraph [ref=f44e1278]:
+                                          - generic [ref=f44e1279]:
+                                            - generic [ref=f44e1281]: Jamaica
+                                            - generic [ref=f44e1282]: "+1"
+                                      - option "Japan +81" [ref=f44e1285] [cursor=pointer]:
+                                        - paragraph [ref=f44e1287]:
+                                          - generic [ref=f44e1288]:
+                                            - generic [ref=f44e1290]: Japan
+                                            - generic [ref=f44e1291]: "+81"
+                                      - option "Jersey +44" [ref=f44e1294] [cursor=pointer]:
+                                        - paragraph [ref=f44e1296]:
+                                          - generic [ref=f44e1297]:
+                                            - generic [ref=f44e1299]: Jersey
+                                            - generic [ref=f44e1300]: "+44"
+                                      - option "Jordan +962" [ref=f44e1303] [cursor=pointer]:
+                                        - paragraph [ref=f44e1305]:
+                                          - generic [ref=f44e1306]:
+                                            - generic [ref=f44e1308]: Jordan
+                                            - generic [ref=f44e1309]: "+962"
+                                      - option "Kazakhstan +7" [ref=f44e1312] [cursor=pointer]:
+                                        - paragraph [ref=f44e1314]:
+                                          - generic [ref=f44e1315]:
+                                            - generic [ref=f44e1317]: Kazakhstan
+                                            - generic [ref=f44e1318]: "+7"
+                                      - option "Kenya +254" [ref=f44e1321] [cursor=pointer]:
+                                        - paragraph [ref=f44e1323]:
+                                          - generic [ref=f44e1324]:
+                                            - generic [ref=f44e1326]: Kenya
+                                            - generic [ref=f44e1327]: "+254"
+                                      - option "Kiribati +686" [ref=f44e1330] [cursor=pointer]:
+                                        - paragraph [ref=f44e1332]:
+                                          - generic [ref=f44e1333]:
+                                            - generic [ref=f44e1335]: Kiribati
+                                            - generic [ref=f44e1336]: "+686"
+                                      - option "Kosovo +383" [ref=f44e1339] [cursor=pointer]:
+                                        - paragraph [ref=f44e1341]:
+                                          - generic [ref=f44e1342]:
+                                            - generic [ref=f44e1344]: Kosovo
+                                            - generic [ref=f44e1345]: "+383"
+                                      - option "Kuwait +965" [ref=f44e1348] [cursor=pointer]:
+                                        - paragraph [ref=f44e1350]:
+                                          - generic [ref=f44e1351]:
+                                            - generic [ref=f44e1353]: Kuwait
+                                            - generic [ref=f44e1354]: "+965"
+                                      - option "Kyrgyzstan +996" [ref=f44e1357] [cursor=pointer]:
+                                        - paragraph [ref=f44e1359]:
+                                          - generic [ref=f44e1360]:
+                                            - generic [ref=f44e1362]: Kyrgyzstan
+                                            - generic [ref=f44e1363]: "+996"
+                                      - option "Laos +856" [ref=f44e1366] [cursor=pointer]:
+                                        - paragraph [ref=f44e1368]:
+                                          - generic [ref=f44e1369]:
+                                            - generic [ref=f44e1371]: Laos
+                                            - generic [ref=f44e1372]: "+856"
+                                      - option "Latvia +371" [ref=f44e1375] [cursor=pointer]:
+                                        - paragraph [ref=f44e1377]:
+                                          - generic [ref=f44e1378]:
+                                            - generic [ref=f44e1380]: Latvia
+                                            - generic [ref=f44e1381]: "+371"
+                                      - option "Lebanon +961" [ref=f44e1384] [cursor=pointer]:
+                                        - paragraph [ref=f44e1386]:
+                                          - generic [ref=f44e1387]:
+                                            - generic [ref=f44e1389]: Lebanon
+                                            - generic [ref=f44e1390]: "+961"
+                                      - option "Lesotho +266" [ref=f44e1393] [cursor=pointer]:
+                                        - paragraph [ref=f44e1395]:
+                                          - generic [ref=f44e1396]:
+                                            - generic [ref=f44e1398]: Lesotho
+                                            - generic [ref=f44e1399]: "+266"
+                                      - option "Liberia +231" [ref=f44e1402] [cursor=pointer]:
+                                        - paragraph [ref=f44e1404]:
+                                          - generic [ref=f44e1405]:
+                                            - generic [ref=f44e1407]: Liberia
+                                            - generic [ref=f44e1408]: "+231"
+                                      - option "Libya +218" [ref=f44e1411] [cursor=pointer]:
+                                        - paragraph [ref=f44e1413]:
+                                          - generic [ref=f44e1414]:
+                                            - generic [ref=f44e1416]: Libya
+                                            - generic [ref=f44e1417]: "+218"
+                                      - option "Liechtenstein +423" [ref=f44e1420] [cursor=pointer]:
+                                        - paragraph [ref=f44e1422]:
+                                          - generic [ref=f44e1423]:
+                                            - generic [ref=f44e1425]: Liechtenstein
+                                            - generic [ref=f44e1426]: "+423"
+                                      - option "Lithuania +370" [ref=f44e1429] [cursor=pointer]:
+                                        - paragraph [ref=f44e1431]:
+                                          - generic [ref=f44e1432]:
+                                            - generic [ref=f44e1434]: Lithuania
+                                            - generic [ref=f44e1435]: "+370"
+                                      - option "Luxembourg +352" [ref=f44e1438] [cursor=pointer]:
+                                        - paragraph [ref=f44e1440]:
+                                          - generic [ref=f44e1441]:
+                                            - generic [ref=f44e1443]: Luxembourg
+                                            - generic [ref=f44e1444]: "+352"
+                                      - option "Macau +853" [ref=f44e1447] [cursor=pointer]:
+                                        - paragraph [ref=f44e1449]:
+                                          - generic [ref=f44e1450]:
+                                            - generic [ref=f44e1452]: Macau
+                                            - generic [ref=f44e1453]: "+853"
+                                      - option "Macedonia +389" [ref=f44e1456] [cursor=pointer]:
+                                        - paragraph [ref=f44e1458]:
+                                          - generic [ref=f44e1459]:
+                                            - generic [ref=f44e1461]: Macedonia
+                                            - generic [ref=f44e1462]: "+389"
+                                      - option "Madagascar +261" [ref=f44e1465] [cursor=pointer]:
+                                        - paragraph [ref=f44e1467]:
+                                          - generic [ref=f44e1468]:
+                                            - generic [ref=f44e1470]: Madagascar
+                                            - generic [ref=f44e1471]: "+261"
+                                      - option "Malawi +265" [ref=f44e1474] [cursor=pointer]:
+                                        - paragraph [ref=f44e1476]:
+                                          - generic [ref=f44e1477]:
+                                            - generic [ref=f44e1479]: Malawi
+                                            - generic [ref=f44e1480]: "+265"
+                                      - option "Malaysia +60" [ref=f44e1483] [cursor=pointer]:
+                                        - paragraph [ref=f44e1485]:
+                                          - generic [ref=f44e1486]:
+                                            - generic [ref=f44e1488]: Malaysia
+                                            - generic [ref=f44e1489]: "+60"
+                                      - option "Maldives +960" [ref=f44e1492] [cursor=pointer]:
+                                        - paragraph [ref=f44e1494]:
+                                          - generic [ref=f44e1495]:
+                                            - generic [ref=f44e1497]: Maldives
+                                            - generic [ref=f44e1498]: "+960"
+                                      - option "Mali +223" [ref=f44e1501] [cursor=pointer]:
+                                        - paragraph [ref=f44e1503]:
+                                          - generic [ref=f44e1504]:
+                                            - generic [ref=f44e1506]: Mali
+                                            - generic [ref=f44e1507]: "+223"
+                                      - option "Malta +356" [ref=f44e1510] [cursor=pointer]:
+                                        - paragraph [ref=f44e1512]:
+                                          - generic [ref=f44e1513]:
+                                            - generic [ref=f44e1515]: Malta
+                                            - generic [ref=f44e1516]: "+356"
+                                      - option "Marshall Islands +692" [ref=f44e1519] [cursor=pointer]:
+                                        - paragraph [ref=f44e1521]:
+                                          - generic [ref=f44e1522]:
+                                            - generic [ref=f44e1524]: Marshall Islands
+                                            - generic [ref=f44e1525]: "+692"
+                                      - option "Martinique +596" [ref=f44e1528] [cursor=pointer]:
+                                        - paragraph [ref=f44e1530]:
+                                          - generic [ref=f44e1531]:
+                                            - generic [ref=f44e1533]: Martinique
+                                            - generic [ref=f44e1534]: "+596"
+                                      - option "Mauritania +222" [ref=f44e1537] [cursor=pointer]:
+                                        - paragraph [ref=f44e1539]:
+                                          - generic [ref=f44e1540]:
+                                            - generic [ref=f44e1542]: Mauritania
+                                            - generic [ref=f44e1543]: "+222"
+                                      - option "Mauritius +230" [ref=f44e1546] [cursor=pointer]:
+                                        - paragraph [ref=f44e1548]:
+                                          - generic [ref=f44e1549]:
+                                            - generic [ref=f44e1551]: Mauritius
+                                            - generic [ref=f44e1552]: "+230"
+                                      - option "Mayotte +262" [ref=f44e1555] [cursor=pointer]:
+                                        - paragraph [ref=f44e1557]:
+                                          - generic [ref=f44e1558]:
+                                            - generic [ref=f44e1560]: Mayotte
+                                            - generic [ref=f44e1561]: "+262"
+                                      - option "Mexico +52" [ref=f44e1564] [cursor=pointer]:
+                                        - paragraph [ref=f44e1566]:
+                                          - generic [ref=f44e1567]:
+                                            - generic [ref=f44e1569]: Mexico
+                                            - generic [ref=f44e1570]: "+52"
+                                      - option "Micronesia +691" [ref=f44e1573] [cursor=pointer]:
+                                        - paragraph [ref=f44e1575]:
+                                          - generic [ref=f44e1576]:
+                                            - generic [ref=f44e1578]: Micronesia
+                                            - generic [ref=f44e1579]: "+691"
+                                      - option "Moldova +373" [ref=f44e1582] [cursor=pointer]:
+                                        - paragraph [ref=f44e1584]:
+                                          - generic [ref=f44e1585]:
+                                            - generic [ref=f44e1587]: Moldova
+                                            - generic [ref=f44e1588]: "+373"
+                                      - option "Monaco +377" [ref=f44e1591] [cursor=pointer]:
+                                        - paragraph [ref=f44e1593]:
+                                          - generic [ref=f44e1594]:
+                                            - generic [ref=f44e1596]: Monaco
+                                            - generic [ref=f44e1597]: "+377"
+                                      - option "Mongolia +976" [ref=f44e1600] [cursor=pointer]:
+                                        - paragraph [ref=f44e1602]:
+                                          - generic [ref=f44e1603]:
+                                            - generic [ref=f44e1605]: Mongolia
+                                            - generic [ref=f44e1606]: "+976"
+                                      - option "Montenegro +382" [ref=f44e1609] [cursor=pointer]:
+                                        - paragraph [ref=f44e1611]:
+                                          - generic [ref=f44e1612]:
+                                            - generic [ref=f44e1614]: Montenegro
+                                            - generic [ref=f44e1615]: "+382"
+                                      - option "Montserrat +1" [ref=f44e1618] [cursor=pointer]:
+                                        - paragraph [ref=f44e1620]:
+                                          - generic [ref=f44e1621]:
+                                            - generic [ref=f44e1623]: Montserrat
+                                            - generic [ref=f44e1624]: "+1"
+                                      - option "Morocco +212" [ref=f44e1627] [cursor=pointer]:
+                                        - paragraph [ref=f44e1629]:
+                                          - generic [ref=f44e1630]:
+                                            - generic [ref=f44e1632]: Morocco
+                                            - generic [ref=f44e1633]: "+212"
+                                      - option "Mozambique +258" [ref=f44e1636] [cursor=pointer]:
+                                        - paragraph [ref=f44e1638]:
+                                          - generic [ref=f44e1639]:
+                                            - generic [ref=f44e1641]: Mozambique
+                                            - generic [ref=f44e1642]: "+258"
+                                      - option "Myanmar (Burma) +95" [ref=f44e1645] [cursor=pointer]:
+                                        - paragraph [ref=f44e1647]:
+                                          - generic [ref=f44e1648]:
+                                            - generic [ref=f44e1650]: Myanmar (Burma)
+                                            - generic [ref=f44e1651]: "+95"
+                                      - option "Namibia +264" [ref=f44e1654] [cursor=pointer]:
+                                        - paragraph [ref=f44e1656]:
+                                          - generic [ref=f44e1657]:
+                                            - generic [ref=f44e1659]: Namibia
+                                            - generic [ref=f44e1660]: "+264"
+                                      - option "Nauru +674" [ref=f44e1663] [cursor=pointer]:
+                                        - paragraph [ref=f44e1665]:
+                                          - generic [ref=f44e1666]:
+                                            - generic [ref=f44e1668]: Nauru
+                                            - generic [ref=f44e1669]: "+674"
+                                      - option "Nepal +977" [ref=f44e1672] [cursor=pointer]:
+                                        - paragraph [ref=f44e1674]:
+                                          - generic [ref=f44e1675]:
+                                            - generic [ref=f44e1677]: Nepal
+                                            - generic [ref=f44e1678]: "+977"
+                                      - option "Netherlands +31" [ref=f44e1681] [cursor=pointer]:
+                                        - paragraph [ref=f44e1683]:
+                                          - generic [ref=f44e1684]:
+                                            - generic [ref=f44e1686]: Netherlands
+                                            - generic [ref=f44e1687]: "+31"
+                                      - option "New Caledonia +687" [ref=f44e1690] [cursor=pointer]:
+                                        - paragraph [ref=f44e1692]:
+                                          - generic [ref=f44e1693]:
+                                            - generic [ref=f44e1695]: New Caledonia
+                                            - generic [ref=f44e1696]: "+687"
+                                      - option "New Zealand +64" [ref=f44e1699] [cursor=pointer]:
+                                        - paragraph [ref=f44e1701]:
+                                          - generic [ref=f44e1702]:
+                                            - generic [ref=f44e1704]: New Zealand
+                                            - generic [ref=f44e1705]: "+64"
+                                      - option "Nicaragua +505" [ref=f44e1708] [cursor=pointer]:
+                                        - paragraph [ref=f44e1710]:
+                                          - generic [ref=f44e1711]:
+                                            - generic [ref=f44e1713]: Nicaragua
+                                            - generic [ref=f44e1714]: "+505"
+                                      - option "Niger +227" [ref=f44e1717] [cursor=pointer]:
+                                        - paragraph [ref=f44e1719]:
+                                          - generic [ref=f44e1720]:
+                                            - generic [ref=f44e1722]: Niger
+                                            - generic [ref=f44e1723]: "+227"
+                                      - option "Nigeria +234" [ref=f44e1726] [cursor=pointer]:
+                                        - paragraph [ref=f44e1728]:
+                                          - generic [ref=f44e1729]:
+                                            - generic [ref=f44e1731]: Nigeria
+                                            - generic [ref=f44e1732]: "+234"
+                                      - option "Niue +683" [ref=f44e1735] [cursor=pointer]:
+                                        - paragraph [ref=f44e1737]:
+                                          - generic [ref=f44e1738]:
+                                            - generic [ref=f44e1740]: Niue
+                                            - generic [ref=f44e1741]: "+683"
+                                      - option "Norfolk Island +672" [ref=f44e1744] [cursor=pointer]:
+                                        - paragraph [ref=f44e1746]:
+                                          - generic [ref=f44e1747]:
+                                            - generic [ref=f44e1749]: Norfolk Island
+                                            - generic [ref=f44e1750]: "+672"
+                                      - option "North Korea +850" [ref=f44e1753] [cursor=pointer]:
+                                        - paragraph [ref=f44e1755]:
+                                          - generic [ref=f44e1756]:
+                                            - generic [ref=f44e1758]: North Korea
+                                            - generic [ref=f44e1759]: "+850"
+                                      - option "Northern Mariana Islands +1" [ref=f44e1762] [cursor=pointer]:
+                                        - paragraph [ref=f44e1764]:
+                                          - generic [ref=f44e1765]:
+                                            - generic [ref=f44e1767]: Northern Mariana Islands
+                                            - generic [ref=f44e1768]: "+1"
+                                      - option "Norway +47" [ref=f44e1771] [cursor=pointer]:
+                                        - paragraph [ref=f44e1773]:
+                                          - generic [ref=f44e1774]:
+                                            - generic [ref=f44e1776]: Norway
+                                            - generic [ref=f44e1777]: "+47"
+                                      - option "Oman +968" [ref=f44e1780] [cursor=pointer]:
+                                        - paragraph [ref=f44e1782]:
+                                          - generic [ref=f44e1783]:
+                                            - generic [ref=f44e1785]: Oman
+                                            - generic [ref=f44e1786]: "+968"
+                                      - option "Pakistan +92" [ref=f44e1789] [cursor=pointer]:
+                                        - paragraph [ref=f44e1791]:
+                                          - generic [ref=f44e1792]:
+                                            - generic [ref=f44e1794]: Pakistan
+                                            - generic [ref=f44e1795]: "+92"
+                                      - option "Palau +680" [ref=f44e1798] [cursor=pointer]:
+                                        - paragraph [ref=f44e1800]:
+                                          - generic [ref=f44e1801]:
+                                            - generic [ref=f44e1803]: Palau
+                                            - generic [ref=f44e1804]: "+680"
+                                      - option "Palestinian Territories +970" [ref=f44e1807] [cursor=pointer]:
+                                        - paragraph [ref=f44e1809]:
+                                          - generic [ref=f44e1810]:
+                                            - generic [ref=f44e1812]: Palestinian Territories
+                                            - generic [ref=f44e1813]: "+970"
+                                      - option "Panama +507" [ref=f44e1816] [cursor=pointer]:
+                                        - paragraph [ref=f44e1818]:
+                                          - generic [ref=f44e1819]:
+                                            - generic [ref=f44e1821]: Panama
+                                            - generic [ref=f44e1822]: "+507"
+                                      - option "Papua New Guinea +675" [ref=f44e1825] [cursor=pointer]:
+                                        - paragraph [ref=f44e1827]:
+                                          - generic [ref=f44e1828]:
+                                            - generic [ref=f44e1830]: Papua New Guinea
+                                            - generic [ref=f44e1831]: "+675"
+                                      - option "Paraguay +595" [ref=f44e1834] [cursor=pointer]:
+                                        - paragraph [ref=f44e1836]:
+                                          - generic [ref=f44e1837]:
+                                            - generic [ref=f44e1839]: Paraguay
+                                            - generic [ref=f44e1840]: "+595"
+                                      - option "Peru +51" [ref=f44e1843] [cursor=pointer]:
+                                        - paragraph [ref=f44e1845]:
+                                          - generic [ref=f44e1846]:
+                                            - generic [ref=f44e1848]: Peru
+                                            - generic [ref=f44e1849]: "+51"
+                                      - option "Philippines +63" [ref=f44e1852] [cursor=pointer]:
+                                        - paragraph [ref=f44e1854]:
+                                          - generic [ref=f44e1855]:
+                                            - generic [ref=f44e1857]: Philippines
+                                            - generic [ref=f44e1858]: "+63"
+                                      - option "Poland +48" [selected] [ref=f44e1861] [cursor=pointer]:
+                                        - paragraph [ref=f44e1863]:
+                                          - generic [ref=f44e1864]:
+                                            - generic [ref=f44e1866]: Poland
+                                            - generic [ref=f44e1867]: "+48"
+                                      - option "Portugal +351" [ref=f44e1874] [cursor=pointer]:
+                                        - paragraph [ref=f44e1876]:
+                                          - generic [ref=f44e1877]:
+                                            - generic [ref=f44e1879]: Portugal
+                                            - generic [ref=f44e1880]: "+351"
+                                      - option "Puerto Rico +1" [ref=f44e1883] [cursor=pointer]:
+                                        - paragraph [ref=f44e1885]:
+                                          - generic [ref=f44e1886]:
+                                            - generic [ref=f44e1888]: Puerto Rico
+                                            - generic [ref=f44e1889]: "+1"
+                                      - option "Qatar +974" [ref=f44e1892] [cursor=pointer]:
+                                        - paragraph [ref=f44e1894]:
+                                          - generic [ref=f44e1895]:
+                                            - generic [ref=f44e1897]: Qatar
+                                            - generic [ref=f44e1898]: "+974"
+                                      - option "Réunion +262" [ref=f44e1901] [cursor=pointer]:
+                                        - paragraph [ref=f44e1903]:
+                                          - generic [ref=f44e1904]:
+                                            - generic [ref=f44e1906]: Réunion
+                                            - generic [ref=f44e1907]: "+262"
+                                      - option "Romania +40" [ref=f44e1910] [cursor=pointer]:
+                                        - paragraph [ref=f44e1912]:
+                                          - generic [ref=f44e1913]:
+                                            - generic [ref=f44e1915]: Romania
+                                            - generic [ref=f44e1916]: "+40"
+                                      - option "Russia +7" [ref=f44e1919] [cursor=pointer]:
+                                        - paragraph [ref=f44e1921]:
+                                          - generic [ref=f44e1922]:
+                                            - generic [ref=f44e1924]: Russia
+                                            - generic [ref=f44e1925]: "+7"
+                                      - option "Rwanda +250" [ref=f44e1928] [cursor=pointer]:
+                                        - paragraph [ref=f44e1930]:
+                                          - generic [ref=f44e1931]:
+                                            - generic [ref=f44e1933]: Rwanda
+                                            - generic [ref=f44e1934]: "+250"
+                                      - option "Samoa +685" [ref=f44e1937] [cursor=pointer]:
+                                        - paragraph [ref=f44e1939]:
+                                          - generic [ref=f44e1940]:
+                                            - generic [ref=f44e1942]: Samoa
+                                            - generic [ref=f44e1943]: "+685"
+                                      - option "San Marino +378" [ref=f44e1946] [cursor=pointer]:
+                                        - paragraph [ref=f44e1948]:
+                                          - generic [ref=f44e1949]:
+                                            - generic [ref=f44e1951]: San Marino
+                                            - generic [ref=f44e1952]: "+378"
+                                      - option "São Tomé & Príncipe +239" [ref=f44e1955] [cursor=pointer]:
+                                        - paragraph [ref=f44e1957]:
+                                          - generic [ref=f44e1958]:
+                                            - generic [ref=f44e1960]: São Tomé & Príncipe
+                                            - generic [ref=f44e1961]: "+239"
+                                      - option "Saudi Arabia +966" [ref=f44e1964] [cursor=pointer]:
+                                        - paragraph [ref=f44e1966]:
+                                          - generic [ref=f44e1967]:
+                                            - generic [ref=f44e1969]: Saudi Arabia
+                                            - generic [ref=f44e1970]: "+966"
+                                      - option "Senegal +221" [ref=f44e1973] [cursor=pointer]:
+                                        - paragraph [ref=f44e1975]:
+                                          - generic [ref=f44e1976]:
+                                            - generic [ref=f44e1978]: Senegal
+                                            - generic [ref=f44e1979]: "+221"
+                                      - option "Serbia +381" [ref=f44e1982] [cursor=pointer]:
+                                        - paragraph [ref=f44e1984]:
+                                          - generic [ref=f44e1985]:
+                                            - generic [ref=f44e1987]: Serbia
+                                            - generic [ref=f44e1988]: "+381"
+                                      - option "Seychelles +248" [ref=f44e1991] [cursor=pointer]:
+                                        - paragraph [ref=f44e1993]:
+                                          - generic [ref=f44e1994]:
+                                            - generic [ref=f44e1996]: Seychelles
+                                            - generic [ref=f44e1997]: "+248"
+                                      - option "Sierra Leone +232" [ref=f44e2000] [cursor=pointer]:
+                                        - paragraph [ref=f44e2002]:
+                                          - generic [ref=f44e2003]:
+                                            - generic [ref=f44e2005]: Sierra Leone
+                                            - generic [ref=f44e2006]: "+232"
+                                      - option "Singapore +65" [ref=f44e2009] [cursor=pointer]:
+                                        - paragraph [ref=f44e2011]:
+                                          - generic [ref=f44e2012]:
+                                            - generic [ref=f44e2014]: Singapore
+                                            - generic [ref=f44e2015]: "+65"
+                                      - option "Sint Maarten +1" [ref=f44e2018] [cursor=pointer]:
+                                        - paragraph [ref=f44e2020]:
+                                          - generic [ref=f44e2021]:
+                                            - generic [ref=f44e2023]: Sint Maarten
+                                            - generic [ref=f44e2024]: "+1"
+                                      - option "Slovakia +421" [ref=f44e2027] [cursor=pointer]:
+                                        - paragraph [ref=f44e2029]:
+                                          - generic [ref=f44e2030]:
+                                            - generic [ref=f44e2032]: Slovakia
+                                            - generic [ref=f44e2033]: "+421"
+                                      - option "Slovenia +386" [ref=f44e2036] [cursor=pointer]:
+                                        - paragraph [ref=f44e2038]:
+                                          - generic [ref=f44e2039]:
+                                            - generic [ref=f44e2041]: Slovenia
+                                            - generic [ref=f44e2042]: "+386"
+                                      - option "Solomon Islands +677" [ref=f44e2045] [cursor=pointer]:
+                                        - paragraph [ref=f44e2047]:
+                                          - generic [ref=f44e2048]:
+                                            - generic [ref=f44e2050]: Solomon Islands
+                                            - generic [ref=f44e2051]: "+677"
+                                      - option "Somalia +252" [ref=f44e2054] [cursor=pointer]:
+                                        - paragraph [ref=f44e2056]:
+                                          - generic [ref=f44e2057]:
+                                            - generic [ref=f44e2059]: Somalia
+                                            - generic [ref=f44e2060]: "+252"
+                                      - option "South Africa +27" [ref=f44e2063] [cursor=pointer]:
+                                        - paragraph [ref=f44e2065]:
+                                          - generic [ref=f44e2066]:
+                                            - generic [ref=f44e2068]: South Africa
+                                            - generic [ref=f44e2069]: "+27"
+                                      - option "South Korea +82" [ref=f44e2072] [cursor=pointer]:
+                                        - paragraph [ref=f44e2074]:
+                                          - generic [ref=f44e2075]:
+                                            - generic [ref=f44e2077]: South Korea
+                                            - generic [ref=f44e2078]: "+82"
+                                      - option "South Sudan +211" [ref=f44e2081] [cursor=pointer]:
+                                        - paragraph [ref=f44e2083]:
+                                          - generic [ref=f44e2084]:
+                                            - generic [ref=f44e2086]: South Sudan
+                                            - generic [ref=f44e2087]: "+211"
+                                      - option "Spain +34" [ref=f44e2090] [cursor=pointer]:
+                                        - paragraph [ref=f44e2092]:
+                                          - generic [ref=f44e2093]:
+                                            - generic [ref=f44e2095]: Spain
+                                            - generic [ref=f44e2096]: "+34"
+                                      - option "Sri Lanka +94" [ref=f44e2099] [cursor=pointer]:
+                                        - paragraph [ref=f44e2101]:
+                                          - generic [ref=f44e2102]:
+                                            - generic [ref=f44e2104]: Sri Lanka
+                                            - generic [ref=f44e2105]: "+94"
+                                      - option "St Barthélemy +590" [ref=f44e2108] [cursor=pointer]:
+                                        - paragraph [ref=f44e2110]:
+                                          - generic [ref=f44e2111]:
+                                            - generic [ref=f44e2113]: St Barthélemy
+                                            - generic [ref=f44e2114]: "+590"
+                                      - option "St Helena +290" [ref=f44e2117] [cursor=pointer]:
+                                        - paragraph [ref=f44e2119]:
+                                          - generic [ref=f44e2120]:
+                                            - generic [ref=f44e2122]: St Helena
+                                            - generic [ref=f44e2123]: "+290"
+                                      - option "St Kitts & Nevis +1" [ref=f44e2126] [cursor=pointer]:
+                                        - paragraph [ref=f44e2128]:
+                                          - generic [ref=f44e2129]:
+                                            - generic [ref=f44e2131]: St Kitts & Nevis
+                                            - generic [ref=f44e2132]: "+1"
+                                      - option "St Lucia +1" [ref=f44e2135] [cursor=pointer]:
+                                        - paragraph [ref=f44e2137]:
+                                          - generic [ref=f44e2138]:
+                                            - generic [ref=f44e2140]: St Lucia
+                                            - generic [ref=f44e2141]: "+1"
+                                      - option "St Martin +590" [ref=f44e2144] [cursor=pointer]:
+                                        - paragraph [ref=f44e2146]:
+                                          - generic [ref=f44e2147]:
+                                            - generic [ref=f44e2149]: St Martin
+                                            - generic [ref=f44e2150]: "+590"
+                                      - option "St Pierre & Miquelon +508" [ref=f44e2153] [cursor=pointer]:
+                                        - paragraph [ref=f44e2155]:
+                                          - generic [ref=f44e2156]:
+                                            - generic [ref=f44e2158]: St Pierre & Miquelon
+                                            - generic [ref=f44e2159]: "+508"
+                                      - option "St Vincent & Grenadines +1" [ref=f44e2162] [cursor=pointer]:
+                                        - paragraph [ref=f44e2164]:
+                                          - generic [ref=f44e2165]:
+                                            - generic [ref=f44e2167]: St Vincent & Grenadines
+                                            - generic [ref=f44e2168]: "+1"
+                                      - option "Sudan +249" [ref=f44e2171] [cursor=pointer]:
+                                        - paragraph [ref=f44e2173]:
+                                          - generic [ref=f44e2174]:
+                                            - generic [ref=f44e2176]: Sudan
+                                            - generic [ref=f44e2177]: "+249"
+                                      - option "Suriname +597" [ref=f44e2180] [cursor=pointer]:
+                                        - paragraph [ref=f44e2182]:
+                                          - generic [ref=f44e2183]:
+                                            - generic [ref=f44e2185]: Suriname
+                                            - generic [ref=f44e2186]: "+597"
+                                      - option "Svalbard & Jan Mayen +47" [ref=f44e2189] [cursor=pointer]:
+                                        - paragraph [ref=f44e2191]:
+                                          - generic [ref=f44e2192]:
+                                            - generic [ref=f44e2194]: Svalbard & Jan Mayen
+                                            - generic [ref=f44e2195]: "+47"
+                                      - option "Swaziland +268" [ref=f44e2198] [cursor=pointer]:
+                                        - paragraph [ref=f44e2200]:
+                                          - generic [ref=f44e2201]:
+                                            - generic [ref=f44e2203]: Swaziland
+                                            - generic [ref=f44e2204]: "+268"
+                                      - option "Sweden +46" [ref=f44e2207] [cursor=pointer]:
+                                        - paragraph [ref=f44e2209]:
+                                          - generic [ref=f44e2210]:
+                                            - generic [ref=f44e2212]: Sweden
+                                            - generic [ref=f44e2213]: "+46"
+                                      - option "Switzerland +41" [ref=f44e2216] [cursor=pointer]:
+                                        - paragraph [ref=f44e2218]:
+                                          - generic [ref=f44e2219]:
+                                            - generic [ref=f44e2221]: Switzerland
+                                            - generic [ref=f44e2222]: "+41"
+                                      - option "Syria +963" [ref=f44e2225] [cursor=pointer]:
+                                        - paragraph [ref=f44e2227]:
+                                          - generic [ref=f44e2228]:
+                                            - generic [ref=f44e2230]: Syria
+                                            - generic [ref=f44e2231]: "+963"
+                                      - option "Taiwan +886" [ref=f44e2234] [cursor=pointer]:
+                                        - paragraph [ref=f44e2236]:
+                                          - generic [ref=f44e2237]:
+                                            - generic [ref=f44e2239]: Taiwan
+                                            - generic [ref=f44e2240]: "+886"
+                                      - option "Tajikistan +992" [ref=f44e2243] [cursor=pointer]:
+                                        - paragraph [ref=f44e2245]:
+                                          - generic [ref=f44e2246]:
+                                            - generic [ref=f44e2248]: Tajikistan
+                                            - generic [ref=f44e2249]: "+992"
+                                      - option "Tanzania +255" [ref=f44e2252] [cursor=pointer]:
+                                        - paragraph [ref=f44e2254]:
+                                          - generic [ref=f44e2255]:
+                                            - generic [ref=f44e2257]: Tanzania
+                                            - generic [ref=f44e2258]: "+255"
+                                      - option "Thailand +66" [ref=f44e2261] [cursor=pointer]:
+                                        - paragraph [ref=f44e2263]:
+                                          - generic [ref=f44e2264]:
+                                            - generic [ref=f44e2266]: Thailand
+                                            - generic [ref=f44e2267]: "+66"
+                                      - option "Timor-Leste +670" [ref=f44e2270] [cursor=pointer]:
+                                        - paragraph [ref=f44e2272]:
+                                          - generic [ref=f44e2273]:
+                                            - generic [ref=f44e2275]: Timor-Leste
+                                            - generic [ref=f44e2276]: "+670"
+                                      - option "Togo +228" [ref=f44e2279] [cursor=pointer]:
+                                        - paragraph [ref=f44e2281]:
+                                          - generic [ref=f44e2282]:
+                                            - generic [ref=f44e2284]: Togo
+                                            - generic [ref=f44e2285]: "+228"
+                                      - option "Tokelau +690" [ref=f44e2288] [cursor=pointer]:
+                                        - paragraph [ref=f44e2290]:
+                                          - generic [ref=f44e2291]:
+                                            - generic [ref=f44e2293]: Tokelau
+                                            - generic [ref=f44e2294]: "+690"
+                                      - option "Tonga +676" [ref=f44e2297] [cursor=pointer]:
+                                        - paragraph [ref=f44e2299]:
+                                          - generic [ref=f44e2300]:
+                                            - generic [ref=f44e2302]: Tonga
+                                            - generic [ref=f44e2303]: "+676"
+                                      - option "Trinidad & Tobago +1" [ref=f44e2306] [cursor=pointer]:
+                                        - paragraph [ref=f44e2308]:
+                                          - generic [ref=f44e2309]:
+                                            - generic [ref=f44e2311]: Trinidad & Tobago
+                                            - generic [ref=f44e2312]: "+1"
+                                      - option "Tristan da Cunha +290" [ref=f44e2315] [cursor=pointer]:
+                                        - paragraph [ref=f44e2317]:
+                                          - generic [ref=f44e2318]:
+                                            - generic [ref=f44e2320]: Tristan da Cunha
+                                            - generic [ref=f44e2321]: "+290"
+                                      - option "Tunisia +216" [ref=f44e2324] [cursor=pointer]:
+                                        - paragraph [ref=f44e2326]:
+                                          - generic [ref=f44e2327]:
+                                            - generic [ref=f44e2329]: Tunisia
+                                            - generic [ref=f44e2330]: "+216"
+                                      - option "Turkey +90" [ref=f44e2333] [cursor=pointer]:
+                                        - paragraph [ref=f44e2335]:
+                                          - generic [ref=f44e2336]:
+                                            - generic [ref=f44e2338]: Turkey
+                                            - generic [ref=f44e2339]: "+90"
+                                      - option "Turkmenistan +993" [ref=f44e2342] [cursor=pointer]:
+                                        - paragraph [ref=f44e2344]:
+                                          - generic [ref=f44e2345]:
+                                            - generic [ref=f44e2347]: Turkmenistan
+                                            - generic [ref=f44e2348]: "+993"
+                                      - option "Turks & Caicos Islands +1" [ref=f44e2351] [cursor=pointer]:
+                                        - paragraph [ref=f44e2353]:
+                                          - generic [ref=f44e2354]:
+                                            - generic [ref=f44e2356]: Turks & Caicos Islands
+                                            - generic [ref=f44e2357]: "+1"
+                                      - option "Tuvalu +688" [ref=f44e2360] [cursor=pointer]:
+                                        - paragraph [ref=f44e2362]:
+                                          - generic [ref=f44e2363]:
+                                            - generic [ref=f44e2365]: Tuvalu
+                                            - generic [ref=f44e2366]: "+688"
+                                      - option "Uganda +256" [ref=f44e2369] [cursor=pointer]:
+                                        - paragraph [ref=f44e2371]:
+                                          - generic [ref=f44e2372]:
+                                            - generic [ref=f44e2374]: Uganda
+                                            - generic [ref=f44e2375]: "+256"
+                                      - option "Ukraine +380" [ref=f44e2378] [cursor=pointer]:
+                                        - paragraph [ref=f44e2380]:
+                                          - generic [ref=f44e2381]:
+                                            - generic [ref=f44e2383]: Ukraine
+                                            - generic [ref=f44e2384]: "+380"
+                                      - option "United Arab Emirates +971" [ref=f44e2387] [cursor=pointer]:
+                                        - paragraph [ref=f44e2389]:
+                                          - generic [ref=f44e2390]:
+                                            - generic [ref=f44e2392]: United Arab Emirates
+                                            - generic [ref=f44e2393]: "+971"
+                                      - option "United Kingdom +44" [ref=f44e2396] [cursor=pointer]:
+                                        - paragraph [ref=f44e2398]:
+                                          - generic [ref=f44e2399]:
+                                            - generic [ref=f44e2401]: United Kingdom
+                                            - generic [ref=f44e2402]: "+44"
+                                      - option "United States +1" [ref=f44e2405] [cursor=pointer]:
+                                        - paragraph [ref=f44e2407]:
+                                          - generic [ref=f44e2408]:
+                                            - generic [ref=f44e2410]: United States
+                                            - generic [ref=f44e2411]: "+1"
+                                      - option "Uruguay +598" [ref=f44e2414] [cursor=pointer]:
+                                        - paragraph [ref=f44e2416]:
+                                          - generic [ref=f44e2417]:
+                                            - generic [ref=f44e2419]: Uruguay
+                                            - generic [ref=f44e2420]: "+598"
+                                      - option "US Virgin Islands +1" [ref=f44e2423] [cursor=pointer]:
+                                        - paragraph [ref=f44e2425]:
+                                          - generic [ref=f44e2426]:
+                                            - generic [ref=f44e2428]: US Virgin Islands
+                                            - generic [ref=f44e2429]: "+1"
+                                      - option "Uzbekistan +998" [ref=f44e2432] [cursor=pointer]:
+                                        - paragraph [ref=f44e2434]:
+                                          - generic [ref=f44e2435]:
+                                            - generic [ref=f44e2437]: Uzbekistan
+                                            - generic [ref=f44e2438]: "+998"
+                                      - option "Vanuatu +678" [ref=f44e2441] [cursor=pointer]:
+                                        - paragraph [ref=f44e2443]:
+                                          - generic [ref=f44e2444]:
+                                            - generic [ref=f44e2446]: Vanuatu
+                                            - generic [ref=f44e2447]: "+678"
+                                      - option "Vatican City +39" [ref=f44e2450] [cursor=pointer]:
+                                        - paragraph [ref=f44e2452]:
+                                          - generic [ref=f44e2453]:
+                                            - generic [ref=f44e2455]: Vatican City
+                                            - generic [ref=f44e2456]: "+39"
+                                      - option "Venezuela +58" [ref=f44e2459] [cursor=pointer]:
+                                        - paragraph [ref=f44e2461]:
+                                          - generic [ref=f44e2462]:
+                                            - generic [ref=f44e2464]: Venezuela
+                                            - generic [ref=f44e2465]: "+58"
+                                      - option "Vietnam +84" [ref=f44e2468] [cursor=pointer]:
+                                        - paragraph [ref=f44e2470]:
+                                          - generic [ref=f44e2471]:
+                                            - generic [ref=f44e2473]: Vietnam
+                                            - generic [ref=f44e2474]: "+84"
+                                      - option "Wallis & Futuna +681" [ref=f44e2477] [cursor=pointer]:
+                                        - paragraph [ref=f44e2479]:
+                                          - generic [ref=f44e2480]:
+                                            - generic [ref=f44e2482]: Wallis & Futuna
+                                            - generic [ref=f44e2483]: "+681"
+                                      - option "Western Sahara +212" [ref=f44e2486] [cursor=pointer]:
+                                        - paragraph [ref=f44e2488]:
+                                          - generic [ref=f44e2489]:
+                                            - generic [ref=f44e2491]: Western Sahara
+                                            - generic [ref=f44e2492]: "+212"
+                                      - option "Yemen +967" [ref=f44e2495] [cursor=pointer]:
+                                        - paragraph [ref=f44e2497]:
+                                          - generic [ref=f44e2498]:
+                                            - generic [ref=f44e2500]: Yemen
+                                            - generic [ref=f44e2501]: "+967"
+                                      - option "Zambia +260" [ref=f44e2504] [cursor=pointer]:
+                                        - paragraph [ref=f44e2506]:
+                                          - generic [ref=f44e2507]:
+                                            - generic [ref=f44e2509]: Zambia
+                                            - generic [ref=f44e2510]: "+260"
+                                      - option "Zimbabwe +263" [ref=f44e2513] [cursor=pointer]:
+                                        - paragraph [ref=f44e2515]:
+                                          - generic [ref=f44e2516]:
+                                            - generic [ref=f44e2518]: Zimbabwe
+                                            - generic [ref=f44e2519]: "+263"
+                              - status [ref=f44e187]
+                            - generic [ref=f44e188]:
+                              - generic:
+                                - alert
+                          - tooltip "Tooltip" [ref=f44e2520]:
+                            - paragraph [ref=f44e2524]:
+                              - generic: Country code
+                        - generic [ref=f44e194]:
+                          - textbox "Phone number" [invalid] [ref=f44e197]:
+                            - /placeholder: ""
+                            - text: "15750174177"
+                          - alert [ref=f44e288]:
+                            - generic [ref=f44e289]: Please provide a valid phone number
+                      - paragraph [ref=f44e290]:
+                        - generic [ref=f44e291]:
+                          - img "Error" [ref=f44e292]
+                          - alert [ref=f44e296]: Please provide a valid phone number
+                - generic [ref=f44e201]:
+                  - heading "Resume" [level=3] [ref=f44e203]
+                  - generic [ref=f44e206]:
+                    - generic [ref=f44e207]:
+                      - generic [ref=f44e208]:
+                        - generic [ref=f44e209]:
+                          - generic [ref=f44e210]: Choose a file
+                          - generic [ref=f44e211]: or drop it here
+                        - button "Choose a file or drop it here" [ref=f44e212] [cursor=pointer]
+                        - generic [ref=f44e213]: 10MB size limit
+                      - list
+                    - generic:
+                      - paragraph
+                - generic [ref=f44e215]:
+                  - heading "Message to the Hiring Team" [level=3] [ref=f44e217]
+                  - generic [ref=f44e222]:
+                    - generic: Let the company know about your interest working there
+                    - textbox "Let the company know about your interest working there" [ref=f44e229]:
+                      - /placeholder: ""
+                    - generic [ref=f44e230]:
+                      - paragraph
+              - button "Next" [ref=f44e237] [cursor=pointer]
+              - link "Privacy Notice, opens in new tab" [ref=f44e242] [cursor=pointer]:
+                - /url: https://www.konecranes.com/data-protection-employee-candidate
+                - text: Privacy Notice
+          - generic [ref=f44e245]:
+            - generic [ref=f44e247]:
+              - paragraph [ref=f44e248]: powered by
+              - img "SmartRecruiters - Logo" [ref=f44e249]
+            - button "Cookie Settings" [ref=f44e251] [cursor=pointer]
+        - generic:
+          - generic:
+            - status
+            - alert

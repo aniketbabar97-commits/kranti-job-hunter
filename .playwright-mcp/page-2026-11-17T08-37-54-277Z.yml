@@ -1,0 +1,159 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e4]:
+    - img "SCAYLE Logo" [ref=f3e6]
+    - generic [ref=f3e7]:
+      - paragraph [ref=f3e8]: Expert Business Analyst - Checkout (all genders)
+      - paragraph [ref=f3e9]:
+        - generic "Location" [ref=f3e10]
+        - text: Hamburg, Germany
+  - generic [ref=f3e16]:
+    - generic:
+      - generic:
+        - generic [ref=f3e20]:
+          - banner:
+            - heading "Expert Business Analyst - Checkout (all genders)" [level=1] [ref=f3e21]
+          - main [ref=f3e22]:
+            - generic [ref=f3e23]:
+              - generic [ref=f3e24]:
+                - generic [ref=f3e26]:
+                  - heading "Easy Apply" [level=3] [ref=f3e28]
+                  - paragraph [ref=f3e30]:
+                    - generic: Choose an option to autocomplete your application. You can still fill your profile manually.
+                  - generic [ref=f3e31]:
+                    - generic [ref=f3e35]:
+                      - generic [ref=f3e37]:
+                        - generic [ref=f3e38]:
+                          - generic [ref=f3e39]: Choose a file
+                          - generic [ref=f3e40]: or drop it here
+                        - button "Choose a file or drop it here" [ref=f3e41] [cursor=pointer]
+                        - generic [ref=f3e42]: 10MB size limit
+                      - generic:
+                        - paragraph
+                    - generic [ref=f3e43]:
+                      - separator [ref=f3e45]
+                      - paragraph [ref=f3e47]:
+                        - generic: or
+                      - separator [ref=f3e49]
+                    - iframe [ref=f3e56]:
+                      - main [ref=f6e2]:
+                        - button "Apply With LinkedIn" [ref=f6e3] [cursor=pointer]
+                - generic [ref=f3e58]:
+                  - heading "Personal information" [level=3] [ref=f3e60]
+                  - paragraph [ref=f3e62]:
+                    - generic: Fields marked with * are required.
+                  - generic [ref=f3e68]:
+                    - button "Upload profile image" [ref=f3e74] [cursor=pointer]
+                    - generic:
+                      - paragraph
+                  - generic [ref=f3e78]:
+                    - generic [ref=f3e83]:
+                      - generic: First name*
+                      - textbox "First name" [ref=f3e91]:
+                        - /placeholder: ""
+                      - generic [ref=f3e92]:
+                        - paragraph
+                    - generic [ref=f3e97]:
+                      - generic: Last name*
+                      - textbox "Last name" [ref=f3e105]:
+                        - /placeholder: ""
+                      - generic [ref=f3e106]:
+                        - paragraph
+                  - generic [ref=f3e107]:
+                    - generic [ref=f3e112]:
+                      - generic: Email*
+                      - textbox "Email" [ref=f3e120]:
+                        - /placeholder: ""
+                      - generic [ref=f3e121]:
+                        - paragraph
+                    - generic [ref=f3e126]:
+                      - generic: Confirm your email*
+                      - textbox "Confirm your email" [ref=f3e134]:
+                        - /placeholder: ""
+                      - generic [ref=f3e135]:
+                        - paragraph
+                  - generic [ref=f3e136]:
+                    - generic [ref=f3e143]:
+                      - generic:
+                        - status [ref=f3e144]
+                        - generic [ref=f3e146]:
+                          - generic [ref=f3e151]:
+                            - generic: City*
+                            - combobox "City" [ref=f3e159]
+                          - status [ref=f3e166]
+                      - generic [ref=f3e167]:
+                        - paragraph
+                    - generic [ref=f3e174]:
+                      - generic: Phone number*
+                      - group "Phone number" [ref=f3e180]:
+                        - generic [ref=f3e188]:
+                          - combobox "Country code" [ref=f3e190] [cursor=pointer]:
+                            - generic [ref=f3e193]:
+                              - img "Germany" [ref=f3e195]
+                              - paragraph [ref=f3e197]:
+                                - generic: "+49"
+                          - status [ref=f3e201]
+                        - textbox "Phone number" [ref=f3e211]:
+                          - /placeholder: ""
+                      - generic [ref=f3e213]:
+                        - paragraph
+                - generic [ref=f3e215]:
+                  - generic [ref=f3e216]:
+                    - heading "Experience" [level=3] [ref=f3e218]
+                    - generic "Add experience entry" [ref=f3e220]:
+                      - button "Add" [ref=f3e221] [cursor=pointer]
+                  - generic:
+                    - list
+                - generic [ref=f3e228]:
+                  - heading "Your Profiles" [level=3] [ref=f3e230]
+                  - paragraph [ref=f3e232]:
+                    - generic: Fields marked with * are required.
+                  - generic [ref=f3e233]:
+                    - generic [ref=f3e237]:
+                      - generic: LinkedIn
+                      - textbox "LinkedIn" [ref=f3e245]:
+                        - /placeholder: ""
+                      - generic [ref=f3e246]:
+                        - paragraph
+                    - generic [ref=f3e250]:
+                      - generic: Website
+                      - textbox "Website" [ref=f3e258]:
+                        - /placeholder: ""
+                      - generic [ref=f3e259]:
+                        - paragraph
+                - generic [ref=f3e261]:
+                  - heading "Resume *" [level=3] [ref=f3e263]
+                  - generic [ref=f3e266]:
+                    - generic [ref=f3e267]:
+                      - generic [ref=f3e268]:
+                        - generic [ref=f3e269]:
+                          - generic [ref=f3e270]: Choose a file
+                          - generic [ref=f3e271]: or drop it here
+                        - button "Choose a file or drop it here" [ref=f3e272] [cursor=pointer]
+                        - generic [ref=f3e273]: 10MB size limit
+                      - list [ref=f3e313]:
+                        - listitem [ref=f3e314]:
+                          - generic [ref=f3e318]: Kranti_Chavan_CV_ABOUT-YOU_Expert-Business-Analyst-Checkout.pdf
+                          - button "Delete file Kranti_Chavan_CV_ABOUT-YOU_Expert-Business-Analyst-Checkout.pdf" [ref=f3e325] [cursor=pointer]
+                    - generic:
+                      - paragraph
+                - generic [ref=f3e275]:
+                  - heading "Message to the Hiring Team" [level=3] [ref=f3e277]
+                  - generic [ref=f3e282]:
+                    - generic: Let the company know about your interest working there
+                    - textbox "Let the company know about your interest working there" [ref=f3e289]:
+                      - /placeholder: ""
+                    - generic [ref=f3e290]:
+                      - paragraph
+              - button "Next" [ref=f3e297] [cursor=pointer]
+              - link "Privacy Notice, opens in new tab" [ref=f3e302] [cursor=pointer]:
+                - /url: https://corporate.aboutyou.de/de/privacy-policy
+                - text: Privacy Notice
+          - generic [ref=f3e305]:
+            - generic [ref=f3e307]:
+              - paragraph [ref=f3e308]: powered by
+              - img "SmartRecruiters - Logo" [ref=f3e309]
+            - button "Cookie Settings" [ref=f3e311] [cursor=pointer]
+        - generic:
+          - generic:
+            - status
+            - alert

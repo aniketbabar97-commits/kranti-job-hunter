@@ -1,0 +1,261 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - dialog "Datenschutz" [ref=e5]:
+        - generic [ref=e7]:
+          - generic [ref=e10]:
+            - text: Wir verwenden Cookies, um Inhalte und Anzeigen zu personalisieren, den Traffic zu analysieren sowie um unsere Dienstleistungen zu verbessern. Darüber hinaus verwenden wir notwendige Cookies, um Arbeitgeber darüber zu informieren, wie viele Klicks ihre Stellenanzeigen erhalten haben. Sie erkennen an, dass Ihre Nutzung von Indeed unseren
+            - link "Richtlinien zur Verwendung von Cookies" [ref=e11] [cursor=pointer]:
+              - /url: https://hrtechprivacy.com/de/brands/about-indeed
+            - text: unterliegt und empfehlen Ihnen, diese zu lesen.
+          - generic [ref=e13]:
+            - button "Cookie-Einstellungen, Öffnet das Einstellungscenter-Dialogfeld" [ref=e14] [cursor=pointer]: Cookie-Einstellungen
+            - button "Alle ablehnen" [ref=e15] [cursor=pointer]
+            - button "Alle Cookies akzeptieren" [ref=e16] [cursor=pointer]
+      - navigation "Primär" [ref=e17]:
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - generic [ref=e21]:
+              - button "Weiter zur Übersicht" [ref=e22] [cursor=pointer]
+              - link "Indeed-Startseite" [ref=e24] [cursor=pointer]:
+                - /url: /?from=gnav-viewjob
+              - list [ref=e28]:
+                - listitem [ref=e29]:
+                  - link "Startseite" [ref=e31] [cursor=pointer]:
+                    - /url: https://de.indeed.com/
+                - listitem [ref=e32]:
+                  - link "Unternehmensbewertungen" [ref=e34] [cursor=pointer]:
+                    - /url: https://de.indeed.com/companies
+                - listitem [ref=e35]:
+                  - link "Gehälter finden" [ref=e37] [cursor=pointer]:
+                    - /url: https://de.indeed.com/career/salaries
+            - generic [ref=e38]:
+              - list [ref=e39]:
+                - listitem [ref=e40]:
+                  - link "Anmelden" [ref=e43] [cursor=pointer]:
+                    - /url: https://secure.indeed.com/auth?hl=de_DE&co=DE&continue=https%3A%2F%2Fde.indeed.com%2Fviewjob%3Fjk%3Da79b72000215dcaa&tmpl=desktop&from=gnav-util-viewjob&jsContinue=https%3A%2F%2Fde.indeed.com%2Fonboarding%3Fhl%3Dde_DE%26co%3DDE%26from%3Dgnav-viewjob&empContinue=https%3A%2F%2Faccount.indeed.com%2Fmyaccess
+                - listitem [ref=e44]:
+                  - link "Deutschland (Deutsch)" [ref=e48] [cursor=pointer]:
+                    - /url: https://de.indeed.com/countries
+                    - generic [aria-hidden] [ref=e49]: 🇩🇪
+                    - text: Land und Sprache
+              - link "Arbeitgeber/Jobschaltung" [ref=e54] [cursor=pointer]:
+                - /url: https://de.indeed.com/hire?co=DE&hl=de
+          - generic [ref=e55]: Beginn des Hauptinhalts
+    - generic [ref=e65]:
+      - generic [ref=e69]:
+        - textbox "Was" [ref=e73]:
+          - /placeholder: Jobtitel, Keywords oder Unternehmen
+        - textbox "Wo" [ref=e78]:
+          - /placeholder: Ort, Bundesland, PLZ oder „Homeoffice“
+        - button "Suchen" [ref=e80] [cursor=pointer]
+      - generic [ref=e87]:
+        - heading "Senior IT Architect / System Architect (all genders)" [level=5] [ref=e89]
+        - generic [ref=e91]:
+          - generic [ref=e92]:
+            - link "Diconium Group GmbH (Wird in einem neuen Tab geöffnet)" [ref=e93] [cursor=pointer]:
+              - /url: https://de.indeed.com/cmp/Diconium-Group?campaignid=mobvjcmp&from=mobviewjob&tk=1k7kb9d0625gb000&fromjk=a79b72000215dcaa
+              - text: Diconium Group GmbH
+            - generic [ref=e97]:
+              - generic [ref=e98]: ·
+              - generic "3.8 von 5 Sternen" [ref=e101]: "3.8"
+          - generic [ref=e105]: Stuttgart
+        - generic [ref=e106]: Vollzeit
+        - generic [ref=e109]:
+          - button "Weiter zur Bewerbung" [ref=e113] [cursor=pointer]
+          - button "Job speichern" [ref=e118] [cursor=pointer]
+          - button "Job teilen" [ref=e121] [cursor=pointer]
+      - generic [ref=e124]:
+        - generic [ref=e125]:
+          - heading "Stellenbeschreibung" [level=4] [ref=e126]
+          - generic [ref=e132]:
+            - generic [ref=e133]: Keine Gehaltsinformationen angegeben
+            - generic [ref=e135]: Flexible Arbeitszeiten
+          - generic [ref=e137]: Vollzeit
+          - generic [ref=e145]: Stuttgart
+        - generic [ref=e155]:
+          - heading "Vollständige Stellenbeschreibung" [level=4] [ref=e156]
+          - generic [ref=e158]:
+            - paragraph [ref=e159]: Join our global team of experts
+            - paragraph [ref=e160]: At Diconium, you will work on projects that connect software, data, AI, and human expertise to create digital products, services, and operating models that deliver measurable business impact. Together with 2,500 experts across our international teams, you will help build, run, and scale intelligence across the full value chain.
+            - paragraph [ref=e161]: In everything we do, we prioritize people and genuine human connections, ensuring a supportive and inclusive work environment. Our hybrid workplace also provides a high degree of flexibility.
+            - heading "WHAT YOU CAN EXPECT" [level=1] [ref=e162]
+            - list [ref=e164]:
+              - listitem [ref=e165]: You design and develop solution and system architectures, e.g. in the automotive industry, including business process modelling, application architecture and technology and infrastructure architecture.
+              - listitem [ref=e166]: From this, you derive the necessary measures in the organisation and IT of the company for successful implementation.
+              - listitem [ref=e167]: You coordinate and moderate architecture processes and are responsible for architecture and security assessments.
+              - listitem [ref=e168]: You prioritise non-functional applications and technical developments over feature development and represent the architecture perspective in SAFe programm management.
+              - listitem [ref=e169]: You transport architecture visions for a digital platform by thinking outside the box with a guild of like-minded people and implement concrete architecture decisions.
+            - heading "WHAT YOU BRING ALONG" [level=1] [ref=e170]
+            - list [ref=e172]:
+              - listitem [ref=e173]: You have several years of relevant professional experience as an IT, system, solution or enterprise architect in the digital/e-commerce environment.
+              - listitem [ref=e174]: You are enthusiastic about agile project structures, new methodological approaches and a modern technology stack.
+              - listitem [ref=e175]: You have experience in (agile) software development with Java, enterprise content management or enterprise e-commerce systems, design of cloud applications and with architecture patterns.
+              - listitem [ref=e176]: "You feel comfortable in this technological environment: modern architecture patterns; complex MicroServices, Commercetools; Backend (Spring Boot); FrontEnd (React); Cloud Foundry on AWS; Microsoft Azure."
+              - listitem [ref=e177]: You have experience in facilitating technical collaboration and goal development between different organisations.
+              - listitem [ref=e178]: You have strong communication skills, a convincing manner and the ability to transport and implement architectural visions to different stakeholders/management.
+              - listitem [ref=e179]: You speak fluent German and English (minimum C1 level in both) and are confident working in international project environments
+            - paragraph
+            - heading "WHAT WE HAVE TO OFFER" [level=1] [ref=e180]
+            - paragraph [ref=e182]: "Discover new skills and improve your strengths, adapt your working day to your personal lifestyle, celebrate community, sustainability and diversity. And sweeten your working life with awesome perks and benefits! P rofessional & Personal Growth: Develop yourself both professionally and personally through training programs, free language courses, competence centers and an active tech community. Flexible Work-Life Balance: Benefit from hybrid work, workation, flexible hours, parental support and sabbaticals. Embrace Diversity & Sustainability: Engage in our Sustainability Hub, diverse communities, Diversity Taskforce and after-work activities. Comprehensive Benefits: Enjoy public transport tickets, job bikes, health offers, supplementary insurances, a pension plan and various discounts."
+            - heading "WHAT WE VALUE" [level=1] [ref=e183]
+            - paragraph [ref=e185]: At Diconium, we value and recognize the unique perspectives and experiences of each individual. With this in mind, we welcome and cherish every single application equally. At the same time, we stand up against any type of discrimination and harassment based on gender, age, skin color, religion, sexual orientation, origin, disability, gender identity and other protected characteristics.
+            - heading "YOUR WAY TO US" [level=1] [ref=e186]
+            - list [ref=e187]:
+              - listitem [ref=e188]:
+                - paragraph [ref=e189]: "Step 1: You submit your CV"
+              - listitem [ref=e190]:
+                - paragraph [ref=e191]: "Step 2: We invite you to a first video call"
+              - listitem [ref=e192]:
+                - paragraph [ref=e193]: "Step 3: We schedule a second interview"
+              - listitem [ref=e194]:
+                - paragraph [ref=e195]: "Step 4: Optional we organize a technical call"
+              - listitem [ref=e196]:
+                - paragraph [ref=e197]: "Step 5: You like us, we like you? Welcome to Diconium!"
+            - paragraph
+            - paragraph [ref=e198]: If you have any questions, feel free to reach out.
+            - paragraph [ref=e199]: Your contact person is
+            - text: Lisa, lisa.engels@diconium.com
+      - generic [ref=e202]:
+        - generic [ref=e204]:
+          - button [ref=e205] [cursor=pointer]:
+            - heading "Fügen Sie Gehaltsangaben hinzu" [level=3] [ref=e206]
+          - generic [ref=e211]:
+            - link [ref=e213] [cursor=pointer]:
+              - /url: /cmp/Diconium-Group/salaries
+              - text: Gehaltslink für Diconium Group GmbH
+            - link [ref=e215] [cursor=pointer]:
+              - /url: /cmp/Diconium-Group/salaries?location=DE%2FBW%2FStuttgart
+              - text: Salaries for Diconium Group GmbH, Stuttgart, BW
+            - link [ref=e217] [cursor=pointer]:
+              - /url: /cmp/Diconium-Group/salaries/Senior+It+Architect
+              - text: Salaries for Senior It Architect at Diconium Group GmbH
+            - link [ref=e219] [cursor=pointer]:
+              - /url: /cmp/Diconium-Group/salaries/Senior+It+Architect/Stuttgart%2C+BW
+              - text: Salaries for Senior It Architect at Diconium Group GmbH, Stuttgart, BW
+            - link [ref=e221] [cursor=pointer]:
+              - /url: /career/senior-it-architect/salaries
+              - text: Gehaltslink für Senior It Architect
+            - link [ref=e223] [cursor=pointer]:
+              - /url: /career/senior-it-architect/salaries/Stuttgart--BW
+              - text: Salaries for Senior It Architect, Stuttgart, BW
+        - generic [ref=e225]:
+          - button [ref=e226] [cursor=pointer]:
+            - heading "Ähnliche Jobkategorien" [level=3] [ref=e227]
+          - generic [ref=e232]:
+            - link [ref=e234] [cursor=pointer]:
+              - /url: /karrierechancen/hohes-gehalt-personalwesen-stuttgart,-bw
+              - text: Gut Bezahlte Jobs Im Personalwesen In Stuttgart, BW jobs
+            - link [ref=e236] [cursor=pointer]:
+              - /url: /karrierechancen/hohes-gehalt-softwareentwicklung-stuttgart,-bw
+              - text: Gut Bezahlte Jobs Im Softwareentwicklung In Stuttgart, BW jobs
+        - generic [ref=e238]:
+          - button [ref=e239] [cursor=pointer]:
+            - heading "Karriere-Guide-Artikel" [level=3] [ref=e240]
+          - generic [ref=e245]:
+            - link [ref=e247] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/jobs-fuer-extrovertierte?from=viewjob
+              - text: 8 Jobs für Extrovertierte
+            - link [ref=e249] [cursor=pointer]:
+              - /url: /career-advice/karriereplanung/ausbildung-kaufmann-marketingkommunikation?from=viewjob
+              - text: Ausbildung als Kaufmann (m/w/d) für Marketingkommunikation
+            - link [ref=e251] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/werbekaufmann-ausbildung?from=viewjob
+              - text: "Ausbildung als Werbekaufmann: Die wichtigsten Infos"
+            - link [ref=e253] [cursor=pointer]:
+              - /url: /career-advice/karriereplanung/ausbildung-bereich-marketing?from=viewjob
+              - text: "Ausbildung im Bereich Marketing: Ihre Möglichkeiten"
+            - link [ref=e255] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/fashion-management-studium?from=viewjob
+              - text: "Fashion Management-Studium: Was Sie wissen müssen"
+            - link [ref=e257] [cursor=pointer]:
+              - /url: /career-advice/karriereplanung/kommunikationspsychologie-studium-inhalte?from=viewjob
+              - text: "Kommunikationspsychologie-Studium: Das sollten Sie wissen"
+            - link [ref=e259] [cursor=pointer]:
+              - /url: /career-advice/karriereplanung/umschulung-marketing?from=viewjob
+              - text: Umschulung im Marketing – Ein Leitfaden
+            - link [ref=e261] [cursor=pointer]:
+              - /url: /career-advice/karriereplanung/weiterbildung-bereich-marketing?from=viewjob
+              - text: Weiterbildung im Bereich Marketing
+            - link [ref=e263] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/berufe-im-marketing?from=viewjob
+              - text: Welche Berufe gibt es im Bereich Marketing?
+            - link [ref=e265] [cursor=pointer]:
+              - /url: /career-advice/neu-im-job/wie-schafft-man-einstieg-marketing?from=viewjob
+              - text: Wie schafft man den Einstieg ins Marketing?
+      - button "Diesen Job melden" [ref=e270] [cursor=pointer]
+  - contentinfo [ref=e278]:
+    - generic [ref=e279]:
+      - list [ref=e280]:
+        - listitem [ref=e281]:
+          - link "Hiring Lab" [ref=e283] [cursor=pointer]:
+            - /url: https://www.hiringlab.org/de/
+        - listitem [ref=e284]:
+          - link "Karriere-Guide" [ref=e286] [cursor=pointer]:
+            - /url: https://de.indeed.com/karriere-guide
+        - listitem [ref=e287]:
+          - link "Jobs finden" [ref=e289] [cursor=pointer]:
+            - /url: https://de.indeed.com/browsejobs
+        - listitem [ref=e290]:
+          - link "Unternehmen suchen" [ref=e292] [cursor=pointer]:
+            - /url: https://de.indeed.com/companies/browse-companies
+        - listitem [ref=e293]:
+          - link "Gehalt" [ref=e295] [cursor=pointer]:
+            - /url: https://de.indeed.com/career/salaries
+        - listitem [ref=e296]:
+          - link "Indeed Events" [ref=e298] [cursor=pointer]:
+            - /url: https://www.indeedevents.com/de-de/
+        - listitem [ref=e299]:
+          - link "Karriere bei Indeed" [ref=e301] [cursor=pointer]:
+            - /url: https://de.indeed.com/cmp/Indeed/about
+        - listitem [ref=e302]:
+          - link "Länder" [ref=e304] [cursor=pointer]:
+            - /url: https://de.indeed.com/countries
+        - listitem [ref=e305]:
+          - link "Über uns" [ref=e307] [cursor=pointer]:
+            - /url: https://de.indeed.com/about
+        - listitem [ref=e308]:
+          - link "Hilfe" [ref=e310] [cursor=pointer]:
+            - /url: https://de.indeed.com/help/job-seekers?hl=de&co=de
+      - list [ref=e311]:
+        - listitem [ref=e312]: © 2026 Indeed
+        - listitem [ref=e313]:
+          - link "Impressum" [ref=e315] [cursor=pointer]:
+            - /url: https://de.indeed.com/about/our-company
+        - listitem [ref=e316]:
+          - link "Barrierefreiheit bei Indeed" [ref=e318] [cursor=pointer]:
+            - /url: https://de.indeed.com/esg/accessibility?hl=de
+        - listitem [ref=e319]:
+          - link "Datenschutzzentrum und Ad Choices" [ref=e321] [cursor=pointer]:
+            - /url: https://hrtechprivacy.com/de/brands/about-indeed#privacypolicy
+        - listitem [ref=e322]:
+          - link "Meldung gemäß dem Gesetz über digitale Dienste" [ref=e324] [cursor=pointer]:
+            - /url: https://dsa-reporting-and-appeals.indeed.com/
+        - listitem [ref=e325]:
+          - link "Seite zur Online-Sicherheit" [ref=e327] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal/online-safety-page
+        - listitem [ref=e328]:
+          - link "Cookies" [ref=e330] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal/cookies?hl=de&showOneTrustModal=true
+        - listitem [ref=e331]:
+          - link "Nutzungsbedingungen" [ref=e333] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal?hl=de
+      - list:
+        - listitem
+  - generic [ref=e334]:
+    - generic [ref=e335]:
+      - generic [ref=e341]: Mit Google bei Indeed anmelden
+      - button "Close" [ref=e342] [cursor=pointer]:
+        - img "Close" [ref=e343]
+    - button "Weiter mit Google" [ref=e345] [cursor=pointer]
+    - generic [ref=e356]:
+      - text: Indem Sie auf „Weiter mit Google“ klicken, stimmen Sie den
+      - link "Nutzungsbedingungen" [ref=e357] [cursor=pointer]:
+        - /url: https://de.indeed.com/legal?hl=de_DE#tos
+      - text: sowie den
+      - link "Richtlinien zur Verwendung von Cookies" [ref=e358] [cursor=pointer]:
+        - /url: https://de.indeed.com/legal?hl=de_DE#cookies
+      - text: und der
+      - link "Datenschutzerklärung" [ref=e359] [cursor=pointer]:
+        - /url: https://de.indeed.com/legal?hl=de_DE#privacy
+      - text: von Indeed zu. Mit derselben E-Mail-Adresse, die Sie für Ihr Google-Konto verwenden, wird für Sie ein Indeed-Konto erstellt, wenn unter dieser E-Mail-Adresse noch kein Konto existiert. Indeed sendet Ihnen Marketing-E-Mails, sofern Sie nicht widersprechen. Sie können diese jederzeit abbestellen.

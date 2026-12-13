@@ -1,0 +1,111 @@
+- generic [active] [ref=f71e1]:
+  - generic [ref=f71e2]:
+    - region "Cookie Consent Manager" [ref=f71e3]:
+      - generic [ref=f71e4]:
+        - paragraph [ref=f71e5]: We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.
+        - button "Modify Cookie Preferences" [ref=f71e6] [cursor=pointer]
+        - generic [ref=f71e7]:
+          - button "Reject All Cookies" [ref=f71e8] [cursor=pointer]
+          - button "Accept All Cookies" [ref=f71e9] [cursor=pointer]
+    - banner [ref=f71e10]:
+      - generic:
+        - link "Skip to main content":
+          - /url: "#content"
+      - navigation "Header Menu" [ref=f71e14]:
+        - link "Busch" [ref=f71e15] [cursor=pointer]:
+          - /url: https://www.pfeiffer-vacuum.com/
+        - list [ref=f71e16]:
+          - listitem [ref=f71e17]:
+            - link "Your Career at Pfeiffer" [ref=f71e18] [cursor=pointer]:
+              - /url: https://group.pfeiffer-vacuum.com/en/careers/
+          - listitem [ref=f71e19]:
+            - link "Jobs at Busch Group" [ref=f71e20] [cursor=pointer]:
+              - /url: https://jobs.buschvacuum.com/
+      - generic [ref=f71e22]:
+        - button "Language" [ref=f71e24] [cursor=pointer]
+        - link "View profile / Sign in" [ref=f71e28] [cursor=pointer]:
+          - /url: "#"
+        - link "Employee login" [ref=f71e31] [cursor=pointer]:
+          - /url: javascript:;
+    - main [ref=f71e33]:
+      - generic [ref=f71e34]:
+        - navigation "Breadcrumb" [ref=f71e36]:
+          - list [ref=f71e37]:
+            - listitem [ref=f71e38]:
+              - link "Home" [ref=f71e39] [cursor=pointer]:
+                - /url: /pfeiffervacuum/
+            - listitem [aria-hidden] [ref=f71e40]: "|"
+            - listitem [ref=f71e41]:
+              - text: Commerce at Pfeiffervacuum
+              - generic [ref=f71e42]: (current page)
+        - heading "Search results for \"Commerce AND Germany\"." [level=1] [ref=f71e43]
+        - generic [ref=f71e44]:
+          - search [ref=f71e46]:
+            - generic [ref=f71e48]:
+              - generic [ref=f71e49]:
+                - generic [ref=f71e51]:
+                  - generic [aria-hidden] [ref=f71e52]: Search by Keyword
+                  - textbox "Search by Keyword" [ref=f71e53]: Commerce
+                - button "Show Fewer Options" [expanded] [ref=f71e56] [cursor=pointer]
+                - generic [ref=f71e57]: Loading...
+              - generic [ref=f71e62]:
+                - button "SEARCH JOBS" [ref=f71e64] [cursor=pointer]
+                - button "Clear" [ref=f71e66] [cursor=pointer]
+          - generic [ref=f71e71]:
+            - text: 
+            - generic [ref=f71e72]:
+              - generic [aria-hidden] [ref=f71e73]: "Select how often (in days) to receive an alert:"
+              - spinbutton "Select how often (in days) to receive an alert:" [ref=f71e74]: "7"
+            - button "CREATE ALERT" [ref=f71e76] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f71e77]: ✉
+              - text: CREATE ALERT
+        - table "Search results for Commerce AND Germany. Page 0 of 0, Results 1 to 3 of 3" [ref=f71e79]:
+          - rowgroup [ref=f71e80]:
+            - row [ref=f71e81]:
+              - columnheader "Title" [ref=f71e82]:
+                - button "Title" [ref=f71e84] [cursor=pointer]
+              - columnheader "City" [ref=f71e85]:
+                - button "City" [ref=f71e87] [cursor=pointer]
+              - columnheader "Date" [ref=f71e88]:
+                - button "Date" [ref=f71e90] [cursor=pointer]
+          - rowgroup [ref=f71e91]:
+            - row [ref=f71e92]:
+              - cell [ref=f71e93]:
+                - link "Inhouse Consultant SAP Commerce Cloud (m/w/d)" [ref=f71e95] [cursor=pointer]:
+                  - /url: /pfeiffervacuum/job/Asslar-Inhouse-Consultant-SAP-Commerce-Cloud-%28mwd%29-HE-35614/1377240857/
+              - cell "Asslar, HE, DE, 35614" [ref=f71e96]
+              - cell "Nov 11, 2026" [ref=f71e97]
+            - row [ref=f71e98]:
+              - cell [ref=f71e99]:
+                - link "Inhouse Consultant SAP S/4 HANA Service, FSM (m/w/d)" [ref=f71e101] [cursor=pointer]:
+                  - /url: /pfeiffervacuum/job/Asslar-Inhouse-Consultant-SAP-S4-HANA-Service%2C-FSM-%28mwd%29-HE-35614/1372394357/
+              - cell "Asslar, HE, DE, 35614" [ref=f71e102]
+              - cell "Nov 14, 2026" [ref=f71e103]
+            - row [ref=f71e104]:
+              - cell [ref=f71e105]:
+                - link "IT Business Partner Enterprise Applications - Sales & Service (m/w/d)" [ref=f71e107] [cursor=pointer]:
+                  - /url: /pfeiffervacuum/job/Asslar-IT-Business-Partner-Enterprise-Applications-Sales-&-Service-%28mwd%29-HE-35614/1333478757/
+              - cell "Asslar, HE, DE, 35614" [ref=f71e108]
+              - cell "Nov 16, 2026" [ref=f71e109]
+    - contentinfo [ref=f71e110]:
+      - generic [ref=f71e113]:
+        - list
+        - list [ref=f71e115]:
+          - listitem [ref=f71e116]:
+            - link "Visit our YouTube channel" [ref=f71e117] [cursor=pointer]:
+              - /url: https://www.youtube.com/@pfeiffervacuum
+              - generic [ref=f71e118]: Opens in a new tab.
+          - listitem [ref=f71e121]:
+            - link "Visit our Facebook page" [ref=f71e122] [cursor=pointer]:
+              - /url: https://www.facebook.com/PfeifferVacuum
+              - generic [ref=f71e123]: Opens in a new tab.
+          - listitem [ref=f71e126]:
+            - link "Follow us on Instagram" [ref=f71e127] [cursor=pointer]:
+              - /url: https://instagram.com/pfeiffervacuum_karriere?igshid=NTc4MTIwNjQ2YQ==
+              - generic [ref=f71e128]: Opens in a new tab.
+          - listitem [ref=f71e132]:
+            - link "Follow us on LinkedIn" [ref=f71e133] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/pfeiffer-vacuum/
+              - generic [ref=f71e134]: Opens in a new tab.
+      - paragraph [ref=f71e139]: Copyright 2025 Busch Group
+  - generic: Yes No   Yes No Yes No   Yes No

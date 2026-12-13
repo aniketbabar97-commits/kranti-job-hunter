@@ -1,0 +1,46 @@
+- generic [ref=f14e8]:
+  - generic [ref=f14e9]:
+    - img "Passion for HR" [ref=f14e10]
+    - generic [ref=f14e11]:
+      - generic [ref=f14e16]:
+        - heading [level=1]
+      - generic [ref=f14e20]:
+        - heading "Bereits registriert?" [level=2] [ref=f14e23]
+        - button "Einloggen" [ref=f14e25] [cursor=pointer]
+    - generic [ref=f14e28]:
+      - generic [ref=f14e32]:
+        - heading "Quick Apply" [level=2] [ref=f14e34]
+        - generic [ref=f14e35]: Bitte wählen Sie Ihre Dokumente aus und drücken Sie die Schaltfläche "Weiter". Anschließend können Sie Ihre Daten vervollständigen.
+      - generic [ref=f14e40]:
+        - generic [ref=f14e41]:
+          - generic [ref=f14e42]: "1"
+          - generic [ref=f14e44]: Dokumente hochladen
+        - generic [ref=f14e46]:
+          - generic [ref=f14e47]: "2"
+          - generic [ref=f14e49]: Überprüfen
+        - generic [ref=f14e51]:
+          - generic [ref=f14e52]: "3"
+          - generic [ref=f14e54]: Versendet
+      - generic [ref=f14e60]:
+        - generic [ref=f14e61]:
+          - generic [ref=f14e63]:
+            - generic [ref=f14e65]:
+              - text: Fügen Sie bitte einen
+              - strong [ref=f14e66]: Lebenslauf
+              - paragraph [ref=f14e67]: "*"
+              - text: "und optional weitere Unterlagen hinzu:"
+            - list
+          - generic [ref=f14e72]:
+            - button "Dateien hochladen" [ref=f14e75] [cursor=pointer]
+            - generic [ref=f14e76]:
+              - generic [aria-hidden] [ref=f14e78] [cursor=pointer]: 
+              - link "Von Ihrem Gerät hochladen" [ref=f14e80] [cursor=pointer]:
+                - /url: "#"
+        - button "Weiter" [ref=f14e85] [cursor=pointer]
+        - generic [ref=f14e88]:
+          - generic [ref=f14e89]: Erforderliche(s) Dokument(e)
+          - generic [ref=f14e91]: undefined
+          - generic [ref=f14e93]: undefined
+          - link "Datenschutzerklärung" [ref=f14e96] [cursor=pointer]:
+            - /url: "#"
+  - progressbar "Bitte warten" [active] [ref=f14e97]

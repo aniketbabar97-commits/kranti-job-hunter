@@ -1,0 +1,252 @@
+- generic [active] [ref=f8e1]:
+  - link "Zum Hauptinhalt springen" [ref=f8e2] [cursor=pointer]:
+    - /url: "#content"
+  - generic [ref=f8e3]:
+    - banner [ref=f8e4]:
+      - generic [ref=f8e6]:
+        - link [ref=f8e8] [cursor=pointer]:
+          - /url: /de-de/
+          - img "Hilti Careers logo" [ref=f8e9]
+        - navigation [ref=f8e11]:
+          - generic [ref=f8e12]:
+            - list [ref=f8e13]:
+              - listitem [ref=f8e14]:
+                - button "Über uns" [ref=f8e15] [cursor=pointer]
+              - listitem [ref=f8e16]:
+                - button "Unsere Überzeugungen" [ref=f8e17] [cursor=pointer]
+              - listitem [ref=f8e18]:
+                - button "Unsere Tätigkeitsbereiche" [ref=f8e19] [cursor=pointer]
+              - listitem [ref=f8e20]:
+                - link "Standorte" [ref=f8e21] [cursor=pointer]:
+                  - /url: /de-de/standorte/
+              - listitem [ref=f8e22]:
+                - button "Events" [ref=f8e23] [cursor=pointer]
+              - listitem [ref=f8e24]:
+                - link "Jobs (current)" [ref=f8e25] [cursor=pointer]:
+                  - /url: /de-de/jobs/
+                  - text: Jobs
+                  - generic [ref=f8e26]: (current)
+              - listitem [ref=f8e27]:
+                - link "Life at Hilti" [ref=f8e28] [cursor=pointer]:
+                  - /url: /de-de/life-at-hilti/
+            - list [ref=f8e29]:
+              - listitem [ref=f8e30]:
+                - link "Gespeicherte Jobs" [ref=f8e31] [cursor=pointer]:
+                  - /url: /de-de/jobs/gespeicherte-jobs/
+                  - generic: "0"
+              - listitem [ref=f8e36]:
+                - button "Deutsch (Deutschland)" [ref=f8e37] [cursor=pointer]:
+                  - generic [ref=f8e38]: Sprache (de-DE)
+    - navigation "Breadcrumb" [ref=f8e45]:
+      - list [ref=f8e46]:
+        - listitem [ref=f8e47]:
+          - link "Startseite" [ref=f8e48] [cursor=pointer]:
+            - /url: /de-de/
+        - listitem [ref=f8e49]: Jobs
+  - main [ref=f8e51]:
+    - generic [ref=f8e52]:
+      - heading "Jobs" [level=1] [ref=f8e54]
+      - generic [ref=f8e55]:
+        - complementary [ref=f8e56]:
+          - group "Jobs filtern" [ref=f8e59]:
+            - generic [ref=f8e61]:
+              - generic [ref=f8e62]:
+                - generic [ref=f8e63]: Suchbegriff eingeben
+                - link "Filter löschen" [ref=f8e64] [cursor=pointer]:
+                  - /url: /de-de/jobs/#content
+              - searchbox "Suchbegriff eingeben" [ref=f8e65]: Initiativ
+            - button "Land" [ref=f8e68] [cursor=pointer]
+            - button "Region" [ref=f8e73] [cursor=pointer]
+            - button "Karrierebereiche" [ref=f8e78] [cursor=pointer]
+            - button "Berufserfahrung" [ref=f8e83] [cursor=pointer]
+            - button "Sprache wählen" [ref=f8e88] [cursor=pointer]
+            - button "Filter anwenden" [ref=f8e91] [cursor=pointer]
+            - heading "Suchhilfe" [level=2] [ref=f8e92]
+            - paragraph [ref=f8e94]: "Tipp: Du kannst das Platzhalterzeichen * verwenden, um teilweise Suchbegriffe zuzuordnen, z.B. \"tech*\" würde \"Techniker\", \"technisch\" oder \"Technologie\" übereinstimmen."
+        - generic [ref=f8e95]:
+          - paragraph [ref=f8e98]:
+            - strong [ref=f8e99]: "1"
+            - text: to
+            - strong [ref=f8e100]: "9"
+            - text: of
+            - strong [ref=f8e101]: "9"
+            - text: passende Jobs werden angezeigt
+          - generic [ref=f8e102]:
+            - generic [ref=f8e104]:
+              - heading [level=2] [ref=f8e105]:
+                - link "Account Manager" [ref=f8e106] [cursor=pointer]:
+                  - /url: /de-de/jobs/21736-sv/account-manager/
+              - button "Speichern Account Manager" [ref=f8e108] [cursor=pointer]:
+                - generic [ref=f8e111]: Speichern
+              - list [ref=f8e112]:
+                - listitem [ref=f8e113]: Helsingborg, Lund, Malmö, Skåne län, Sverige /
+                - listitem [ref=f8e114]: Försäljning
+            - generic [ref=f8e116]:
+              - heading [level=2] [ref=f8e117]:
+                - link "Account Manager" [ref=f8e118] [cursor=pointer]:
+                  - /url: /de-de/jobs/21418-sv/account-manager/
+              - button "Speichern Account Manager" [ref=f8e120] [cursor=pointer]:
+                - generic [ref=f8e123]: Speichern
+              - list [ref=f8e124]:
+                - listitem [ref=f8e125]: Umeå, Västerbottens län, Sverige /
+                - listitem [ref=f8e126]: Försäljning
+            - generic [ref=f8e128]:
+              - heading [level=2] [ref=f8e129]:
+                - link "Account Manager" [ref=f8e130] [cursor=pointer]:
+                  - /url: /de-de/jobs/20505-sv/account-manager/
+              - button "Speichern Account Manager" [ref=f8e132] [cursor=pointer]:
+                - generic [ref=f8e135]: Speichern
+              - list [ref=f8e136]:
+                - listitem [ref=f8e137]: Norrköping, Östergötlands län, Sverige /
+                - listitem [ref=f8e138]: Försäljning
+            - generic [ref=f8e140]:
+              - heading [level=2] [ref=f8e141]:
+                - link "Account Manager" [ref=f8e142] [cursor=pointer]:
+                  - /url: /de-de/jobs/20243-sv/account-manager/
+              - button "Speichern Account Manager" [ref=f8e144] [cursor=pointer]:
+                - generic [ref=f8e147]: Speichern
+              - list [ref=f8e148]:
+                - listitem [ref=f8e149]: Stockholm, Stockholms län, Sverige /
+                - listitem [ref=f8e150]: Försäljning
+            - generic [ref=f8e152]:
+              - heading [level=2] [ref=f8e153]:
+                - link "Account Manager" [ref=f8e154] [cursor=pointer]:
+                  - /url: /de-de/jobs/20799-sv/account-manager/
+              - button "Speichern Account Manager" [ref=f8e156] [cursor=pointer]:
+                - generic [ref=f8e159]: Speichern
+              - list [ref=f8e160]:
+                - listitem [ref=f8e161]: Stockholm, Stockholms län, Sverige /
+                - listitem [ref=f8e162]: Försäljning
+            - generic [ref=f8e164]:
+              - heading [level=2] [ref=f8e165]:
+                - link "Account Manager – teknisk løsningssalg til energisektoren" [ref=f8e166] [cursor=pointer]:
+                  - /url: /de-de/jobs/21110-da/account-manager-teknisk-losningssalg-til-energisektoren/
+              - button "Speichern Account Manager – teknisk løsningssalg til energisektoren" [ref=f8e168] [cursor=pointer]:
+                - generic [ref=f8e171]: Speichern
+              - list [ref=f8e172]:
+                - listitem [ref=f8e173]: Esbjerg, Vejle, Fredericia, Kolding, Sydjylland, Danmark /
+                - listitem [ref=f8e174]: Salg
+            - generic [ref=f8e176]:
+              - heading [level=2] [ref=f8e177]:
+                - link "Credit Controller (Vikariat 9 mån)" [ref=f8e178] [cursor=pointer]:
+                  - /url: /de-de/jobs/21313-sv/credit-controller-vikariat-9-man/
+              - button "Speichern Credit Controller (Vikariat 9 mån)" [ref=f8e180] [cursor=pointer]:
+                - generic [ref=f8e183]: Speichern
+              - list [ref=f8e184]:
+                - listitem [ref=f8e185]: Malmö, Skåne län, Sverige /
+                - listitem [ref=f8e186]: Ekonomi och Finans
+            - generic [ref=f8e188]:
+              - heading [level=2] [ref=f8e189]:
+                - link "Account Manager - Skab tætte og langvarige kunderelationer" [ref=f8e190] [cursor=pointer]:
+                  - /url: /de-de/jobs/21111-da/account-manager-skab-taette-og-langvarige-kunderelationer/
+              - button "Speichern Account Manager - Skab tætte og langvarige kunderelationer" [ref=f8e192] [cursor=pointer]:
+                - generic [ref=f8e195]: Speichern
+              - list [ref=f8e196]:
+                - listitem [ref=f8e197]: Aarhus, Midtjylland, Danmark /
+                - listitem [ref=f8e198]: Salg
+            - generic [ref=f8e200]:
+              - heading [level=2] [ref=f8e201]:
+                - link "Area Sales Manager – Inside Sales" [ref=f8e202] [cursor=pointer]:
+                  - /url: /de-de/jobs/20328-sv/area-sales-manager-inside-sales/
+              - button "Speichern Area Sales Manager – Inside Sales" [ref=f8e204] [cursor=pointer]:
+                - generic [ref=f8e207]: Speichern
+              - list [ref=f8e208]:
+                - listitem [ref=f8e209]: Malmö, Skåne län, Sverige /
+                - listitem [ref=f8e210]: Försäljning
+  - contentinfo [ref=f8e211]:
+    - generic [ref=f8e213]:
+      - generic [ref=f8e214]:
+        - button "Über uns"
+        - list [ref=f8e215]:
+          - listitem [ref=f8e216]:
+            - link "Kultur und Werte" [ref=f8e217] [cursor=pointer]:
+              - /url: /de-de/uber-uns/kultur-werte/
+          - listitem [ref=f8e218]:
+            - link "Sustainability" [ref=f8e219] [cursor=pointer]:
+              - /url: /de-de/uber-uns/sustainability/
+          - listitem [ref=f8e220]:
+            - link "Vielfalt, Chancengleichheit & Inklusion" [ref=f8e221] [cursor=pointer]:
+              - /url: /de-de/uber-uns/vielfalt-chancengleichheit-inklusion/
+          - listitem [ref=f8e222]:
+            - link "Unsere Innovation" [ref=f8e223] [cursor=pointer]:
+              - /url: /de-de/uber-uns/unsere-innovation/
+          - listitem [ref=f8e224]:
+            - link "Unsere Einstellung zur Personalentwicklung" [ref=f8e225] [cursor=pointer]:
+              - /url: /de-de/unsere-uberzeugungen/unser-personalansatz/
+          - listitem [ref=f8e226]:
+            - link "Deine Stärken im Fokus" [ref=f8e227] [cursor=pointer]:
+              - /url: /de-de/unsere-uberzeugungen/deine-starken-im-fokus/
+          - listitem [ref=f8e228]:
+            - link "Lebenslanges Lernen" [ref=f8e229] [cursor=pointer]:
+              - /url: /de-de/unsere-uberzeugungen/lebenslanges-lernen/
+      - generic [ref=f8e230]:
+        - button "Unsere Tätigkeitsbereiche"
+        - list [ref=f8e231]:
+          - listitem [ref=f8e232]:
+            - link "Vertrieb und Engineering" [ref=f8e233] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/vertrieb-engineering/
+          - listitem [ref=f8e234]:
+            - link "Digital" [ref=f8e235] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/digital/
+          - listitem [ref=f8e236]:
+            - link "Forschung & Entwicklung" [ref=f8e237] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/forschung-entwicklung/
+          - listitem [ref=f8e238]:
+            - link "Marketing" [ref=f8e239] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/marketing/
+          - listitem [ref=f8e240]:
+            - link "Global Operations" [ref=f8e241] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/global-operations/
+          - listitem [ref=f8e242]:
+            - link "Zentralfunktionen" [ref=f8e243] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/zentralfunktionen/
+          - listitem [ref=f8e244]:
+            - link "Studierende & Absolvierende" [ref=f8e245] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/studierende-absolvierende/
+          - listitem [ref=f8e246]:
+            - link "Ausbildung" [ref=f8e247] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/auszubildene/
+      - generic [ref=f8e248]:
+        - button "Unser Bewerbungsprozess"
+        - list [ref=f8e249]:
+          - listitem [ref=f8e250]:
+            - link "Tipps für Vorstellungsgespräche" [ref=f8e251] [cursor=pointer]:
+              - /url: /de-de/tipps-fur-vorstellungsgesprache/
+          - listitem [ref=f8e252]:
+            - link "Häufig gestellte Fragen" [ref=f8e253] [cursor=pointer]:
+              - /url: /de-de/faqs-haufig-gestellte-fragen/
+    - generic [ref=f8e256]:
+      - generic [ref=f8e258]:
+        - paragraph [ref=f8e259]: Folge Hilti
+        - list [ref=f8e260]:
+          - listitem [ref=f8e261]:
+            - link "Facebook page (Opens in new window)" [ref=f8e262] [cursor=pointer]:
+              - /url: https://www.facebook.com/hiltikarrieredeutschland
+          - listitem [ref=f8e265]:
+            - link "LinkedIn page (Opens in new window)" [ref=f8e266] [cursor=pointer]:
+              - /url: https://de.linkedin.com/company/hilti-deutschland-ag
+          - listitem [ref=f8e269]:
+            - link "YouTube page (Opens in new window)" [ref=f8e270] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCehvSg5owBDiKQafVpQlGwg
+          - listitem [ref=f8e273]:
+            - link "Instagram page (Opens in new window)" [ref=f8e274] [cursor=pointer]:
+              - /url: https://www.instagram.com/hiltikarrieredeutschland/
+      - list [ref=f8e278]:
+        - listitem [ref=f8e279]:
+          - link "Cookies" [ref=f8e280] [cursor=pointer]:
+            - /url: /de-de/cookies/
+        - listitem [ref=f8e281]:
+          - link "Nutzungsbestimmungen" [ref=f8e282] [cursor=pointer]:
+            - /url: /de-de/access-agreement/
+        - listitem [ref=f8e283]:
+          - link "Seitenverzeichnis" [ref=f8e284] [cursor=pointer]:
+            - /url: /de-de/sitemap/
+        - listitem [ref=f8e285]:
+          - link "Impressum" [ref=f8e286] [cursor=pointer]:
+            - /url: /de-de/impressum/
+        - listitem [ref=f8e287]:
+          - link "Datenschutz" [ref=f8e288] [cursor=pointer]:
+            - /url: /de-de/datenschutzerklarung/
+        - listitem [ref=f8e289]:
+          - link "Einwilligungsmöglichkeiten" [ref=f8e290] [cursor=pointer]:
+            - /url: javascript:Didomi.preferences.show()

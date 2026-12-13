@@ -1,0 +1,71 @@
+- generic [active] [ref=f12e1]:
+  - generic [ref=f12e2]:
+    - region "Cookie Einstellungen" [ref=f12e3]:
+      - generic [ref=f12e4]:
+        - paragraph [ref=f12e5]: Wir verwenden Cookies, um unsere Webseite nutzerfreundlich zu gestalten und fortlaufend zu verbessern. Neben technisch notwendigen Diensten (Art. 6 Abs. 1 lit. f EU-DS-GVO, §25 Abs. 2 TTDSG) möchten wir dazu Dienste von Drittanbietern nutzen, die uns helfen, unser Werbeangebot zu verbessern und die statistische Nutzung unserer Internetseite auszuwerten. Um diese Dienste verwenden zu dürfen, benötigen wir Ihre Einwilligung (Art. 6 Abs. 1 lit. a EU-DS-GVO, §25 Abs. 1 TTDSG).
+        - paragraph [ref=f12e6]: Diese können Sie einfach durch einen Klick auf das Feld „Alle akzeptieren“ erteilen. Sollte Sie damit nicht eiverstanden sein, können Sie die Verwendung technisch nicht notwendiger Dienste durch einen Klick auf „Alle ablehnen“ verhindern. Selbstverständlich können Sie einzelne Dienste auch individuell konfigurieren.
+        - button "Privatsphäre-Einstellungen" [ref=f12e7] [cursor=pointer]
+        - generic [ref=f12e8]:
+          - button "Alle ablehnen" [ref=f12e9] [cursor=pointer]
+          - button "Alle akzeptieren" [ref=f12e10] [cursor=pointer]
+    - banner [ref=f12e11]:
+      - generic:
+        - link "Zum Hauptinhalt":
+          - /url: "#content"
+      - navigation "Header" [ref=f12e12]:
+        - generic [ref=f12e14]:
+          - link [ref=f12e17] [cursor=pointer]:
+            - /url: /
+            - img "Bechtle AG" [ref=f12e18]
+          - list [ref=f12e23]:
+            - listitem [ref=f12e24]:
+              - button "SPRACHE" [ref=f12e25] [cursor=pointer]
+            - listitem [ref=f12e27]:
+              - link "ACCOUNT" [ref=f12e29] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f12e30]:
+              - link "Mitarbeiter-Anmeldung" [ref=f12e32] [cursor=pointer]:
+                - /url: javascript:;
+    - main [ref=f12e35]:
+      - search [ref=f12e38]:
+        - generic [ref=f12e39]:
+          - generic [ref=f12e41]:
+            - generic "Nach Stichwort suchen" [ref=f12e42]: 
+            - searchbox "Nach Stichwort suchen" [ref=f12e43]: Commerce
+          - generic [ref=f12e45]:
+            - generic "Nach Standort suchen" [ref=f12e46]: 
+            - searchbox "Nach Standort suchen" [ref=f12e47]
+          - button "Stellen suchen" [ref=f12e49] [cursor=pointer]
+    - contentinfo [ref=f12e50]:
+      - generic [ref=f12e53]:
+        - list [ref=f12e54]:
+          - listitem [ref=f12e55]:
+            - link "Über Bechtle" [ref=f12e56] [cursor=pointer]:
+              - /url: https://www.bechtle.com/ueber-bechtle
+          - listitem [ref=f12e57]:
+            - link "Impressum" [ref=f12e58] [cursor=pointer]:
+              - /url: https://www.bechtle.com/impressum
+          - listitem [ref=f12e59]:
+            - link "Datenschutzerklärung" [ref=f12e60] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/lp/Cookies_de/94c4c2dc7f51137f/?locale=de_DE
+          - listitem [ref=f12e61]:
+            - button "Cookie Consent Manager" [ref=f12e62] [cursor=pointer]
+        - list [ref=f12e64]:
+          - listitem [ref=f12e65]:
+            - link "Folgen Sie uns auf Instagram" [ref=f12e66] [cursor=pointer]:
+              - /url: https://www.instagram.com/bechtlekarriere/
+              - generic [ref=f12e67]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f12e71]:
+            - link "Folgen Sie uns auf LinkedIn" [ref=f12e72] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/bechtle
+              - generic [ref=f12e73]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f12e76]:
+            - link "Finden Sie uns auf Xing" [ref=f12e77] [cursor=pointer]:
+              - /url: https://www.xing.com/companies/bechtleag
+              - generic [ref=f12e78]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f12e81]:
+            - link "Besuchen Sie unseren YouTube-Kanal" [ref=f12e82] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/BechtleAG
+              - generic [ref=f12e83]: Wird auf einer neuen Registerkarte geöffnet.
+      - paragraph [ref=f12e88]: © 2026 - Bechtle AG
+  - generic: Ja Nein   Ja Nein Ja Nein   Ja Nein Ja Nein   Ja Nein Ja Nein

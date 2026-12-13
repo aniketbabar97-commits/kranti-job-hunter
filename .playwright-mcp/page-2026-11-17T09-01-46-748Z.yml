@@ -1,0 +1,153 @@
+- generic [ref=f23e1]:
+  - generic [ref=f23e4]:
+    - banner [ref=f23e5]:
+      - generic:
+        - link "Skip to main content":
+          - /url: "#skipContent"
+      - text: 
+      - navigation "Header" [ref=f23e6]:
+        - generic [ref=f23e12]:
+          - generic:
+            - list:
+              - listitem
+        - img "C & A" [ref=f23e21]
+        - list [ref=f23e30]:
+          - listitem [ref=f23e31]:
+            - link "ABOUT C&A" [ref=f23e32] [cursor=pointer]:
+              - /url: https://www.c-and-a.com/uk/en/corporate/company/about-ca/
+          - listitem [ref=f23e33]:
+            - link "SUSTAINABILITY" [ref=f23e34] [cursor=pointer]:
+              - /url: https://www.c-and-a.com/uk/en/corporate/company/sustainability/
+          - listitem [ref=f23e35]:
+            - link "NEWSROOM" [ref=f23e36] [cursor=pointer]:
+              - /url: https://www.c-and-a.com/uk/en/corporate/company/newsroom/
+          - listitem [ref=f23e37]:
+            - link "CAREERS" [ref=f23e38] [cursor=pointer]:
+              - /url: https://www.c-and-a.com/uk/en/corporate/company/careers/start/
+          - listitem [ref=f23e39]:
+            - link "CONTACT" [ref=f23e40] [cursor=pointer]:
+              - /url: https://www.c-and-a.com/uk/en/corporate/company/contact/
+    - main [ref=f23e42]:
+      - generic [ref=f23e43]:
+        - region "Skip to Main Content"
+        - generic [ref=f23e45]:
+          - list [ref=f23e47]:
+            - listitem [ref=f23e48] [cursor=pointer]:
+              - combobox "English US ‎(English US)‎" [ref=f23e49]:
+                - text: English US ‎(English US)‎
+                - button ""
+          - generic [ref=f23e54]:
+            - 'heading "Career Opportunities: SAP Source-to-Pay & Operations Practice Lead - w/m/d (61591)" [level=1] [ref=f23e56]'
+            - generic [ref=f23e57]:
+              - text: Already a registered user?
+              - link "Please sign in" [ref=f23e58] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - separator [ref=f23e60]
+            - alert [ref=f23e62]
+            - generic [ref=f23e63]: "Accepted file types: DOCX, PDF, Image and Text (MSG, PPT and XLS file types are not accepted for resume or cover letters)"
+            - group [ref=f23e67]:
+              - generic [ref=f23e74]:
+                - generic [ref=f23e75]:
+                  - generic [aria-hidden] [ref=f23e76]: "*"
+                  - text: Resume/CV
+                - generic [ref=f23e80] [cursor=pointer]:
+                  - text: 
+                  - tooltip "Upload a Resume Required" [ref=f23e81]
+                  - generic [ref=f23e82]: Upload a Resume
+                  - generic [ref=f23e83]:
+                    - button "Resume/CV Upload a Resume Opens a dialog" [ref=f23e84]: 
+                    - tooltip "Upload a Resume Opens a dialog" [ref=f23e85]
+            - separator [ref=f23e90]
+            - generic "Required" [ref=f23e91]: "Email Address: *"
+            - 'textbox "Email Address: *" [ref=f23e92]'
+            - generic "Required" [ref=f23e93]: "Retype Email Address: *"
+            - 'textbox "Retype Email Address: *" [ref=f23e94]'
+            - generic "Required" [ref=f23e95]: "Choose Password: *"
+            - generic [ref=f23e96]:
+              - 'textbox "Choose Password: *" [ref=f23e97]'
+              - button "Show" [ref=f23e98] [cursor=pointer]
+            - list [ref=f23e184]:
+              - listitem [ref=f23e185]: Password must be at least 8 characters long.
+              - listitem [ref=f23e186]: Password must not be longer than 18 characters.
+              - listitem [ref=f23e187]: Password must contain at least one upper case and one lower case letter.
+              - listitem [ref=f23e188]: Password must contain at least one number or punctuation character.
+              - listitem [ref=f23e189]: Password must not contain space or unicode characters.
+            - generic "Required" [ref=f23e100]: "Retype Password: *"
+            - generic [ref=f23e101]:
+              - 'textbox "Retype Password: *" [ref=f23e102]'
+              - button "Show" [ref=f23e103] [cursor=pointer]
+            - generic "Required" [ref=f23e104]: "First Name: *"
+            - 'textbox "First Name: *" [ref=f23e105]'
+            - generic "Required" [ref=f23e106]: "Last Name: *"
+            - 'textbox "Last Name: *" [ref=f23e107]'
+            - text: LinkedIn Profile Link
+            - textbox "LinkedIn Profile Link" [ref=f23e108]
+            - generic "Required" [ref=f23e109]: Country:*
+            - generic [ref=f23e112]:
+              - status [ref=f23e114]
+              - combobox "Country:" [ref=f23e115]
+              - button "Country:" [ref=f23e116] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f23e117]: 
+            - generic "Required" [ref=f23e118]: Have you previously worked for C&A?*
+            - generic [ref=f23e121]:
+              - status [ref=f23e123]
+              - combobox "Have you previously worked for C&A?" [ref=f23e124]
+              - button "Have you previously worked for C&A?" [ref=f23e125] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f23e126]: 
+            - text: How did you find out about this position?
+            - generic [ref=f23e129]:
+              - status [ref=f23e131]
+              - combobox "How did you find out about this position?" [ref=f23e132]
+              - button "How did you find out about this position?" [ref=f23e133] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f23e134]: 
+            - heading "Questions" [level=3] [ref=f23e135]
+            - generic [ref=f23e136]:
+              - text: What is your annual gross salary expectation
+              - generic [ref=f23e137]:
+                - text: Answer size should be 200 characters or less.
+                - textbox "What is your annual gross salary expectation" [ref=f23e138]
+            - generic [ref=f23e139]:
+              - text: What is your notice period?
+              - radiogroup "What is your notice period?" [ref=f23e141]:
+                - generic [ref=f23e143]:
+                  - radio "immediate" [ref=f23e144]
+                  - generic [ref=f23e145]: immediate
+                - generic [ref=f23e146]:
+                  - radio "2 week" [ref=f23e147]
+                  - generic [ref=f23e148]: 2 week
+                - generic [ref=f23e149]:
+                  - radio "1 month" [ref=f23e150]
+                  - generic [ref=f23e151]: 1 month
+                - generic [ref=f23e152]:
+                  - radio "3 months" [ref=f23e153]
+                  - generic [ref=f23e154]: 3 months
+                - generic [ref=f23e155]:
+                  - radio "6 moths" [ref=f23e156]
+                  - generic [ref=f23e157]: 6 moths
+                - generic [ref=f23e158]:
+                  - radio "other" [ref=f23e159]
+                  - generic [ref=f23e160]: other
+            - text: "Notification:"
+            - generic [ref=f23e162]:
+              - checkbox "Notification:" [checked] [ref=f23e163]
+              - generic [ref=f23e164]: Receive new job posting notifications
+            - generic [ref=f23e165]: Terms of Use:*
+            - button "Terms of Use Read and accept the data privacy statement. Required" [ref=f23e167] [cursor=pointer]: Read and accept the data privacy statement.
+            - button "Apply" [ref=f23e172] [cursor=pointer]
+    - contentinfo [ref=f23e173]:
+      - list [ref=f23e177]:
+        - listitem [ref=f23e178]:
+          - link "Imprint" [ref=f23e179] [cursor=pointer]:
+            - /url: https://www.c-and-a.com/uk/en/corporate/imprint/
+        - listitem [ref=f23e180]:
+          - link "Data Protection" [ref=f23e181] [cursor=pointer]:
+            - /url: https://www.c-and-a.com/uk/en/corporate/data-protection/
+  - generic [ref=f23e191]:
+    - tab [aria-hidden] [ref=f23e192] [cursor=pointer]
+    - dialog "Select a source for your file upload" [ref=f23e193]:
+      - generic [ref=f23e198]:
+        - generic [ref=f23e199]: Select a source for your file upload
+        - generic [ref=f23e203] [cursor=pointer]:
+          - text: Upload from Device
+          - button "Upload from Device" [active] [ref=f23e204]
+    - tab [aria-hidden] [ref=f23e208] [cursor=pointer]

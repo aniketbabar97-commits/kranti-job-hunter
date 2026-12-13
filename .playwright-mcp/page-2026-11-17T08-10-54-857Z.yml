@@ -1,0 +1,113 @@
+- generic [active] [ref=f42e1]:
+  - generic [ref=f42e2]:
+    - region "Manager für Cookie-Einwilligungen" [ref=f42e3]:
+      - generic [ref=f42e4]:
+        - paragraph [ref=f42e5]: Wir verwenden Cookies, um Ihnen die bestmögliche Erfahrung mit der Website bieten zu können. Ihre Cookie-Einstellungen werden im lokalen Speicher Ihres Browsers gespeichert. Dazu gehören Cookies, die für die Website technisch notwendig sind. Darüber hinaus können Sie frei entscheiden, ob Sie Cookies akzeptieren, und dies jederzeit ändern. Sie können auch Cookies zur Verbesserung der Website-Leistung sowie Cookies zum Anzeigen von Inhalten, die auf Ihre Interessen zugeschnitten sind, ablehnen. Wenn Sie nicht alle Cookies akzeptieren, kann dies Auswirkungen auf Ihre Erfahrung auf der Site und die von uns angebotenen Services haben.
+        - button "Cookie-Einstellungen ändern" [ref=f42e6] [cursor=pointer]
+        - button "Alle Cookies akzeptieren" [ref=f42e8] [cursor=pointer]
+    - banner [ref=f42e9]:
+      - heading "adesso SE Stellenportal" [level=1]
+      - generic:
+        - link "Zum Hauptinhalt":
+          - /url: "#content"
+      - text: 
+      - navigation "Header" [ref=f42e10]:
+        - generic [ref=f42e12]:
+          - link "Logo" [ref=f42e17] [cursor=pointer]:
+            - /url: https://jobs.adesso-group.com/
+          - list [ref=f42e23]:
+            - listitem [ref=f42e24]:
+              - link "Alle Jobs" [ref=f42e25] [cursor=pointer]:
+                - /url: https://jobs.adesso-group.com/
+            - listitem [ref=f42e26]:
+              - button "Unternehmen" [ref=f42e27] [cursor=pointer]
+            - listitem [ref=f42e29]:
+              - link "Unternehmensseite" [ref=f42e30] [cursor=pointer]:
+                - /url: https://www.adesso.de/de/index.jsp
+          - list [ref=f42e33]:
+            - listitem [ref=f42e34]:
+              - button "Sprache" [ref=f42e35] [cursor=pointer]
+            - listitem [ref=f42e37]:
+              - generic [ref=f42e38]:
+                - link "Profil anzeigen" [ref=f42e39] [cursor=pointer]:
+                  - /url: /content/profile/?locale=de_DE
+                - button "Anmelden" [ref=f42e42] [cursor=pointer]
+    - main [ref=f42e45]:
+      - generic [ref=f42e50]:
+        - img "Drei Mitarbeitende von adesso (zwei Männer und eine Frau) sitzen zusammen und schauen einander freundlich an." [ref=f42e53]
+        - generic [ref=f42e55]:
+          - generic [ref=f42e57]:
+            - generic [ref=f42e58]:
+              - textbox "Stichwort" [ref=f42e62]: Angular
+              - button "Suchbegriff löschen" [ref=f42e63] [cursor=pointer]
+            - textbox "Standort oder PLZ (+ 30km Umkreissuche)" [ref=f42e70]
+            - button "Suchen" [ref=f42e72] [cursor=pointer]
+          - generic [ref=f42e73]:
+            - generic [ref=f42e74]:
+              - generic [ref=f42e76]:
+                - button "Standort" [disabled] [ref=f42e77]
+                - list [ref=f42e82]
+              - generic [ref=f42e84]:
+                - button "Karrierelevel" [disabled] [ref=f42e85]
+                - list [ref=f42e90]
+              - generic [ref=f42e92]:
+                - button "Berufsfeld" [disabled] [ref=f42e93]
+                - list [ref=f42e98]
+              - generic [ref=f42e100]:
+                - button "Branche" [disabled] [ref=f42e101]
+                - list [ref=f42e106]
+              - generic [ref=f42e108]:
+                - button "Unternehmen" [disabled] [ref=f42e109]
+                - list [ref=f42e114]
+              - generic [ref=f42e116]:
+                - button "Flexibilität" [disabled] [ref=f42e117]
+                - list [ref=f42e122]
+              - generic [ref=f42e124]:
+                - button "Reisebereitschaft" [disabled] [ref=f42e125]
+                - list [ref=f42e130]
+            - button "Filterung aufheben" [ref=f42e133] [cursor=pointer]
+        - generic [ref=f42e138]:
+          - heading "0 Jobs" [level=3] [ref=f42e139]
+          - generic [ref=f42e140]:
+            - heading "Ansicht" [level=3] [ref=f42e141]
+            - button "list_view_button_title" [ref=f42e142] [cursor=pointer]
+            - button "tile_view_button_title" [ref=f42e145] [cursor=pointer]
+    - contentinfo [ref=f42e149]:
+      - generic [ref=f42e152]:
+        - list [ref=f42e153]:
+          - listitem [ref=f42e154]:
+            - link "Alle Stellen anzeigen" [ref=f42e155] [cursor=pointer]:
+              - /url: https://jobs.adesso-group.com/
+          - listitem [ref=f42e156]:
+            - link "Impressum" [ref=f42e157] [cursor=pointer]:
+              - /url: https://www.adesso.de/de/impressum/index.jsp
+          - listitem [ref=f42e158]:
+            - link "Datenschutz" [ref=f42e159] [cursor=pointer]:
+              - /url: https://jobs.adesso-group.com/content/Datenschutz/?locale=de_DE
+          - listitem [ref=f42e160]:
+            - link "Kontakt" [ref=f42e161] [cursor=pointer]:
+              - /url: https://jobs.adesso-group.com/content/Kontakt/?locale=de_DE
+        - list [ref=f42e163]:
+          - listitem [ref=f42e164]:
+            - link "Folgen Sie uns auf LinkedIn" [ref=f42e165] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/adesso-se/
+              - generic [ref=f42e166]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f42e169]:
+            - link "Besuchen Sie unsere Facebook-Seite" [ref=f42e170] [cursor=pointer]:
+              - /url: https://www.facebook.com/adessoSE/
+              - generic [ref=f42e171]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f42e174]:
+            - link "Folgen Sie uns auf Instagram" [ref=f42e175] [cursor=pointer]:
+              - /url: https://www.instagram.com/adesso_se/
+              - generic [ref=f42e176]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f42e180]:
+            - link "Finden Sie uns auf Xing" [ref=f42e181] [cursor=pointer]:
+              - /url: https://www.xing.com/pages/adessose
+              - generic [ref=f42e182]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f42e185]:
+            - link "Besuchen Sie unseren YouTube-Kanal" [ref=f42e186] [cursor=pointer]:
+              - /url: https://www.youtube.com/c/adessoSE
+              - generic [ref=f42e187]: Wird auf einer neuen Registerkarte geöffnet.
+      - paragraph [ref=f42e192]: adesso SE Adessoplatz 1 44269 Dortmund
+  - generic: Ja Nein   Ja Nein Ja Nein   Ja Nein Ja Nein   Ja Nein Ja Nein   Ja Nein
+  - generic: Schließen

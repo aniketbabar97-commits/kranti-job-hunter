@@ -1,0 +1,126 @@
+- generic [active] [ref=f6e1]:
+  - generic [ref=f6e2]:
+    - region "Cookie Consent Manager" [ref=f6e3]:
+      - generic [ref=f6e4]:
+        - paragraph [ref=f6e5]:
+          - strong [ref=f6e6]: Festo uses cookies
+        - paragraph [ref=f6e7]:
+          - text: We use cookies to continuously improve our websites for you, to make them more user-friendly and to offer you content that is tailored to your interests. By confirming the button "Accept all cookies" you agree to the use of cookies. Via the link "Settings" you can choose which cookies you want to accept. For further information, please refer to our
+          - link "privacy policy" [ref=f6e8] [cursor=pointer]:
+            - /url: https://www.festo.com/group/en/cms/10195.htm
+          - text: .
+        - button "Cookie Preferences" [ref=f6e9] [cursor=pointer]
+        - button "Accept All Cookies" [ref=f6e11] [cursor=pointer]
+    - banner [ref=f6e12]:
+      - generic:
+        - link "Skip to main content":
+          - /url: "#content"
+      - navigation "Header" [ref=f6e13]:
+        - generic [ref=f6e15]:
+          - generic [ref=f6e16]: Festo Job Portal
+          - list [ref=f6e21]:
+            - listitem [ref=f6e22]:
+              - img "profile icon" [ref=f6e23]
+              - button "Language" [ref=f6e24] [cursor=pointer]
+            - listitem [ref=f6e26]:
+              - generic [ref=f6e27]:
+                - img "profile icon" [ref=f6e28]
+                - link "View profile" [ref=f6e29] [cursor=pointer]:
+                  - /url: "#"
+          - link "Festo" [ref=f6e33] [cursor=pointer]:
+            - /url: https://jobs.festo.com/en_GB
+            - img "Festo"
+    - main [ref=f6e35]:
+      - generic [ref=f6e36]:
+        - navigation "Breadcrumb" [ref=f6e38]:
+          - list [ref=f6e39]:
+            - listitem [ref=f6e40]:
+              - link "Home" [ref=f6e41] [cursor=pointer]:
+                - /url: /
+            - listitem [aria-hidden] [ref=f6e42]: "|"
+            - listitem [ref=f6e43]:
+              - text: Commerce at Festo SE & Co. KG
+              - generic [ref=f6e44]: (current page)
+        - heading "Search results for \"Commerce AND Germany\"." [level=1] [ref=f6e45]
+        - search [ref=f6e48]:
+          - generic [ref=f6e50]:
+            - generic [ref=f6e51]:
+              - generic [ref=f6e52]:
+                - generic [ref=f6e53]:
+                  - generic [ref=f6e54]: Search by Keyword
+                  - textbox "Search by Keyword" [ref=f6e56]: Commerce
+                - generic [ref=f6e57]:
+                  - generic [ref=f6e58]: Search by Location
+                  - textbox "Search by Location" [ref=f6e59]
+                  - button "Search by postal code instead" [ref=f6e62] [cursor=pointer]: Search by Postal Code
+              - button "Show Fewer Options" [expanded] [ref=f6e65] [cursor=pointer]
+              - generic [ref=f6e66]: Loading...
+            - generic [ref=f6e71]:
+              - button "Search Jobs" [ref=f6e73] [cursor=pointer]
+              - button [ref=f6e74] [cursor=pointer]:
+                - img "profile icon" [ref=f6e75]
+                - text: Clear
+        - generic [ref=f6e80]:
+          - text: 
+          - generic [ref=f6e81]:
+            - generic [aria-hidden] [ref=f6e82]: "Select how often (in days) to receive an alert:"
+            - spinbutton "Select how often (in days) to receive an alert:" [ref=f6e83]: "7"
+          - button "Create Alert" [ref=f6e85] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e86]: ✉
+            - text: Create Alert
+        - generic [ref=f6e87]:
+          - generic "Results 1 – 1" [ref=f6e89]: Results 1
+          - table "Search results for Commerce AND Germany. Page 1 of 1, Results 1 to 1 of 1" [ref=f6e90]:
+            - rowgroup [ref=f6e91]:
+              - row [ref=f6e92]:
+                - columnheader [ref=f6e93]:
+                  - button "Title" [ref=f6e95] [cursor=pointer]
+                - columnheader [ref=f6e96]:
+                  - button "Location" [ref=f6e98] [cursor=pointer]
+                - columnheader [ref=f6e99]:
+                  - button "Department" [ref=f6e101] [cursor=pointer]
+            - rowgroup [ref=f6e102]:
+              - row [ref=f6e103]:
+                - cell [ref=f6e104]:
+                  - link "Praktikum Kaufmännisch" [ref=f6e106] [cursor=pointer]:
+                    - /url: /job/Esslingen-Praktikum-Kaufm%C3%A4nnisch-73734/1014967501/
+                - cell "Esslingen, DE, 73734" [ref=f6e107]
+                - cell "Ausbildung & Duales Studium" [ref=f6e108]
+    - contentinfo [ref=f6e115]:
+      - generic [ref=f6e118]:
+        - list [ref=f6e119]:
+          - listitem [ref=f6e120]:
+            - link "Careers Home" [ref=f6e121] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f6e122]:
+            - link "Data Protection" [ref=f6e123] [cursor=pointer]:
+              - /url: https://www.festo.com/de/en/e/data-protection-id_3749/?siteUid=fox_de&siteName=Festo+DE
+          - listitem [ref=f6e124]:
+            - link "Imprint" [ref=f6e125] [cursor=pointer]:
+              - /url: https://www.festo.com/de/en/e/legal-information/impressum-id_3741/?siteUid=fox_de&siteName=Festo+DE
+          - listitem [ref=f6e126]:
+            - link "festo.com/career" [ref=f6e127] [cursor=pointer]:
+              - /url: https://www.festo.com/career
+        - list [ref=f6e129]:
+          - listitem [ref=f6e130]:
+            - link "Visit our Facebook page" [ref=f6e131] [cursor=pointer]:
+              - /url: https://www.facebook.com/festo.global
+              - generic [ref=f6e132]: Opens in a new tab.
+          - listitem [ref=f6e135]:
+            - link "Follow us on LinkedIn" [ref=f6e136] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/8570
+              - generic [ref=f6e137]: Opens in a new tab.
+          - listitem [ref=f6e140]:
+            - link "Follow us on Instagram" [ref=f6e141] [cursor=pointer]:
+              - /url: https://www.instagram.com/festo_global
+              - generic [ref=f6e142]: Opens in a new tab.
+          - listitem [ref=f6e146]:
+            - link "Visit our YouTube channel" [ref=f6e147] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCHn6sgbOb_cq_oGtyGv9E8g
+              - generic [ref=f6e148]: Opens in a new tab.
+          - listitem [ref=f6e151]:
+            - link "Find us on Xing" [ref=f6e152] [cursor=pointer]:
+              - /url: https://www.xing.com/company/festo
+              - generic [ref=f6e153]: Opens in a new tab.
+      - paragraph [ref=f6e158]: © 2024 Festo Corporation. All Rights Reserved.
+  - generic: Yes No   Yes No Yes No   Yes No Yes No Yes No   Yes No Yes No

@@ -1,0 +1,206 @@
+- generic [ref=f65e1]:
+  - generic:
+    - alert
+    - alert
+  - generic [ref=f65e3]:
+    - generic [ref=f65e4]:
+      - banner [ref=f65e5]:
+        - generic:
+          - link "Skip to main content":
+            - /url: "#skipContent"
+        - text: 
+        - navigation "Header" [ref=f65e232]:
+          - generic [ref=f65e8]:
+            - link [ref=f65e233] [cursor=pointer]:
+              - /url: https://www.orbis.de/en/
+              - img "ORBIS Logo" [ref=f65e234]
+            - list [ref=f65e18]:
+              - listitem [ref=f65e19]:
+                - link "Company" [ref=f65e235] [cursor=pointer]:
+                  - /url: https://www.orbis.de/en/company/
+              - listitem [ref=f65e21]:
+                - link "SAP by ORBIS" [ref=f65e236] [cursor=pointer]:
+                  - /url: https://www.orbis.de/en/sap/
+              - listitem [ref=f65e23]:
+                - link "Microsoft by ORBIS" [ref=f65e237] [cursor=pointer]:
+                  - /url: https://www.orbis.de/en/microsoft/
+              - listitem [ref=f65e25]:
+                - link "Career" [ref=f65e238] [cursor=pointer]:
+                  - /url: https://www.orbis.de/karriere/
+          - generic [ref=f65e36]:
+            - generic:
+              - list:
+                - listitem
+      - main [ref=f65e38]:
+        - generic [ref=f65e39]:
+          - region "Skip to Main Content"
+          - region "Job Application Form" [ref=f65e239]:
+            - list [ref=f65e43]:
+              - listitem [ref=f65e44]:
+                - link "Sign Out" [ref=f65e240] [cursor=pointer]:
+                  - /url: javascript:logoutUrl('/portalcareer?company=orbisag&site=&lang=en_US&login_ns=logout&loginFlowRequired=true&_s.crb=6NGiOm0JOUvUq%252fA4pSqTWM0TRw4Uilvreok2A9d%252fBXA%253d&showLogOutMsg=true&brandUrl=','https://jobs.orbis.de/services/security/logoutp?callback=callback&locale=en_US');
+              - listitem [ref=f65e46]:
+                - button "Options" [ref=f65e241] [cursor=pointer]:
+                  - text: Options
+                  - button ""
+              - listitem [ref=f65e49]:
+                - combobox "Language" [ref=f65e242] [cursor=pointer]:
+                  - text: English US ‎(English US)‎
+                  - button ""
+            - heading "Senior Consultant, SAP CX, CPQ & SAP Service Support (m/f/x) (3545)" [level=1] [ref=f65e243]
+            - note
+            - generic [ref=f65e54]:
+              - button "Expand all sections" [active] [ref=f65e244] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f65e56]: +
+                - text: Expand all sections
+              - button "Collapse all sections" [ref=f65e245] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f65e58]: −
+                - text: Collapse all sections
+            - alert
+            - status [ref=f65e60]
+            - generic [ref=f65e61]:
+              - heading "My Documents" [level=2]:
+                - button "My Documents" [expanded] [ref=f65e255] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f65e63]: 
+                  - text: My Documents  
+              - group "My Documents" [ref=f65e256]:
+                - generic [ref=f65e66]: "Accepted file types: DOCX, PDF, Image and Text (MSG, PPT and XLS file types are not accepted for resume or cover letters)"
+                - generic [ref=f65e69]:
+                  - generic [ref=f65e70]:
+                    - generic [ref=f65e72]:
+                      - generic [ref=f65e73]:
+                        - generic [aria-hidden] [ref=f65e74]: "*"
+                        - text: Resume
+                      - generic [ref=f65e78] [cursor=pointer]:
+                        - text: 
+                        - 'tooltip "Download document Kranti_Chavan_Lebenslauf_ORBIS_Saarbrücken-Senior-Consultant-SAP-CX-CPQ-SAP.pdf. Last Modified: 11/17/2026 Required" [ref=f65e257]'
+                        - 'button "Resume Download document Kranti_Chavan_Lebenslauf_ORBIS_Saarbrücken-Senior-Consultant-SAP-CX-CPQ-SAP.pdf. Last Modified: 11/17/2026 Required" [ref=f65e258]':
+                          - text: Kranti_Chavan_Lebenslauf_ORBIS_Saarbrücken-Senior-Consultant-SAP-CX-CPQ-SAP.pdf
+                          - generic [ref=f65e81]: (11/17/2026)
+                        - generic [ref=f65e82]:
+                          - button "Resume Edit document Kranti_Chavan_Lebenslauf_ORBIS_Saarbrücken-Senior-Consultant-SAP-CX-CPQ-SAP.pdf" [ref=f65e259]: ✏
+                          - tooltip "Edit document Kranti_Chavan_Lebenslauf_ORBIS_Saarbrücken-Senior-Consultant-SAP-CX-CPQ-SAP.pdf" [ref=f65e260]
+                    - generic [ref=f65e87]:
+                      - text: Other documents (one file, max. 10 MB)
+                      - generic [ref=f65e88]:
+                        - generic:  
+                        - generic [ref=f65e263] [cursor=pointer]:
+                          - text: 
+                          - 'tooltip "Download document Kranti_Chavan_Anschreiben_ORBIS_Saarbrücken-Senior-Consultant-SAP-CX-CPQ-SAP.pdf. Last Modified: 11/17/2026" [ref=f65e319]'
+                          - 'button "Other documents (one file, max. 10 MB) Download document Kranti_Chavan_Anschreiben_ORBIS_Saarbrücken-Senior-Consultant-SAP-CX-CPQ-SAP.pdf. Last Modified: 11/17/2026" [ref=f65e320]':
+                            - text: Kranti_Chavan_Anschreiben_ORBIS_Saarbrücken-Senior-Consultant-SAP-CX-CPQ-SAP.pdf
+                            - generic [ref=f65e321]: (11/17/2026)
+                          - generic [ref=f65e266]:
+                            - button "Other documents (one file, max. 10 MB) Delete document Kranti_Chavan_Anschreiben_ORBIS_Saarbrücken-Senior-Consultant-SAP-CX-CPQ-SAP.pdf" [ref=f65e323]: 
+                            - tooltip "Delete document Kranti_Chavan_Anschreiben_ORBIS_Saarbrücken-Senior-Consultant-SAP-CX-CPQ-SAP.pdf" [ref=f65e322]
+                  - generic [ref=f65e100]:
+                    - text: Weitere Dokumente (Schulzeugnisse, Hochschulabschluss, Qualifizierungen, Zertifikate, Arbeitszeugnisse)
+                    - generic [ref=f65e104] [cursor=pointer]:
+                      - text: 
+                      - tooltip "Add a Document" [ref=f65e270]
+                      - generic [ref=f65e106]: Add a Document
+                      - generic [ref=f65e107]:
+                        - button "Weitere Dokumente (Schulzeugnisse, Hochschulabschluss, Qualifizierungen, Zertifikate, Arbeitszeugnisse) Add a Document Opens a dialog" [ref=f65e271]: 
+                        - tooltip "Add a Document Opens a dialog" [ref=f65e272]
+            - generic [ref=f65e112]:
+              - heading "Profile Information" [level=2]:
+                - button "Profile Information" [expanded] [ref=f65e273] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f65e114]: 
+                  - text: Profile Information  
+              - group "Profile Information" [ref=f65e324]:
+                - generic [ref=f65e325]: Please complete your personal information.
+                - generic [ref=f65e328]:
+                  - generic [ref=f65e330]:
+                    - generic [ref=f65e331]:
+                      - generic [aria-hidden] [ref=f65e332]: "*"
+                      - text: First Name
+                    - textbox "First Name" [ref=f65e334]: Kranti
+                  - generic [ref=f65e336]:
+                    - generic [ref=f65e337]:
+                      - generic [aria-hidden] [ref=f65e338]: "*"
+                      - text: Last Name
+                    - textbox "Last Name" [ref=f65e340]: Chavan
+                  - generic [ref=f65e342]:
+                    - text: Date of Birth
+                    - generic "Date of Birth" [ref=f65e345]:
+                      - generic [ref=f65e349]:
+                        - textbox "Date of Birth" [ref=f65e350]:
+                          - /placeholder: MM/DD/YYYY
+                          - text: 10/14/1997
+                        - generic [ref=f65e352] [cursor=pointer]
+                  - generic [ref=f65e357]:
+                    - text: Place of Birth
+                    - textbox "Place of Birth" [ref=f65e359]
+                  - generic [ref=f65e361]:
+                    - generic [ref=f65e362]:
+                      - generic [aria-hidden] [ref=f65e363]: "*"
+                      - text: Email
+                    - textbox "Email" [ref=f65e365]: krantichavan198@gmail.com
+                  - generic [ref=f65e367]:
+                    - generic [ref=f65e368]:
+                      - generic [aria-hidden] [ref=f65e369]: "*"
+                      - text: Primary Phone
+                    - textbox "Primary Phone" [ref=f65e371]: +49 15750174177
+                  - generic [ref=f65e374]:
+                    - generic [ref=f65e375]:
+                      - generic [aria-hidden] [ref=f65e376]: "*"
+                      - text: Street Address
+                    - textbox "Street Address" [ref=f65e378]: Blücherstraße 6
+                  - generic [ref=f65e380]:
+                    - generic [ref=f65e381]:
+                      - generic [aria-hidden] [ref=f65e382]: "*"
+                      - text: Postal Code
+                    - textbox "Postal Code" [ref=f65e384]: "76185"
+                  - generic [ref=f65e386]:
+                    - generic [ref=f65e387]:
+                      - generic [aria-hidden] [ref=f65e388]: "*"
+                      - text: City
+                    - textbox "City" [ref=f65e390]: Karlsruhe
+                  - generic [ref=f65e393]:
+                    - generic [ref=f65e394]:
+                      - generic [aria-hidden] [ref=f65e395]: "*"
+                      - text: country
+                    - generic [ref=f65e396]:
+                      - generic [ref=f65e397]:
+                        - status
+                      - combobox "country" [ref=f65e398]: Germany
+                      - button "country" [ref=f65e399] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f65e400]: 
+            - generic [ref=f65e116]:
+              - heading "Language Skills" [level=2]:
+                - button "Language Skills" [expanded] [ref=f65e274] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f65e118]: 
+                  - text: Language Skills  
+              - group "Language Skills" [ref=f65e402]:
+                - generic [ref=f65e403]:
+                  - generic [ref=f65e404]: There are no items in this section.
+                  - generic [ref=f65e405]: Language Skills section with 0 rows
+                - button " Add Language Skills" [ref=f65e407] [cursor=pointer]:
+                  - text:  Add
+                  - generic "Language Skills" [ref=f65e408]
+            - generic [ref=f65e120]:
+              - heading "Job-Specific Information" [level=2]:
+                - button "Job-Specific Information" [expanded] [ref=f65e275] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f65e122]: 
+                  - text: Job-Specific Information  
+              - group "Job-Specific Information" [ref=f65e410]:
+                - generic [ref=f65e413]:
+                  - generic [ref=f65e415]:
+                    - generic [ref=f65e416]:
+                      - generic [aria-hidden] [ref=f65e417]: "*"
+                      - text: Notice period/possible start date
+                    - textbox "Notice period/possible start date" [ref=f65e419]
+                  - generic [ref=f65e421]:
+                    - text: Salary expectations
+                    - textbox "Salary expectations" [ref=f65e423]
+            - note
+            - generic:
+              - button "View Profile" [ref=f65e276] [cursor=pointer]
+              - generic [ref=f65e125]:
+                - button "Save" [ref=f65e277] [cursor=pointer]
+                - button "Apply" [ref=f65e278] [cursor=pointer]
+    - contentinfo [ref=f65e128]:
+      - generic [ref=f65e129]:
+        - generic:
+          - generic:
+            - list

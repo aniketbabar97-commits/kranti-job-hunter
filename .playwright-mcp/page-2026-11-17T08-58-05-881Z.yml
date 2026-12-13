@@ -1,0 +1,264 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - dialog "Datenschutz" [ref=e5]:
+        - generic [ref=e7]:
+          - generic [ref=e10]:
+            - text: Wir verwenden Cookies, um Inhalte und Anzeigen zu personalisieren, den Traffic zu analysieren sowie um unsere Dienstleistungen zu verbessern. Darüber hinaus verwenden wir notwendige Cookies, um Arbeitgeber darüber zu informieren, wie viele Klicks ihre Stellenanzeigen erhalten haben. Sie erkennen an, dass Ihre Nutzung von Indeed unseren
+            - link "Richtlinien zur Verwendung von Cookies" [ref=e11] [cursor=pointer]:
+              - /url: https://hrtechprivacy.com/de/brands/about-indeed
+            - text: unterliegt und empfehlen Ihnen, diese zu lesen.
+          - generic [ref=e13]:
+            - button "Cookie-Einstellungen, Öffnet das Einstellungscenter-Dialogfeld" [ref=e14] [cursor=pointer]: Cookie-Einstellungen
+            - button "Alle ablehnen" [ref=e15] [cursor=pointer]
+            - button "Alle Cookies akzeptieren" [ref=e16] [cursor=pointer]
+      - navigation "Primär" [ref=e17]:
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - generic [ref=e21]:
+              - button "Weiter zur Übersicht" [ref=e22] [cursor=pointer]
+              - link "Indeed-Startseite" [ref=e24] [cursor=pointer]:
+                - /url: /?from=gnav-viewjob
+              - list [ref=e28]:
+                - listitem [ref=e29]:
+                  - link "Startseite" [ref=e31] [cursor=pointer]:
+                    - /url: https://de.indeed.com/
+                - listitem [ref=e32]:
+                  - link "Unternehmensbewertungen" [ref=e34] [cursor=pointer]:
+                    - /url: https://de.indeed.com/companies
+                - listitem [ref=e35]:
+                  - link "Gehälter finden" [ref=e37] [cursor=pointer]:
+                    - /url: https://de.indeed.com/career/salaries
+            - generic [ref=e38]:
+              - list [ref=e39]:
+                - listitem [ref=e40]:
+                  - link "Anmelden" [ref=e43] [cursor=pointer]:
+                    - /url: https://secure.indeed.com/auth?hl=de_DE&co=DE&continue=https%3A%2F%2Fde.indeed.com%2Fviewjob%3Fjk%3D04bcd647111cb586&tmpl=desktop&from=gnav-util-viewjob&jsContinue=https%3A%2F%2Fde.indeed.com%2Fonboarding%3Fhl%3Dde_DE%26co%3DDE%26from%3Dgnav-viewjob&empContinue=https%3A%2F%2Faccount.indeed.com%2Fmyaccess
+                - listitem [ref=e44]:
+                  - link "Deutschland (Deutsch)" [ref=e48] [cursor=pointer]:
+                    - /url: https://de.indeed.com/countries
+                    - generic [aria-hidden] [ref=e49]: 🇩🇪
+                    - text: Land und Sprache
+              - link "Arbeitgeber/Jobschaltung" [ref=e54] [cursor=pointer]:
+                - /url: https://de.indeed.com/hire?co=DE&hl=de
+          - generic [ref=e55]: Beginn des Hauptinhalts
+    - generic [ref=e65]:
+      - generic [ref=e69]:
+        - textbox "Was" [ref=e73]:
+          - /placeholder: Jobtitel, Keywords oder Unternehmen
+        - textbox "Wo" [ref=e78]:
+          - /placeholder: Ort, Bundesland, PLZ oder „Homeoffice“
+        - button "Suchen" [ref=e80] [cursor=pointer]
+      - generic [ref=e87]:
+        - heading "Backend Developer (m/w/d) Service & Integration" [level=5] [ref=e89]
+        - generic [ref=e91]:
+          - link "GWS mbH (Wird in einem neuen Tab geöffnet)" [ref=e93] [cursor=pointer]:
+            - /url: https://de.indeed.com/cmp/Gws-Mbh?campaignid=mobvjcmp&from=mobviewjob&tk=1k7kbkgvs25gb000&fromjk=04bcd647111cb586
+            - text: GWS mbH
+          - generic [ref=e97]: Münster
+        - generic [ref=e98]:
+          - button "Weiter zur Bewerbung" [ref=e102] [cursor=pointer]
+          - button "Job speichern" [ref=e107] [cursor=pointer]
+          - button "Job teilen" [ref=e110] [cursor=pointer]
+      - generic [ref=e113]:
+        - generic [ref=e114]:
+          - heading "Stellenbeschreibung" [level=4] [ref=e115]
+          - generic [ref=e121]:
+            - generic [ref=e122]: Keine Gehaltsinformationen angegeben
+            - generic [ref=e124]: Vermögenswirksame Leistungen, Flexible Arbeitszeiten
+          - generic [ref=e126]: Münster
+        - generic [ref=e136]:
+          - heading "Vollständige Stellenbeschreibung" [level=4] [ref=e137]
+          - generic [ref=e139]:
+            - paragraph [ref=e140]: gevis commerce | FORESIGHT ist die B2B-E-Commerce-Lösung der GWS für den technischen Großhandel – eng integriert in unsere hauseigenen ERP-Systemen und konsequent auf reale B2B-Prozesse ausgerichtet.
+            - paragraph [ref=e141]: Du möchtest technische Herausforderungen nicht nur lösen, sondern nachhaltig besser machen?
+            - paragraph [ref=e142]: Dann gestalte als Backend Developer (m/w/d) Service & Integration in der BU ECO Lösungen rund um gevis COMMERCE | FORESIGHT und verbinde Kundenanforderungen, Produktbetrieb und Softwareentwicklung miteinander.
+            - paragraph [ref=e143]: "Startdatum: zum nächstmöglichen Zeitpunkt"
+            - paragraph [ref=e144]: "Standort: Münster"
+            - paragraph [ref=e145]: "Deine Aufgaben:"
+            - list [ref=e146]:
+              - listitem [ref=e147]:
+                - paragraph [ref=e148]: Du analysierst und löst komplexe Kundenanforderungen, Fehlerbilder und Servicefälle rund um gevis COMMERCE | FORESIGHT und kommunizierst Risiken frühzeitig
+              - listitem [ref=e149]:
+                - paragraph [ref=e150]: Du entwickelst standardnahe Anpassungen, Erweiterungen und Integrationen und bindest ERP-, CRM- und weitere Geschäftsanwendungen über passende Schnittstellen an
+              - listitem [ref=e151]:
+                - paragraph [ref=e152]: Du gehst Problemen nachhaltig auf den Grund und leitest aus wiederkehrenden Ursachen Verbesserungen für Produkt, Architektur und Serviceprozesse ab
+              - listitem [ref=e153]:
+                - paragraph [ref=e154]: Du sorgst für stabile und wartbare Anwendungen, führst Code-Analysen und Reviews durch und begleitest Deployments, Releases und technische Updates
+              - listitem [ref=e155]:
+                - paragraph [ref=e156]: Du arbeitest eng mit Customer Success, Consulting, Projektleitung, Product Ownern (m/w/d), QA und Entwicklung zusammen und machst technische Zusammenhänge verständlich
+            - paragraph [ref=e157]: "Deine Qualifikationen:"
+            - list [ref=e158]:
+              - listitem [ref=e159]:
+                - paragraph [ref=e160]: Du bringst fundierte Erfahrung in der Backend- oder Webentwicklung mit und verfügst über sehr gute Kenntnisse in bspw. Python, Django, Pandas, Pydantic und PostgreSQL
+              - listitem [ref=e161]:
+                - paragraph [ref=e162]: Du kennst dich mit Azure Services, Docker, OpenAPI, REST und OAuth aus und hast Erfahrung mit Webservices, APIs und der Integration von Drittsystemen
+              - listitem [ref=e163]:
+                - paragraph [ref=e164]: Moderne Entwicklungsprozesse mit Git und CI/DC gehören für dich zum Arbeitsalltag
+              - listitem [ref=e165]:
+                - paragraph [ref=e166]: Du kannst komplexe technische Zusammenhänge verständlich vermitteln und hast dabei die Anforderungen unserer Kunden im Blick
+              - listitem [ref=e167]:
+                - paragraph [ref=e168]: Idealerweise kennst du das E-Commerce-, Shopware-, ERP- oder SaaS-Umfeld und bringst Erfahrung aus Kundenprojekten oder der produktionsnahen Fehleranalyse mit
+              - listitem [ref=e169]:
+                - paragraph [ref=e170]: Kenntnisse in Technologien wie FastAPI, Azure, Kubernetes oder Helm Charts sind ein Pluspunkt
+            - paragraph [ref=e171]: "Was uns bei der Zusammenarbeit wichtig ist:"
+            - list [ref=e172]:
+              - listitem [ref=e173]:
+                - paragraph [ref=e174]: Du übernimmst Verantwortung und bringst Themen ins Ziel, mit einem klaren Blick für das, was unseren Kunden und der GWS echten Mehrwert bringt
+              - listitem [ref=e175]:
+                - paragraph [ref=e176]: Du bleibst neugierig und offen für Veränderung, hinterfragst bestehende Lösungen konstruktiv und gestaltest neue Wege aktiv mit
+              - listitem [ref=e177]:
+                - paragraph [ref=e178]: Du denkst vorausschauend, erkennst frühzeitig Herausforderungen und findest auch für komplexe Fragestellungen fundierte und nachhaltige Lösungen
+              - listitem [ref=e179]:
+                - paragraph [ref=e180]: Du setzt auf echtes Miteinander, bringst unterschiedliche Perspektiven zusammen und teilst dein Wissen, denn gemeinsam kommen wir weiter
+            - paragraph [ref=e181]: "Das bieten wir dir:"
+            - paragraph [ref=e182]: "Wir sind ein zertifizierter Great Place to Work® und der gefragte ERP-Spezialist im Handel. Als Microsoft Solutions Partner kombinieren wir exzellentes Handelswissen mit IT-Lösungen und sind für unsere mehr als 1.680 Kunden der langjährige IT-Partner. Wir bieten die Vorzüge eines etablierten mittelständischen Unternehmens und den Freiraum, um selbst gestalten zu können. Unser Umfeld eröffnet dir viel Platz für eigene Ideen und deine persönliche Entwicklung. Zudem bieten wir dir:"
+            - list [ref=e183]:
+              - listitem [ref=e184]:
+                - paragraph [ref=e185]: Flexible Arbeitszeiten und mobiles Arbeiten für eine ausgewogene Work-Life-Balance
+              - listitem [ref=e186]:
+                - paragraph [ref=e187]: Individuelle Entwicklungsmöglichkeiten in der GWS
+              - listitem [ref=e188]:
+                - paragraph [ref=e189]: Ein innovatives Arbeitsumfeld mit modernen KI-Tools & zukunftsorientierten Technologien
+              - listitem [ref=e190]:
+                - paragraph [ref=e191]: Attraktive Sozialleistungen wie vermögenswirksame Leistungen, Urlaubsgeld und vieles mehr
+              - listitem [ref=e192]:
+                - paragraph [ref=e193]: Eine offene Unternehmenskultur & flache Hierarchien
+              - listitem [ref=e194]:
+                - paragraph [ref=e195]: Professionelles Onboarding
+              - listitem [ref=e196]:
+                - paragraph [ref=e197]: Sportkurse, Massagen und Kreativräume (z.B. Billard & Kicker)
+            - paragraph [ref=e198]: Und vieles, vieles mehr ...
+            - paragraph [ref=e199]: "Gleiche Chancen für alle: Wir freuen uns über Bewerbungen von Menschen, die so vielfältig sind wie wir – unabhängig von Alter, Behinderung, ethnischer Herkunft und Nationalität, Geschlecht, Religion, sexueller Orientierung oder sozialer Herkunft. Es ist der Mensch in seiner Vielfalt, der uns stark macht."
+            - paragraph [ref=e200]: "Schaue dich um unter: https://gws.ms/tour/"
+            - paragraph [ref=e201]: Wir freuen uns auf deine Bewerbung!
+            - generic [ref=e202]: "Standort: GWS Münster"
+      - generic [ref=e205]:
+        - generic [ref=e207]:
+          - button [ref=e208] [cursor=pointer]:
+            - heading "Fügen Sie Gehaltsangaben hinzu" [level=3] [ref=e209]
+          - generic [ref=e215]:
+            - link [ref=e217] [cursor=pointer]:
+              - /url: /cmp/Gws-Mbh/salaries
+              - text: Gehaltslink für GWS mbH
+            - link [ref=e219] [cursor=pointer]:
+              - /url: /cmp/Gws-Mbh/salaries?location=DE%2FNW%2FM%C3%BCnster
+              - text: Salaries for GWS mbH, Münster, NW
+            - link [ref=e221] [cursor=pointer]:
+              - /url: /cmp/Gws-Mbh/salaries/Backend+Developer
+              - text: Salaries for Backend Developer at GWS mbH
+            - link [ref=e223] [cursor=pointer]:
+              - /url: /cmp/Gws-Mbh/salaries/Backend+Developer/M%C3%BCnster%2C+NW
+              - text: Salaries for Backend Developer at GWS mbH, Münster, NW
+            - link [ref=e225] [cursor=pointer]:
+              - /url: /career/backend-developer/salaries
+              - text: Gehaltslink für Backend Developer
+            - link [ref=e227] [cursor=pointer]:
+              - /url: /career/backend-developer/salaries/Münster--NW
+              - text: Salaries for Backend Developer, Münster, NW
+        - generic [ref=e229]:
+          - button [ref=e230] [cursor=pointer]:
+            - heading "Ähnliche Jobkategorien" [level=3] [ref=e231]
+          - generic [ref=e237]:
+            - link [ref=e239] [cursor=pointer]:
+              - /url: /q-mobile-entwickler*innen-l-m%c3%bcnster-jobs.html
+              - text: Jobs Als Mobile Entwickler*innen In Münster jobs
+            - link [ref=e241] [cursor=pointer]:
+              - /url: /karrierechancen/hohes-gehalt-softwareentwicklung-münster,-nw
+              - text: Gut Bezahlte Jobs Im Softwareentwicklung In Münster, NW jobs
+            - link [ref=e243] [cursor=pointer]:
+              - /url: /karrierechancen/hohes-gehalt-kundendienst-münster,-nw
+              - text: Gut Bezahlte Jobs Im Kundendienst In Münster, NW jobs
+        - generic [ref=e245]:
+          - button [ref=e246] [cursor=pointer]:
+            - heading "Karriere-Guide-Artikel" [level=3] [ref=e247]
+          - generic [ref=e253]:
+            - link [ref=e255] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/ausbildung-fachinformatiker?from=viewjob
+              - text: Ausbildung als Fachinformatiker (m/w/d) – Leitfaden
+            - link [ref=e257] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/softwareentwickler-ausbildung?from=viewjob
+              - text: "Ausbildung als Softwareentwickler (m/w/d): Infos und Tipps"
+            - link [ref=e259] [cursor=pointer]:
+              - /url: /career-advice/karriereplanung/spieleentwickler-ausbildung?from=viewjob
+              - text: "Ausbildung als Spieleentwickler (m/w/d): Ihre Möglichkeiten"
+            - link [ref=e261] [cursor=pointer]:
+              - /url: /career-advice/karriereplanung/duales-studium-softwareentwicklung?from=viewjob
+              - text: "Duales Studium Softwareentwicklung: Ein Überblick"
+            - link [ref=e263] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/fachinformatiker-fachrichtungen?from=viewjob
+              - text: "Fachinformatiker-Fachrichtungen: Infos"
+            - link [ref=e265] [cursor=pointer]:
+              - /url: /career-advice/gehalt/medieninformatiker-gehalt?from=viewjob
+              - text: Gehalt von Medieninformatiker*innen
+            - link [ref=e267] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/fachinformatiker-aufgaben?from=viewjob
+              - text: Typische Aufgaben als Fachinformatiker (m/w/d)
+            - link [ref=e269] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/umschulung-programmierer?from=viewjob
+              - text: "Umschulung als Programmierer (m/w/d): Einstieg in die IT"
+            - link [ref=e271] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/was-macht-ein-full-stack-developer?from=viewjob
+              - text: Was macht ein Full-Stack-Developer (m/w/d)? Aufgaben und Skills
+            - link [ref=e273] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/wie-wird-man-web-developer?from=viewjob
+              - text: Wie wird man Web Developer*in? Ausbildung und Berufsbild
+      - button "Diesen Job melden" [ref=e278] [cursor=pointer]
+  - contentinfo [ref=e286]:
+    - generic [ref=e287]:
+      - list [ref=e288]:
+        - listitem [ref=e289]:
+          - link "Hiring Lab" [ref=e291] [cursor=pointer]:
+            - /url: https://www.hiringlab.org/de/
+        - listitem [ref=e292]:
+          - link "Karriere-Guide" [ref=e294] [cursor=pointer]:
+            - /url: https://de.indeed.com/karriere-guide
+        - listitem [ref=e295]:
+          - link "Jobs finden" [ref=e297] [cursor=pointer]:
+            - /url: https://de.indeed.com/browsejobs
+        - listitem [ref=e298]:
+          - link "Unternehmen suchen" [ref=e300] [cursor=pointer]:
+            - /url: https://de.indeed.com/companies/browse-companies
+        - listitem [ref=e301]:
+          - link "Gehalt" [ref=e303] [cursor=pointer]:
+            - /url: https://de.indeed.com/career/salaries
+        - listitem [ref=e304]:
+          - link "Indeed Events" [ref=e306] [cursor=pointer]:
+            - /url: https://www.indeedevents.com/de-de/
+        - listitem [ref=e307]:
+          - link "Karriere bei Indeed" [ref=e309] [cursor=pointer]:
+            - /url: https://de.indeed.com/cmp/Indeed/about
+        - listitem [ref=e310]:
+          - link "Länder" [ref=e312] [cursor=pointer]:
+            - /url: https://de.indeed.com/countries
+        - listitem [ref=e313]:
+          - link "Über uns" [ref=e315] [cursor=pointer]:
+            - /url: https://de.indeed.com/about
+        - listitem [ref=e316]:
+          - link "Hilfe" [ref=e318] [cursor=pointer]:
+            - /url: https://de.indeed.com/help/job-seekers?hl=de&co=de
+      - list [ref=e319]:
+        - listitem [ref=e320]: © 2026 Indeed
+        - listitem [ref=e321]:
+          - link "Impressum" [ref=e323] [cursor=pointer]:
+            - /url: https://de.indeed.com/about/our-company
+        - listitem [ref=e324]:
+          - link "Barrierefreiheit bei Indeed" [ref=e326] [cursor=pointer]:
+            - /url: https://de.indeed.com/esg/accessibility?hl=de
+        - listitem [ref=e327]:
+          - link "Datenschutzzentrum und Ad Choices" [ref=e329] [cursor=pointer]:
+            - /url: https://hrtechprivacy.com/de/brands/about-indeed#privacypolicy
+        - listitem [ref=e330]:
+          - link "Meldung gemäß dem Gesetz über digitale Dienste" [ref=e332] [cursor=pointer]:
+            - /url: https://dsa-reporting-and-appeals.indeed.com/
+        - listitem [ref=e333]:
+          - link "Seite zur Online-Sicherheit" [ref=e335] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal/online-safety-page
+        - listitem [ref=e336]:
+          - link "Cookies" [ref=e338] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal/cookies?hl=de&showOneTrustModal=true
+        - listitem [ref=e339]:
+          - link "Nutzungsbedingungen" [ref=e341] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal?hl=de
+      - list:
+        - listitem

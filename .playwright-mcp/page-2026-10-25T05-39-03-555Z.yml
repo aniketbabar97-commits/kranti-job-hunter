@@ -1,0 +1,513 @@
+- generic [active] [ref=f35e1]:
+  - navigation "Skip links":
+    - link "Skip to main content" [ref=f35e2] [cursor=pointer]:
+      - /url: "#ajax-content-wrap"
+  - generic [ref=f35e4]:
+    - generic [ref=f35e6]:
+      - generic [ref=f35e9]:
+        - search [ref=f35e11]:
+          - textbox "Suche" [ref=f35e12]
+          - generic [ref=f35e13]: Enter zum Suchen oder ESC zum Schließen
+        - button "Suche schließen" [ref=f35e14] [cursor=pointer]
+      - banner [ref=f35e17]:
+        - generic [ref=f35e19]:
+          - link [ref=f35e21] [cursor=pointer]:
+            - /url: https://kps.com/de
+            - img "KPS" [ref=f35e22]
+          - navigation "Main Menu" [ref=f35e24]:
+            - list [ref=f35e25]:
+              - listitem [ref=f35e26]:
+                - link [ref=f35e27] [cursor=pointer]:
+                  - /url: https://kps.com/de/referenzen/
+                - list:
+                  - listitem:
+                    - link "Referenzen ERP":
+                      - /url: /de/referenzen/?filter=enterprise-resource-planning
+                  - listitem:
+                    - link "Referenzen Finanzwesen":
+                      - /url: /de/referenzen/?filter=finance
+                  - listitem:
+                    - link "Referenzen CX":
+                      - /url: /de/referenzen/?filter=customer-experience
+              - listitem [ref=f35e30]:
+                - link [ref=f35e31] [cursor=pointer]:
+                  - /url: https://kps.com/de/insights/
+                - list:
+                  - listitem:
+                    - link "Ressourcen":
+                      - /url: https://kps.com/de/insights/
+                  - listitem:
+                    - link "Blog":
+                      - /url: https://kps.com/de/insights/blog/
+                  - listitem:
+                    - link "Branchen":
+                      - /url: https://kps.com/de/insights/branchen/
+              - listitem [ref=f35e34]:
+                - link [ref=f35e35] [cursor=pointer]:
+                  - /url: https://kps.com/de/unternehmen/
+                - list:
+                  - listitem:
+                    - link "Führungsteam":
+                      - /url: https://kps.com/de/unternehmen/fuehrungsteam/
+                  - listitem:
+                    - link "Partner":
+                      - /url: https://kps.com/de/unternehmen/partner/
+                  - listitem:
+                    - link "Standorte":
+                      - /url: https://kps.com/de/unternehmen/standorte/
+                  - listitem:
+                    - link "News":
+                      - /url: https://kps.com/de/unternehmen/news/
+                  - listitem:
+                    - link "Events":
+                      - /url: https://kps.com/de/unternehmen/events/
+                  - listitem:
+                    - link "Auszeichnungen":
+                      - /url: https://kps.com/de/unternehmen/auszeichnungen/
+                  - listitem:
+                    - link "Investor Relations":
+                      - /url: https://kps.com/de/unternehmen/investor-relations/
+              - listitem [ref=f35e38]:
+                - link [ref=f35e39] [cursor=pointer]:
+                  - /url: https://kps.com/de/karriere/
+                - list:
+                  - listitem:
+                    - link "Stellenangebote":
+                      - /url: https://kps.com/de/karriere/stellenangebote/
+                  - listitem:
+                    - link "Benefits":
+                      - /url: https://kps.com/de/karriere/benefits/
+                  - listitem:
+                    - link "Karriere Insights":
+                      - /url: https://kps.com/de/karriere/insights/
+            - list [ref=f35e42]:
+              - listitem [ref=f35e43]:
+                - generic [ref=f35e44]:
+                  - generic [ref=f35e45] [cursor=pointer]
+                  - navigation "Language Switcher"
+              - listitem [ref=f35e49] [cursor=pointer]:
+                - generic [ref=f35e50]: Kontakt
+              - listitem [ref=f35e51]:
+                - link "search" [ref=f35e53] [cursor=pointer]:
+                  - /url: "#search-box"
+      - navigation "Secondary Navigation" [ref=f35e58]:
+        - list [ref=f35e59]:
+          - listitem [ref=f35e60]:
+            - link [ref=f35e61] [cursor=pointer]:
+              - /url: https://kps.com/de/erp/
+            - list:
+              - listitem:
+                - link "SAP S/4HANA Transformation":
+                  - /url: https://kps.com/de/erp/s4-hana-transformation/
+              - listitem:
+                - link "KPS Instant Platform":
+                  - /url: https://kps.com/de/erp/kps-instant-platform/
+              - listitem:
+                - link "SAP Cloud ERP":
+                  - /url: https://kps.com/de/erp/sap-cloud-erp-schnell-durchstarten-mit-der-sap-public-cloud/
+              - listitem:
+                - link "AI, Data & Analytics":
+                  - /url: /de/customer-experience/ai-data-analytics/
+          - listitem [ref=f35e64]:
+            - link [ref=f35e65] [cursor=pointer]:
+              - /url: https://kps.com/de/finanzwesen/
+            - list:
+              - listitem:
+                - link "CFO Agenda":
+                  - /url: https://kps.com/de/finanzwesen/cfo-agenda/
+              - listitem:
+                - link "Enterprise Information Management":
+                  - /url: https://kps.com/de/finanzwesen/enterprise-information-management/
+              - listitem:
+                - link "Invoice Management":
+                  - /url: https://kps.com/de/finanzwesen/invoice-management/
+              - listitem:
+                - link "Smart Retail Analytics":
+                  - /url: https://kps.com/de/finanzwesen/smart-retail-analytics/
+              - listitem:
+                - link "SAP Concur":
+                  - /url: https://kps.com/de/finanzwesen/sap-concur/
+          - listitem [ref=f35e68]:
+            - link [ref=f35e69] [cursor=pointer]:
+              - /url: https://kps.com/de/supply-chain-management/
+            - list:
+              - listitem:
+                - link "Supply Chain Management":
+                  - /url: https://kps.com/de/supply-chain-management/supply-chain-management-strategy/
+              - listitem:
+                - link "Supply Chain Network Design":
+                  - /url: https://kps.com/de/supply-chain-management/supply-chain-network-design/
+          - listitem [ref=f35e72]:
+            - link [ref=f35e73] [cursor=pointer]:
+              - /url: https://kps.com/de/customer-experience/
+            - list:
+              - listitem:
+                - link "Commerce":
+                  - /url: https://kps.com/de/customer-experience/commerce/
+              - listitem:
+                - link "Marketing Automation":
+                  - /url: https://kps.com/de/customer-experience/marketing-automation/
+              - listitem:
+                - link "Content Management":
+                  - /url: https://kps.com/de/customer-experience/content-management/
+              - listitem:
+                - link "Loyalty":
+                  - /url: https://kps.com/de/customer-experience/loyalty/
+              - listitem:
+                - link "Service Management":
+                  - /url: https://kps.com/de/customer-experience/service/
+              - listitem:
+                - link "AI, Data & Analytics":
+                  - /url: https://kps.com/de/customer-experience/ai-data-analytics/
+          - listitem [ref=f35e76]:
+            - link [ref=f35e77] [cursor=pointer]:
+              - /url: https://kps.com/de/strategie/
+            - list:
+              - listitem:
+                - link "Business Strategy & Innovation":
+                  - /url: https://kps.com/de/strategie/business-strategie-und-innovation/
+              - listitem:
+                - link "Process Innovation & Strategy":
+                  - /url: https://kps.com/de/strategie/prozess-strategie-und-innovation/
+          - listitem [ref=f35e80]:
+            - link [ref=f35e81] [cursor=pointer]:
+              - /url: https://kps.com/de/services/
+            - list:
+              - listitem:
+                - link "Projects & Transformation":
+                  - /url: https://kps.com/de/services/projektmanagement-und-transformationsmanagement/
+              - listitem:
+                - link "IT Operations & Application Management":
+                  - /url: https://kps.com/de/services/it-operations-und-application-management/
+              - listitem:
+                - link "Technology Consulting & Architecture":
+                  - /url: https://kps.com/de/services/technologie-und-architektur/
+    - generic [ref=f35e85]:
+      - main [ref=f35e86]:
+        - generic [ref=f35e87]:
+          - generic [ref=f35e96]:
+            - generic [ref=f35e98]:
+              - heading [level=1] [ref=f35e99]:
+                - emphasis [ref=f35e100]: Deine Karriere
+              - generic [ref=f35e101]:
+                - paragraph [ref=f35e102]:
+                  - strong [ref=f35e103]: "#weknowyouknow"
+                - paragraph [ref=f35e104]: Gestalte mit uns die digitale Zukunft führender Unternehmen – und Deine Karriere. Bei der KPS bekommst Du die Chance, Ideen einzubringen, Verantwortung zu übernehmen und Deine Karriere dort zu entwickeln, wo Vertrauen, Gestaltungsfreiheit und echte Begeisterung aufeinandertreffen. Entfalte Dein Potenzial in einem Umfeld, das Fortschritt lebt und mach mit uns gemeinsam den nächsten Schritt in Deiner Karriere.
+              - link "Zu unseren Stellenanzeigen" [ref=f35e106] [cursor=pointer]:
+                - /url: https://kps.com/de/karriere/stellenangebote/
+            - generic "1728×700-careers-hero" [ref=f35e109]
+          - generic [ref=f35e121]:
+            - img "placeholder" [ref=f35e126]
+            - generic [ref=f35e132]:
+              - heading [level=2] [ref=f35e134]:
+                - emphasis [ref=f35e135]: "#allstarteam"
+              - generic [ref=f35e138]:
+                - paragraph [ref=f35e139]: "Bei uns zählt nicht nur Fachwissen. Wir setzen auf Persönlichkeiten. Ob Berufseinsteiger:in oder erfahrene Führungskraft: Wir glauben an die Stärke eines Teams, das sich ergänzt, gegenseitig unterstützt und voneinander lernt."
+                - paragraph [ref=f35e140]: Unser „All-Star Team“ bringt Ideen ins Rollen, gestaltet den digitalen Wandel für unsere Kund:innen und bleibt dabei immer authentisch, engagiert und offen für Neues.
+                - paragraph [ref=f35e141]: Du willst Verantwortung übernehmen, gestalten statt nur mitzulaufen und in einem Umfeld arbeiten, das auf Vertrauen und Teamspirit setzt? Dann starte mit uns durch! Wir freuen uns schon darauf, Dich kennenzulernen.
+              - link "zu unseren Stellenanzeigen" [ref=f35e144] [cursor=pointer]:
+                - /url: https://kps.com/de/karriere/stellenangebote/
+          - generic [ref=f35e153]:
+            - heading "Where Diversity Meets Your Ambition" [level=2] [ref=f35e155]
+            - generic [ref=f35e158]:
+              - paragraph [ref=f35e159]:
+                - text: Die digitale Transformation hat viele Facetten – und genau so breit sind wir aufgestellt.
+                - strong [ref=f35e160]: "Egal, wo Deine Interessen und Stärken liegen: Bei uns findest Du das passende Spielfeld."
+              - paragraph [ref=f35e161]:
+                - strong [ref=f35e162]: Neue Märkte erschließen
+                - text: Unser Strategy-Team entwickelt gemeinsam mit unseren Kund:innen innovative Geschäftsmodelle, immer mit Blick auf Marktpotenziale und Zukunftsfähigkeit.
+              - paragraph [ref=f35e163]:
+                - strong [ref=f35e164]: Customer Experience neu denken
+                - text: In unserer Solution Line Digital Customer Interaction (DCI) arbeiten wir täglich daran, neue Maßstäbe für Kundenerlebnis und Kundenbindung zu setzen.
+              - paragraph [ref=f35e165]:
+                - strong [ref=f35e166]: SAP-Transformation begleiten
+                - text: Unsere Expert:innen beraten einige der größten Handelsunternehmen Europas und gestalten deren SAP-Landschaften grundlegend neu.
+              - paragraph [ref=f35e167]:
+                - strong [ref=f35e168]: Mit Zukunftstechnologien arbeiten
+                - text: "Ob AI, Voice, AR oder andere Innovationen: In unseren Innovation Centers kannst Du technologische Entwicklungen nicht nur erleben, sondern mitgestalten."
+              - paragraph [ref=f35e169]:
+                - strong [ref=f35e170]: Unternehmensprozesse optimieren
+                - text: Im Bereich Corporate Services treiben wir digitale Transfomationen voran, verbessern interne Abläufe und unterstützen strategische Entscheidungen, um das Unternehmen fit für die Zukunft zu machen.
+              - paragraph [ref=f35e171]:
+                - strong [ref=f35e172]: Finde Deinen Platz bei uns und gestalte die digitale Zukunft aktiv mit!
+            - button "Unser Beratungsportfolio" [ref=f35e175] [cursor=pointer]
+          - generic [ref=f35e189]:
+            - generic [ref=f35e195]:
+              - heading "KPS für Familienfreundlichkeit ausgezeichnet" [level=2] [ref=f35e197]
+              - paragraph [ref=f35e201]:
+                - text: "KPS wurde von kununu für Familienfreundlichkeit ausgezeichnet. Besonders wertvoll: Die Auszeichnung basiert auf den authentischen Bewertungen unserer Mitarbeitenden und berücksichtigt Aspekte wie"
+                - strong [ref=f35e202]: Work-Life-Balance, Gleichberechtigung und flexible Arbeitsmöglichkeiten
+                - text: . Gerade in der dynamischen Beratungsbranche freuen wir uns besonders darüber, dass eine erfolgreiche Karriere und ein erfülltes Privatleben miteinander vereinbar sind.
+            - img "kununu_TopRated2026_Familienfreundlichkeit_Badge" [ref=f35e210]
+          - generic [ref=f35e222]:
+            - generic [ref=f35e223]:
+              - generic [ref=f35e225]:
+                - paragraph [ref=f35e228]: Unsere Projekte sind sehr facettenreich, ich mache täglich neue Erfahrungen. KPS ist für mich dank der netten Kollegen und interessanten Kunden ein toller Arbeitgeber.
+                - generic [ref=f35e229]:
+                  - generic "team-felix-jungmann" [ref=f35e230]:
+                    - img "Dr. Felix Jungermann, Partner" [ref=f35e231]
+                  - paragraph [ref=f35e233]: Dr. Felix Jungermann, Partner
+              - generic [ref=f35e235]:
+                - paragraph [ref=f35e238]: Work-Life-Balance und attraktive Projekte machen die Arbeit bei der KPS für mich aus. Team-Work steht bei uns an oberster Stelle.
+                - generic [ref=f35e239]:
+                  - generic "1200×1200-speaker-portrait-Jennifer-Martin" [ref=f35e240]:
+                    - img "Jennifer Martin, Senior Manager" [ref=f35e241]
+                  - paragraph [ref=f35e243]: Jennifer Martin, Senior Manager
+              - generic [ref=f35e245]:
+                - paragraph [ref=f35e248]: Bei der KPS habe ich eine berufliche Heimat gefunden, die es mir ermöglicht, meine Passion für nutzerzentrierte Arbeitsweisen auszuleben und offen für neue Ideen und Impulse ist.
+                - generic [ref=f35e249]:
+                  - generic "1200×1200-jonas-poggel" [ref=f35e250]:
+                    - img "Jona Poggel, Manager" [ref=f35e251]
+                  - paragraph [ref=f35e253]: Jona Poggel, Manager
+            - generic [ref=f35e254]:
+              - generic [ref=f35e255] [cursor=pointer]
+              - generic [ref=f35e256] [cursor=pointer]
+          - generic [ref=f35e261]:
+            - generic "1920×1080-community-spirit" [ref=f35e266]
+            - generic [ref=f35e272]:
+              - heading "Arbeiten mit Community-Spirit" [level=2] [ref=f35e274]
+              - paragraph [ref=f35e278]: "Respekt, Austausch, gute Laune: Wir lieben die gemeinsame Arbeit und den offenen Austausch. Wir respektieren, unterstützen und motivieren uns gegenseitig. Wir sind von Anfang an füreinander da, setzen uns für unsere Kolleg:innen ein und geben uns Sicherheit. Wir schätzen den Austausch auf allen Ebenen – beruflich und privat. So entsteht ein Team-Spirit, in dem persönliche Leistung genauso zählt wie echter Zusammenhalt."
+              - link "zu unseren KPS Werten" [ref=f35e281] [cursor=pointer]:
+                - /url: https://kps.com/de/unternehmen/#werte
+          - generic [ref=f35e290]:
+            - generic [ref=f35e297]:
+              - heading [level=2] [ref=f35e299]:
+                - text: Wir sind im Herzen Europäer:innen.
+                - emphasis [ref=f35e300]: Erlebe kulturelle Vielfalt.
+              - generic [ref=f35e303]:
+                - paragraph [ref=f35e304]: Bei uns arbeitest du an Projekten und Standorten in ganz Europa und dennoch sind wir im Kern persönlich geblieben und sehen unsere Mitarbeitenden immer als den einzelnen Menschen, den wir in seiner beruflichen Entwicklung unterstützen und begleiten dürfen.
+                - paragraph [ref=f35e305]: Wir vermeiden endlose Ebenen der Unternehmenshierarchie, sind in unserem Denken und Handeln Unternehmer:in und in unserer Kommunikation offen und direkt – angetrieben durch Innovation und geleitet durch Integrität.
+                - paragraph [ref=f35e306]: Wenn Du mehr Verantwortung übernehmen willst, ermutigen wir Dich dazu und geben Dir den erforderlichen Entscheidungsspielraum sowie Aufstiegsmöglichkeiten.
+            - generic [ref=f35e310]:
+              - generic [ref=f35e311]:
+                - generic [ref=f35e312]:
+                  - generic [ref=f35e313]:
+                    - generic "flag-en" [ref=f35e314]
+                    - paragraph [ref=f35e315]: KPS London
+                  - paragraph [ref=f35e316]: KPS Digital Limited Vereinigtes Königreich
+                - generic [ref=f35e317]:
+                  - generic [ref=f35e318]:
+                    - img "flag-switzerland" [ref=f35e319]
+                    - paragraph [ref=f35e320]: KPS Zurich
+                  - paragraph [ref=f35e321]: KPS Consulting AG Switzerland
+                - generic [ref=f35e322]:
+                  - generic [ref=f35e323]:
+                    - generic "flag-sweden" [ref=f35e324]
+                    - paragraph [ref=f35e325]: KPS Stockholm
+                  - paragraph [ref=f35e326]: KPS Sweden AB Sweden
+                - generic [ref=f35e327]:
+                  - generic [ref=f35e328]:
+                    - generic "flag-spain" [ref=f35e329]
+                    - paragraph [ref=f35e330]: KPS Madrid
+                  - paragraph [ref=f35e331]: KPS Business and Digital Transformation S.L. Spain
+                - generic [ref=f35e332]:
+                  - generic [ref=f35e333]:
+                    - generic "flag-spain" [ref=f35e334]
+                    - paragraph [ref=f35e335]: KPS Barcelona
+                  - paragraph [ref=f35e336]: KPS Business and Digital Transformation S.L. Spain
+                - generic [ref=f35e337]:
+                  - generic [ref=f35e338]:
+                    - generic "flag-norway" [ref=f35e339]
+                    - paragraph [ref=f35e340]: KPS Oslo
+                  - paragraph [ref=f35e341]: KPS Consulting AS Norway
+                - generic [ref=f35e342]:
+                  - generic [ref=f35e343]:
+                    - generic "flag-netherlands" [ref=f35e344]
+                    - paragraph [ref=f35e345]: KPS Utrecht
+                  - paragraph [ref=f35e346]: KPS B.V. Netherlands
+                - generic [ref=f35e347]:
+                  - generic [ref=f35e348]:
+                    - img "flag-germany" [ref=f35e349]
+                    - paragraph [ref=f35e350]: KPS Hamburg
+                  - paragraph [ref=f35e351]: Infront Consulting & Management GmbH Germany
+                - generic [ref=f35e352]:
+                  - generic [ref=f35e353]:
+                    - img "flag-germany" [ref=f35e354]
+                    - paragraph [ref=f35e355]: KPS Dortmund
+                  - paragraph [ref=f35e356]: KPS AG Germany
+                - generic [ref=f35e357]:
+                  - generic [ref=f35e358]:
+                    - generic "flag-denmark" [ref=f35e359]
+                    - paragraph [ref=f35e360]: KPS Copenhagen
+                  - paragraph [ref=f35e361]: KPS Consulting A/S Denmark
+                - generic [ref=f35e362]:
+                  - generic [ref=f35e363]:
+                    - generic "flag-belgian" [ref=f35e364]
+                    - paragraph [ref=f35e365]: KPS Antwerp
+                  - paragraph [ref=f35e366]: KPS Transformation B.V. Belgien
+                - generic [ref=f35e367]:
+                  - generic [ref=f35e368]:
+                    - generic "flag-austria" [ref=f35e369]
+                    - paragraph [ref=f35e370]: KPS Vienna
+                  - paragraph [ref=f35e371]: KPS Strategie-, Prozess- und IT-Consulting GmbH Austria
+                - generic [ref=f35e372]:
+                  - generic [ref=f35e373]:
+                    - img "flag-germany" [ref=f35e374]
+                    - paragraph [ref=f35e375]: Headquarter KPS AG
+                  - paragraph [ref=f35e376]: KPS Unterföhring Germany
+              - generic [ref=f35e377]:
+                - generic [ref=f35e378] [cursor=pointer]
+                - generic [ref=f35e379] [cursor=pointer]
+            - link "Alle KPS Niederlassungen" [ref=f35e382] [cursor=pointer]:
+              - /url: /de/unternehmen/standorte/
+          - generic [ref=f35e392]:
+            - generic [ref=f35e399]:
+              - heading [level=2] [ref=f35e401]:
+                - emphasis [ref=f35e402]: Unsere Benefits
+              - paragraph [ref=f35e406]: Bei KPS steht Dein Wohlbefinden im Mittelpunkt – von gesunder Work-Life-Balance über flexible Arbeitszeiten bis hin zu gezielter Förderung Deiner Fähigkeiten. Wir unterstützen Dich individuell, damit Du nicht nur beruflich, sondern auch persönlich wachsen kannst.
+            - generic [ref=f35e417]:
+              - generic [ref=f35e419]:
+                - heading "Health & Wellbeing" [level=3] [ref=f35e421]
+                - paragraph [ref=f35e423]: Elevate your health, empower your life
+                - link "Mehr erfahren" [ref=f35e425] [cursor=pointer]:
+                  - /url: https://kps.com/de/karriere/benefits/#health-wellbeing
+              - generic [ref=f35e427]:
+                - heading "Flexibility & Support" [level=3] [ref=f35e429]
+                - paragraph [ref=f35e431]: Smart flexibility. Steady support
+                - link "Mehr erfahren" [ref=f35e433] [cursor=pointer]:
+                  - /url: https://kps.com/de/karriere/benefits/#flexibility-and-support
+              - generic [ref=f35e435]:
+                - heading "Education" [level=3] [ref=f35e437]
+                - paragraph [ref=f35e439]: Learn. Grow. Transform
+                - link "Mehr erfahren" [ref=f35e441] [cursor=pointer]:
+                  - /url: https://kps.com/de/karriere/benefits/#education
+              - generic [ref=f35e443]:
+                - heading "Social" [level=3] [ref=f35e445]
+                - paragraph [ref=f35e447]: Connecting people, creating impact
+                - link "Mehr erfahren" [ref=f35e449] [cursor=pointer]:
+                  - /url: https://kps.com/de/karriere/benefits/#social
+            - link "Unsere Benefits auf einen Blick" [ref=f35e459] [cursor=pointer]:
+              - /url: https://kps.com/de/karriere/benefits/
+          - generic [ref=f35e466]:
+            - generic [ref=f35e472]:
+              - heading "Ausgezeichnet für unsere Arbeit, getragen von unserem Team" [level=2] [ref=f35e474]
+              - paragraph [ref=f35e478]: "Unsere Arbeit überzeugt nicht nur unsere Kund:innen, sondern auch unabhängige Expert:innen. Mit über 90 Auszeichnungen ist KPS eine mehrfach ausgezeichnete Unternehmensberatung. Für uns ist jede Auszeichnung mehr als ein Lob: Sie ist Ansporn, mit innovativen Lösungen immer wieder neue Maßstäbe zu setzen. Du willst mitgestalten, was als Nächstes kommt? Dann werde Teil des Teams, das es möglich macht."
+              - link "Entdecke unsere Auszeichnungen" [ref=f35e481] [cursor=pointer]:
+                - /url: /de/unternehmen/auszeichnungen/
+            - img "Kps-Quality-Seal-Positive-logo" [ref=f35e490]
+          - generic [ref=f35e501]:
+            - heading "Karriere bei KPS gestalten" [level=2] [ref=f35e511]
+            - generic [ref=f35e518]:
+              - generic [ref=f35e525]:
+                - generic [ref=f35e526]: Podcast
+                - heading "Karriere bei KPS gestalten" [level=3] [ref=f35e527]
+                - generic [ref=f35e528]:
+                  - paragraph [ref=f35e529]: "In dieser Podcast-Folge gibt Jennifer, Senior Consultant, einen Einblick in ihren Arbeitsalltag und ihre Erfahrungen bei KPS: Von ihrer Master-Thesis im Unternehmen, über den Bewerbungsprozess, die Hilfsbereitschaft im Team und einer Kultur des Vertrauens in das Können der Mitarbeitenden."
+                  - generic [ref=f35e531]:
+                    - paragraph [ref=f35e532]:
+                      - text: Sie sehen gerade einen Platzhalterinhalt von
+                      - strong [ref=f35e533]: Standard
+                      - text: . Um auf den eigentlichen Inhalt zuzugreifen, klicken Sie auf den Button unten. Bitte beachten Sie, dass dabei Daten an Drittanbieter weitergegeben werden.
+                    - button "Inhalt entsperren" [ref=f35e535] [cursor=pointer]
+                    - paragraph [ref=f35e536]:
+                      - button "Weitere Informationen" [ref=f35e537] [cursor=pointer]
+                - link "Jetzt Bewerben" [ref=f35e538] [cursor=pointer]:
+                  - /url: https://kps.com/de/karriere/stellenangebote/
+              - generic [ref=f35e546]:
+                - generic [ref=f35e547]: Ausgezeichnet
+                - heading "KPS gewinnt erneut Innovationspreis TOP 100" [level=3] [ref=f35e548]
+                - paragraph [ref=f35e550]: Unterföhring/München, 26.06.2026 – Die KPS AG hat in diesem Jahr bereits zum fünften Mal in ihrer Firmengeschichte den renommierten Innovationspreis TOP 100 gewonnen. Der erneute Gewinn des begehrten Awards spiegelt die lebendige Innovationskultur und den damit verbundenen Nutzen für die Kunden wider. Überzeugen konnte KPS gleich mit mehreren Innovationen, mit denen sich das Unternehmen von der klassischen Beratung zum Lösungsanbieter mit klarer Produkt- und Serviceorientierung wandelt – immer mit dem Ziel, den Kunden einen messbaren, nachhaltigen Mehrwert zu bieten.
+                - link "Mehr erfahren" [ref=f35e551] [cursor=pointer]:
+                  - /url: /de/unternehmen/news/2026/kps-gewinnt-erneut-innovationspreis-top-100/
+      - contentinfo [ref=f35e553]:
+        - generic [ref=f35e554]:
+          - generic [ref=f35e562]:
+            - generic [ref=f35e564]:
+              - paragraph [ref=f35e565]:
+                - link "Unternehmen" [ref=f35e566] [cursor=pointer]:
+                  - /url: /de/unternehmen/
+              - generic [ref=f35e567]:
+                - link "Führungsteam" [ref=f35e568] [cursor=pointer]:
+                  - /url: https://kps.com/de/unternehmen/fuehrungsteam/
+                - link "Standorte" [ref=f35e569] [cursor=pointer]:
+                  - /url: https://kps.com/de/unternehmen/standorte/
+                - link "News" [ref=f35e570] [cursor=pointer]:
+                  - /url: https://kps.com/de/unternehmen/news/
+                - link "Events" [ref=f35e571] [cursor=pointer]:
+                  - /url: https://kps.com/de/unternehmen/events/
+                - link "Partner" [ref=f35e572] [cursor=pointer]:
+                  - /url: https://kps.com/de/unternehmen/partner/
+                - link "Investor Relations" [ref=f35e573] [cursor=pointer]:
+                  - /url: https://kps.com/de/unternehmen/investor-relations/
+                - link "Auszeichnungen" [ref=f35e574] [cursor=pointer]:
+                  - /url: https://kps.com/de/unternehmen/auszeichnungen/
+                - link "ISO 27001" [ref=f35e575] [cursor=pointer]:
+                  - /url: https://kps.com/de/iso/
+            - generic [ref=f35e577]:
+              - paragraph [ref=f35e578]: Portfolio
+              - generic [ref=f35e579]:
+                - link "ERP" [ref=f35e580] [cursor=pointer]:
+                  - /url: https://kps.com/de/erp/
+                - link "Finance" [ref=f35e581] [cursor=pointer]:
+                  - /url: https://kps.com/de/finanzwesen/
+                - link "Supply Chain" [ref=f35e582] [cursor=pointer]:
+                  - /url: https://kps.com/de/supply-chain-management/
+                - link "CX" [ref=f35e583] [cursor=pointer]:
+                  - /url: https://kps.com/de/customer-experience/commerce/user-experience/
+                - link "Strategy" [ref=f35e584] [cursor=pointer]:
+                  - /url: https://kps.com/de/strategie/
+                - link "Services" [ref=f35e585] [cursor=pointer]:
+                  - /url: https://kps.com/de/services/
+            - generic [ref=f35e587]:
+              - paragraph [ref=f35e588]:
+                - link "Insights" [ref=f35e589] [cursor=pointer]:
+                  - /url: /de/insights/
+              - generic [ref=f35e590]:
+                - link "Ressourcen" [ref=f35e591] [cursor=pointer]:
+                  - /url: https://kps.com/de/insights/
+                - link "Referenzen" [ref=f35e592] [cursor=pointer]:
+                  - /url: https://kps.com/de/referenzen/
+                - link "Blog" [ref=f35e593] [cursor=pointer]:
+                  - /url: https://kps.com/de/insights/blog/
+                - link "Branchen" [ref=f35e594] [cursor=pointer]:
+                  - /url: https://kps.com/de/insights/branchen/
+            - generic [ref=f35e596]:
+              - paragraph [ref=f35e597]:
+                - link "Karriere" [ref=f35e598] [cursor=pointer]:
+                  - /url: /de/karriere/
+              - generic [ref=f35e599]:
+                - link "Stellenangebote" [ref=f35e600] [cursor=pointer]:
+                  - /url: https://kps.com/de/karriere/stellenangebote/
+                - link "Benefits" [ref=f35e601] [cursor=pointer]:
+                  - /url: https://kps.com/de/karriere/benefits/
+            - link "Iso" [ref=f35e606] [cursor=pointer]:
+              - /url: /de/iso/
+              - img "nis-2-logo-dark-orange copy" [ref=f35e607]
+            - link "Iso" [ref=f35e612] [cursor=pointer]:
+              - /url: /de/iso/
+              - img "siegel-footer" [ref=f35e613]
+          - generic [ref=f35e628]:
+            - generic [ref=f35e631]:
+              - img "kps-logo-w" [ref=f35e636]
+              - generic [ref=f35e643]:
+                - paragraph [ref=f35e645]:
+                  - link "info@kps.com" [ref=f35e646] [cursor=pointer]:
+                    - /url: mailto:info@kps.com
+                - paragraph [ref=f35e648]:
+                  - link "+49 (0)89 35631-0" [ref=f35e649] [cursor=pointer]:
+                    - /url: tel:+49089356310
+              - generic [ref=f35e656]:
+                - paragraph [ref=f35e658]:
+                  - link "Datenschutz" [ref=f35e659] [cursor=pointer]:
+                    - /url: /de/datenschutz/
+                - paragraph [ref=f35e661]:
+                  - link "Impressum" [ref=f35e662] [cursor=pointer]:
+                    - /url: /de/impressum/
+                - paragraph [ref=f35e664]:
+                  - link "AGB" [ref=f35e665] [cursor=pointer]:
+                    - /url: /de/agb/
+                - paragraph [ref=f35e667]:
+                  - link "Hinweisgebersystem" [ref=f35e668] [cursor=pointer]:
+                    - /url: https://kps.integrityline.app/
+            - generic [ref=f35e671]:
+              - link "KPS Linkedin" [ref=f35e676] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/kps-consulting/
+                - img "icon-linkedin" [ref=f35e677]
+              - link "KPS Youtube" [ref=f35e682] [cursor=pointer]:
+                - /url: https://www.youtube.com/@kpsag6590
+                - img "icon-youtube" [ref=f35e683]
+              - link "KPS Xing" [ref=f35e688] [cursor=pointer]:
+                - /url: https://www.xing.com/pages/kpsag
+                - img "icon-xing" [ref=f35e689]
+    - button "Back to top" [ref=f35e690] [cursor=pointer]: 
+  - text:  If you see this message, hCaptcha failed to load due to site errors.

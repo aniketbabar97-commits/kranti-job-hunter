@@ -1,0 +1,411 @@
+- generic [active] [ref=f28e1]:
+  - banner [ref=f28e2]:
+    - generic [ref=f28e4]:
+      - generic [ref=f28e5]:
+        - link [ref=f28e6] [cursor=pointer]:
+          - /url: https://www.weidmueller.de/de/index.jsp
+          - img "Weidmüller Logo" [ref=f28e7]
+        - navigation [ref=f28e8]:
+          - list [ref=f28e9]:
+            - generic [ref=f28e10]:
+              - generic [ref=f28e11]:
+                - link "Onlineshop" [ref=f28e12] [cursor=pointer]:
+                  - /url: https://eshop.weidmueller.com/
+                - link "Support Center" [ref=f28e15] [cursor=pointer]:
+                  - /url: "https://support.weidmueller.com/ "
+                - link "easyConnect" [ref=f28e18] [cursor=pointer]:
+                  - /url: "https://easyconnect.weidmueller.com "
+              - combobox [ref=f28e23] [cursor=pointer]:
+                - option "Land wählen" [disabled]
+                - option "Deutschland" [selected]
+                - option "Argentina"
+                - option "Australia & New Zealand"
+                - option "Belgium" [disabled]
+                - option "-- België"
+                - option "-- Belgique"
+                - option "Brasil"
+                - option "Bulgaria"
+                - option "Canada" [disabled]
+                - option "-- Canada (English)"
+                - option "-- Canada (français)"
+                - option "Chile"
+                - option "China"
+                - option "Colombia"
+                - option "Czech Republic"
+                - option "Danmark"
+                - option "Deutschland"
+                - option "España"
+                - option "Estonia"
+                - option "France"
+                - option "India"
+                - option "International Website"
+                - option "Italia"
+                - option "Japan"
+                - option "Kazakhstan"
+                - option "Korea"
+                - option "Latvia"
+                - option "Lithuania"
+                - option "Magyarország"
+                - option "Middle East"
+                - option "México"
+                - option "Nederland"
+                - option "Norge"
+                - option "Other websites"
+                - option "Peru"
+                - option "Polska"
+                - option "Portugal"
+                - option "România"
+                - option "Saudi Arabia"
+                - option "Schweiz" [disabled]
+                - option "-- Schweiz (Deutsch)"
+                - option "-- Schweiz (français)"
+                - option "-- Schweiz (Italiano)"
+                - option "Serbia"
+                - option "Singapore"
+                - option "Suomi"
+                - option "Sverige"
+                - option "Türkiye"
+                - option "Ukraine"
+                - option "United Kingdom"
+                - option "United States"
+                - option "Österreich"
+            - link "Industrien" [ref=f28e24] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/index.jsp
+            - link "Lösungen" [ref=f28e25] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/index.jsp
+            - link "Produkte" [ref=f28e26] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/index.jsp
+            - link "Service" [ref=f28e27] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/index.jsp
+            - link "Vertrieb" [ref=f28e28] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/vertrieb/index.jsp
+            - link "Unternehmen" [ref=f28e29] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/unternehmen/index.jsp
+            - link "Karriere" [ref=f28e30] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/karriere/index.jsp
+        - button [ref=f28e31] [cursor=pointer]
+      - generic:
+        - generic:
+          - generic:
+            - searchbox "Suchbegriff eingeben"
+          - generic:
+            - button
+  - generic [ref=f28e36]:
+    - generic [ref=f28e37]:
+      - generic [ref=f28e39]:
+        - heading "Bewerben Sie sich initiativ" [level=1] [ref=f28e40]
+        - generic [ref=f28e41]: Über den Upload-Button können Sie Ihre Unterlagen (Lebenslauf etc.) hochladen. Dabei ordnet unsere automatische Erkennung Ihre Stammdaten automatisch den richtigen Formularfeldern zu, so dass Ihr Eingabeaufwand reduziert wird. Bitte beachten Sie, dass die mit * markierten Felder unbedingt auszufüllen sind. Wir freuen uns auf Ihre Bewerbung!
+        - paragraph
+        - generic [ref=f28e42]:
+          - generic [ref=f28e46] [cursor=pointer]:
+            - button "Choose File" [ref=f28e47]
+            - link "CV-Upload" [ref=f28e48]:
+              - /url: "javascript: void(0);"
+          - link "Mit XING-Profil bewerben" [ref=f28e52] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - text: ✓
+        - generic [ref=f28e54]:
+          - group "Stammdaten" [ref=f28e56]:
+            - generic [ref=f28e59]:
+              - generic [ref=f28e61]:
+                - generic [ref=f28e62]: Anredetitel
+                - combobox "Anredetitel" [ref=f28e64] [cursor=pointer]:
+                  - generic [ref=f28e65]: 
+                  - generic [ref=f28e66]: "---"
+              - generic [ref=f28e67]:
+                - generic [ref=f28e68]:
+                  - generic [ref=f28e69]: Vorname *
+                  - textbox "Vorname *" [ref=f28e71]: Kranti
+                - generic [ref=f28e72]:
+                  - generic [ref=f28e73]: Nachname *
+                  - textbox "Nachname *" [ref=f28e75]: Chavan
+              - generic [ref=f28e76]:
+                - generic [ref=f28e77]:
+                  - generic [ref=f28e78]: Straße *
+                  - textbox "Straße *" [ref=f28e80]: Blücherstraße 6
+                - generic [ref=f28e81]:
+                  - generic [ref=f28e82]: Postleitzahl *
+                  - textbox "Postleitzahl *" [ref=f28e84]: "76185"
+              - generic [ref=f28e85]:
+                - generic [ref=f28e86]:
+                  - generic [ref=f28e87]: Ort *
+                  - textbox "Ort *" [ref=f28e89]: Karlsruhe
+                - generic [ref=f28e90]:
+                  - generic [ref=f28e91]: Land *
+                  - combobox "Land" [ref=f28e93] [cursor=pointer]:
+                    - generic [ref=f28e94]: 
+                    - generic [ref=f28e95]: Deutschland
+              - generic [ref=f28e96]:
+                - generic [ref=f28e97]:
+                  - generic [ref=f28e98]: Geburtsdatum (TT.MM.JJJJ) *
+                  - textbox "Geburtsdatum (TT.MM.JJJJ) *" [ref=f28e100]: 14.10.1997
+                - generic [ref=f28e101]:
+                  - generic [ref=f28e102]: Telefon
+                  - textbox "Telefon" [ref=f28e104]: +49 15750174177
+              - generic [ref=f28e105]:
+                - generic [ref=f28e106]:
+                  - generic [ref=f28e107]: E-Mail *
+                  - textbox "E-Mail *" [ref=f28e109]: krantichavan198@gmail.com
+                - generic [ref=f28e110]:
+                  - generic [ref=f28e111]: Nationalität
+                  - combobox "Nationalität" [ref=f28e113] [cursor=pointer]:
+                    - generic [ref=f28e114]: 
+                    - generic [ref=f28e115]: Nicht EU mit befristeter Arbeitserlaubnis
+          - group "Rahmendaten" [ref=f28e117]:
+            - generic [ref=f28e120]:
+              - paragraph [ref=f28e122]: Bitte füllen Sie die markierten Felder aus!
+              - generic [ref=f28e123]:
+                - generic [ref=f28e124]:
+                  - generic [ref=f28e125]: Gewünschtes Fachgebiet
+                  - textbox "Gewünschtes Fachgebiet" [ref=f28e127]: SAP Commerce Cloud (Hybris) Developer / Consultant
+                - generic [ref=f28e128]:
+                  - generic [ref=f28e129]:
+                    - text: Gewünschter Einsatzort *
+                    - img "Gewünschter Einsatzort" [ref=f28e131]
+                  - combobox "Gewünschter Einsatzort" [ref=f28e133] [cursor=pointer]:
+                    - generic [ref=f28e134]: 
+                    - generic [ref=f28e135]: "---"
+              - generic [ref=f28e136]:
+                - generic [ref=f28e137]:
+                  - generic [ref=f28e138]: Wie haben Sie uns gefunden? *
+                  - combobox "Wie haben Sie uns gefunden?" [ref=f28e140] [cursor=pointer]:
+                    - generic [ref=f28e141]: 
+                    - generic [ref=f28e142]: LinkedIn
+                - generic [ref=f28e143]:
+                  - generic [ref=f28e144]: "Für mich relevante Tätigkeit:"
+                  - combobox "Für mich relevante Tätigkeit:" [ref=f28e146] [cursor=pointer]:
+                    - generic [ref=f28e147]: 
+                    - generic [ref=f28e148]: Festanstellung
+          - group "Sonstiges" [ref=f28e150]:
+            - generic [ref=f28e155]:
+              - generic [ref=f28e156]: Frühester Eintritt (TT.MM.JJJJ)
+              - textbox "Frühester Eintritt (TT.MM.JJJJ)" [ref=f28e158]: 16.12.2026
+          - generic [ref=f28e159]:
+            - generic [ref=f28e160]: Anlagen
+            - generic [ref=f28e162]:
+              - paragraph [ref=f28e164]: "Sie können hier entweder ein gesamtes Bewerbungs-Dokument oder einzelne Dokumente hochladen. Folgende Dateiformate sind möglich: Word (doc, docx), PDF, JPG, PNG, GIF. Ein Einzeldokument darf die Größe von 15 MB nicht überschreiten. Bitte laden Sie keine PDF- und Word-Dokumente hoch, die mit einem Passwort- oder Schreibschutz versehen sind."
+              - generic [ref=f28e166]:
+                - generic [ref=f28e167]: Foto
+                - generic [ref=f28e168]:
+                  - generic "Foto hochladen" [ref=f28e170]:
+                    - generic [ref=f28e171]:
+                      - button "Foto" [ref=f28e172] [cursor=pointer]
+                      - generic [ref=f28e173]:
+                        - generic [ref=f28e174]: 
+                        - generic [ref=f28e176]: Datei hochladen
+                  - text: ❌
+              - generic [ref=f28e179]:
+                - generic [ref=f28e180]: Anschreiben / Komplette Unterlagen
+                - generic [ref=f28e181]:
+                  - text:  
+                  - generic [ref=f28e183]:
+                    - link "❌" [ref=f28e184] [cursor=pointer]:
+                      - /url: javascript:del.delatt('anschreiben','3213','0');void(0);
+                    - link "Kranti_Chavan_Ansc...er.pdf" [ref=f28e187] [cursor=pointer]:
+                      - /url: https://www.weidmueller.de/de/jobboard/Anlage-ansehen-dsa0.php?type=anschreiben&joboffer_id=3213&application_id=0&atthash=8e270879b9cc4555300f89ef7f62c723
+              - generic [ref=f28e190]:
+                - generic [ref=f28e191]: Lebenslauf
+                - generic [ref=f28e192]:
+                  - text: 
+                  - generic [ref=f28e194]:
+                    - link "❌" [ref=f28e195] [cursor=pointer]:
+                      - /url: javascript:del.delatt('lebenslauf','3213','0');void(0);
+                    - link "Kranti_Chavan_Lebe...er.pdf" [ref=f28e198] [cursor=pointer]:
+                      - /url: https://www.weidmueller.de/de/jobboard/Anlage-ansehen-dsa0.php?type=lebenslauf&joboffer_id=3213&application_id=0&atthash=2981605681e75f447f12326f0d85b7b0
+              - generic [ref=f28e201]:
+                - generic [ref=f28e202]: letztes Arbeitgeberzeugnis
+                - generic [ref=f28e203]:
+                  - generic "letztes Arbeitgeberzeugnis hochladen" [ref=f28e205]:
+                    - generic [ref=f28e206]:
+                      - button "letztes Arbeitgeberzeugnis" [ref=f28e207] [cursor=pointer]
+                      - generic [ref=f28e208]:
+                        - generic [ref=f28e209]: 
+                        - generic [ref=f28e211]:
+                          - generic [ref=f28e212]: Datei hochladen
+                          - generic "Hier können Sie auch Ihre Praktikumsbescheinigungen /-zeugnisse hochladen." [ref=f28e214]: 
+                  - text: ❌
+              - generic [ref=f28e216]:
+                - generic [ref=f28e217]: letztes Schulzeugnis
+                - generic [ref=f28e218]:
+                  - generic "letztes Schulzeugnis hochladen" [ref=f28e220]:
+                    - generic [ref=f28e221]:
+                      - button "letztes Schulzeugnis" [ref=f28e222] [cursor=pointer]
+                      - generic [ref=f28e223]:
+                        - generic [ref=f28e224]: 
+                        - generic [ref=f28e226]: Datei hochladen
+                  - text: ❌
+              - generic [ref=f28e229]:
+                - generic [ref=f28e230]: Hochschulzeugnis
+                - generic [ref=f28e231]:
+                  - generic "Hochschulzeugnis hochladen" [ref=f28e233]:
+                    - generic [ref=f28e234]:
+                      - button "Hochschulzeugnis" [ref=f28e235] [cursor=pointer]
+                      - generic [ref=f28e236]:
+                        - generic [ref=f28e237]: 
+                        - generic [ref=f28e239]:
+                          - generic [ref=f28e240]: Datei hochladen
+                          - generic "Sollten Sie noch kein Zeugnis vorliegen haben, können Sie auch Ihren aktuellen Notenspiegel hochladen." [ref=f28e242]: 
+                  - text: ❌
+              - generic [ref=f28e244]:
+                - generic [ref=f28e245]: Weiteres Arbeitgeberzeugnis
+                - generic [ref=f28e246]:
+                  - generic "Weiteres Arbeitgeberzeugnis hochladen" [ref=f28e248]:
+                    - generic [ref=f28e249]:
+                      - button "Weiteres Arbeitgeberzeugnis" [ref=f28e250] [cursor=pointer]
+                      - generic [ref=f28e251]:
+                        - generic [ref=f28e252]: 
+                        - generic [ref=f28e254]: Datei hochladen
+                  - text: ❌
+        - generic [ref=f28e258] [cursor=pointer]:
+          - text: Mit der Eingabe meiner Daten und dem Setzen des Hakens in der Checkbox erkläre ich mein Einverständnis dafür, dass meine personenbezogenen Daten für die Durchführung des Bewerbungsverfahrens genutzt werden. Diese Daten können besondere Arten personenbezogener Daten enthalten. Diese Einwilligung kann ich jederzeit und ohne Angaben von Gründen widerrufen. Hierzu reicht eine E-Mail an personal@weidmueller.de oder eine schriftliche Benachrichtigung an Weidmüller Interface GmbH & Co., Human Resources, Klingenbergstraße 16, 32758 Detmold. Die
+          - link "Datenschutzerklärung" [ref=f28e259]:
+            - /url: https://www.weidmueller.de/de/sonstiges/datenschutzerklaerung.jsp
+          - text: habe ich gelesen und verstanden und stimme dieser zu.
+      - generic [ref=f28e260]:
+        - link "Zurück" [ref=f28e262] [cursor=pointer]:
+          - /url: https://www.weidmueller.de/de/jobboard/stellenangebote.html
+        - link "Senden" [ref=f28e264] [cursor=pointer]:
+          - /url: "#"
+      - generic [aria-hidden] [ref=f28e265]:
+        - generic [ref=f28e266]: Website
+        - textbox [ref=f28e267]
+    - text: 
+  - generic [ref=f28e273]:
+    - navigation [ref=f28e274]:
+      - generic [ref=f28e275]:
+        - heading "Produkte" [level=3] [ref=f28e276]
+        - list [ref=f28e277]:
+          - listitem [ref=f28e278]:
+            - link "IIoT & Automation Software" [ref=f28e279] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/automatisierung_software/automated_machine_learning/index.jsp
+          - listitem [ref=f28e280]:
+            - link "Industriedrucker" [ref=f28e281] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/werkstatt_zubehoer/drucker/index.jsp
+          - listitem [ref=f28e282]:
+            - link "Koppelrelais" [ref=f28e283] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/elektronik/koppelrelais_halbleiterrelais/index.jsp
+          - listitem [ref=f28e284]:
+            - link "Leiterplattensteckverbinder und Leiterplattenklemmen" [ref=f28e285] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/verbindungstechnik/leiterplattenklemmen_und_steckverbinder/index.jsp
+          - listitem [ref=f28e286]:
+            - link "Markierungssysteme" [ref=f28e287] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/werkstatt_zubehoer/markierer/index.jsp
+          - listitem [ref=f28e288]:
+            - link "Reihenklemmen" [ref=f28e289] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/verbindungstechnik/reihenklemmen/index.jsp
+          - listitem [ref=f28e290]:
+            - link "Stromversorgungen" [ref=f28e291] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/elektronik/stromversorgungen/index.jsp
+      - generic [ref=f28e292]:
+        - heading "Lösungen & Technologien" [level=3] [ref=f28e293]
+        - list [ref=f28e294]:
+          - listitem [ref=f28e295]:
+            - link "Automatisierung" [ref=f28e296] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/systeme_und_loesungen/industrial_automation/index.jsp
+          - listitem [ref=f28e297]:
+            - link "Industrial IoT" [ref=f28e298] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/systeme_und_loesungen/industrial_iot/index.jsp
+          - listitem [ref=f28e299]:
+            - link "Industrial Security" [ref=f28e300] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/systeme_und_loesungen/industrial_security/index.jsp
+          - listitem [ref=f28e301]:
+            - link "Single Pair Ethernet" [ref=f28e302] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/technologien/spe___single_pair_ethernet/index.jsp
+          - listitem [ref=f28e303]:
+            - link "Smart Metering" [ref=f28e304] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/schaltschrank_und_feldebene/smart_metering/index.jsp
+          - listitem [ref=f28e305]:
+            - link "SNAP IN Anschlusstechnologie" [ref=f28e306] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/technologien/snap_in_anschlusstechnologie/index.jsp
+          - listitem [ref=f28e307]:
+            - link "Workplace Solutions" [ref=f28e308] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/schaltschrank_und_feldebene/workplace_solutions/index.jsp
+      - generic [ref=f28e309]:
+        - heading "Service" [level=3] [ref=f28e310]
+        - list [ref=f28e311]:
+          - listitem [ref=f28e312]:
+            - link "Connectivity Consulting" [ref=f28e313] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/beratung_und_digitale_planung/connectivity_consulting/index.jsp
+          - listitem [ref=f28e314]:
+            - link "eShop / Digitale Bestellmöglichkeiten" [ref=f28e315] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/digitale_bestellmoeglichkeiten/index.jsp
+          - listitem [ref=f28e316]:
+            - link "Engineering-Daten" [ref=f28e317] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/engineering_daten.jsp
+          - listitem [ref=f28e318]:
+            - link "PCB Connector Services" [ref=f28e319] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/beratung_und_digitale_planung/pcb_connector_services/index.jsp
+          - listitem [ref=f28e320]:
+            - link "Support Center" [ref=f28e321] [cursor=pointer]:
+              - /url: https://support.weidmueller.com/support-center/
+          - listitem [ref=f28e322]:
+            - link "Technische Produktkataloge" [ref=f28e323] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/technische_produktkataloge.jsp
+          - listitem [ref=f28e324]:
+            - link "Weidmüller Configurator" [ref=f28e325] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/beratung_und_digitale_planung/weidmueller_configurator/index.jsp
+      - generic [ref=f28e326]:
+        - heading "Industrien" [level=3] [ref=f28e327]
+        - list [ref=f28e328]:
+          - listitem [ref=f28e329]:
+            - link "Datencenter" [ref=f28e330] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/datencenter/index.jsp
+          - listitem [ref=f28e331]:
+            - link "Gerätehersteller" [ref=f28e332] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/geraetehersteller/index.jsp
+          - listitem [ref=f28e333]:
+            - link "Maschinenbau" [ref=f28e334] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/maschinenbau/index.jsp
+          - listitem [ref=f28e335]:
+            - link "Photovoltaik" [ref=f28e336] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/photovoltaik/index.jsp
+          - listitem [ref=f28e337]:
+            - link "Wasserstoff" [ref=f28e338] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/wasserstoff/index.jsp
+          - listitem [ref=f28e339]:
+            - link "Weidmüller Industry Match" [ref=f28e340] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/weidmueller_industrymatch/index.jsp
+          - listitem [ref=f28e341]:
+            - link "Windenergie" [ref=f28e342] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/windenergie/index.jsp
+    - generic [ref=f28e343]:
+      - navigation [ref=f28e344]:
+        - list [ref=f28e345]:
+          - listitem [ref=f28e346]:
+            - link "AGB" [ref=f28e347] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/sonstiges/agb/index.jsp
+            - text: •
+          - listitem [ref=f28e348]:
+            - link "Impressum" [ref=f28e349] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/sonstiges/impressum.jsp
+            - text: •
+          - listitem [ref=f28e350]:
+            - link "Einkaufs- /Lieferanteninformationen" [ref=f28e351] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/sonstiges/index.jsp
+            - text: •
+          - listitem [ref=f28e352]:
+            - link "Datenschutzerklärung" [ref=f28e353] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/sonstiges/datenschutzerklaerung.jsp
+            - text: •
+          - listitem [ref=f28e354]:
+            - link "Cookie Richtlinie" [ref=f28e355] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/sonstiges/cookie_richtlinie.jsp
+            - text: •
+          - listitem [ref=f28e356]:
+            - link "Cookie Einstellungen" [ref=f28e357] [cursor=pointer]:
+              - /url: http://#
+      - generic [ref=f28e360]: "Weidmüller GmbH & Co KG• Klingenbergstraße 26• 32758 Detmold• Tel.: +49 5231 14-280• Fax +49 5231 14-28116"
+    - generic [ref=f28e361]:
+      - link [ref=f28e362] [cursor=pointer]:
+        - /url: https://www.linkedin.com/company/weidmueller-group
+      - link [ref=f28e365] [cursor=pointer]:
+        - /url: https://www.youtube.com/@WeidmuellerGlobal
+      - link [ref=f28e368] [cursor=pointer]:
+        - /url: https://www.instagram.com/weidmuellergroup/
+      - link [ref=f28e371] [cursor=pointer]:
+        - /url: https://de-de.facebook.com/weidmuellergermany/
+  - button [ref=f28e374] [cursor=pointer]
+  - log [ref=f28e377]
+  - log [ref=f28e378]
+  - log [ref=f28e379]
+  - log [ref=f28e380]

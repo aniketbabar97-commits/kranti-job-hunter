@@ -1,0 +1,205 @@
+- generic [active] [ref=f7e1]:
+  - text:    
+  - button "Direkt zum Inhalt" [ref=f7e2]
+  - banner [ref=f7e3]:
+    - text:     
+    - generic [ref=f7e5]:
+      - generic [ref=f7e6]:
+        - link [ref=f7e8] [cursor=pointer]:
+          - /url: /de/
+          - img "Logo der conet-Unternehmensgruppe" [ref=f7e9]
+        - button "Menü Öffnen" [ref=f7e11]
+      - generic:
+        - generic:
+          - list:
+            - listitem:
+              - link "Digitale Verwaltung":
+                - /url: /de/leistungen/digitale-verwaltung/
+            - listitem:
+              - link "Digitale Verteidigung":
+                - /url: /de/leistungen/digitale-verteidigung/
+            - listitem:
+              - link "Business Transformation & Platforms":
+                - /url: /de/leistungen/business-transformation-platforms/
+            - listitem:
+              - link "Sovereign & Resilient Cloud":
+                - /url: /de/leistungen/sovereign-resilient-cloud/
+            - listitem:
+              - link "Trusted AI & Data":
+                - /url: /de/leistungen/trusted-ai-data/
+            - listitem:
+              - link "Cyber Security & Compliance":
+                - /url: /de/leistungen/cyber-security-compliance/
+            - listitem:
+              - link "Agentic AI":
+                - /url: /de/leistungen/agentic-ai/
+            - listitem:
+              - link "AI-Driven Enterprise Architecture":
+                - /url: /de/leistungen/ai-driven-enterprise-architecture/
+            - listitem:
+              - link "Human & Citizen Experience":
+                - /url: /de/leistungen/human-citizen-experience/
+      - generic:
+        - generic:
+          - list:
+            - listitem:
+              - link "Öffentliche Verwaltung":
+                - /url: /de/branchen/oeffentliche-verwaltung/
+            - listitem:
+              - link "Verteidigung":
+                - /url: /de/branchen/verteidigung/
+            - listitem:
+              - link "Finance & Insurance":
+                - /url: /de/branchen/finance-insurance/
+            - listitem:
+              - link "Manufacturing":
+                - /url: /de/branchen/manufacturing/
+            - listitem:
+              - link "Automotive":
+                - /url: /de/branchen/automotive/
+            - listitem:
+              - link "Energy & Utilities":
+                - /url: /de/branchen/energy-utilities/
+      - generic:
+        - generic:
+          - list:
+            - listitem:
+              - link "Über conet":
+                - /url: /de/ueber-uns/ueber-conet/
+            - listitem:
+              - link "Events":
+                - /url: /de/ueber-uns/events/
+            - listitem:
+              - link "Nachhaltigkeit & ESG":
+                - /url: /de/ueber-uns/nachhaltigkeit-esg/
+            - listitem:
+              - link "Partner":
+                - /url: /de/ueber-uns/partner/
+            - listitem:
+              - link "Pressebereich":
+                - /url: /de/ueber-uns/pressebereich/
+            - listitem:
+              - link "Standorte":
+                - /url: /de/ueber-uns/standorte/
+      - generic:
+        - generic:
+          - list:
+            - listitem:
+              - link "Karriere bei conet":
+                - /url: /de/karriere/karriere-bei-conet/
+            - listitem:
+              - link "Auszubildende & Studierende":
+                - /url: /de/karriere/auszubildende-studierende/
+            - listitem:
+              - link "Young Professionals":
+                - /url: /de/karriere/young-professionals/
+            - listitem:
+              - link "Professionals & Experts":
+                - /url: /de/karriere/professionals-experts/
+            - listitem:
+              - link "Unser Wir":
+                - /url: /de/karriere/unser-wir/
+      - text:  
+  - main [ref=f7e16]:
+    - generic [ref=f7e18]:
+      - generic [ref=f7e19]:
+        - heading "Vielen Dank für deine Bewerbung!" [level=1] [ref=f7e20]
+        - paragraph [ref=f7e22]:
+          - text: Deine Online-Bewerbung wurde erfolgreich in unserem System erfasst. Für Fragen rund um deine Bewerbung steht dir unser HR-Team per E-Mail unter
+          - link "recruiting@conet.de" [ref=f7e23] [cursor=pointer]:
+            - /url: "#"
+            - text: recruiting
+            - generic [ref=f7e24]: "@"
+            - text: conet
+            - generic [ref=f7e25]: .
+            - text: de
+          - text: gerne zur Verfügung.
+      - figure [ref=f7e26]:
+        - 'img "Logo: conet Logo-Icon in abstrakter geometrischer Form, Lila-Schwarz-Verlauf" [ref=f7e28]'
+    - navigation [ref=f7e31]:
+      - list [ref=f7e32]:
+        - listitem [ref=f7e33]:
+          - link "Home" [ref=f7e34] [cursor=pointer]:
+            - /url: /de/
+        - listitem [ref=f7e35]:
+          - generic [aria-hidden] [ref=f7e36]: 
+          - link "Karriere" [ref=f7e37] [cursor=pointer]:
+            - /url: /de/karriere/karriere-bei-conet/
+        - listitem [ref=f7e38]:
+          - generic [aria-hidden] [ref=f7e39]: 
+          - link "Jobs suchen" [ref=f7e40] [cursor=pointer]:
+            - /url: /de/karriere/stellenangebote/
+        - listitem [ref=f7e41]:
+          - generic [aria-hidden] [ref=f7e42]: 
+          - link "Bestätigung" [ref=f7e43] [cursor=pointer]:
+            - /url: /de/karriere/stellenangebote/bestaetigung/
+  - contentinfo [ref=f7e44]:
+    - link [ref=f7e46] [cursor=pointer]:
+      - /url: /de/
+      - img "Logo der conet-Unternehmensgruppe" [ref=f7e47]
+    - generic [ref=f7e48]:
+      - generic [ref=f7e49]:
+        - paragraph [ref=f7e50]: Kontaktieren Sie uns!
+        - paragraph [ref=f7e51]:
+          - link "+49 (0) 228 9714-0" [ref=f7e52] [cursor=pointer]:
+            - /url: tel:+4922897140
+        - paragraph [ref=f7e53]:
+          - link "info@conet.de" [ref=f7e54] [cursor=pointer]:
+            - /url: "#"
+            - text: info
+            - generic [ref=f7e55]: "@"
+            - text: conet
+            - generic [ref=f7e56]: .
+            - text: de
+      - navigation [ref=f7e57]:
+        - list [ref=f7e58]:
+          - listitem [ref=f7e59]:
+            - generic [ref=f7e60]: Informationen
+            - list [ref=f7e61]:
+              - listitem [ref=f7e62]:
+                - link "Karriere" [ref=f7e63] [cursor=pointer]:
+                  - /url: /de/karriere/karriere-bei-conet/
+              - listitem [ref=f7e64]:
+                - link "Über uns" [ref=f7e65] [cursor=pointer]:
+                  - /url: /de/ueber-uns/ueber-conet/
+              - listitem [ref=f7e66]:
+                - link "Newsletter" [ref=f7e67] [cursor=pointer]:
+                  - /url: /de/newsletter/
+      - navigation "Footer Social Navigation" [ref=f7e70]:
+        - paragraph [ref=f7e71]: Social Media
+        - list [ref=f7e72]:
+          - listitem [ref=f7e73]:
+            - link "" [ref=f7e74] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/conet-group/
+          - listitem [ref=f7e76]:
+            - link "" [ref=f7e77] [cursor=pointer]:
+              - /url: https://www.kununu.com/de/conet-technologies
+          - listitem [ref=f7e79]:
+            - link "" [ref=f7e80] [cursor=pointer]:
+              - /url: https://www.instagram.com/conet.group
+          - listitem [ref=f7e82]:
+            - link "" [ref=f7e83] [cursor=pointer]:
+              - /url: https://www.facebook.com/CONET.Group
+    - generic [ref=f7e85]:
+      - separator [ref=f7e86]
+      - generic [ref=f7e87]:
+        - paragraph [ref=f7e88]: © 2026 conet
+        - navigation [ref=f7e89]:
+          - list [ref=f7e90]:
+            - listitem [ref=f7e91]:
+              - link "Kontakt" [ref=f7e92] [cursor=pointer]:
+                - /url: /de/kontakt/
+            - listitem [ref=f7e93]:
+              - link "Impressum" [ref=f7e94] [cursor=pointer]:
+                - /url: /de/impressum/
+            - listitem [ref=f7e95]:
+              - link "Datenschutz" [ref=f7e96] [cursor=pointer]:
+                - /url: /de/datenschutz/
+            - listitem [ref=f7e97]:
+              - link "AGB" [ref=f7e98] [cursor=pointer]:
+                - /url: /de/agb/
+            - listitem [ref=f7e99]:
+              - link "Hinweisgebersystem" [ref=f7e100] [cursor=pointer]:
+                - /url: https://conet.whistleblower-system.de/
+            - listitem [ref=f7e101]:
+              - button "Cookies" [ref=f7e102] [cursor=pointer]

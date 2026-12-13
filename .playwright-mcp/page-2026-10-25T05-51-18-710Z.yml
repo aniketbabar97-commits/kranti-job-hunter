@@ -1,0 +1,488 @@
+- generic [ref=f107e1]:
+  - banner [ref=f107e3]:
+    - generic:
+      - link "Skip to main content":
+        - /url: "#skipToMainContent"
+    - generic:
+      - link "Skip to main content":
+        - /url: "#skipToMainContent"
+    - generic [ref=f107e7]:
+      - button "open hamburger menu" [ref=f107e58] [cursor=pointer]
+      - link "Company Logo" [ref=f107e9] [cursor=pointer]:
+        - /url: https://careers.hugoboss.com/global/en/
+        - img "HUGO BOSS Logo" [ref=f107e10]
+      - list [ref=f107e63]:
+        - listitem [ref=f107e64]:
+          - button [ref=f107e68] [cursor=pointer]
+        - listitem [ref=f107e74]:
+          - button "Language selected ENGLISH ENGLISH" [ref=f107e78] [cursor=pointer]
+        - listitem [ref=f107e82]:
+          - link "saved jobs (0)" [ref=f107e85] [cursor=pointer]:
+            - /url: https://careers.hugoboss.com/global/en/jobcart
+            - generic [aria-hidden] [ref=f107e89]: (0)
+  - main [ref=f107e11]:
+    - generic [ref=f107e90]: "-"
+    - generic [ref=f107e12]: "-"
+    - region [ref=f107e92]:
+      - generic [ref=f107e93]:
+        - figure [ref=f107e94]
+        - generic [ref=f107e96]:
+          - text: To review, optimize and continuously improve the website we use cookies. In addition to the strictly necessary cookies, we would like to use cookies to provide you with additional functionalities, to further develop our services and to process individual user profiles. By clicking "Accept All", you consent to the use of all cookies and related data processing. This may include transfer of your personal data to carefully selected partners in the US (Art. 49 para 1 a. GDPR). The US may not ensure an adequate level of protection. There may be a possible risk that local authorities will access your personal data and also the risk that you might not be able to exercise your data subject rights. For more information, a differentiated configuration and to withdraw your consent, please click on
+          - link "\"Cookie Preferences\"" [ref=f107e97] [cursor=pointer]:
+            - /url: https://careers.hugoboss.com/global/en/cookiesettings
+          - text: . For more information, please see our
+          - link "Privacy Policy" [ref=f107e98] [cursor=pointer]:
+            - /url: https://careers.hugoboss.com/global/en/privacy-policy-recruiting
+          - text: . By clicking on "Deny All" you can reject all non-necessary cookies.
+          - link "Imprint" [ref=f107e99] [cursor=pointer]:
+            - /url: https://careers.hugoboss.com/global/en/imprint-en
+        - generic [ref=f107e100]:
+          - button "Click here to change your Cookie Settings" [ref=f107e101] [cursor=pointer]: Cookie preferences
+          - button "Deny all" [ref=f107e102] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f107e103]: $
+            - text: Deny all
+          - button "Accept all" [ref=f107e104] [cursor=pointer]:  Accept all
+    - generic [ref=f107e15]:
+      - form "Global search" [ref=f107e108]:
+        - generic [ref=f107e110]:
+          - generic [ref=f107e111]:
+            - generic:
+              - text: 
+              - generic [ref=f107e112]: Search for Job Title
+              - textbox "Search for Job Title" [ref=f107e113]:
+                - /placeholder: Search for job
+              - text: ": $"
+          - generic [ref=f107e114]:
+            - generic [ref=f107e115]: Enter Location
+            - generic:
+              - text: 
+              - textbox "Location" [ref=f107e116]:
+                - /placeholder: Enter location
+              - text:  $
+          - button "Search" [ref=f107e118] [cursor=pointer]: ": Search"
+      - generic [ref=f107e38]:
+        - heading "JOIN OUR TALENT COMMUNITY" [level=3] [ref=f107e39]
+        - heading "We will notify you about relevant positions, and keep you in mind whenever we have interesting opportunities." [level=6] [ref=f107e41]
+      - generic [ref=f107e123]:
+        - group "Upload options" [ref=f107e126]:
+          - generic [ref=f107e127]:
+            - generic [ref=f107e128]: Upload options
+            - generic [ref=f107e129]: Upload your resume from one of the following applications.
+          - generic [ref=f107e130]:
+            - list [ref=f107e132]:
+              - listitem "Dropbox" [ref=f107e133]:
+                - button "Dropbox" [ref=f107e134] [cursor=pointer]
+              - listitem "Onedrive" [ref=f107e135]:
+                - button "Microsoft online" [ref=f107e136] [cursor=pointer]
+            - generic [ref=f107e137]: OR
+            - button "Upload Resume" [ref=f107e139] [cursor=pointer]
+        - generic [ref=f107e140]:
+          - group [ref=f107e142]:
+            - generic [ref=f107e143]:
+              - generic [ref=f107e145]:
+                - generic [ref=f107e146]: First Name*
+                - textbox "First Name" [ref=f107e147]
+              - generic [ref=f107e149]:
+                - generic [ref=f107e150]: Last Name*
+                - textbox "Last Name" [ref=f107e151]
+              - generic [ref=f107e153]:
+                - generic [ref=f107e154]: Email*
+                - textbox "Email" [ref=f107e155]
+              - generic [ref=f107e157]:
+                - generic [ref=f107e158]: Phone Number
+                - textbox "Phone Number" [ref=f107e159]
+              - generic [ref=f107e161]:
+                - generic [ref=f107e162]: Area of Interest*
+                - generic [ref=f107e163]: You can enter multiple values
+                - generic [ref=f107e167]:
+                  - textbox "Area of Interest-Start typing, then select an option below. Selected options are displayed above. Press backspace in the input field to delete selected options" [ref=f107e168]:
+                    - /placeholder: Please Select
+                  - textbox [aria-hidden]
+              - generic [ref=f107e171]:
+                - generic [ref=f107e172]: City
+                - textbox "City" [ref=f107e173]
+              - generic [ref=f107e175]:
+                - generic [ref=f107e176]: Country/Region*
+                - combobox "Country/Region" [ref=f107e177]:
+                  - option "Please Select" [selected]
+                  - option "Afghanistan"
+                  - option "Åland Islands"
+                  - option "Albania"
+                  - option "Algeria"
+                  - option "American Samoa"
+                  - option "Andorra"
+                  - option "Angola"
+                  - option "Anguilla"
+                  - option "Antigua and Barbuda"
+                  - option "Argentina"
+                  - option "Armenia"
+                  - option "Aruba"
+                  - option "Australia"
+                  - option "Austria"
+                  - option "Azerbaijan"
+                  - option "Bahamas"
+                  - option "Bahrain"
+                  - option "Bangladesh"
+                  - option "Barbados"
+                  - option "Belarus"
+                  - option "Belgium"
+                  - option "Belize"
+                  - option "Benin"
+                  - option "Bermuda"
+                  - option "Bhutan"
+                  - option "Bolivia"
+                  - option "Bonaire, Sint Eustatius, and Saba"
+                  - option "Bosnia and Herzegovina"
+                  - option "Botswana"
+                  - option "Brazil"
+                  - option "British Indian Ocean Territory"
+                  - option "British Virgin Islands"
+                  - option "Brunei"
+                  - option "Bulgaria"
+                  - option "Burkina Faso"
+                  - option "Burundi"
+                  - option "Cabo Verde"
+                  - option "Cambodia"
+                  - option "Cameroon"
+                  - option "Canada"
+                  - option "Cayman Islands"
+                  - option "Central African Republic"
+                  - option "Chad"
+                  - option "Chile"
+                  - option "China"
+                  - option "Christmas Island"
+                  - option "Cocos (Keeling) Islands"
+                  - option "Colombia"
+                  - option "Comoros"
+                  - option "Congo (Congo-Brazzaville)"
+                  - option "Democratic Republic of the Congo"
+                  - option "Cook Islands"
+                  - option "Costa Rica"
+                  - option "Côte d'Ivoire"
+                  - option "Croatia"
+                  - option "Cuba"
+                  - option "Curaçao"
+                  - option "Cyprus"
+                  - option "Czechia (Czech Republic)"
+                  - option "Denmark"
+                  - option "Djibouti"
+                  - option "Dominica"
+                  - option "Dominican Republic"
+                  - option "Ecuador"
+                  - option "Egypt"
+                  - option "El Salvador"
+                  - option "Equatorial Guinea"
+                  - option "Eritrea"
+                  - option "Estonia"
+                  - option "Ethiopia"
+                  - option "Falkland Islands"
+                  - option "Faroe Islands"
+                  - option "Fiji"
+                  - option "Finland"
+                  - option "France"
+                  - option "French Guiana"
+                  - option "French Polynesia"
+                  - option "Gabon"
+                  - option "Gambia"
+                  - option "Georgia"
+                  - option "Germany"
+                  - option "Ghana"
+                  - option "Gibraltar"
+                  - option "Greece"
+                  - option "Greenland"
+                  - option "Grenada"
+                  - option "Guadeloupe"
+                  - option "Guam"
+                  - option "Guatemala"
+                  - option "Guernsey"
+                  - option "Guinea"
+                  - option "Guinea-Bissau"
+                  - option "Guyana"
+                  - option "Haiti"
+                  - option "Holy See (Vatican City State)"
+                  - option "Honduras"
+                  - option "Hong Kong"
+                  - option "Hungary"
+                  - option "Iceland"
+                  - option "India"
+                  - option "Indonesia"
+                  - option "Iran"
+                  - option "Iraq"
+                  - option "Ireland"
+                  - option "Isle of Man"
+                  - option "Israel"
+                  - option "Italy"
+                  - option "Jamaica"
+                  - option "Japan"
+                  - option "Jersey"
+                  - option "Jordan"
+                  - option "Kazakhstan"
+                  - option "Kenya"
+                  - option "Kiribati"
+                  - option "Korea, Democratic People's Republic of"
+                  - option "Korea, Republic of"
+                  - option "Kosovo"
+                  - option "Kuwait"
+                  - option "Kyrgyzstan"
+                  - option "Laos"
+                  - option "Latvia"
+                  - option "Lebanon"
+                  - option "Lesotho"
+                  - option "Liberia"
+                  - option "Libya"
+                  - option "Liechtenstein"
+                  - option "Lithuania"
+                  - option "Luxembourg"
+                  - option "Macao"
+                  - option "Macedonia, the Former Yugoslav Republic of"
+                  - option "Madagascar"
+                  - option "Malawi"
+                  - option "Malaysia"
+                  - option "Maldives"
+                  - option "Mali"
+                  - option "Malta"
+                  - option "Marshall Islands"
+                  - option "Martinique"
+                  - option "Mauritania"
+                  - option "Mauritius"
+                  - option "Mayotte"
+                  - option "Mexico"
+                  - option "Micronesia, Federated States of"
+                  - option "Moldova"
+                  - option "Monaco"
+                  - option "Mongolia"
+                  - option "Montenegro"
+                  - option "Montserrat"
+                  - option "Morocco"
+                  - option "Mozambique"
+                  - option "Myanmar (formerly Burma)"
+                  - option "Namibia"
+                  - option "Nauru"
+                  - option "Nepal"
+                  - option "Netherlands"
+                  - option "New Caledonia"
+                  - option "New Zealand"
+                  - option "Nicaragua"
+                  - option "Niger"
+                  - option "Nigeria"
+                  - option "Niue"
+                  - option "Norfolk Island"
+                  - option "Northern Mariana Islands"
+                  - option "Norway"
+                  - option "Oman"
+                  - option "Pakistan"
+                  - option "Palau"
+                  - option "Palestine"
+                  - option "Panama"
+                  - option "Papua New Guinea"
+                  - option "Paraguay"
+                  - option "Peru"
+                  - option "Philippines"
+                  - option "Pitcairn Islands"
+                  - option "Poland"
+                  - option "Portugal"
+                  - option "Puerto Rico"
+                  - option "Qatar"
+                  - option "Reunion"
+                  - option "Romania"
+                  - option "Russian Federation"
+                  - option "Rwanda"
+                  - option "Saint Barthelemy"
+                  - option "Saint Helena, Ascension and Tristan da Cunha"
+                  - option "Saint Kitts and Nevis"
+                  - option "Saint Lucia"
+                  - option "Saint Martin"
+                  - option "Saint Pierre and Miquelon"
+                  - option "Saint Vincent and the Grenadines"
+                  - option "Samoa"
+                  - option "San Marino"
+                  - option "Sao Tome and Principe"
+                  - option "Saudi Arabia"
+                  - option "Senegal"
+                  - option "Serbia"
+                  - option "Seychelles"
+                  - option "Sierra Leone"
+                  - option "Singapore"
+                  - option "Sint Maarten"
+                  - option "Slovakia"
+                  - option "Slovenia"
+                  - option "Solomon Islands"
+                  - option "Somalia"
+                  - option "South Africa"
+                  - option "South Sudan"
+                  - option "Spain"
+                  - option "Sri Lanka"
+                  - option "Sudan"
+                  - option "Suriname"
+                  - option "Svalbard and Jan Mayen"
+                  - option "Swaziland"
+                  - option "Sweden"
+                  - option "Switzerland"
+                  - option "Syria"
+                  - option "Taiwan"
+                  - option "Tajikistan"
+                  - option "Tanzania"
+                  - option "Thailand"
+                  - option "Timor-Leste"
+                  - option "Togo"
+                  - option "Tokelau"
+                  - option "Tonga"
+                  - option "Trinidad and Tobago"
+                  - option "Tunisia"
+                  - option "Turkey"
+                  - option "Turkmenistan"
+                  - option "Turks and Caicos Islands"
+                  - option "Tuvalu"
+                  - option "Uzbekistan"
+                  - option "U. S. Virgin Islands"
+                  - option "Uganda"
+                  - option "Ukraine"
+                  - option "United Arab Emirates"
+                  - option "United Kingdom"
+                  - option "United States Minor Outlying Islands"
+                  - option "United States of America"
+                  - option "Uruguay"
+                  - option "Vanuatu"
+                  - option "Venezuela"
+                  - option "Vietnam"
+                  - option "Wallis and Futuna"
+                  - option "Western Sahara"
+                  - option "Yemen"
+                  - option "Zambia"
+                  - option "Zimbabwe"
+              - generic [ref=f107e179]:
+                - generic [ref=f107e180]: Preferred Location(s)
+                - generic [ref=f107e181]: You can enter multiple values
+                - generic [ref=f107e185]:
+                  - textbox "Preferred Location(s)-Start typing, then select an option below. Selected options are displayed above. Press backspace in the input field to delete selected options" [ref=f107e186]:
+                    - /placeholder: Please Select
+                  - textbox [aria-hidden]
+              - group "Additional Fields" [ref=f107e190]:
+                - generic [ref=f107e191]:
+                  - generic [ref=f107e193]:
+                    - generic [ref=f107e194]: Willing to Relocate
+                    - combobox "Willing to Relocate" [ref=f107e195]:
+                      - option "Please Select" [selected]
+                      - option "Yes"
+                      - option "No"
+                      - option "May be"
+                  - generic [ref=f107e197]:
+                    - generic [ref=f107e198]: Current Job Title
+                    - textbox "Current Job Title" [ref=f107e199]
+              - generic [ref=f107e203] [cursor=pointer]:
+                - checkbox "By signing up, I consent to receive mails containing HUGO BOSS job offers, invitations for events and other career related topics, which I can unsubscribe at any time, e.g. by clicking the link in each email. I acknowledge that my personal data will be processed in accordance with the Privacy Policy." [ref=f107e204]
+                - generic [ref=f107e205]: "*"
+                - generic [ref=f107e206]:
+                  - text: By signing up, I consent to receive mails containing HUGO BOSS job offers, invitations for events and other career related topics, which I can unsubscribe at any time, e.g. by clicking the link in each email. I acknowledge that my personal data will be processed in accordance with the
+                  - link "Privacy Policy." [ref=f107e207]:
+                    - /url: https://careers.hugoboss.com/global/en/privacy-policy-recruiting
+          - button "Join our talent community" [ref=f107e222] [cursor=pointer]
+  - contentinfo [ref=f107e223]:
+    - generic [ref=f107e225]:
+      - list [ref=f107e228]:
+        - listitem [ref=f107e229]:
+          - link "CAREER SITE COOKIE SETTINGS" [ref=f107e230] [cursor=pointer]:
+            - /url: https://careers.hugoboss.com/global/en/cookiesettings
+        - listitem [ref=f107e231]:
+          - link "PRIVACY POLICY" [ref=f107e232] [cursor=pointer]:
+            - /url: https://careers.hugoboss.com/global/en/privacy-policy-recruiting
+      - generic [ref=f107e235]:
+        - generic [ref=f107e236]:
+          - link [ref=f107e237] [cursor=pointer]:
+            - /url: /
+            - img "Company Logo" [ref=f107e238]
+          - paragraph [ref=f107e241]: "HUGO BOSS AGHoly-Allee 372555 MetzingenGermanyPhone: +49 7123 94-0Fax: +49 7123 94-80259"
+        - navigation [ref=f107e247]:
+          - list [ref=f107e248]:
+            - listitem [ref=f107e249]:
+              - heading "GLOBAL JOBS" [level=2] [ref=f107e250]
+              - list [ref=f107e252]:
+                - listitem [ref=f107e253]:
+                  - link "search-results" [ref=f107e255] [cursor=pointer]:
+                    - /url: https://careers.hugoboss.com/global/en/search-results
+                    - text: JOBS
+                - listitem [ref=f107e256]:
+                  - link "FAQ" [ref=f107e258] [cursor=pointer]:
+                    - /url: https://careers.hugoboss.com/global/en/faq
+            - listitem [ref=f107e259]:
+              - heading "INSIDE HUGO BOSS" [level=2] [ref=f107e260]
+              - list [ref=f107e262]:
+                - listitem [ref=f107e263]:
+                  - link "Working at HUGO BOSS" [ref=f107e265] [cursor=pointer]:
+                    - /url: https://careers.hugoboss.com/global/en/Working-At-HUGO-BOSS
+                    - text: WORKING AT HUGO BOSS
+                - listitem [ref=f107e266]:
+                  - link "OUR BRANDS" [ref=f107e268] [cursor=pointer]:
+                    - /url: https://group.hugoboss.com/en/company/brands
+                - listitem [ref=f107e269]:
+                  - link "RETAIL" [ref=f107e271] [cursor=pointer]:
+                    - /url: https://careers.hugoboss.com/global/en/retail
+                - listitem [ref=f107e272]:
+                  - link "CORPORATE" [ref=f107e274] [cursor=pointer]:
+                    - /url: https://careers.hugoboss.com/global/en/corporate
+                - listitem [ref=f107e275]:
+                  - link "INDUSTRIAL" [ref=f107e277] [cursor=pointer]:
+                    - /url: https://careers.hugoboss.com/global/en/c/warehouse-operations-supply-chain-jobs
+                    - text: LOGISTICS
+            - listitem [ref=f107e278]:
+              - heading "REGIONS" [level=2] [ref=f107e279]
+              - link "LOCATIONS" [ref=f107e282] [cursor=pointer]:
+                - /url: https://careers.hugoboss.com/global/en/locationpage
+            - listitem [ref=f107e283]:
+              - heading "LEGAL INFORMATION" [level=2] [ref=f107e284]
+              - list [ref=f107e286]:
+                - listitem [ref=f107e287]:
+                  - link "IMPRINT EN" [ref=f107e289] [cursor=pointer]:
+                    - /url: https://careers.hugoboss.com/global/en/imprint-en
+                    - text: IMPRINT
+                - listitem [ref=f107e290]:
+                  - link "PRIVACY POLICY" [ref=f107e292] [cursor=pointer]:
+                    - /url: https://careers.hugoboss.com/global/en/privacy-policy-recruiting
+                - listitem [ref=f107e293]:
+                  - link "TERMS OF USE" [ref=f107e295] [cursor=pointer]:
+                    - /url: https://careers.hugoboss.com/global/en/terms-of-use
+                - listitem [ref=f107e296]:
+                  - link "COOKIE SETTINGS" [ref=f107e298] [cursor=pointer]:
+                    - /url: https://careers.hugoboss.com/global/en/cookiesettings
+        - generic [ref=f107e299]:
+          - heading "follow us" [level=2] [ref=f107e300]
+          - list [ref=f107e301]:
+            - listitem [ref=f107e302]:
+              - link "facebook" [ref=f107e303] [cursor=pointer]:
+                - /url: https://group.hugoboss.com/en
+            - listitem [ref=f107e307]:
+              - link "facebook" [ref=f107e308] [cursor=pointer]:
+                - /url: https://www.glassdoor.co.in/Overview/Working-at-HUGO-BOSS-EI_IE10456.11,20.htm
+            - listitem [ref=f107e312]:
+              - link "facebook" [ref=f107e313] [cursor=pointer]:
+                - /url: https://www.youtube.com/@HUGOBOSSCorporate
+      - generic [ref=f107e317]: © 2026 HUGO BOSS All rights reserved
+  - complementary "Chatbot" [ref=f107e325]:
+    - dialog [ref=f107e327]:
+      - generic [ref=f107e328]:
+        - heading "Trusty" [level=2] [ref=f107e334]
+        - generic [ref=f107e335]:
+          - button "Clear Conversation" [ref=f107e338] [cursor=pointer]
+          - generic [ref=f107e343]:
+            - button "Mute/Unmute Chatbot Sounds" [ref=f107e344] [cursor=pointer]
+            - generic [ref=f107e348]: Enabled Chatbot Sounds
+          - button "Close Chatbot Window" [ref=f107e351] [cursor=pointer]
+      - region "Chatbot Conversation Messages" [ref=f107e356]:
+        - status [ref=f107e357]
+        - generic [ref=f107e358]: The information you provide to the chatbot will be collected to improve your experience. Please read our privacy policy to see how we are storing and protecting your data
+        - generic [ref=f107e361]:
+          - region "Message" [ref=f107e362]:
+            - generic [ref=f107e363]: Today 06:51 am
+            - generic [ref=f107e365]:
+              - generic [ref=f107e366]: Bot message
+              - generic [ref=f107e367]: Hi there, I'm here to help!Let's get started!
+          - generic [ref=f107e382]:
+            - button "Explore Jobs" [ref=f107e383] [cursor=pointer]
+            - button "Ask a question" [ref=f107e390] [cursor=pointer]
+      - generic [ref=f107e398]:
+        - button "More Options" [ref=f107e400] [cursor=pointer]
+        - generic [ref=f107e408]:
+          - generic [ref=f107e409]: Chatbot User Input box with Send button
+          - textbox "Chatbot User Input box with Send button" [active] [ref=f107e410]:
+            - /placeholder: Ask anything
+        - button "send" [disabled] [ref=f107e412]

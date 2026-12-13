@@ -1,0 +1,145 @@
+- generic [active] [ref=f15e1]:
+  - banner "Top bar menu" [ref=f15e2]:
+    - generic:
+      - link "Skip to main content" [ref=f15e3] [cursor=pointer]:
+        - /url: "#start-content"
+      - link [ref=f15e6] [cursor=pointer]:
+        - /url: https://www.cgi.com/en
+        - img "CGI official logo" [ref=f15e7]
+      - button "Access to main navigation" [ref=f15e14] [cursor=pointer]
+  - generic [ref=f15e17]:
+    - banner [ref=f15e18]:
+      - generic [ref=f15e19]:
+        - generic [ref=f15e20]:
+          - heading "Suche" [level=1] [ref=f15e21]
+          - heading "Zurücksetzen des Passworts" [level=2] [ref=f15e22]
+        - img "Careers" [ref=f15e24]
+    - region "Main content" [ref=f15e27]:
+      - generic [ref=f15e36]:
+        - list [ref=f15e38]:
+          - listitem [ref=f15e39]:
+            - link "Profil anlegen | Anmelden" [ref=f15e40] [cursor=pointer]:
+              - /url: xweb.asp?NTKN=c&clid=21001&page=login
+          - listitem [ref=f15e41]:
+            - link "Karriere-Newsletter aktivieren" [ref=f15e42] [cursor=pointer]:
+              - /url: xweb.asp?NTKN=c&clid=21001&page=JobMatchSubscription
+        - generic [ref=f15e47]:
+          - paragraph [ref=f15e49]:
+            - text: Es tut uns leid, wir können die E-Mail-Adresse krantichavan198@gmail.com nicht in unserem System finden. Bitte überprüfen Sie Ihre Eingabe und versuchen Sie es erneut. Sollten Sie weiterhin Probleme bei der Anmeldung haben, wenden Sie sich bitte an
+            - link "webhelp.njoyn@cgi.com" [ref=f15e50] [cursor=pointer]:
+              - /url: mailto:webhelp.njoyn@cgi.com
+            - text: .
+          - generic [ref=f15e51]:
+            - text: Bitte geben Sie unten Ihre E-Mail Adresse an und klicken Sie auf “Senden”. Die Informationen werden Ihnen umgehend zugeschickt.
+            - generic [ref=f15e52]:
+              - generic [ref=f15e53]:
+                - generic [ref=f15e54] [cursor=pointer]: Ihre E-Mail Adresse*
+                - textbox "Ihre E-Mail Adresse*" [ref=f15e55]: krantichavan198@gmail.com
+              - button "Senden" [ref=f15e57] [cursor=pointer]
+    - contentinfo [ref=f15e58]:
+      - generic [ref=f15e60]:
+        - generic [ref=f15e63]:
+          - heading "Fragen? Gerne helfen wir weiter." [level=2] [ref=f15e64]
+          - link "Kontakt" [ref=f15e66] [cursor=pointer]:
+            - /url: https://www.cgi.com/de/de/kontakt
+        - generic [ref=f15e69]:
+          - generic [ref=f15e71]:
+            - img "CGI official logo" [ref=f15e73]
+            - heading "Insights you can act on" [level=2] [ref=f15e79]
+            - paragraph [ref=f15e80]: CGI wurde 1976 gegründet und gehört zu den größten Unternehmen für IT und Business Consulting weltweit. Wir kennen Ihre Branche, handeln ergebnisorientiert und helfen Ihnen so, den ROI zu steigern.
+            - paragraph [ref=f15e81]: © 2026 CGI Inc.
+          - generic [ref=f15e82]:
+            - heading "Unternehmen" [level=2] [ref=f15e83]
+            - navigation [ref=f15e85]:
+              - heading "Useful links GERMANY" [level=2] [ref=f15e86]
+              - list [ref=f15e87]:
+                - listitem [ref=f15e88]:
+                  - link "Über uns" [ref=f15e89] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/unternehmen
+                - listitem [ref=f15e90]:
+                  - link "Verantwortung" [ref=f15e91] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/verantwortung
+                - listitem [ref=f15e92]:
+                  - link "Management" [ref=f15e93] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/management-team-deutschland
+                - listitem [ref=f15e94]:
+                  - link "Standorte" [ref=f15e95] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/Lokationen
+                - listitem [ref=f15e96]:
+                  - link "Allianzen" [ref=f15e97] [cursor=pointer]:
+                    - /url: https://www.cgi.com/en/alliances
+                - listitem [ref=f15e98]:
+                  - link "Merger" [ref=f15e99] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/merger
+          - generic [ref=f15e100]:
+            - heading "Mediathek" [level=2] [ref=f15e101]
+            - navigation [ref=f15e103]:
+              - heading "Library Links GERMANY" [level=2] [ref=f15e104]
+              - list [ref=f15e105]:
+                - listitem [ref=f15e106]:
+                  - link "Aktuelles" [ref=f15e107] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter
+                - listitem [ref=f15e108]:
+                  - link "Artikel" [ref=f15e109] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/articles
+                - listitem [ref=f15e110]:
+                  - link "Blogs" [ref=f15e111] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/blogs
+                - listitem [ref=f15e112]:
+                  - link "Events" [ref=f15e113] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/events
+                - listitem [ref=f15e114]:
+                  - link "Podcasts" [ref=f15e115] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/podcasts
+                - listitem [ref=f15e116]:
+                  - link "Presse" [ref=f15e117] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/press-releases
+                - listitem [ref=f15e118]:
+                  - link "Standpunkt" [ref=f15e119] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/standpunkte
+          - generic [ref=f15e120]:
+            - heading "Rechtliches" [level=2] [ref=f15e121]
+            - navigation [ref=f15e123]:
+              - heading "Legal GERMANY" [level=2] [ref=f15e124]
+              - list [ref=f15e125]:
+                - listitem [ref=f15e126]:
+                  - link "Beschwerden/Hinweise" [ref=f15e127] [cursor=pointer]:
+                    - /url: https://app.convercent.com/de-de/Anonymous/IssueIntake/LandingPage/c430ea19-76ad-e911-a96a-000d3ab9f062?_=1571951870663
+                - listitem [ref=f15e128]:
+                  - link "Compliance" [ref=f15e129] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/verantwortung/unternehmensfuehrung
+                - listitem [ref=f15e130]:
+                  - link "Datenschutz" [ref=f15e131] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/datenschutz
+                - listitem [ref=f15e132]:
+                  - link "Impressum" [ref=f15e133] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/impressum
+                - listitem [ref=f15e134]:
+                  - link "Cookie-Einstellungen" [ref=f15e135] [cursor=pointer]
+          - generic [ref=f15e136]:
+            - generic [ref=f15e140]:
+              - heading "CGI abonnieren" [level=2] [ref=f15e141]
+              - heading "Wir informieren Sie" [level=3] [ref=f15e142]
+              - link "Abonnieren" [ref=f15e143] [cursor=pointer]:
+                - /url: https://www.cgi.com/de/de/content-subscription
+            - generic [ref=f15e144]:
+              - heading "Folgen Sie uns" [level=2] [ref=f15e145]
+              - navigation [ref=f15e147]:
+                - heading "Social Media GERMANY" [level=2] [ref=f15e148]
+                - generic [ref=f15e149]:
+                  - list:
+                    - listitem [ref=f15e150]:
+                      - link " Xing" [ref=f15e151] [cursor=pointer]:
+                        - /url: https://www.xing.com/companies/cgi
+                    - listitem [ref=f15e152]:
+                      - link " LinkedIn" [ref=f15e153] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/cgi/?originalSubdomain=de
+                    - listitem [ref=f15e154]:
+                      - link " Twitter" [ref=f15e155] [cursor=pointer]:
+                        - /url: https://twitter.com/cgi_de?lang=de
+                    - listitem [ref=f15e156]:
+                      - link " Facebook" [ref=f15e157] [cursor=pointer]:
+                        - /url: https://www.facebook.com/CGIDeutschland/
+                    - listitem [ref=f15e158]:
+                      - link " Youtube" [ref=f15e159] [cursor=pointer]:
+                        - /url: https://www.youtube.com/channel/UCGQHK_7t782ivIcar8PIsTw

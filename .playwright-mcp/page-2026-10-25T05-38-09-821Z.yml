@@ -1,0 +1,42 @@
+- generic [active] [ref=f28e1]:
+  - link [ref=f28e5] [cursor=pointer]:
+    - /url: https://www.krones.com/de/karriere/stellenboerse.php
+    - img "Logo" [ref=f28e6]
+  - main [ref=f28e7]:
+    - generic [ref=f28e10]:
+      - heading "Initiativbewerbung" [level=1] [ref=f28e12]
+      - paragraph [ref=f28e14]:
+        - text: Wir freuen uns sehr, dass Sie sich bei Krones bewerben möchten! Gerne weisen wir darauf hin, dass Sie Ihre Chancen auf einen passenden Job erhöhen können, indem Sie sich direkt auf für Sie interessante Stellen bewerben. Diese finden Sie in unserem
+        - link "Jobportal" [ref=f28e15] [cursor=pointer]:
+          - /url: https://www.krones.com/de/karriere/stellenboerse.php
+        - text: ". Um den Bewerbungsprozess für Sie so einfach wie möglich zu gestalten, bieten wir Ihnen folgende Möglichkeiten an, um Ihre Daten zu übermitteln:"
+      - generic [ref=f28e16]:
+        - link "Bewerbungsformular ausfüllen" [ref=f28e17] [cursor=pointer]:
+          - /url: /de/jobs/16/form
+          - generic [aria-hidden] [ref=f28e18]: 
+          - text: Bewerbungsformularausfüllen
+        - link "XING-Profil verwenden" [ref=f28e20] [cursor=pointer]:
+          - /url: https://home.textkernel.de/match//public/importProfile?method=xing&token=7e1153af-df00-45cf-9297-c91a7aa55aa5&redirectOnError=https%3A%2F%2Fjobs.krones.group%2Fde%2Fjobs%2F16%2Fintro&postProfileUrl=https%3A%2F%2Fjobs.krones.group%2Fde%2Fjobs%2F16%2Fform&postOriginalDocument=true
+          - generic [aria-hidden] [ref=f28e21]: 
+          - text: XING-Profilverwenden
+        - link "LinkedIn-Profil verwenden" [ref=f28e23] [cursor=pointer]:
+          - /url: https://home.textkernel.de/match//public/importProfile?method=linkedin&token=7e1153af-df00-45cf-9297-c91a7aa55aa5&redirectOnError=https%3A%2F%2Fjobs.krones.group%2Fde%2Fjobs%2F16%2Fintro&postProfileUrl=https%3A%2F%2Fjobs.krones.group%2Fde%2Fjobs%2F16%2Fform&postOriginalDocument=true
+          - generic [aria-hidden] [ref=f28e24]: 
+          - text: LinkedIn-Profilverwenden
+        - link "Lebenslauf hochladen" [ref=f28e25] [cursor=pointer]:
+          - /url: "#"
+          - generic [aria-hidden] [ref=f28e26]: 
+          - text: Lebenslaufhochladen
+        - link "Lebenslauf bei Dropbox" [ref=f28e28] [cursor=pointer]:
+          - /url: "#"
+          - generic [aria-hidden] [ref=f28e29]: 
+          - text: Lebenslauf beiDropbox
+      - separator [aria-hidden] [ref=f28e30]
+  - contentinfo [ref=f28e31]:
+    - generic [ref=f28e35]:
+      - paragraph [ref=f28e36]:
+        - link "Impressum" [ref=f28e37] [cursor=pointer]:
+          - /url: https://www.krones.com/de/impressum.php
+        - link "Datenschutz" [ref=f28e38] [cursor=pointer]:
+          - /url: https://www.krones.com/de/datenschutz.php
+      - paragraph [ref=f28e39]

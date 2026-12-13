@@ -1,0 +1,69 @@
+- generic [active] [ref=f73e1]:
+  - generic [ref=f73e2]:
+    - region "Manager für Cookie-Einwilligungen" [ref=f73e3]:
+      - generic [ref=f73e4]:
+        - paragraph [ref=f73e5]: Wir verwenden Cookies, um Ihnen die bestmögliche Erfahrung mit der Website bieten zu können. Ihre Cookie-Einstellungen werden im lokalen Speicher Ihres Browsers gespeichert. Dazu gehören Cookies, die für die Website technisch notwendig sind. Darüber hinaus können Sie frei entscheiden, ob Sie Cookies akzeptieren, und dies jederzeit ändern. Sie können auch Cookies zur Verbesserung der Website-Leistung sowie Cookies zum Anzeigen von Inhalten, die auf Ihre Interessen zugeschnitten sind, ablehnen. Wenn Sie nicht alle Cookies akzeptieren, kann dies Auswirkungen auf Ihre Erfahrung auf der Site und die von uns angebotenen Services haben.
+        - button "Cookie-Einstellungen ändern" [ref=f73e6] [cursor=pointer]
+        - generic [ref=f73e7]:
+          - button "Alle Cookies ablehnen" [ref=f73e8] [cursor=pointer]
+          - button "Alle Cookies akzeptieren" [ref=f73e9] [cursor=pointer]
+    - banner [ref=f73e10]:
+      - heading "Busch Job Offers" [level=1]
+      - generic:
+        - link "Zum Hauptinhalt":
+          - /url: "#content"
+      - navigation "Header Menü" [ref=f73e14]:
+        - link "Busch" [ref=f73e15] [cursor=pointer]:
+          - /url: https://www.buschgroup.com
+        - list [ref=f73e16]:
+          - listitem [ref=f73e17]:
+            - link "Deine Karriere bei Busch Group" [ref=f73e18] [cursor=pointer]:
+              - /url: https://www.buschgroup.com/
+          - listitem [ref=f73e19]:
+            - link "Offene Stellen in der Busch Group" [ref=f73e20] [cursor=pointer]:
+              - /url: https://jobs.buschvacuum.com/
+      - generic [ref=f73e22]:
+        - button "Sprache" [ref=f73e24] [cursor=pointer]
+        - link "Profil anzeigen" [ref=f73e28] [cursor=pointer]:
+          - /url: "#"
+        - link "Mitarbeiter-Anmeldung" [ref=f73e31] [cursor=pointer]:
+          - /url: javascript:;
+    - main [ref=f73e33]:
+      - generic [ref=f73e34]:
+        - generic [ref=f73e38]:
+          - heading "Werde Teil der globalen Busch Group Familie!" [level=2] [ref=f73e39]
+          - paragraph [ref=f73e41]: Finde deinen perfekten Job, egal wo du auf der Welt bist. Bewirb dich auf spannende Karrieremöglichkeiten innerhalb der globalen Busch Group.
+        - generic [ref=f73e42]:
+          - generic:
+            - heading "Bildschirmausleseprogramme können die folgende durchsuchbare Karte nicht lesen." [level=2] [ref=f73e43]
+            - link "Folgen Sie diesem Link auf unsere Stellensuchseite. Dort können Sie die verfügbaren Stellen in einem benutzerfreundlicheren Format durchsuchen." [ref=f73e44] [cursor=pointer]:
+              - /url: /search/
+          - iframe [ref=f73e46]:
+            - generic [ref=f74e4]:
+              - textbox "Stellen suchen und auf einer Weltkarte anzeigen" [ref=f74e5]:
+                - /placeholder: Stellen suchen
+              - button "Stellen suchen" [ref=f74e6] [cursor=pointer]:
+                - text: 
+                - generic [aria-hidden] [ref=f74e7]: 
+        - generic [ref=f73e48]:
+          - heading "Kein passender Job in deinem Land?" [level=2] [ref=f73e49]
+          - generic [ref=f73e50]:
+            - paragraph [ref=f73e51]: Wenn du in deiner Region keinen geeigneten Job findest, schau dir gerne die Angebote an anderen Standorten der Busch Group an. Wir freuen uns auf deine Bewerbung!
+            - paragraph [ref=f73e52]:
+              - link "Entdecke weitere Jobangebote an allen Standorten der Busch Group!" [ref=f73e53] [cursor=pointer]:
+                - /url: https://www.buschgroup.com/en/career/job-vacancies/
+        - search [ref=f73e57]:
+          - generic [ref=f73e59]:
+            - generic [ref=f73e60]:
+              - generic [ref=f73e62]:
+                - generic [aria-hidden] [ref=f73e63]: Nach Stichwort suchen
+                - textbox "Nach Stichwort suchen" [ref=f73e64]
+              - button "Mehr Optionen anzeigen" [ref=f73e67] [cursor=pointer]
+            - generic [ref=f73e70]:
+              - button "Stellen suchen" [ref=f73e72] [cursor=pointer]
+              - button "Löschen" [ref=f73e74] [cursor=pointer]
+    - contentinfo [ref=f73e75]:
+      - generic [ref=f73e78]:
+        - list
+      - paragraph [ref=f73e81]: Copyright 2025 Busch Group
+  - generic: Ja Nein   Ja Nein Ja Nein   Ja Nein

@@ -1,0 +1,716 @@
+- generic [active] [ref=f53e1]:
+  - generic [ref=f53e2]:
+    - link "Zum Hauptinhalt überspringen" [ref=f53e3] [cursor=pointer]:
+      - /url: "#main-content"
+    - button "Zum Suchfeld überspringen" [ref=f53e4] [cursor=pointer]
+  - generic [ref=f53e6]:
+    - generic [ref=f53e7]:
+      - button "Aktionsinhalte pausieren" [ref=f53e8] [cursor=pointer]
+      - generic [ref=f53e9]:
+        - generic [ref=f53e10]:
+          - link [ref=f53e11] [cursor=pointer]:
+            - /url: /de/bekleidung/?dhkredirect=true
+            - text: "Happy Birthday, Breuninger.com: -15% für Sie - Code:"
+            - strong [ref=f53e12]: CELEBRATE15
+          - button "Details" [ref=f53e13] [cursor=pointer]
+        - button [aria-hidden] [ref=f53e14] [cursor=pointer]
+      - generic [aria-hidden]:
+        - generic:
+          - link:
+            - /url: /de/beyond/
+            - text: "Beyond by Breuninger: Jetzt anmelden & 15€ sichern"
+          - button: Details
+        - button [aria-hidden]
+    - generic [ref=f53e20]:
+      - link "Breuninger" [ref=f53e22] [cursor=pointer]:
+        - /url: /de/
+      - generic [ref=f53e35]:
+        - link "Gratis Versand ab 149 €" [ref=f53e38] [cursor=pointer]:
+          - /url: https://hilfe.breuninger.com/hc/de/articles/360010920800-Versand-und-Lieferung
+        - generic [ref=f53e39]: Verlängerte Rückgabefrist bis 31.01.2027
+        - link "Flexible & sichere Bezahloptionen" [ref=f53e44] [cursor=pointer]:
+          - /url: https://hilfe.breuninger.com/hc/de/articles/360009993600-Zahlungsarten-im-Breuninger-Online-Shop
+      - button "DE" [ref=f53e45] [cursor=pointer]
+  - banner [ref=f53e51]:
+    - generic [ref=f53e52]:
+      - link "Breuninger" [ref=f53e54] [cursor=pointer]:
+        - /url: /de/
+      - generic [ref=f53e59]:
+        - navigation "Shop Navigation" [ref=f53e60]:
+          - list [ref=f53e61]:
+            - listitem [ref=f53e62]:
+              - link "Luxus" [ref=f53e63] [cursor=pointer]:
+                - /url: /de/luxus/
+            - listitem [ref=f53e64]:
+              - link "Damen" [ref=f53e65] [cursor=pointer]:
+                - /url: /de/damen/
+            - listitem [ref=f53e66]:
+              - link "Herren" [ref=f53e67] [cursor=pointer]:
+                - /url: /de/herren/
+            - listitem [ref=f53e68]:
+              - link "Kinder" [ref=f53e69] [cursor=pointer]:
+                - /url: /de/kinder/
+            - listitem [ref=f53e70]:
+              - link "Home & Living" [ref=f53e71] [cursor=pointer]:
+                - /url: /de/home-living/
+        - generic [ref=f53e72]:
+          - button "Suchfeld einblenden" [ref=f53e73] [cursor=pointer]
+          - link "Konto" [ref=f53e77] [cursor=pointer]:
+            - /url: /de/kauf/login/konto?referrer=/de/account/overview
+          - link "Favoriten" [ref=f53e82] [cursor=pointer]:
+            - /url: /de/favoriten/
+          - link "Warenkorb" [ref=f53e86] [cursor=pointer]:
+            - /url: /de/kauf/cart?origin=minicart
+        - dialog "Flyout Menu"
+  - main [ref=f53e90]:
+    - generic [ref=f53e95]:
+      - heading "Unsere Top Marken" [level=2] [ref=f53e97]
+      - generic [ref=f53e99]:
+        - link "Moncler Logo" [ref=f53e103] [cursor=pointer]:
+          - /url: /de/marken/moncler/
+          - figure [ref=f53e104]:
+            - generic [ref=f53e106]:
+              - img "Moncler Logo"
+        - link "Loewe Logo" [ref=f53e110] [cursor=pointer]:
+          - /url: /de/marken/loewe/
+          - figure [ref=f53e111]:
+            - generic [ref=f53e113]:
+              - img "Loewe Logo"
+        - link "Burberry Logo" [ref=f53e117] [cursor=pointer]:
+          - /url: /de/marken/burberry/
+          - figure [ref=f53e118]:
+            - generic [ref=f53e120]:
+              - img "Burberry Logo"
+        - link "Valentino Logo" [ref=f53e124] [cursor=pointer]:
+          - /url: /de/marken/valentino-garavani/
+          - figure [ref=f53e125]:
+            - generic [ref=f53e127]:
+              - img "Valentino Logo"
+        - link "Brunello Cucinelli Logo" [ref=f53e131] [cursor=pointer]:
+          - /url: /de/marken/brunello-cucinelli/
+          - figure [ref=f53e132]:
+            - generic [ref=f53e134]:
+              - img "Brunello Cucinelli Logo"
+        - link "Stone Island Logo" [ref=f53e138] [cursor=pointer]:
+          - /url: /de/marken/stone-island/
+          - figure [ref=f53e139]:
+            - generic [ref=f53e141]:
+              - img "Stone Island Logo"
+        - link "Polo Ralph Lauren Logo" [ref=f53e145] [cursor=pointer]:
+          - /url: /de/marken/polo-ralph-lauren/
+          - figure [ref=f53e146]:
+            - generic [ref=f53e148]:
+              - img "Polo Ralph Lauren Logo"
+        - link "Logo Marccain" [ref=f53e152] [cursor=pointer]:
+          - /url: /de/marken/marccain/
+          - figure [ref=f53e153]:
+            - generic [ref=f53e155]:
+              - img "Logo Marccain"
+        - link "On Logo" [ref=f53e159] [cursor=pointer]:
+          - /url: /de/marken/on-running/
+          - figure [ref=f53e160]:
+            - generic [ref=f53e162]:
+              - img "On Logo"
+        - link "Closed Logo" [ref=f53e166] [cursor=pointer]:
+          - /url: /de/marken/closed/
+          - figure [ref=f53e167]:
+            - generic [ref=f53e169]:
+              - img "Closed Logo"
+        - link "Boss Logo" [ref=f53e173] [cursor=pointer]:
+          - /url: /de/marken/boss/
+          - figure [ref=f53e174]:
+            - generic [ref=f53e176]:
+              - img "Boss Logo"
+        - link "Autry Logo" [ref=f53e180] [cursor=pointer]:
+          - /url: /de/marken/autry/
+          - figure [ref=f53e181]:
+            - generic [ref=f53e183]:
+              - img "Autry Logo"
+    - generic [ref=f53e185]:
+      - heading "Breuninger Deutschland - Online Shop für Mode, Schuhe, Kosmetik & Luxus" [level=1] [ref=f53e186]
+      - paragraph [ref=f53e187]: Das Fashion- und Lifestyle-Unternehmen Breuninger zählt heute zu den führenden Multichannel Department Stores Europas. Seit fast 140 Jahren setzen wir mit einer exklusiven Auswahl an internationalen Designermarken und ausgesuchten Newcomerbrands höchste Maßstäbe in den Bereichen Fashion, Beauty & Lifestyle. Neben Stilbewusstsein und Trendgespür stehen wir für eine ausgeprägte Kundenorientierung. Mit innovativen Services, exklusiven Sortimenten sowie hochmotivierten und qualifizierten Mitarbeitern wollen wir unsere Kunden täglich neu begeistern, inspirieren und ein einzigartiges Einkaufserlebnis bieten – online sowie stationär in unseren deutschlandweit elf Breuninger Häusern.
+      - heading "Entdecken Sie unser Damensortiment" [level=2] [ref=f53e188]
+      - paragraph [ref=f53e189]:
+        - text: Ob legere Mom Jeans oder Cap, edle Ohrringe und Ketten - wir stehen Ihnen mit dem richtigen Outfit für jede Gelegenheit und den passenden Accessoires immer beratend zur Seite. Entdecken Sie unsere Markenvielfalt mit 1460 Labels und shoppen Sie rund um die Uhr stilvolle
+        - link "Designermode" [ref=f53e190] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/luxus/
+        - text: online. Luxuriöses Make Up wie Eyeliner, Lippenstifte, Nagellack, Primer und hochwertige Pflegeprodukte wie Gesichtsmasken oder Shampoo erhalten Sie in unserem Beauty-Bereich - genau wie die angesagtesten
+        - link "Parfums" [ref=f53e191] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/damen/beauty/duefte/
+        - text: ". Feiern Sie die Feste wie sie fallen und entdecken Sie jetzt unsere aktuellen Cocktailkleider und Ballkleider! Mit Statement-Accessoires und High Heels verleihen Sie einem schwarzen, knielangen Etuikleid Ihren persönlichen Stil und einen individuellen Look. Auch klassische Blusen und mit einem stylishen Rock kombiniert, erweisen sich mit einer eleganten Umhängetasche als ausgehtauglich. Runden Sie Ihre Abendgarderobe und Festtags-Outfits mit edlem Schmuck und einer schwarzen Handtasche ab! Dieses modische Upgrade funktioniert übrigens auch bei Ihren zeitlosen Basics: Entdecken Sie dazu klassische Gürtel, Jeans und Hose beweisen Sie mit einzigartigen Pieces Ihr Stilbewusstsein. Für exklusive Angebote schauen Sie sich unbedingt unsere"
+        - link "Damenmode im Sale" [ref=f53e192] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/damen/sale/
+        - text: an.
+      - heading "Auch Herren kommen bei uns nicht zu kurz" [level=2] [ref=f53e193]
+      - paragraph [ref=f53e194]: Auch unsere Herrenmode entspricht höchsten Ansprüchen und Bedürfnissen! Premium-Qualität geht Hand in Hand mit ausgewählten Designs und exakter Passform - ob beim Casual-Outfit mit lässigem Sweatshirt, zeitloser Chino Hose und oder - für eine gewisse Prise Eleganz - kombiniert mit einem Sakko. Im Bereich der eleganten Herrenmode zeugen exzellent sitzenden Business-Hosen, klassische oder moderne Anzüge und Hemden.
+      - heading "Mit Breuninger bereit für jede Jahreszeit" [level=2] [ref=f53e195]
+      - paragraph [ref=f53e196]:
+        - text: Mit den exklusiven Produkten von Breuninger sind Sie das ganze Jahr rundum bestens ausgestattet. Für kalte Tage bietet Breuninger beispielsweise eine Vielzahl an warmen Winterjacken, wie die beliebten Parkas von
+        - link "Woolrich" [ref=f53e197] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/woolrich/
+        - text: und Winterjacken für Damen von
+        - link "Canada Goose" [ref=f53e198] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/canada-goose/
+        - text: ", funktionale Jacken von"
+        - link "Wellensteyn" [ref=f53e199] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/wellensteyn/
+        - text: oder
+        - link "Stone Island Pullovern" [ref=f53e200] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/stone-island/bekleidung-pullover-strickjacken/
+        - text: an. Im Sommer haben wir viele Tipps für Hochzeitsgäste zusammengestellt. Für die heißen Sommertage empfehlen wir zusätzlich einen tollen Bikini, Sonnebrillen von
+        - link "Ray Ban" [ref=f53e201] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/ray-ban/
+        - text: oder luftige
+        - link "Birkenstock." [ref=f53e202] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/birkenstock/
+        - text: "Sportfans kommen ebenfalls auf Ihre Kosten: egal ob Sneaker-Klassiker wie"
+        - link "On Cloud" [ref=f53e203] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/suche/?q=on+cloud
+        - text: ", Sport BH, Sportbekleidung für Männer oder funktionelle Bekleidung wie Softshelljacken,"
+        - link "Regenjacken für Damen" [ref=f53e204] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/damen/bekleidung/jacken-regenjacken/
+        - text: und Fleecejacken.
+      - heading "Was kann man bei Breuninger kaufen?" [level=2] [ref=f53e205]
+      - paragraph [ref=f53e206]: Breuninger ist bekannt für seine große Vielfalt an namhaften Modelabels für Damen, Herren und Kinder. Es erwarten Sie moderne Lifestyle-Brands und angesagte Upper Premium-Labels sowie luxuriöse Designermode. Die Bereiche Beauty, Accessoires, Sport, Schmuck sowie ausgewählte Produkte aus Home & Living runden das Sortiment ab. Exklusive Angebote finden Sie ganzjährig im Breuninger SALE.
+      - heading "Wie schnell versendet Breuninger?" [level=2] [ref=f53e207]
+      - paragraph [ref=f53e208]:
+        - text: Der Versand mit HERMES oder DHL zu Ihnen nach Hause oder einer Packstation erfolgt
+        - strong [ref=f53e209]: innerhalb von 1 bis 4 Werktagen und ist für Breuninger-Card-Nutzer sowie ab einem Bestellwert von 149 € kostenfrei.
+        - text: Liegt Ihr Bestellwert ohne Breuninger-Card darunter, kostet der Versand 4,95 €. Entscheiden Sie sich für den DHL-Express-Versand (14,95 €), halten Sie das Paket schon am nächsten Tag in den Händen, sofern Sie werktags von Montag bis Freitag vor 11 Uhr bestellen. Die Lieferung in einen der Breuninger Stores sowie unser Click & Collect Service ist für Sie kostenlos.
+      - heading "Welche Marken bietet Breuninger an?" [level=2] [ref=f53e210]
+      - paragraph [ref=f53e211]:
+        - text: Bei Breuninger erwarten Sie
+        - strong [ref=f53e212]: über 1550 namhafte Marken und Designer-Brands.
+        - text: Ob moderne Lifestyle-Brands und Upper Premium-Labels wie
+        - link "adidas" [ref=f53e213] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/adidas/
+        - text: ","
+        - link "AUTRY" [ref=f53e214] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/autry/
+        - text: ","
+        - link "EMPORIO ARMANI" [ref=f53e215] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/emporio-armani/
+        - text: ","
+        - link "MARC CAIN" [ref=f53e216] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/marccain/
+        - text: ","
+        - link "new balance" [ref=f53e217] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/new-balance/
+        - text: ","
+        - link "Levi’s" [ref=f53e218] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/levis/
+        - text: ","
+        - link "GANNI" [ref=f53e219] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/ganni/
+        - text: ","
+        - link "TOMMY HILFIGER" [ref=f53e220] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/tommy-hilfiger/
+        - text: ","
+        - link "CLOSED" [ref=f53e221] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/closed/
+        - text: ","
+        - link "Acne Studios" [ref=f53e222] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/acne-studios/
+        - text: und
+        - link "ARMEDANGELS" [ref=f53e223] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/armedangels/
+        - text: oder Luxusmarken wie
+        - link "GUCCI" [ref=f53e224] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/gucci/
+        - link "JACQUEMUS" [ref=f53e225] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/jacquemus/
+        - text: ","
+        - link "BALENCIAGA" [ref=f53e226] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/balenciaga/
+        - text: ","
+        - link "MONCLER" [ref=f53e227] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/moncler/
+        - text: ","
+        - link "STONE ISLAND" [ref=f53e228] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/stone-island/
+        - text: ","
+        - link "ETRO" [ref=f53e229] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/etro/
+        - text: ","
+        - link "VALENTINO" [ref=f53e230] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/valentino/
+        - text: ","
+        - link "TIFFANY & Co" [ref=f53e231] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/tiffany-co/
+        - text: . und
+        - link "SAINT LAURENT" [ref=f53e232] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/marken/saint-laurent/
+        - text: "- bei Breuninger finden Sie die Marke, die zu Ihnen und Ihrem Stil passt."
+      - heading "Wo gibt es einen Breuninger Store?" [level=2] [ref=f53e233]
+      - paragraph [ref=f53e234]:
+        - text: Neben dem Onlineshop, der in Deutschland, der Schweiz, Österreich, Polen, Italien, Spanien, Belgien, Luxemburg und der Niederlande vertreten ist, können Sie auch
+        - strong [ref=f53e235]: eines der 13 stationären Geschäfte
+        - text: besuchen
+    - generic [ref=f53e236]:
+      - generic [ref=f53e237]: Weitere Kategorien
+      - list "Weitere Kategorien" [ref=f53e238]:
+        - listitem [ref=f53e239]:
+          - link "Abendkleider" [ref=f53e240] [cursor=pointer]:
+            - /url: /de/damen/bekleidung/kleider-abendkleider/
+        - listitem [ref=f53e241]:
+          - link "Black Friday 2026" [ref=f53e242] [cursor=pointer]:
+            - /url: /de/black-friday/
+        - listitem [ref=f53e243]:
+          - link "Black Week 2026" [ref=f53e244] [cursor=pointer]:
+            - /url: /de/black-weekend/
+        - listitem [ref=f53e245]:
+          - link "Blumenkleider" [ref=f53e246] [cursor=pointer]:
+            - /url: /de/damen/bekleidung/kleider/?muster=floral
+        - listitem [ref=f53e247]:
+          - link "Boots für Damen" [ref=f53e248] [cursor=pointer]:
+            - /url: /de/damen/schuhe/stiefeletten-boots/
+        - listitem [ref=f53e249]:
+          - link "Chelsea Boots für Damen" [ref=f53e250] [cursor=pointer]:
+            - /url: /de/damen/schuhe/stiefeletten-boots-chelsea-boots/
+        - listitem [ref=f53e251]:
+          - link "Chelsea Boots für Herren" [ref=f53e252] [cursor=pointer]:
+            - /url: /de/herren/schuhe/stiefeletten-boots-chelsea-boots/
+        - listitem [ref=f53e253]:
+          - link "Cordhosen für Damen" [ref=f53e254] [cursor=pointer]:
+            - /url: /de/suche/?q=cordhosen+f%C3%BCr+damen
+        - listitem [ref=f53e255]:
+          - link "Daunenjacken für Damen" [ref=f53e256] [cursor=pointer]:
+            - /url: /de/damen/bekleidung/jacken-daunenjacken/
+        - listitem [ref=f53e257]:
+          - link "Daunenmänel für Herren" [ref=f53e258] [cursor=pointer]:
+            - /url: /de/herren/bekleidung/maentel-daunenmaentel/
+        - listitem [ref=f53e259]:
+          - link "Daunenmäntel für Damen" [ref=f53e260] [cursor=pointer]:
+            - /url: /de/damen/bekleidung/maentel-daunenmaentel/
+        - listitem [ref=f53e261]:
+          - link "Designerjacken für Herren" [ref=f53e262] [cursor=pointer]:
+            - /url: /de/luxus/herren/bekleidung-jacken-maentel-jacken/
+        - listitem [ref=f53e263]:
+          - link "Designermode für Damen" [ref=f53e264] [cursor=pointer]:
+            - /url: /de/luxus/damen/
+        - listitem [ref=f53e265]:
+          - link "Designermode für Herren" [ref=f53e266] [cursor=pointer]:
+            - /url: /de/luxus/herren/
+        - listitem [ref=f53e267]:
+          - link "Elegante Zweiteiler für Damen" [ref=f53e268] [cursor=pointer]:
+            - /url: /de/damen/bekleidung/zweiteiler/
+        - listitem [ref=f53e269]:
+          - link "Felljacken für Damen" [ref=f53e270] [cursor=pointer]:
+            - /url: /de/damen/bekleidung/jacken-felljacken/
+        - listitem [ref=f53e271]:
+          - link "Fellmäntel für Damen" [ref=f53e272] [cursor=pointer]:
+            - /url: /de/damen/bekleidung/maentel-leder-fellmaentel-fellmaentel/
+        - listitem [ref=f53e273]:
+          - link "Hosen für Damen" [ref=f53e274] [cursor=pointer]:
+            - /url: /de/damen/bekleidung/hosen/
+        - listitem [ref=f53e275]:
+          - link "Jacken für Damen" [ref=f53e276] [cursor=pointer]:
+            - /url: /de/damen/bekleidung/jacken/
+        - listitem [ref=f53e277]:
+          - link "Jacken für Herren" [ref=f53e278] [cursor=pointer]:
+            - /url: /de/herren/bekleidung/jacken/
+        - listitem [ref=f53e279]:
+          - link "Jumpsuits & Overalls für Damen" [ref=f53e280] [cursor=pointer]:
+            - /url: /de/damen/bekleidung/jumpsuits/
+        - listitem [ref=f53e281]:
+          - link "Kaschmir Pullover für Damen" [ref=f53e282] [cursor=pointer]:
+            - /url: /de/damen/bekleidung/strick-cashmere/
+        - listitem [ref=f53e283]:
+          - link "Leinenkleider" [ref=f53e284] [cursor=pointer]:
+            - /url: /de/damen/bekleidung/kleider/?material=leinen
+        - listitem [ref=f53e285]:
+          - link "Mäntel für Damen" [ref=f53e286] [cursor=pointer]:
+            - /url: /de/damen/bekleidung/maentel/
+        - listitem [ref=f53e287]:
+          - link "Mäntel für Herren" [ref=f53e288] [cursor=pointer]:
+            - /url: /de/herren/bekleidung/maentel/
+        - listitem [ref=f53e289]:
+          - link "Parfum für Herren" [ref=f53e290] [cursor=pointer]:
+            - /url: /de/herren/beauty/herrenduefte/
+        - listitem [ref=f53e291]:
+          - link "Pullover für Damen" [ref=f53e292] [cursor=pointer]:
+            - /url: /de/damen/bekleidung/strick-pullover/
+        - listitem [ref=f53e293]:
+          - link "Riemchensandalen für Damen" [ref=f53e294] [cursor=pointer]:
+            - /url: /de/damen/schuhe/sandalen-riemchensandalen/
+        - listitem [ref=f53e295]:
+          - link "Schuhe für Herren" [ref=f53e296] [cursor=pointer]:
+            - /url: /de/herren/schuhe/
+        - listitem [ref=f53e297]:
+          - link "Seidenkleider" [ref=f53e298] [cursor=pointer]:
+            - /url: /de/damen/bekleidung/kleider/?material=seide
+        - listitem [ref=f53e299]:
+          - link "Seidentücher für Damen" [ref=f53e300] [cursor=pointer]:
+            - /url: /de/damen/accessoires/schals-tuecher-tuecher/?material=seide
+        - listitem [ref=f53e301]:
+          - link "Sneaker für Damen" [ref=f53e302] [cursor=pointer]:
+            - /url: /de/damen/schuhe/sneaker/
+        - listitem [ref=f53e303]:
+          - link "Sommerkleider 2026" [ref=f53e304] [cursor=pointer]:
+            - /url: /de/damen/bekleidung/kleider-sommerkleider/
+        - listitem [ref=f53e305]:
+          - link "Stiefel für Damen" [ref=f53e306] [cursor=pointer]:
+            - /url: /de/damen/schuhe/stiefel/
+        - listitem [ref=f53e307]:
+          - link "Sweatshirts für Herren" [ref=f53e308] [cursor=pointer]:
+            - /url: /de/herren/bekleidung/sweat-sweatshirts/
+        - listitem [ref=f53e309]:
+          - link "T-Shirts für Damen" [ref=f53e310] [cursor=pointer]:
+            - /url: /de/damen/bekleidung/shirts-tshirts/
+        - listitem [ref=f53e311]:
+          - link "Weihnachtsgeschenke" [ref=f53e312] [cursor=pointer]:
+            - /url: /de/geschenke/zu-weihnachten/
+        - listitem [ref=f53e313]:
+          - link "Winterboots für Damen" [ref=f53e314] [cursor=pointer]:
+            - /url: /de/damen/schuhe/stiefeletten-boots-winterboots/
+        - listitem [ref=f53e315]:
+          - link "Winterjacken für Damen" [ref=f53e316] [cursor=pointer]:
+            - /url: /de/suche/?q=winterjacken+f%C3%BCr+damen
+        - listitem [ref=f53e317]:
+          - link "Winterjacken für Herren" [ref=f53e318] [cursor=pointer]:
+            - /url: /de/herren/bekleidung/jacken-winterjacken/
+        - listitem [ref=f53e319]:
+          - link "Wollmäntel für Damen" [ref=f53e320] [cursor=pointer]:
+            - /url: /de/damen/bekleidung/maentel-wollmaentel/
+      - generic [ref=f53e321]: Weitere Marken
+      - list "Weitere Marken" [ref=f53e322]:
+        - listitem [ref=f53e323]:
+          - link "AMI PARIS" [ref=f53e324] [cursor=pointer]:
+            - /url: /de/marken/ami/
+        - listitem [ref=f53e325]:
+          - link "BALENCIAGA" [ref=f53e326] [cursor=pointer]:
+            - /url: /de/marken/balenciaga/
+        - listitem [ref=f53e327]:
+          - link "BOGNER" [ref=f53e328] [cursor=pointer]:
+            - /url: /de/marken/bogner/
+        - listitem [ref=f53e329]:
+          - link "CANADA GOOSE" [ref=f53e330] [cursor=pointer]:
+            - /url: /de/marken/canada-goose/
+        - listitem [ref=f53e331]:
+          - link "CHANEL" [ref=f53e332] [cursor=pointer]:
+            - /url: /de/marken/chanel/
+        - listitem [ref=f53e333]:
+          - link "COS" [ref=f53e334] [cursor=pointer]:
+            - /url: /de/marken/cos/
+        - listitem [ref=f53e335]:
+          - link "Dr. Martens" [ref=f53e336] [cursor=pointer]:
+            - /url: /de/marken/dr-martens/
+        - listitem [ref=f53e337]:
+          - link "DSQUARED2" [ref=f53e338] [cursor=pointer]:
+            - /url: /de/marken/dsquared/
+        - listitem [ref=f53e339]:
+          - link "Gottseidank Trachtenmode" [ref=f53e340] [cursor=pointer]:
+            - /url: /de/marken/gottseidank/
+        - listitem [ref=f53e341]:
+          - link "Grasegger Trachtenmode" [ref=f53e342] [cursor=pointer]:
+            - /url: /de/marken/grasegger/
+        - listitem [ref=f53e343]:
+          - link "HABSBURG Tracht" [ref=f53e344] [cursor=pointer]:
+            - /url: /de/marken/habsburg/
+        - listitem [ref=f53e345]:
+          - link "Hammerschmid Trachtenmode" [ref=f53e346] [cursor=pointer]:
+            - /url: /de/marken/hammerschmid/
+        - listitem [ref=f53e347]:
+          - link "Heimatglück Tracht" [ref=f53e348] [cursor=pointer]:
+            - /url: /de/marken/heimatglueck-tracht/
+        - listitem [ref=f53e349]:
+          - link "Hugo Boss" [ref=f53e350] [cursor=pointer]:
+            - /url: /de/marken/hugo-boss/
+        - listitem [ref=f53e351]:
+          - link "Johann & Johanna Trachtenmode" [ref=f53e352] [cursor=pointer]:
+            - /url: /de/marken/johann-johanna/
+        - listitem [ref=f53e353]:
+          - link "Levi's®" [ref=f53e354] [cursor=pointer]:
+            - /url: /de/marken/levis/
+        - listitem [ref=f53e355]:
+          - link "MAMMUT" [ref=f53e356] [cursor=pointer]:
+            - /url: /de/marken/mammut/
+        - listitem [ref=f53e357]:
+          - link "Marc O'Polo" [ref=f53e358] [cursor=pointer]:
+            - /url: /de/marken/marc-opolo/
+        - listitem [ref=f53e359]:
+          - link "MEINDL Tracht" [ref=f53e360] [cursor=pointer]:
+            - /url: /de/marken/meindl/
+        - listitem [ref=f53e361]:
+          - link "MONCLER" [ref=f53e362] [cursor=pointer]:
+            - /url: /de/marken/moncler/
+        - listitem [ref=f53e363]:
+          - link "MONTALE" [ref=f53e364] [cursor=pointer]:
+            - /url: /de/marken/montale/
+        - listitem [ref=f53e365]:
+          - link "MOOSE KNUCKLES" [ref=f53e366] [cursor=pointer]:
+            - /url: /de/marken/moose-knuckles/
+        - listitem [ref=f53e367]:
+          - link "POLO RALPH LAUREN" [ref=f53e368] [cursor=pointer]:
+            - /url: /de/marken/polo-ralph-lauren/
+        - listitem [ref=f53e369]:
+          - link "RITUALS" [ref=f53e370] [cursor=pointer]:
+            - /url: /de/marken/rituals/
+        - listitem [ref=f53e371]:
+          - link "Spieth & Wensky Trachtenmode" [ref=f53e372] [cursor=pointer]:
+            - /url: /de/marken/spieth-wensky/
+        - listitem [ref=f53e373]:
+          - link "THE NORTH FACE" [ref=f53e374] [cursor=pointer]:
+            - /url: /de/marken/the-north-face/
+        - listitem [ref=f53e375]:
+          - link "TOM FORD" [ref=f53e376] [cursor=pointer]:
+            - /url: /de/marken/tom-ford/
+        - listitem [ref=f53e377]:
+          - link "TOM FORD BEAUTY" [ref=f53e378] [cursor=pointer]:
+            - /url: /de/marken/tom-ford-beauty/
+        - listitem [ref=f53e379]:
+          - link "TOMMY HILFIGER" [ref=f53e380] [cursor=pointer]:
+            - /url: /de/marken/tommy-hilfiger/
+        - listitem [ref=f53e381]:
+          - link "WELLENSTEYN" [ref=f53e382] [cursor=pointer]:
+            - /url: /de/marken/wellensteyn/
+        - listitem [ref=f53e383]:
+          - link "WOOLRICH" [ref=f53e384] [cursor=pointer]:
+            - /url: /de/marken/woolrich/
+        - listitem [ref=f53e385]:
+          - link "XERJOFF" [ref=f53e386] [cursor=pointer]:
+            - /url: /de/marken/xerjoff/
+  - generic [ref=f53e390]:
+    - heading "UNSERE VORTEILE" [level=3] [ref=f53e391]
+    - generic [ref=f53e392]:
+      - generic [ref=f53e393]:
+        - heading "Kostenloser Versand ab 149€" [level=4] [ref=f53e398]
+        - generic [ref=f53e399]: Ab einem Bestellwert von 149€ ist der Versand immer kostenlos.
+      - generic [ref=f53e400]:
+        - heading "Verlängerte Rückgabefrist bis 31.01.2027" [level=4] [ref=f53e405]
+        - generic [ref=f53e406]: Für alle Bestellungen vom 01.11.2026 bis 31.12.2026 gilt eine verlängerte Rückgabefrist, ausgenommen Partnerartikel.
+      - generic [ref=f53e407]:
+        - heading "Förderbeitrag für Umweltprojekte" [level=4] [ref=f53e412]
+        - generic [ref=f53e413]: Wir finanzieren zertifizierte Klimaschutzprojekte, die strengsten internationalen Standards wie dem Gold Standard entsprechen. Welche Projekte wir unterstützen, erfahren Sie hier.
+  - contentinfo [ref=f53e414]:
+    - generic [ref=f53e415]:
+      - generic [ref=f53e416]:
+        - generic [ref=f53e417]:
+          - generic [ref=f53e418]: Hilfe & Kontakt
+          - region "Hilfe & Kontakt" [ref=f53e421]:
+            - list [ref=f53e422]:
+              - listitem [ref=f53e423]:
+                - link "Bestellung" [ref=f53e424] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/sections/360000026631-Bestellung
+              - listitem [ref=f53e425]:
+                - link "Login & Registrierung" [ref=f53e426] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/sections/360000027232-Login-Registrierung
+              - listitem [ref=f53e427]:
+                - link "Zahlung" [ref=f53e428] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/sections/360000119352-Zahlung
+              - listitem [ref=f53e429]:
+                - link "Versand & Lieferung" [ref=f53e430] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/sections/360000119332-Versand-Lieferung
+              - listitem [ref=f53e431]:
+                - link "Rücksendung & Erstattung" [ref=f53e432] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/sections/360000119372-R%C3%BCcksendung-Erstattung
+              - listitem [ref=f53e433]:
+                - button "Datenschutzeinstellungen" [ref=f53e434] [cursor=pointer]
+              - listitem [ref=f53e435]:
+                - link "Zum Hilfebereich" [ref=f53e436] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/
+        - generic [ref=f53e437]:
+          - generic [ref=f53e438]: Häufige Fragen
+          - region "Häufige Fragen" [ref=f53e441]:
+            - list [ref=f53e442]:
+              - listitem [ref=f53e443]:
+                - link "Wie kann ich Artikel zurücksenden?" [ref=f53e444] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/articles/360010310059
+              - listitem [ref=f53e445]:
+                - link "Wo finde ich meine Online-Rechnung?" [ref=f53e446] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/articles/360013247620-Wo-finde-ich-meine-Online-Rechnung-
+              - listitem [ref=f53e447]:
+                - link "Zahlungsarten im Online-Shop" [ref=f53e448] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/articles/360009993600-Zahlungsarten-im-Online-Shop
+      - generic [ref=f53e449]:
+        - generic [ref=f53e450]:
+          - generic [ref=f53e451]: Service
+          - region "Service" [ref=f53e454]:
+            - list [ref=f53e455]:
+              - listitem [ref=f53e456]:
+                - link "Newsletter" [ref=f53e457] [cursor=pointer]:
+                  - /url: /de/newsletter?form_source=shop&form_type=emm&form_position=footer
+              - listitem [ref=f53e458]:
+                - link "An Kundenbefragung teilnehmen" [ref=f53e459] [cursor=pointer]:
+                  - /url: /de/feedback?form_source=shop&form_type=mafo&form_position=footer
+              - listitem [ref=f53e460]:
+                - link "Beyond" [ref=f53e461] [cursor=pointer]:
+                  - /url: /de/beyond/
+              - listitem [ref=f53e462]:
+                - link "Breuninger Card" [ref=f53e463] [cursor=pointer]:
+                  - /url: https://www.e-breuninger.de/de/breuninger-card/card/
+              - listitem [ref=f53e464]:
+                - link "Gutscheine und Aktionen" [ref=f53e465] [cursor=pointer]:
+                  - /url: /de/gutscheine/
+              - listitem [ref=f53e466]:
+                - link "Geschenkkarten entdecken" [ref=f53e467] [cursor=pointer]:
+                  - /url: /de/giftcard/
+              - listitem [ref=f53e468]:
+                - link "Shoppingtipps" [ref=f53e469] [cursor=pointer]:
+                  - /url: /de/shoppingtipps/
+              - listitem [ref=f53e470]:
+                - link "Editorial" [ref=f53e471] [cursor=pointer]:
+                  - /url: /de/editorial/
+              - listitem [ref=f53e472]:
+                - link "Personal Shopping" [ref=f53e473] [cursor=pointer]:
+                  - /url: https://www.e-breuninger.de/de/personal-shopping/
+              - listitem [ref=f53e474]:
+                - link "Events" [ref=f53e475] [cursor=pointer]:
+                  - /url: https://www.e-breuninger.de/de/events/
+              - listitem [ref=f53e476]:
+                - link "Breuninger App" [ref=f53e477] [cursor=pointer]:
+                  - /url: https://app.breuninger.com/
+        - generic [ref=f53e478]:
+          - generic [ref=f53e480]:
+            - generic [ref=f53e481]: Versand
+            - img "Logo DHL" [ref=f53e482]
+            - img "Logo Hermes" [ref=f53e498]
+          - region "Versand Logo DHL Logo Hermes" [ref=f53e510]:
+            - list [ref=f53e511]:
+              - listitem [ref=f53e512]:
+                - link [ref=f53e513] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/sections/360000119332-Versand-Lieferung
+                  - generic [ref=f53e516]:
+                    - text: Kostenloser Standardversand (Paket)
+                    - generic [ref=f53e517]: bei Bestellungen ab 149 €bei Zahlung mit der Breuninger Cardbei Click & Collect-Bestellungenfür Beyond Member ab Level Silber
+              - listitem [ref=f53e518]:
+                - link "Expresslieferung" [ref=f53e519] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/articles/360020024237-Expressversand
+              - listitem [ref=f53e522]:
+                - link "30 Tage kostenlose Rückgabe" [ref=f53e523] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/sections/360000119372-Rücksendung-Erstattung
+              - listitem [ref=f53e526]:
+                - link "Förderbeitrag für Umweltprojekte" [ref=f53e527] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/articles/7541815176849-Versendet-Breuninger-CO2-neutral-
+              - listitem [ref=f53e531]:
+                - link "Mindestbestellwert 20 €" [ref=f53e532] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/articles/360010325620-Gibt-es-einen-Mindestbestellwert-
+      - generic [ref=f53e535]:
+        - generic [ref=f53e536]:
+          - generic [ref=f53e537]: Kundenbewertung
+          - region "Kundenbewertung" [ref=f53e540]:
+            - list [ref=f53e541]:
+              - listitem [ref=f53e542]:
+                - link "Trustpilot Bewertungen für breuninger.com" [ref=f53e543] [cursor=pointer]:
+                  - /url: https://de.trustpilot.com/review/www.breuninger.com
+        - generic [ref=f53e548]:
+          - generic [ref=f53e549]: Sicherheit
+          - region "Sicherheit" [ref=f53e552]:
+            - list [ref=f53e553]:
+              - listitem [ref=f53e554]:
+                - link "EHI Zertifikat für breuninger.com" [ref=f53e555] [cursor=pointer]:
+                  - /url: https://cert.ehi-siegel.de/webshop/breuninger-com-de-_4034047?lang=deu
+            - generic [ref=f53e583]:
+              - strong [ref=f53e584]: Sichere Bezahlung
+              - text: durch SSL Verschlüsselung & Schutz Ihrer persönlichen Daten.
+        - generic [ref=f53e585]:
+          - generic [ref=f53e586]: Zahlungsarten
+          - region "Zahlungsarten" [ref=f53e589]:
+            - list [ref=f53e590]:
+              - listitem [ref=f53e591]:
+                - link "Zahlart BreuningerCard" [ref=f53e592] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/articles/360009993600-Zahlungsarten-im-Online-Shop
+              - listitem [ref=f53e596]:
+                - link "Zahlart BreuningerCard Platin" [ref=f53e597] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/articles/360009993600-Zahlungsarten-im-Online-Shop
+              - listitem [ref=f53e601]:
+                - link "Zahlart Mastercard" [ref=f53e602] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/articles/360009993600-Zahlungsarten-im-Online-Shop
+              - listitem [ref=f53e609]:
+                - link "Zahlart Visa" [ref=f53e610] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/articles/360009993600-Zahlungsarten-im-Online-Shop
+              - listitem [ref=f53e614]:
+                - link "Zahlart American Express" [ref=f53e615] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/articles/360009993600-Zahlungsarten-im-Online-Shop
+              - listitem [ref=f53e621]:
+                - link "Zahlart Rechnung" [ref=f53e622] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/articles/360009993600-Zahlungsarten-im-Online-Shop
+              - listitem [ref=f53e633]:
+                - link "Zahlart Paypal" [ref=f53e634] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/articles/360009993600-Zahlungsarten-im-Online-Shop
+              - listitem [ref=f53e638]:
+                - link "Zahlart Geschenkkarte" [ref=f53e639] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/articles/360009993600-Zahlungsarten-im-Online-Shop
+              - listitem [ref=f53e644]:
+                - link "Zahlart Klarna" [ref=f53e645] [cursor=pointer]:
+                  - /url: https://hilfe.breuninger.com/hc/de/articles/360009993600-Zahlungsarten-im-Breuninger-Online-Shop
+      - generic [ref=f53e656]:
+        - generic [ref=f53e657]:
+          - generic [ref=f53e658]: Über Breuninger
+          - region "Über Breuninger" [ref=f53e661]:
+            - list [ref=f53e662]:
+              - listitem [ref=f53e663]:
+                - link "Unsere Häuser" [ref=f53e664] [cursor=pointer]:
+                  - /url: https://www.e-breuninger.de/de/haeuser/stuttgart/
+              - listitem [ref=f53e665]:
+                - link "Unternehmen" [ref=f53e666] [cursor=pointer]:
+                  - /url: https://www.e-breuninger.de/de/unternehmen/breuninger/
+              - listitem [ref=f53e667]:
+                - link "Medienportal" [ref=f53e668] [cursor=pointer]:
+                  - /url: https://www.e-breuninger.de/de/medienportal/
+              - listitem [ref=f53e669]:
+                - link "Karriere" [ref=f53e670] [cursor=pointer]:
+                  - /url: https://www.e-breuninger.de/de/karriere/
+              - listitem [ref=f53e671]:
+                - link "Hinweisgeberformular" [ref=f53e672] [cursor=pointer]:
+                  - /url: https://compliance-meldungen.e-breuninger.de/?lang=de
+        - generic [ref=f53e673]:
+          - generic [ref=f53e674]: Ein Partner von
+          - region "Ein Partner von" [ref=f53e677]:
+            - list [ref=f53e678]:
+              - listitem [ref=f53e679]:
+                - img "Logo Deutsche Post" [ref=f53e680]
+        - generic [ref=f53e684]:
+          - generic [ref=f53e685]: Breuninger folgen
+          - region "Breuninger folgen" [ref=f53e688]:
+            - list [ref=f53e689]:
+              - listitem [ref=f53e690]:
+                - link "Breuninger auf LinkedIn" [ref=f53e691] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/breuninger/
+              - listitem [ref=f53e694]:
+                - link "Breuninger auf Facebook" [ref=f53e695] [cursor=pointer]:
+                  - /url: https://www.facebook.com/breuninger.de/
+              - listitem [ref=f53e698]:
+                - link "Breuninger auf Instagram" [ref=f53e699] [cursor=pointer]:
+                  - /url: https://www.instagram.com/Breuninger/
+              - listitem [ref=f53e704]:
+                - link "Breuninger auf YouTube" [ref=f53e705] [cursor=pointer]:
+                  - /url: https://www.youtube.com/user/BreuningerFashionTV
+              - listitem [ref=f53e709]:
+                - link "Breuninger auf Pinterest" [ref=f53e710] [cursor=pointer]:
+                  - /url: https://www.pinterest.de/breuninger/
+        - generic [ref=f53e713]:
+          - generic [ref=f53e714]: Breuninger App
+          - region "Breuninger App" [ref=f53e717]:
+            - list [ref=f53e718]:
+              - listitem [ref=f53e719]:
+                - link "Breuninger iOS App" [ref=f53e720] [cursor=pointer]:
+                  - /url: https://apps.apple.com/de/app/breuninger/id859122055?_branch_match_id=408200701968494440
+              - listitem [ref=f53e723]:
+                - link "Breuninger Android App" [ref=f53e724] [cursor=pointer]:
+                  - /url: https://play.google.com/store/apps/details?id=com.excelsisnet.android.breuninger&_branch_match_id=408200701968494440
+    - generic [ref=f53e729]:
+      - list [ref=f53e730]:
+        - listitem [ref=f53e731]:
+          - link "Impressum" [ref=f53e732] [cursor=pointer]:
+            - /url: /de/service/imprint/
+        - listitem [ref=f53e733]:
+          - link "Datenschutz" [ref=f53e734] [cursor=pointer]:
+            - /url: /de/service/data-protection-regulation/
+        - listitem [ref=f53e735]:
+          - button "Datenschutzeinstellungen" [ref=f53e736] [cursor=pointer]
+        - listitem [ref=f53e737]:
+          - button "Gesetzliche Gewährleistung" [ref=f53e738] [cursor=pointer]
+        - listitem [ref=f53e739]:
+          - link "Barrierefreiheitserklärung" [ref=f53e740] [cursor=pointer]:
+            - /url: /de/service/accessibility/
+        - listitem [ref=f53e741]:
+          - link "AGB & Widerrufsrecht" [ref=f53e742] [cursor=pointer]:
+            - /url: /de/service/terms-of-service/
+        - listitem [ref=f53e743]:
+          - link "Vertrag widerrufen" [ref=f53e744] [cursor=pointer]:
+            - /url: /de/account/cancel-contract
+      - generic [ref=f53e746]:
+        - button "DE" [ref=f53e749] [cursor=pointer]
+        - generic [ref=f53e754]: Breuninger
+  - button "Nach oben" [ref=f53e757] [cursor=pointer]

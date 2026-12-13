@@ -1,0 +1,295 @@
+- generic [active] [ref=f15e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=f15e2] [cursor=pointer]
+      - link "Accessibility help" [ref=f15e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+  - generic [ref=f15e8]:
+    - search [ref=f15e9]:
+      - generic [ref=f15e11]:
+        - link "Go to Google Home" [ref=f15e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQPHoECAYQBA
+        - generic [ref=f15e22]:
+          - combobox "Search" [ref=f15e24]: Exxeta Karriere Initiativbewerbung Exxeta Karriere Initiativbewerbung
+          - generic [ref=f15e25]:
+            - button "Clear" [ref=f15e29] [cursor=pointer]
+            - generic [ref=f15e34]:
+              - button "Search by voice" [ref=f15e37] [cursor=pointer]
+              - button "Search by image" [ref=f15e42] [cursor=pointer]
+    - generic [ref=f15e45]:
+      - button "Settings" [ref=f15e47] [cursor=pointer]
+      - button "Share" [ref=f15e52] [cursor=pointer]
+      - generic [ref=f15e58]:
+        - button "Google apps" [ref=f15e60] [cursor=pointer]
+        - link "Sign in" [ref=f15e65] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3DExxeta%2BKarriere%2BInitiativbewerbung&ec=futura_srp_og_si_72236_p
+  - generic [ref=f15e67]:
+    - navigation [ref=f15e73]:
+      - generic [ref=f15e79]:
+        - list [ref=f15e80]:
+          - listitem [ref=f15e81]:
+            - link "AI Mode" [ref=f15e84] [cursor=pointer]:
+              - /url: /search?q=Exxeta+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&udm=50&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2no1YAFtlsByIZaJlK7yr6gIQnNXX16KI5TUYfGThGd0Kx5JAnINa7gJlMstJB8_udfIFuS4LZMmub01crNYzRmJv0Rtvartd37lcJkkNBR4bxuYNUez_PT4V7kf8dsnXjqKm-5MvUIX21oDHFdYmFlX-nNXdQ&vsint=&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ2J8OegQIFBAD
+          - listitem [ref=f15e88]:
+            - link "All" [disabled] [ref=f15e89]
+          - listitem [ref=f15e92]:
+            - link "Images" [ref=f15e93] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2no1YAFtlsByIZaJlK7yr6gIQnNXX16KI5TUYfGThGd0Kx5JAnINa7gJlMstJB8_udfIFuS4LZMmub01crNYzRmJv0Rtvartd37lcJkkNBR4bxuYNUez_PT4V7kf8dsnXjqKm-5MvUIX21oDHFdYmFlX-nNXdQ&q=Exxeta+Karriere+Initiativbewerbung&sa=X&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQtKgLegQIGhAB
+          - listitem [ref=f15e96]:
+            - link "Videos" [ref=f15e97] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&udm=vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2no1YAFtlsByIZaJlK7yr6gIQnNXX16KI5TUYfGThGd0Kx5JAnINa7gJlMstJB8_udfIFuS4LZMmub01crNYzRmJv0Rtvartd37lcJkkNBR4bxuYNUez_PT4V7kf8dsnXjqKm-5MvUIX21oDHFdYmFlX-nNXdQ&q=Exxeta+Karriere+Initiativbewerbung&sa=X&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQtKgLegQIGBAB
+          - listitem [ref=f15e100]:
+            - link "Shopping" [ref=f15e101] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&udm=28&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2no1YAFtlsByIZaJlK7yr6gIQnNXX16KI5TUYfGThGd0Kx5JAnINa7gJlMstJB8_udfIFuS4LZMmub01crNYzRmJv0Rtvartd37lcJkkNBR4bxuYNUez_PT4V7kf8dsnXjqKm-5MvUIX21oDHFdYmFlX-nNXdQ&q=Exxeta+Karriere+Initiativbewerbung&ved=1t:220175&ictx=111
+          - listitem [ref=f15e104]:
+            - link "Short videos" [ref=f15e105] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&udm=short_vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2no1YAFtlsByIZaJlK7yr6gIQnNXX16KI5TUYfGThGd0Kx5JAnINa7gJlMstJB8_udfIFuS4LZMmub01crNYzRmJv0Rtvartd37lcJkkNBR4bxuYNUez_PT4V7kf8dsnXjqKm-5MvUIX21oDHFdYmFlX-nNXdQ&q=Exxeta+Karriere+Initiativbewerbung&sa=X&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQs6gLegQIGRAB
+          - listitem [ref=f15e108]:
+            - link "News" [ref=f15e109] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&q=Exxeta+Karriere+Initiativbewerbung&tbm=nws&source=lnms&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2no1YAFtlsByIZaJlK7yr6gIQnNXX16KI5TUYfGThGd0Kx5JAnINa7gJlMstJB8_udfIFuS4LZMmub01crNYzRmJv0Rtvartd37lcJkkNBR4bxuYNUez_PT4V7kf8dsnXjqKm-5MvUIX21oDHFdYmFlX-nNXdQ&sa=X&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ0pQJegQIFhAB
+          - listitem [ref=f15e112]:
+            - button [ref=f15e113] [cursor=pointer]:
+              - generic "More filters" [ref=f15e114]: More
+        - button "Tools" [ref=f15e121] [cursor=pointer]
+    - heading "Search Results" [level=1] [ref=f15e128]
+    - main [ref=f15e134]:
+      - generic [ref=f15e138]:
+        - generic [ref=f15e141]:
+          - heading "Webergebnisse" [level=2] [ref=f15e142]
+          - generic [ref=f15e143]:
+            - generic [ref=f15e146]:
+              - link "Alle Einstiegsmöglichkeiten im Bereich Initiativbewerbung ... Exxeta https://jobs.exxeta.com › initiativ" [ref=f15e148] [cursor=pointer]:
+                - /url: /goto?url=CAESjAEB6zswFfOKuWo4x9HkLbidBHzXCUIdBqfpzNAZYm4g_mA4MBSmimgsoF1Ce-Z9MrfVGC-Kb9Il0rt9lDFJ9qI7FAb8m2BCOqQOJyzYawwYVY5a-unooz67brVyz8ljHznZcTRkT01T3phxh2n-I_1QO6blnC_5sEsGNmZm5MO_1c1yMntxTrJotN7xGg
+                - heading "Alle Einstiegsmöglichkeiten im Bereich Initiativbewerbung ..." [level=3] [ref=f15e149]
+                - generic [ref=f15e155]:
+                  - generic [ref=f15e156]: Exxeta
+                  - generic [ref=f15e158]: https://jobs.exxeta.com › initiativ
+              - generic [ref=f15e160]:
+                - generic [ref=f15e161]: ·
+                - link "Translate this page" [ref=f15e162] [cursor=pointer]:
+                  - /url: /goto?url=CAES1gEB6zswFSMfJE9XXaT4vx-5zwmcQNrnxF2zb5gJ81Bw-xkQ3FZPu07qwBbLFvpPhVdwfRGagle8ZqmUlHMZUCps86iM0ugiJ5TKzVtsj6JtX-MeJ-UhVy4bCSQtXLtW0K56uox5KkrSobAsTQMWzcRJNxEAGI6CaWcPhs7jcoY7nR7jnN8Xz6bgCSKy7ayZk_2vjuGmLTPGLZh81Byid6J95wek7q_IpsVcrLYYns49iXPaOH7kEaFswAvFKG7Xs8veJ33ms9xLGMB_dQSGqDykWstVq4PY
+              - button "About this result" [ref=f15e167] [cursor=pointer]
+            - generic [ref=f15e174]:
+              - emphasis [ref=f15e175]: Initiativbewerbung bei Exxeta
+              - text: . 16 offene Jobs Business Agility & Project Management 8 offene Jobs Digital Strategy & Consulting 33. Initiativbewerbung (all ...
+        - generic [ref=f15e179]:
+          - generic [ref=f15e182]:
+            - link "Initiativbewerbung (all genders) (Nürnberg, Dresden ... Exxeta https://jobs.exxeta.com › jobs › initi..." [ref=f15e184] [cursor=pointer]:
+              - /url: /goto?url=CAESmwEB6zswFSpuLwOQwPJdM13eUDy9snCEO91oSfTI3BEo0prhfuWZpTdCIVOpgu2FM6bRb3CHmUELjS4Tf748aCXx-KrEcBII81dzqsNSot1u207gWYUZSOq08YSnc9OP69qtu8GEfgBKvommwuzNAatEmyG5KNyxh9kMafvIVfUdLK2TgSK2hvbc10EZdtgAHtdTmLP38v7BpuPd6A
+              - heading "Initiativbewerbung (all genders) (Nürnberg, Dresden ..." [level=3] [ref=f15e185]
+              - generic [ref=f15e191]:
+                - generic [ref=f15e192]: Exxeta
+                - generic [ref=f15e194]: https://jobs.exxeta.com › jobs › initi...
+            - generic [ref=f15e196]:
+              - generic [ref=f15e197]: ·
+              - link "Translate this page" [ref=f15e198] [cursor=pointer]:
+                - /url: /goto?url=CAES5QEB6zswFcH1Ha9lp25oqaE_MraGahc3-YpIKgZgilby8iD9rqNNdvK-y-fqCZzNyrf2uo2dkom27wM2AZB-v3Z_BVZmkM8FjcmL37hwd0RivOeejGQU51PNOvR7zp_LfY9yGWcf5SVZEn09EBu1_NyZcCuhxVC56XFaG8J8Zs615d4oC1p82sV_lkjzvGj6kOabTC87weFvE3oc3ckPYY2ZxxpW41jMh3qZvzQkHU3V2wvp1UOGgFlvv4vKFi-qZHT4tYrBD1DRcbbAFzcBkof2kUMYCVoT6uQXFxDh67bSzHja0EGl
+            - button "About this result" [ref=f15e203] [cursor=pointer]
+          - generic [ref=f15e210]:
+            - emphasis [ref=f15e211]: Exxeta
+            - text: Stellenportal ausgeschriebenen Initiativbewerbungsstellen für Festangestellte und Studierende kannst du uns mitteilen, in welchem Bereich, ab wann
+          - generic [ref=f15e213]:
+            - text: "Missing: Karriere ‎| Show results with:"
+            - link "Karriere" [ref=f15e214] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&q=Exxeta+%22Karriere%22+Initiativbewerbung&sa=X&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ5t4CegQIHxAB
+        - generic [ref=f15e218]:
+          - generic [ref=f15e221]:
+            - link "Stellenangebot Initiativbewerbung (all genders) bei Exxeta Exxeta https://career.exxeta.com › Initiativ..." [ref=f15e223] [cursor=pointer]:
+              - /url: /goto?url=CAESgAEB6zswFXy6NAw0Uc_zhPdAYVn70bff5Vtu99w8Nc9S5r9PW-5KeZoYQ1IE9EXxg9Bb7niGd6v4F4yI-pex5O8TxYmF3Eu6ViAVK_F9Z-bRAY6mWKjSPK17jT5U_9s5u_AcEmaKU2kBaEv2gyWM8pph6Vm0fntj2IJAj_jjCTS6KA
+              - heading "Stellenangebot Initiativbewerbung (all genders) bei Exxeta" [level=3] [ref=f15e224]
+              - generic [ref=f15e230]:
+                - generic [ref=f15e231]: Exxeta
+                - generic [ref=f15e233]: https://career.exxeta.com › Initiativ...
+            - generic [ref=f15e235]:
+              - generic [ref=f15e236]: ·
+              - link "Translate this page" [ref=f15e237] [cursor=pointer]:
+                - /url: /goto?url=CAESygEB6zswFewwu9rPAcpNgpaGddRjFhZ_9joui9SWEI8Z3rAi0tVe8tt3psePCeDx3bNP3rW7gY9tIhSmF_wXdzcycpBjDiKdS9JoA-teiLf9OumpM8MKRJ59Pga-f4YqBWpLVcnO930gVXFQxMQ49_84sVJWzfmD7A8z40rlbrau3L7gCKIn9_qLFbHw_dqxrrfrRPqmoDDR092613GRfL1SlGhSQrbJOSHVKYhV2rCqtMe838m0z0JHhrpDjj_VKjYp2YPfmr59yHGs
+            - button "About this result" [ref=f15e242] [cursor=pointer]
+          - generic [ref=f15e248]:
+            - text: "Persönlicher Background: Du hast idealerweise ein abgeschlossenes Studium der (Wirtschafts-)Informatik oder einen Abschluss in einem vergleichbaren Studiengang."
+            - link "Read more" [ref=f15e249] [cursor=pointer]:
+              - /url: /goto?url=CAES_QEB6zswFV72Tv3zGwmYDBUnHeqs3Wqdyl4GriNwRPZ__tQ_3RgT7VhCL8uYCiHzAEoW5RtSbP0QMbVGMyph_MMSIvVpgixyzj7vRwVSbizOG6QVliiwgEZ6tgf00924HaNzneS-qm910LZ2UDFo0vUT57O4Ok-leev37051ZOtyki9BebepiilEa15iJkxm9WkhxvEKz-PTzBqJhMk4zWvFGjicP1AK2k86CmA3Xu959gJFxb1wGTOwrRGVHIMf-OjzuWqfEQCX0vD3XdZFOgB1lMGRekrWsoKnRX3yvNZ-_WfaZvFIVSLBtrHim3HH4KnEVmt4aZqZxjHYd3f7
+        - generic [ref=f15e260]:
+          - heading "Thinking Searching Thinking a little longer" [level=2] [ref=f15e264]:
+            - generic [ref=f15e265]:
+              - generic [ref=f15e266]: Thinking
+              - generic [ref=f15e268]: Searching
+              - generic [ref=f15e278]: Thinking a little longer
+          - progressbar "Generating" [ref=f15e281]
+        - generic [ref=f15e334]:
+          - heading "Webergebnisse" [level=2] [ref=f15e335]
+          - generic [ref=f15e336]:
+            - generic [ref=f15e339]:
+              - link "Jetzt offene Stellen bei Exxeta anschauen! Exxeta https://jobs.exxeta.com" [ref=f15e341] [cursor=pointer]:
+                - /url: /goto?url=CAESUwHrOzAV92IiTltaTxAxuLozrxAlfwJx2xG8NMK9zR2o9nOS_qPEmFCknF-ZUrdCJj-D_WqjLQkAkBEqIR-Dl6jleUCP6qHwAsj35Fe8uumq2lCu
+                - heading "Jetzt offene Stellen bei Exxeta anschauen!" [level=3] [ref=f15e342]
+                - generic [ref=f15e348]:
+                  - generic [ref=f15e349]: Exxeta
+                  - generic [ref=f15e351]: https://jobs.exxeta.com
+              - generic [ref=f15e353]:
+                - generic [ref=f15e354]: ·
+                - link "Translate this page" [ref=f15e355] [cursor=pointer]:
+                  - /url: /goto?url=CAESnAEB6zswFTbrgeYl-eNKkJV99aBbbQ7ny6w5_-h-zctZD14OT9Kp07iFqSVKk7DRDTI6DdZ8M4eCyJhOY0slEL2m5cnpBIasGW5_fVBJOXfAhDNAQdadwU7RPOyycHgQ6qgA-pKQVJYkvOwHYZkSvMb4rCIVGRC2qAk6gbKFD3z_NJTFIDZrJgmk8_QwQI_4GWRnCsOg6jeZRHswuZM
+              - button "About this result" [ref=f15e360] [cursor=pointer]
+            - generic [ref=f15e367]:
+              - emphasis [ref=f15e368]: Exxeta Stellenportal ausgeschriebenen Initiativbewerbungsstellen
+              - text: für Festangestellte. Oder rufe uns an unter +49 721 50994-5000
+        - generic [ref=f15e372]:
+          - generic [ref=f15e375]:
+            - link "Initiativbewerbung Werkstudent / Praktikant / Thesis (all ... Exxeta https://jobs.exxeta.com › jobs › initi..." [ref=f15e377] [cursor=pointer]:
+              - /url: /goto?url=CAESuQEB6zswFd3fF1GlF8IbjWOJbs9UxYObTjAmNB0SwZB1vm6OuWwopXa3kO_Bu2d2LFOljpayskfgF-1IYasejn6HIfZX4o593_shJIFTapRrs7PSEX0DKoiwP1mPmfzCnJymkapCbWinstD2b9DYb9VWqM40ec31MbSlat0PiuNVLbt6A5WmKgpPSCnLogQQdbIYODPRw13QVODN2ubxn8FY_3JeQeEtnNDMgwTl-azGjyo8wtSF_gopQA
+              - heading "Initiativbewerbung Werkstudent / Praktikant / Thesis (all ..." [level=3] [ref=f15e378]
+              - generic [ref=f15e384]:
+                - generic [ref=f15e385]: Exxeta
+                - generic [ref=f15e387]: https://jobs.exxeta.com › jobs › initi...
+            - generic [ref=f15e389]:
+              - generic [ref=f15e390]: ·
+              - link "Translate this page" [ref=f15e391] [cursor=pointer]:
+                - /url: /goto?url=CAESgwIB6zswFSPjiBmYHdH6NJtQawNkINHWEpW3ronqYCl6gpQw9J7V3UZ3dxtKQm3-QQo1fB4MmJaEe0mRMvoN0EmzesdWhmtf6pKb3bVUvpEA0j8Fmyc-36naNILxziK1pz7B8GQbg6gmiMuz0cG-cXoGr43nsuZdzkULAypJ-u4cAHX9q3hPGwi50OLUX4WtNivBGp7_PlAYm5U0iyptyTbqIhIi4emE5Zr44CFDUODCP3G2d1_2korcJV7phGuLfvH7S-bd1Qo1JC-w6SLs3xgFdl6ZOytXmDFZVhWVNfzKLSpNemYF3BXBc4UxlhxZzLwlmkWbjzXOR7r_9rPexsyhFXvj
+            - button "About this result" [ref=f15e396] [cursor=pointer]
+          - generic [ref=f15e403]:
+            - emphasis [ref=f15e404]: Exxeta
+            - text: Stellenportal ausgeschriebenen Initiativbewerbungsstellen für Festangestellte und Studierende kannst du uns mitteilen, in welchem Bereich, ab wann und ...
+          - generic [ref=f15e406]:
+            - text: "Missing: Karriere ‎| Show results with:"
+            - link "Karriere" [ref=f15e407] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&q=Exxeta+%22Karriere%22+Initiativbewerbung&sa=X&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ5t4CegQIShAB
+        - generic [ref=f15e411]:
+          - generic [ref=f15e414]:
+            - link "Karriere - Mach die Welt digitaler und nachhaltiger | english Exxeta https://exxeta.com › Karriere" [ref=f15e416] [cursor=pointer]:
+              - /url: /goto?url=CAESWQHrOzAVojgnSjm9X1xbMVNRMf8RioQXDRa6Vv70HXHxhmGZa46QbyfO0WglLCfT6GvX87Lw6LV2mUifKB_vjOLr--HA2lpRRBL-PNcp4PArwtCiRtSMOt25
+              - heading "Karriere - Mach die Welt digitaler und nachhaltiger | english" [level=3] [ref=f15e417]
+              - generic [ref=f15e423]:
+                - generic [ref=f15e424]: Exxeta
+                - generic [ref=f15e426]: https://exxeta.com › Karriere
+            - button "About this result" [ref=f15e432] [cursor=pointer]
+          - generic [ref=f15e437]: Willst du die Welt mit uns gemeinsam digitaler, nachhaltiger und besser machen? Dann komm an Bord! Wir suchen Macher:innen und echte Charaktere.
+          - generic [ref=f15e440]:
+            - text: "Missing: Initiativbewerbung ‎| Show results with:"
+            - link "Initiativbewerbung" [ref=f15e441] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&q=Exxeta+Karriere+%22Initiativbewerbung%22&sa=X&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ5t4CegQIQxAB
+        - generic [ref=f15e445]:
+          - generic [ref=f15e448]:
+            - link "Karriere - Mach die Welt digitaler und nachhaltiger Exxeta https://exxeta.com › Karriere" [ref=f15e450] [cursor=pointer]:
+              - /url: /goto?url=CAESVgHrOzAVH-y4rKWlTYNL0PZxcf7PTAgruC3ezR_ccLNgqdVyiZ3lziHI3LMuteWhKhiHOSqH6lZtDUJLlTl5SoDk1qqvzhNL1zUfWSlJZPJHCDga_apc
+              - heading "Karriere - Mach die Welt digitaler und nachhaltiger" [level=3] [ref=f15e451]
+              - generic [ref=f15e457]:
+                - generic [ref=f15e458]: Exxeta
+                - generic [ref=f15e460]: https://exxeta.com › Karriere
+            - generic [ref=f15e462]:
+              - generic [ref=f15e463]: ·
+              - link "Translate this page" [ref=f15e464] [cursor=pointer]:
+                - /url: /goto?url=CAESnwEB6zswFcoDTrstFTkQyFqAPupZAqnwBDMqJ-wd1Y8jT9tHzKNVLq4VzAvnJMMP3GkMYffYmhzQtyTIr4FylX6Pv5BWGWY-WgbuADfLe9QiiGaElu7WccXjLPpwTo4Z_rdgkMzS2UnxJpsB36rGV8-wgIVWMXjBAgIJnhU64EJOjkFYGkmCW2MUR2jgZ7c3Si_JRoa5Q_wF-B2gy5uukeo
+            - button "About this result" [ref=f15e469] [cursor=pointer]
+          - generic [ref=f15e476]:
+            - text: Über unsere im
+            - emphasis [ref=f15e477]: Exxeta
+            - text: Stellenportal ausgeschriebenen Initiativbewerbungsstellen für Festangestellte und Studierende kannst du uns mitteilen, in welchem Bereich,
+        - generic [ref=f15e481]:
+          - generic [ref=f15e484]:
+            - link "Job opportunity Open application - all fields (all genders) at ... Exxeta https://career.exxeta.com › UNKNOWN-eng-j697" [ref=f15e486] [cursor=pointer]:
+              - /url: /goto?url=CAESagHrOzAVFXQ4bRzYntOx52D10J8ike83cH3Gbh9A9hMTyhpwzccLj96vMFlDpC4NiSA8jC8wiM3WGuerCvOJ0Z7ipRoTPE5PjCDcD0Dx5bEk2hTTMXuDz1WmbVr-jiiRqJGZ2hDkLQyuQh4
+              - heading "Job opportunity Open application - all fields (all genders) at ..." [level=3] [ref=f15e487]
+              - generic [ref=f15e493]:
+                - generic [ref=f15e494]: Exxeta
+                - generic [ref=f15e496]: https://career.exxeta.com › UNKNOWN-eng-j697
+            - button "About this result" [ref=f15e502] [cursor=pointer]
+          - generic [ref=f15e508]:
+            - generic [ref=f15e509]:
+              - text: At
+              - emphasis [ref=f15e510]: Exxeta
+              - text: ", we challenge the traditional concept of consulting and tech. ... In your cover letter and/or CV, tell us who you are, what position you are looking for ..."
+            - link "Read more" [ref=f15e511] [cursor=pointer]:
+              - /url: /goto?url=CAESiwIB6zswFSDErKVFrAONTNtSlW3u-PRUDEV-2f-pYhNuUFdp5iN_d91dyQyggIuwsXmRLuhbtWnrDPV01IyW1m_6tiABgckDr5eWgzoMxj4nTTPP6Wq1yX04gV9foh8CJrMBcyB-KA6fs0T31sq7taxtbIfNT1l_iG6Ycu688aMgsvf3w92C6XaWRbzJci4Aw5lei30FMR9yUJHkROMztWcqks8QS9L1servTWm0SLR7pxzR6bEKOQxfFJRbcFXhFEicWiSYf6CSlW1ehhTSlGealVvpmu2gK4X2R1TwivZDp76xnTUYAzTdPVcPDKG0hSio1u90J1rlUReqU0a1ujKVYeaSqweFf7E42jc
+          - generic [ref=f15e512]: "Missing: Karriere ‎Initiativbewerbung"
+        - generic [ref=f15e517]:
+          - generic [ref=f15e520]:
+            - link "Jobs Exxeta https://career.exxeta.com › job-offers" [ref=f15e522] [cursor=pointer]:
+              - /url: /goto?url=CAESZAHrOzAVDSv0OhirZ03gz_zsF2Gl4J3OWE5cEMmzwyox72Tvsoj5m7LnxVErcl3tqNR4XGi-LMUTOQaPo-WGTwXCM5IazvdAgs-8JTk0uZ1gfNcU9yojNVdjhce4cJQNYwiUEQ0
+              - heading "Jobs" [level=3] [ref=f15e523]
+              - generic [ref=f15e529]:
+                - generic [ref=f15e530]: Exxeta
+                - generic [ref=f15e532]: https://career.exxeta.com › job-offers
+            - button "About this result" [ref=f15e538] [cursor=pointer]
+          - generic [ref=f15e545]:
+            - emphasis [ref=f15e546]: Current jobs at Exxeta
+            - text: "! Career and interesting jobs with perspective on a comfortable and easy online application in our Job Portal."
+          - generic [ref=f15e548]:
+            - text: "Missing: Initiativbewerbung ‎| Show results with:"
+            - link "Initiativbewerbung" [ref=f15e549] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&q=Exxeta+Karriere+%22Initiativbewerbung%22&sa=X&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ5t4CegQIURAB
+      - generic [ref=f15e551]:
+        - generic [ref=f15e556]:
+          - heading "People also search for" [level=2] [ref=f15e558]
+          - generic [ref=f15e560]:
+            - generic [ref=f15e561]:
+              - link "Exxeta karriere initiativbewerbung login" [ref=f15e565] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&q=Exxeta+karriere+initiativbewerbung+login&sa=X&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ1QJ6BAg6EAE
+              - link "Exxeta Initiativbewerbung" [ref=f15e579] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&q=Exxeta+Initiativbewerbung&sa=X&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ1QJ6BAhSEAE
+              - link "Exxeta firmenwagen" [ref=f15e593] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&q=Exxeta+firmenwagen&sa=X&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ1QJ6BAhUEAE
+              - link "Exxeta Ventures" [ref=f15e607] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&q=Exxeta+Ventures&sa=X&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ1QJ6BAhTEAE
+            - generic [ref=f15e618]:
+              - link "Exxeta Werkstudent Gehalt" [ref=f15e622] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&q=Exxeta+Werkstudent+Gehalt&sa=X&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ1QJ6BAhPEAE
+              - link "Exxeta Manager Gehalt" [ref=f15e636] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&q=Exxeta+Manager+Gehalt&sa=X&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ1QJ6BAhHEAE
+              - link "Exxeta mobility" [ref=f15e650] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&q=Exxeta+mobility&sa=X&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ1QJ6BAhAEAE
+              - link "Exxeta KI" [ref=f15e664] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&q=Exxeta+KI&sa=X&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ1QJ6BAg-EAE
+        - navigation [ref=f15e675]:
+          - heading "Page navigation" [level=1] [ref=f15e676]
+          - text: "1"
+          - link "Page 2" [ref=f15e679] [cursor=pointer]:
+            - /url: /search?q=Exxeta+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&ei=apvdau_7F6-phvcP5rCQqAk&start=10&sa=N&sstk=AS6-VmJBfHakK88MaM8sF_uOIMANHcI1zEsArUlNVgmUaPjx-EWp3g59oMAQiLd-myJr-cFHhmTRM3AQy9zCQ7VIWngW5ShNrSRFLA&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ8tMDegQINBAE
+            - text: "2"
+          - link "Page 3" [ref=f15e681] [cursor=pointer]:
+            - /url: /search?q=Exxeta+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&ei=apvdau_7F6-phvcP5rCQqAk&start=20&sa=N&sstk=AS6-VmJBfHakK88MaM8sF_uOIMANHcI1zEsArUlNVgmUaPjx-EWp3g59oMAQiLd-myJr-cFHhmTRM3AQy9zCQ7VIWngW5ShNrSRFLA&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ8tMDegQINBAG
+            - text: "3"
+          - link "Page 4" [ref=f15e683] [cursor=pointer]:
+            - /url: /search?q=Exxeta+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&ei=apvdau_7F6-phvcP5rCQqAk&start=30&sa=N&sstk=AS6-VmJBfHakK88MaM8sF_uOIMANHcI1zEsArUlNVgmUaPjx-EWp3g59oMAQiLd-myJr-cFHhmTRM3AQy9zCQ7VIWngW5ShNrSRFLA&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ8tMDegQINBAI
+            - text: "4"
+          - link "Page 5" [ref=f15e685] [cursor=pointer]:
+            - /url: /search?q=Exxeta+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&ei=apvdau_7F6-phvcP5rCQqAk&start=40&sa=N&sstk=AS6-VmJBfHakK88MaM8sF_uOIMANHcI1zEsArUlNVgmUaPjx-EWp3g59oMAQiLd-myJr-cFHhmTRM3AQy9zCQ7VIWngW5ShNrSRFLA&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ8tMDegQINBAK
+            - text: "5"
+          - link "Page 6" [ref=f15e687] [cursor=pointer]:
+            - /url: /search?q=Exxeta+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&ei=apvdau_7F6-phvcP5rCQqAk&start=50&sa=N&sstk=AS6-VmJBfHakK88MaM8sF_uOIMANHcI1zEsArUlNVgmUaPjx-EWp3g59oMAQiLd-myJr-cFHhmTRM3AQy9zCQ7VIWngW5ShNrSRFLA&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ8tMDegQINBAM
+            - text: "6"
+          - link "Page 7" [ref=f15e689] [cursor=pointer]:
+            - /url: /search?q=Exxeta+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&ei=apvdau_7F6-phvcP5rCQqAk&start=60&sa=N&sstk=AS6-VmJBfHakK88MaM8sF_uOIMANHcI1zEsArUlNVgmUaPjx-EWp3g59oMAQiLd-myJr-cFHhmTRM3AQy9zCQ7VIWngW5ShNrSRFLA&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ8tMDegQINBAO
+            - text: "7"
+          - link "Page 8" [ref=f15e691] [cursor=pointer]:
+            - /url: /search?q=Exxeta+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&ei=apvdau_7F6-phvcP5rCQqAk&start=70&sa=N&sstk=AS6-VmJBfHakK88MaM8sF_uOIMANHcI1zEsArUlNVgmUaPjx-EWp3g59oMAQiLd-myJr-cFHhmTRM3AQy9zCQ7VIWngW5ShNrSRFLA&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ8tMDegQINBAQ
+            - text: "8"
+          - link "Page 9" [ref=f15e693] [cursor=pointer]:
+            - /url: /search?q=Exxeta+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&ei=apvdau_7F6-phvcP5rCQqAk&start=80&sa=N&sstk=AS6-VmJBfHakK88MaM8sF_uOIMANHcI1zEsArUlNVgmUaPjx-EWp3g59oMAQiLd-myJr-cFHhmTRM3AQy9zCQ7VIWngW5ShNrSRFLA&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ8tMDegQINBAS
+            - text: "9"
+          - heading [level=2] [ref=f15e695]:
+            - link "Next" [ref=f15e696] [cursor=pointer]:
+              - /url: /search?q=Exxeta+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQnsksl5FStURjWkNKz04iuUKh1IX7Q:1792908138400&ei=apvdau_7F6-phvcP5rCQqAk&start=10&sa=N&sstk=AS6-VmJBfHakK88MaM8sF_uOIMANHcI1zEsArUlNVgmUaPjx-EWp3g59oMAQiLd-myJr-cFHhmTRM3AQy9zCQ7VIWngW5ShNrSRFLA&ved=2ahUKEwjv2NClv9SXAxWvlOEIHWYYBJUQ8NMDegQINBAU
+      - navigation
+    - contentinfo [ref=f15e699]:
+      - heading "Footer links" [level=1] [ref=f15e700]
+      - generic [ref=f15e704]:
+        - generic [ref=f15e706]:
+          - text: India
+          - generic [ref=f15e708]:
+            - button "Konappana Agrahara, Karnataka - From your IP address" [ref=f15e710] [cursor=pointer]:
+              - generic [ref=f15e711]: Konappana Agrahara, Karnataka
+              - generic [ref=f15e713]:
+                - text: "-"
+                - generic [ref=f15e714]: From your IP address
+            - text: "-"
+            - button "Update location" [ref=f15e716] [cursor=pointer]
+        - generic [ref=f15e719]:
+          - link "Help" [ref=f15e720] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1
+          - link "Send feedback" [ref=f15e721] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy" [ref=f15e722] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+          - link "Terms" [ref=f15e723] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en-IN&fg=1

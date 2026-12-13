@@ -1,0 +1,28 @@
+- generic [ref=f54e4]:
+  - link "Zum Hauptinhalt":
+    - /url: "#skipContent"
+  - region "Stellenangebotenavigation" [ref=f54e7]:
+    - generic [ref=f54e8]:
+      - generic:
+        - link "Anmelden" [ref=f54e10] [cursor=pointer]:
+          - /url: /career?career_company=wrthitinteP2&lang=de_DE&company=wrthitinteP2&site=&loginFlowRequired=true&_s.crb=pfetjYI%2bc1r%2bwtbkmDMVsfp7RZBgofve7auLePtHDRk%3d
+        - generic [ref=f54e11]: Sprache
+        - generic [ref=f54e12]:
+          - combobox "Sprache" [ref=f54e13] [cursor=pointer]:
+            - text: Deutsch ‎(German)‎
+            - button ""
+          - generic [ref=f54e14]: Reduziert. Zum Erweitern Eingabetaste drücken
+          - generic [ref=f54e15]: Erweitert. Zum Ausblenden Eingabetaste drücken
+  - generic "Region"
+  - table [ref=f54e18]:
+    - rowgroup [ref=f54e19]:
+      - row [ref=f54e20]:
+        - cell [ref=f54e21]:
+          - region "Nach offenen Stellen suchen" [ref=f54e22]:
+            - heading " Nach offenen Stellen suchen" [level=2] [ref=f54e23]
+            - alert [ref=f54e29]: Suchfilter werden geladen
+            - text: 
+        - cell "Begrüßungstextbereich zu lesen. Verwenden Sie Pfeiltasten nach oben und unten im Virtual-PC-Modus, um den Text in diesem Bereich zu lesen." [ref=f54e30]:
+          - region "Begrüßungstextbereich zu lesen. Verwenden Sie Pfeiltasten nach oben und unten im Virtual-PC-Modus, um den Text in diesem Bereich zu lesen."
+      - row:
+        - cell

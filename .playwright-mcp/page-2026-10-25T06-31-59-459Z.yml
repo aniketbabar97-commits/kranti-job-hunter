@@ -1,0 +1,324 @@
+- generic [ref=e2]:
+  - banner [ref=e6]:
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - generic [ref=e9]: Is this your country and language?
+        - generic [ref=e10]:
+          - generic [ref=e11]:
+            - button "Germany" [ref=e12] [cursor=pointer]
+            - listbox "Germany"
+          - generic [ref=e14]:
+            - button "German" [ref=e15] [cursor=pointer]
+            - listbox "German"
+          - button "Continue" [ref=e17] [cursor=pointer]
+        - generic [ref=e18] [cursor=pointer]
+      - link "Zur Startseite" [ref=e21] [cursor=pointer]:
+        - /url: /
+        - img "Logo" [ref=e22]
+      - generic [ref=e23]:
+        - textbox "Suche" [ref=e28]:
+          - /placeholder: Suche ...
+        - navigation [ref=e30]:
+          - list [ref=e31]:
+            - listitem [ref=e32] [cursor=pointer]:
+              - link "Deals" [ref=e33]:
+                - /url: /deals
+            - listitem [ref=e35] [cursor=pointer]:
+              - button "Hardware" [ref=e36]
+            - listitem [ref=e38] [cursor=pointer]:
+              - button "Software" [ref=e39]
+            - listitem [ref=e41] [cursor=pointer]:
+              - button "IT-Lösungen" [ref=e42]
+            - listitem [ref=e44] [cursor=pointer]:
+              - button "Clouds" [ref=e45]
+            - listitem [ref=e47] [cursor=pointer]:
+              - button "IT-Services" [ref=e48]
+            - listitem [ref=e50] [cursor=pointer]:
+              - button "Public Sector" [ref=e51]
+            - listitem [ref=e53] [cursor=pointer]:
+              - button "Karriere" [ref=e54]
+            - listitem [ref=e56] [cursor=pointer]:
+              - button "Über Bechtle" [ref=e57]
+        - generic [ref=e59]:
+          - link "Meine Startseite" [ref=e61] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e65]: Startseite
+      - generic [ref=e69]:
+        - button "Land- und Sprachauswahl" [ref=e71] [cursor=pointer]:
+          - img "de" [ref=e72]
+        - link "Produktvergleich" [ref=e73] [cursor=pointer]:
+          - /url: /shop/productcomparison/view
+        - button "Benutzerkonto öffnen" [ref=e78] [cursor=pointer]
+        - link "Warenkorb" [ref=e83] [cursor=pointer]:
+          - /url: /shop/cart
+  - generic [ref=e87]:
+    - navigation "Seitenübersicht"
+    - main [ref=e89]:
+      - generic [ref=e91]:
+        - paragraph [ref=e94]: Pressemeldung
+        - link "Bechtle stärkt Marktposition in Irland durch die Übernahme von ITQuotes" [ref=e97] [cursor=pointer]:
+          - /url: /ueber-bechtle/presse/pressemeldungen/2026/bechtle-staerkt-marktposition-in-irland-durch-uebernahme-von-itquotes
+      - generic [ref=e105]:
+        - generic [ref=e107]: "PHP: Zwei kritische Schwachstellen im Kern gefährden Millionen Web-Instanzen."
+        - paragraph [ref=e113]: Im PHP-Kern wurden zwei kritische Sicherheitslücken veröffentlicht. Angreifer können darüber ohne vorherige Authentifizierung Schadcode aus der Ferne ausführen. Die Updates sind seit dem 21. Oktober 2026 verfügbar, erste Angriffsversuche wurden bereits beobachtet. Aktualisieren Sie betroffene Systeme umgehend.
+        - link "Zum Artikel" [ref=e117] [cursor=pointer]:
+          - /url: /ueber-bechtle/newsroom/kritische-schwachstellen-php-kern
+      - link "Zum Artikel" [ref=e120] [cursor=pointer]:
+        - /url: /ueber-bechtle/newsroom/kritische-schwachstellen-php-kern
+      - generic [ref=e124]:
+        - paragraph [ref=e127]: NEWS & AKTUELLES
+        - generic [ref=e128]: Zukunftsthemen für Entscheider:innen.
+      - generic [ref=e133]:
+        - link [ref=e134] [cursor=pointer]:
+          - /url: /ueber-bechtle/newsroom/it-solutions/2026/schwachstellenmanagement-in-zeiten-von-ki
+          - img "Mann sitzt im Büro am PC" [ref=e135]
+        - generic [ref=e136]:
+          - paragraph [ref=e137]: CYBER SECURITY
+          - link "Schwachstellenmanagement in Zeiten von KI." [ref=e139] [cursor=pointer]:
+            - /url: /ueber-bechtle/newsroom/it-solutions/2026/schwachstellenmanagement-in-zeiten-von-ki
+          - paragraph [ref=e142]: Die Zahl veröffentlichter Sicherheitslücken steigt von Jahr zu Jahr. Für Unternehmen wird jedoch nicht die Menge der Meldungen zur Herausforderung, sondern die Fähigkeit, die tatsächlich relevanten Risiken schnell zu erkennen und die richtigen Maßnahmen abzuleiten.
+      - generic [ref=e143]:
+        - link [ref=e144] [cursor=pointer]:
+          - /url: /marken/microsoft-surface/surface-try-and-buy-copilot-plus
+          - img "Surface Try & Buy" [ref=e145]
+        - generic [ref=e146]:
+          - paragraph [ref=e147]: KI-GERÄTE
+          - link "Surface Copilot+ PCs ganz einfach testen." [ref=e149] [cursor=pointer]:
+            - /url: /marken/microsoft-surface/surface-try-and-buy-copilot-plus
+          - paragraph [ref=e152]: Bringt lokale KI einen Mehrwert? Mit unserer Try & Buy Aktion finden Sie es heraus! Wählen Sie einen Surface Copilot+ PC von Microsoft und testen Sie ihn vier Wochen lang. Danach entscheiden Sie, ob Sie das Gerät behalten oder zurücksenden. Jetzt mehr erfahren!
+      - generic [ref=e155]:
+        - paragraph [ref=e158]: PORTFOLIO
+        - heading "Ihr Partner für die digitale Zukunft." [level=1] [ref=e161]
+      - generic [ref=e165]:
+        - generic [ref=e166]:
+          - link [ref=e167] [cursor=pointer]:
+            - /url: /it-loesungen/modern-workplace
+            - img "Cloud Services for a device Icon" [ref=e168]
+          - link "Modern Workplace." [ref=e171] [cursor=pointer]:
+            - /url: /it-loesungen/modern-workplace
+        - paragraph [ref=e175]: "So arbeiten Teams heute: flexibel, vernetzt und effizient."
+      - generic [ref=e177]:
+        - generic [ref=e178]:
+          - link [ref=e179] [cursor=pointer]:
+            - /url: /clouds
+            - img "Cloud Icon" [ref=e180]
+          - link "Cloud." [ref=e183] [cursor=pointer]:
+            - /url: /clouds
+        - paragraph [ref=e187]: "Von Multi Cloud bis Hybrid-Ansatz: Finden Sie die passende Lösung."
+      - generic [ref=e189]:
+        - generic [ref=e190]:
+          - link [ref=e191] [cursor=pointer]:
+            - /url: /it-loesungen/security-loesungen
+            - img "Security Icon" [ref=e192]
+          - link "IT-Security." [ref=e195] [cursor=pointer]:
+            - /url: /it-loesungen/security-loesungen
+        - paragraph [ref=e199]: Effektive Security-Lösungen, die Ihre IT und Ihr Business schützen.
+      - generic [ref=e201]:
+        - generic [ref=e202]:
+          - link [ref=e203] [cursor=pointer]:
+            - /url: /it-services/managed-services
+            - img "Managed Services Icon" [ref=e204]
+          - link "Managed Services." [ref=e207] [cursor=pointer]:
+            - /url: /it-services/managed-services
+        - paragraph [ref=e211]: Der Betrieb Ihrer IT in erfahrenen Händen.
+      - generic [ref=e214]:
+        - paragraph [ref=e217]: SHOP
+        - heading "Entdecken Sie unser aktuelles Angebot." [level=2] [ref=e220]
+      - generic [ref=e223]:
+        - link [ref=e224] [cursor=pointer]:
+          - /url: /deals
+          - 'img "Deals: Shopping Cart and Sale" [ref=e225]'
+        - link "Deals" [ref=e228] [cursor=pointer]:
+          - /url: /deals
+      - generic [ref=e230]:
+        - link [ref=e231] [cursor=pointer]:
+          - /url: /meine-startseite
+          - img "Image of different peripherals such as monitor, laptop, headset and smartphone" [ref=e232]
+        - link "Shop" [ref=e235] [cursor=pointer]:
+          - /url: /meine-startseite
+      - generic [ref=e239]:
+        - paragraph [ref=e242]: PRODUKTE
+        - generic [ref=e243]: "Für Sie empfohlen:"
+      - generic [ref=e250]:
+        - paragraph [ref=e253]: UNTERNEHMEN
+        - heading "Mehr über Bechtle." [level=2] [ref=e256]
+      - generic [ref=e259]:
+        - link [ref=e260] [cursor=pointer]:
+          - /url: /ueber-bechtle/events
+          - img "Events" [ref=e261]
+        - link "Events" [ref=e264] [cursor=pointer]:
+          - /url: /ueber-bechtle/events
+      - generic [ref=e266]:
+        - link [ref=e267] [cursor=pointer]:
+          - /url: /marketing/bechtle-news-service-registrierung
+          - img "Newsletter" [ref=e268]
+        - link "Newsletter" [ref=e271] [cursor=pointer]:
+          - /url: /marketing/bechtle-news-service-registrierung
+      - generic [ref=e273]:
+        - link [ref=e274] [cursor=pointer]:
+          - /url: https://www.bechtle.com/ueber-bechtle/investoren
+          - img "Investor Relations" [ref=e275]
+        - link "Investor Relations" [ref=e278] [cursor=pointer]:
+          - /url: https://www.bechtle.com/ueber-bechtle/investoren
+      - generic [ref=e285]:
+        - generic [ref=e287]:
+          - paragraph [ref=e291]: FACTS AND FIGURES
+          - heading "People business." [level=2] [ref=e294]
+        - generic [ref=e298]:
+          - paragraph [ref=e301]: Über
+          - generic [ref=e302]: "16.000"
+          - paragraph [ref=e308]: Mitarbeitende
+        - generic [ref=e310]:
+          - paragraph [ref=e313]: Menschen aus
+          - generic [ref=e314]: "112"
+          - paragraph [ref=e320]: Nationen
+        - generic [ref=e322]:
+          - paragraph [ref=e325]: Aktuell
+          - generic [ref=e326]: "766"
+          - paragraph [ref=e332]: Azubis und Studierende
+        - generic [ref=e334]:
+          - paragraph [ref=e337]: Über
+          - generic [ref=e338]: "70.000"
+          - paragraph [ref=e344]: Kunden
+        - link "Mehr erfahren" [ref=e350] [cursor=pointer]:
+          - /url: /karriere
+      - generic [ref=e355]:
+        - generic [ref=e357]: Unsere Standorte.
+        - paragraph [ref=e363]:
+          - text: Wir verbinden die Stärke eines internationalen Konzerns mit der Nähe und Flexibilität eines regionalen Dienstleisters und bieten unseren Kunden die gesamte IT-Welt aus einer Hand. Unmittelbar vor Ort, in 14 Ländern Europas und weltweit durch Partner auf allen Kontinenten.
+          - link "Zu den Standorten" [ref=e364] [cursor=pointer]:
+            - /url: /ueber-bechtle/unternehmen/standorte
+      - link [ref=e368] [cursor=pointer]:
+        - /url: /ueber-bechtle/unternehmen/standorte
+        - img "Standorte" [ref=e369]
+      - link [ref=e373] [cursor=pointer]:
+        - /url: /ueber-bechtle/nachhaltigkeit
+        - img "Nachhaltigkeit" [ref=e374]
+      - generic [ref=e377]:
+        - generic [ref=e379]: Nachhaltig vorn.
+        - paragraph [ref=e385]:
+          - text: Mit der Nachhaltigkeitsstrategie 2030 haben wir konkrete ökonomische, ökologische und soziale Ziele definiert, die wir in den vier Handlungsfelder Ethisches Wirtschaften, Umwelt, Menschen und Digitale Zukunft verfolgen.
+          - link "Mehr erfahren" [ref=e386] [cursor=pointer]:
+            - /url: /ueber-bechtle/nachhaltigkeit
+      - generic [ref=e391]:
+        - generic [ref=e393]: Vision.
+        - paragraph [ref=e399]:
+          - text: Visionen treiben Unternehmen an und begeistern Menschen. Sie strahlen, ziehen an, machen Mut und inspirieren. Erst weit entfernter Leitstern, dann greifbar nahes Ziel. Was die Visionen von Bechtle immer auszeichneten, ist der Mut, anspruchsvoll und messbar zu sein.
+          - link "Mehr erfahren" [ref=e401] [cursor=pointer]:
+            - /url: /ueber-bechtle/unternehmen/vision
+      - link [ref=e405] [cursor=pointer]:
+        - /url: /ueber-bechtle/unternehmen/vision
+        - img "Vision 2030" [ref=e406]
+  - contentinfo [ref=e408]:
+    - heading "Fußzeile" [level=2] [ref=e409]
+    - region [ref=e411]:
+      - heading "Markenwelt." [level=3] [ref=e412]
+      - generic [ref=e414]:
+        - link "Zum Adobe Markenshop" [ref=e416] [cursor=pointer]:
+          - /url: /marken/adobe
+        - link "Zum AMD Markenshop" [ref=e418] [cursor=pointer]:
+          - /url: /marken/amd
+        - link "Zum ARTICONA Markenshop" [ref=e420] [cursor=pointer]:
+          - /url: /marken/articona
+        - link "Zum Apple Markenshop" [ref=e422] [cursor=pointer]:
+          - /url: /marken/apple
+        - link "Zum Cisco Markenshop" [ref=e424] [cursor=pointer]:
+          - /url: /marken/cisco
+        - link "Zum Dell Markenshop" [ref=e426] [cursor=pointer]:
+          - /url: /marken/dell
+        - link "Zum HP Markenshop" [ref=e428] [cursor=pointer]:
+          - /url: /marken/hp
+        - link "Zum HPE Markenshop" [ref=e430] [cursor=pointer]:
+          - /url: /marken/hpe
+        - link "Zum Intel Markenshop" [ref=e432] [cursor=pointer]:
+          - /url: /marken/intel
+        - link "Zum Jabra Markenshop" [ref=e434] [cursor=pointer]:
+          - /url: /marken/jabra
+        - link "Zum Lenovo Markenshop" [ref=e436] [cursor=pointer]:
+          - /url: /marken/lenovo
+        - link "Zum Logitech Markenshop" [ref=e438] [cursor=pointer]:
+          - /url: /marken/logitech
+        - link "Zum Microsoft Markenshop" [ref=e440] [cursor=pointer]:
+          - /url: /marken/microsoft
+        - link "Zum Microsoft Surface Markenshop" [ref=e442] [cursor=pointer]:
+          - /url: /marken/microsoft-surface
+        - link "Zum Samsung Markenshop" [ref=e444] [cursor=pointer]:
+          - /url: /marken/samsung
+        - link "Zu allen Marken" [ref=e446] [cursor=pointer]:
+          - /url: /marken
+        - link "Zu den Top Kategorien" [ref=e448] [cursor=pointer]:
+          - /url: /kategorie
+    - generic [ref=e452]:
+      - generic [ref=e453]:
+        - heading "Über Bechtle" [level=3] [ref=e454]
+        - generic [ref=e456]:
+          - link "Unternehmen" [ref=e458] [cursor=pointer]:
+            - /url: /ueber-bechtle/unternehmen
+          - link "Standorte" [ref=e460] [cursor=pointer]:
+            - /url: /ueber-bechtle/unternehmen/standorte
+          - link "Bechtle Gruppe" [ref=e462] [cursor=pointer]:
+            - /url: /ueber-bechtle/unternehmen/unternehmen-der-bechtle-gruppe
+          - link "Karriere" [ref=e464] [cursor=pointer]:
+            - /url: /karriere
+          - link "Presse" [ref=e466] [cursor=pointer]:
+            - /url: /ueber-bechtle/presse
+          - link "Investor Relations" [ref=e468] [cursor=pointer]:
+            - /url: /ueber-bechtle/investoren
+          - link "Events" [ref=e470] [cursor=pointer]:
+            - /url: /ueber-bechtle/events
+      - generic [ref=e471]:
+        - heading "Kundenservice" [level=3] [ref=e472]
+        - generic [ref=e474]:
+          - link "Versand- und Zahlungsinformationen" [ref=e476] [cursor=pointer]:
+            - /url: /versand-und-zahlungsinformationen
+          - link "Hilfecenter" [ref=e478] [cursor=pointer]:
+            - /url: /help-centre
+          - link "Newsletter" [ref=e480] [cursor=pointer]:
+            - /url: /marketing/bechtle-news-service-registrierung
+          - link "Hinweise zur Rücknahme und Entsorgung" [ref=e482] [cursor=pointer]:
+            - /url: /legal/entsorgung-ruecknahme-elektrog-battdg-verpackg
+      - region [ref=e483]:
+        - heading "Social Media" [level=3] [ref=e484]
+        - generic [ref=e486]:
+          - paragraph [ref=e487]:
+            - link [ref=e488] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/bechtle
+              - img "LinkedIn Bechtle" [ref=e489]
+              - text: LinkedIn
+          - paragraph [ref=e490]:
+            - link [ref=e491] [cursor=pointer]:
+              - /url: https://www.xing.com/companies/bechtleag
+              - img "XING Bechtle" [ref=e492]
+              - text: Xing
+          - paragraph [ref=e493]:
+            - link [ref=e494] [cursor=pointer]:
+              - /url: https://www.instagram.com/bechtleag
+              - img "Instagram Bechtle" [ref=e495]
+              - text: Instagram
+          - paragraph [ref=e496]:
+            - link [ref=e497] [cursor=pointer]:
+              - /url: https://www.instagram.com/bechtlekarriere/
+              - img "Instagram Bechtle" [ref=e498]
+              - text: Instagram Karriere
+          - paragraph [ref=e499]:
+            - link [ref=e500] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/BechtleAG
+              - img "YouTube Bechtle" [ref=e501]
+              - text: YouTube
+    - generic [ref=e503]:
+      - generic [ref=e508]:
+        - heading "Unser Angebot gilt ausschließlich für gewerbliche Endkunden und öffentliche Auftraggeber." [level=3] [ref=e509]
+        - paragraph [ref=e511]: Preise in EUR zuzüglich gesetzlicher MwSt.
+      - contentinfo [ref=e512]:
+        - generic [ref=e513]:
+          - generic [ref=e514]:
+            - link "Impressum" [ref=e516] [cursor=pointer]:
+              - /url: /impressum
+            - link "Datenschutz" [ref=e518] [cursor=pointer]:
+              - /url: /privacy-policy
+            - link "AGB" [ref=e520] [cursor=pointer]:
+              - /url: /agb
+            - link "Barrierefreiheit" [ref=e522] [cursor=pointer]:
+              - /url: /accessibility-statement
+          - generic [ref=e523]: "Support-ID: e395913b9d"
+        - generic "Copyright" [ref=e524]: © 2026 Bechtle AG

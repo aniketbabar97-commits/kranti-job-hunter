@@ -1,0 +1,124 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e5]:
+    - link [ref=e6] [cursor=pointer]:
+      - /url: ../applications?l=en
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - link "Jobs" [ref=e9] [cursor=pointer]:
+          - /url: ../en/vacancies
+      - listitem
+      - listitem [ref=e10]:
+        - link "Get Connected" [ref=e11] [cursor=pointer]:
+          - /url: ../get-connected?l=en
+      - listitem
+      - listitem
+    - list [ref=e12]:
+      - listitem
+      - listitem
+      - listitem [ref=e13]:
+        - link "Sign off" [ref=e14] [cursor=pointer]:
+          - /url: ./3c4f9768-aca1-4fbf-ba18-b33105058bd8?1-1.-navigationPanel-userNavRepeater-3-userNavLink&isEditMode=false&isNew=true&l=en
+      - listitem [ref=e15]:
+        - link "English" [ref=e16] [cursor=pointer]:
+          - /url: "#"
+  - generic [ref=e20]:
+    - banner [ref=e21]
+    - generic [ref=e24]:
+      - banner [ref=e25]:
+        - heading [level=1] [ref=e26]:
+          - text: "Application:"
+          - link "Initiativbewerbung" [ref=e27] [cursor=pointer]:
+            - /url: ../job/2876269/Initiativbewerbung?l=en
+      - generic [ref=e122]:
+        - generic [ref=e123]:
+          - heading "Your profile" [level=2] [ref=e124]
+          - generic [ref=e125]:
+            - group "Upload your CV" [ref=e127]:
+              - generic [ref=e128]:
+                - text: Select one option to upload your CV
+                - emphasis
+              - generic [ref=e132]:
+                - text: Your CV is attached (Kranti_Chavan_Lebenslauf_Grohe_Initiativbewerbung-SAP-Commerce-Cloud-Developer.pdf)
+                - link "" [ref=e133] [cursor=pointer]:
+                  - /url: "#"
+                - link "preview" [ref=e135] [cursor=pointer]:
+                  - /url: ./3c4f9768-aca1-4fbf-ba18-b33105058bd8?1-1.-body-applicationForm-cvBorder-cvBorder_body-cv-status-applicationPreviewLink&isEditMode=false&isNew=true&l=en
+            - generic [ref=e136]:
+              - generic:
+                - generic [ref=e137]:
+                  - generic [ref=e138]:
+                    - text: Salutation
+                    - emphasis
+                  - combobox [ref=e140]:
+                    - generic [ref=e141] [cursor=pointer]: Please choose
+                    - generic [ref=e145]:
+                      - textbox "Search options" [ref=e147]
+                      - list
+                - generic [ref=e148]:
+                  - generic [ref=e149]:
+                    - text: Academic title
+                    - emphasis
+                  - combobox [ref=e151]:
+                    - generic [ref=e152] [cursor=pointer]: Choose One
+                    - generic [ref=e156]:
+                      - textbox "Search options" [ref=e158]
+                      - list
+            - generic [ref=e159]:
+              - generic:
+                - generic [ref=e160]:
+                  - generic [ref=e161]:
+                    - text: First name
+                    - emphasis [ref=e162]: "*"
+                  - textbox "First name *" [ref=e164]
+                - generic [ref=e165]:
+                  - generic [ref=e166]:
+                    - text: Last name
+                    - emphasis [ref=e167]: "*"
+                  - textbox "Last name *" [ref=e169]
+            - generic [ref=e170]:
+              - generic [ref=e171]:
+                - text: Email
+                - emphasis [ref=e172]: "*"
+              - textbox "Email *" [ref=e174]
+            - generic [ref=e175]:
+              - generic [ref=e176]:
+                - text: Phone
+                - emphasis
+              - textbox "Phone" [ref=e178]: "+4915750174177"
+            - generic [ref=e179]:
+              - generic [ref=e180]:
+                - text: Cover letter
+                - emphasis
+              - textbox "Cover letter" [ref=e182]:
+                - /placeholder: Type in cover letter or use the upload field "Other attachments"
+            - generic [ref=e183]:
+              - generic [ref=e184]: Other attachments (e.g. certificates)
+              - generic [ref=e187]:
+                - generic [aria-hidden] [ref=e188]: 
+                - generic [ref=e189]:
+                  - generic [aria-hidden] [ref=e190]: 
+                  - text: Drag and drop your files here or browse (max. file size 10 MB)
+                  - button "file upload button" [ref=e192] [cursor=pointer]
+        - generic [ref=e193]:
+          - generic [ref=e195]:
+            - generic [ref=e200]:
+              - generic [ref=e201]: Anti-Robot Verification
+              - button "Click to start verification" [ref=e202] [cursor=pointer]
+            - link "FriendlyCaptcha ⇗" [ref=e204] [cursor=pointer]:
+              - /url: https://friendlycaptcha.com/
+          - generic [ref=e207] [cursor=pointer]:
+            - text: Information regarding privacy can be found here
+            - link "Privacy Policy" [ref=e208]:
+              - /url: ../en/data-security
+            - text: .
+          - generic [ref=e209]:
+            - generic [ref=e210]: "* mandatory field"
+            - button "Submit application" [ref=e211] [cursor=pointer]
+    - contentinfo [ref=e116]:
+      - list [ref=e117]:
+        - listitem [ref=e118]:
+          - link "Imprint" [ref=e119] [cursor=pointer]:
+            - /url: ../en/imprint
+        - listitem [ref=e120]:
+          - link "Privacy Policy" [ref=e121] [cursor=pointer]:
+            - /url: ../en/data-security

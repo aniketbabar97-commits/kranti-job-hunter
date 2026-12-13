@@ -1,0 +1,648 @@
+- generic [active] [ref=f20e1]:
+  - banner [ref=f20e2]:
+    - generic [ref=f20e3]:
+      - generic [ref=f20e4]: schließen
+      - generic [ref=f20e6]:
+        - list [ref=f20e7]:
+          - listitem [ref=f20e8]:
+            - link "Deutsch" [ref=f20e9] [cursor=pointer]:
+              - /url: /de/karriere/stellenboerse.php
+          - listitem [ref=f20e10]:
+            - link "English" [ref=f20e11] [cursor=pointer]:
+              - /url: /en/career/joboffers.php
+          - listitem [ref=f20e12]:
+            - link "Español" [ref=f20e13] [cursor=pointer]:
+              - /url: /es/carrera/joboffers.php
+          - listitem [ref=f20e14]:
+            - link "中文" [ref=f20e15] [cursor=pointer]:
+              - /url: /zh/career/joboffers.php
+        - link "Krones weltweit" [ref=f20e17] [cursor=pointer]:
+          - /url: /de/krones-weltweit.php
+    - generic [ref=f20e18]:
+      - generic [ref=f20e19] [cursor=pointer]: schließen
+      - generic [ref=f20e20]:
+        - generic [ref=f20e21]: Suche
+        - generic [ref=f20e22]:
+          - generic [ref=f20e23]:
+            - searchbox "Ihr Suchbegriff" [ref=f20e24]
+            - button "Submit" [ref=f20e25] [cursor=pointer]
+          - generic:
+            - generic: Suche...
+            - generic: Keine Ergebnisse
+          - list
+          - button "Zur erweiterten Suche" [ref=f20e26] [cursor=pointer]
+    - generic [ref=f20e28]:
+      - link "Krones" [ref=f20e29] [cursor=pointer]:
+        - /url: /de/index.php
+      - link "jobs":
+        - /url: /de/merkliste.php
+      - generic [ref=f20e30] [cursor=pointer]: search
+      - link "search" [ref=f20e31] [cursor=pointer]:
+        - /url: /de/search.php
+      - generic [ref=f20e32] [cursor=pointer]
+  - navigation:
+    - generic: Schließen
+    - generic:
+      - generic:
+        - generic: Zurück
+        - generic:
+          - list:
+            - listitem:
+              - link "Produkte":
+                - /url: /de/produkte.php
+              - generic:
+                - generic:
+                  - generic: Zurück
+                  - link "Produkte":
+                    - /url: /de/produkte.php
+                  - generic:
+                    - list:
+                      - listitem:
+                        - link "Übersicht Produkte":
+                          - /url: /de/produkte/uebersicht-produkte.php
+                      - listitem:
+                        - link "Innovationen":
+                          - /url: /de/produkte/innovationen.php
+                      - listitem:
+                        - link "Prozesstechnik":
+                          - /url: /de/produkte/anlagen-fuer-prozesstechnik.php
+                      - listitem:
+                        - link "Abfüll- und Verpackungstechnik":
+                          - /url: /de/produkte/abfuell-und-verpackungslinien.php
+                      - listitem:
+                        - link "Intralogistik":
+                          - /url: /de/produkte/intralogistik.php
+                      - listitem:
+                        - link "Kunststoff-Recycling":
+                          - /url: /de/produkte/kunststoff-recycling.php
+                      - listitem:
+                        - link "Lifecycle Service":
+                          - /url: /de/produkte/lifecycle-service.php
+                      - listitem:
+                        - link "Digital Services":
+                          - /url: /de/produkte/digital-services.php
+                      - listitem:
+                        - link "Gesamtlösungen":
+                          - /url: /de/produkte/gesamtloesungen.php
+                      - listitem:
+                        - link "Virtueller Showroom":
+                          - /url: /de/produkte/der-virtuelle-krones-showroom.php
+            - listitem:
+              - link "Unternehmen":
+                - /url: /de/unternehmen.php
+              - generic:
+                - generic:
+                  - generic: Zurück
+                  - link "Unternehmen":
+                    - /url: /de/unternehmen.php
+                  - generic:
+                    - list:
+                      - listitem:
+                        - link "Über uns":
+                          - /url: /de/unternehmen/ueber-uns.php
+                      - listitem:
+                        - link "Tochtergesellschaften":
+                          - /url: /de/unternehmen/tochtergesellschaften.php
+                      - listitem:
+                        - link "Investor Relations":
+                          - /url: /de/unternehmen/investor-relations.php
+                      - listitem:
+                        - link "Nachhaltigkeit":
+                          - /url: /de/unternehmen/nachhaltigkeit.php
+                      - listitem:
+                        - link "Compliance":
+                          - /url: /de/unternehmen/compliance.php
+                      - listitem:
+                        - link "Presse":
+                          - /url: /de/unternehmen/presse.php
+                      - listitem:
+                        - link "Lieferanten":
+                          - /url: /de/unternehmen/lieferanten.php
+            - listitem:
+              - link "Karriere":
+                - /url: /de/karriere.php
+              - generic:
+                - generic:
+                  - generic: Zurück
+                  - link "Karriere":
+                    - /url: /de/karriere.php
+                  - generic:
+                    - list:
+                      - listitem:
+                        - link "Übersicht Karriere":
+                          - /url: /de/karriere/uebersicht-karriere.php
+                      - listitem:
+                        - link "Krones als Arbeitgeber":
+                          - /url: /de/karriere/krones-als-arbeitgeber.php
+                      - listitem:
+                        - link "Jobs":
+                          - /url: /de/karriere/jobs.php
+                        - generic:
+                          - generic:
+                            - generic: Zurück
+                            - link "Jobs":
+                              - /url: /de/karriere/jobs.php
+                            - generic:
+                              - list:
+                                - listitem:
+                                  - link "Jobs Deutschland":
+                                    - /url: /de/karriere/stellenboerse.php
+                                - listitem:
+                                  - link "Jobs USA und Kanada":
+                                    - /url: /de/karriere/jobs-usa-und-kanada.php
+                                - listitem:
+                                  - link "Jobs weitere Standorte":
+                                    - /url: /de/karriere/jobs-weitere-standorte.php
+                      - listitem:
+                        - link "Einstiegsmöglichkeiten":
+                          - /url: /de/karriere/einstiegsmoeglichkeiten.php
+                        - generic:
+                          - generic:
+                            - generic: Zurück
+                            - link "Einstiegsmöglichkeiten":
+                              - /url: /de/karriere/einstiegsmoeglichkeiten.php
+                            - generic:
+                              - list:
+                                - listitem:
+                                  - link "Berufserfahrene":
+                                    - /url: /de/karriere/berufserfahrene.php
+                                - listitem:
+                                  - link "Studierende und Absolventen":
+                                    - /url: /de/karriere/studenten.php
+                                - listitem:
+                                  - link "Schülerinnen und Schüler":
+                                    - /url: /de/karriere/schueler.php
+                      - listitem:
+                        - link "Ausgewählte Berufsfelder":
+                          - /url: /de/karriere/featured-areas.php
+                        - generic:
+                          - generic:
+                            - generic: Zurück
+                            - link "Ausgewählte Berufsfelder":
+                              - /url: /de/karriere/featured-areas.php
+                            - generic:
+                              - list:
+                                - listitem:
+                                  - link "Service":
+                                    - /url: /de/karriere/service.php
+                                - listitem:
+                                  - link "Engineering":
+                                    - /url: /de/karriere/engineering.php
+                                - listitem:
+                                  - link "Produktion":
+                                    - /url: /de/karriere/produktion.php
+                                - listitem:
+                                  - link "Krones.digital":
+                                    - /url: /de/karriere/krones.digital.php
+                      - listitem:
+                        - link "Häufig gestellte Fragen":
+                          - /url: /de/karriere/haeufig-gestellte-fragen.php
+            - listitem:
+              - link "Standorte weltweit":
+                - /url: /de/standorte-weltweit.php
+              - generic:
+                - generic:
+                  - generic: Zurück
+                  - link "Standorte weltweit":
+                    - /url: /de/standorte-weltweit.php
+                  - generic:
+                    - list:
+                      - listitem:
+                        - link "Afrika":
+                          - /url: /de/afrika.php
+                      - listitem:
+                        - link "Asien":
+                          - /url: /de/asien.php
+                      - listitem:
+                        - link "Europa":
+                          - /url: /de/europa.php
+                      - listitem:
+                        - link "Nordamerika":
+                          - /url: /de/nordamerika.php
+                      - listitem:
+                        - link "Ozeanien":
+                          - /url: /de/ozeanien.php
+                      - listitem:
+                        - link "Südamerika":
+                          - /url: /de/suedamerika.php
+            - listitem:
+              - link "Kontakt":
+                - /url: /de/kontakt.php
+            - listitem:
+              - link "75 Jahre":
+                - /url: /de/75-jahre.php
+  - generic [ref=f20e35]:
+    - generic [ref=f20e41]:
+      - generic [ref=f20e42]: "#BePartofKrones"
+      - generic [ref=f20e43]: MIT KRONES GEHÖRE ICH ZU EINEM STARKEN TEAM.
+    - generic [ref=f20e45]:
+      - generic [ref=f20e46]:
+        - generic [ref=f20e47] [cursor=pointer]: Du suchst ...
+        - combobox "Du suchst ..." [ref=f20e49]
+      - generic [ref=f20e50]:
+        - generic [ref=f20e51] [cursor=pointer]: In welchem ...
+        - combobox "In welchem ..." [ref=f20e53]
+      - generic [ref=f20e54]:
+        - generic [ref=f20e55] [cursor=pointer]: An welchem ...
+        - combobox "An welchem ..." [ref=f20e57]
+      - button "Stellen suchen" [ref=f20e60] [cursor=pointer]
+  - generic [ref=f20e63]:
+    - generic [ref=f20e64]:
+      - link "Zurück" [ref=f20e65] [cursor=pointer]:
+        - /url: /de/karriere/jobs.php
+      - generic:
+        - list
+    - generic [ref=f20e66]:
+      - text: Diese Seite teilen
+      - list [ref=f20e67]:
+        - listitem [ref=f20e68]:
+          - link [ref=f20e69] [cursor=pointer]:
+            - /url: mailto:?subject=Jobs Deutschland - Krones&body=https://www.krones.com/de/karriere/stellenboerse.php
+        - listitem [ref=f20e70]:
+          - link [ref=f20e71] [cursor=pointer]:
+            - /url: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.krones.com%2Fde%2Fkarriere%2Fstellenboerse.php
+        - listitem [ref=f20e72]:
+          - link [ref=f20e73] [cursor=pointer]:
+            - /url: https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.krones.com%2Fde%2Fkarriere%2Fstellenboerse.php&text=Jobs Deutschland
+        - listitem [ref=f20e74]:
+          - link [ref=f20e75] [cursor=pointer]:
+            - /url: https://www.xing.com/spi/shares/new?url=https%3A%2F%2Fwww.krones.com%2Fde%2Fkarriere%2Fstellenboerse.php
+        - listitem [ref=f20e76]:
+          - link [ref=f20e77] [cursor=pointer]:
+            - /url: https://www.linkedin.com/shareArticle?url=https%3A%2F%2Fwww.krones.com%2Fde%2Fkarriere%2Fstellenboerse.php
+    - link "Seite hochscrollen" [ref=f20e78] [cursor=pointer]:
+      - /url: "#to-top"
+  - generic [ref=f20e79]:
+    - generic [ref=f20e80]:
+      - generic [ref=f20e83]:
+        - heading "253 Stellenangebot(e)" [level=2] [ref=f20e85]
+        - combobox "Einstieg als" [ref=f20e88]
+        - combobox "Bereich" [ref=f20e91]
+        - link "› Zurücksetzen" [ref=f20e94] [cursor=pointer]:
+          - /url: /de/karriere/stellenboerse.php
+      - generic [ref=f20e96]:
+        - generic [ref=f20e97]:
+          - link "Job vom 07. Oktober 2026 Abschlussarbeit (m/w/d)* Robotergestützte automatische Aufnahme, Positionierung und Befestigung an industriellen Abfüllventilen – Konzeptentwicklung und Laborvalidierung Bereich Forschung / Entwicklung Unternehmen Krones AG Standort Neutraubling (bei Regensburg), Deutschland" [ref=f20e99] [cursor=pointer]:
+            - /url: /de/karriere/job-detail.php?job=72185
+            - generic [ref=f20e100]:
+              - text: Job vom 07. Oktober 2026
+              - generic [ref=f20e101]: Abschlussarbeit (m/w/d)* Robotergestützte automatische Aufnahme, Positionierung und Befestigung an industriellen Abfüllventilen – Konzeptentwicklung und Laborvalidierung
+            - generic [ref=f20e104]:
+              - text: Bereich
+              - generic [ref=f20e105]: Forschung / Entwicklung
+            - generic [ref=f20e106]:
+              - text: Unternehmen
+              - generic [ref=f20e107]: Krones AG
+            - generic [ref=f20e108]:
+              - text: Standort
+              - generic [ref=f20e109]: Neutraubling (bei Regensburg), Deutschland
+          - link "Job vom 01. September 2026 Abschlussarbeit (m/w/d)* im Bereich Entwicklung Verfahrenstechnik Bereich Prozesstechnik / Verfahrenstechnik Unternehmen Krones AG Standort Neutraubling (bei Regensburg), Deutschland" [ref=f20e111] [cursor=pointer]:
+            - /url: /de/karriere/job-detail.php?job=821
+            - generic [ref=f20e112]:
+              - text: Job vom 01. September 2026
+              - generic [ref=f20e113]: Abschlussarbeit (m/w/d)* im Bereich Entwicklung Verfahrenstechnik
+            - generic [ref=f20e116]:
+              - text: Bereich
+              - generic [ref=f20e117]: Prozesstechnik / Verfahrenstechnik
+            - generic [ref=f20e118]:
+              - text: Unternehmen
+              - generic [ref=f20e119]: Krones AG
+            - generic [ref=f20e120]:
+              - text: Standort
+              - generic [ref=f20e121]: Neutraubling (bei Regensburg), Deutschland
+          - link "Job vom 01. September 2026 Abschlussarbeit (m/w/d)* im Bereich Materialwissenschaft Bereich Forschung / Entwicklung, Prozesstechnik / Verfahrenstechnik Unternehmen Krones AG Standort Neutraubling (bei Regensburg), Deutschland" [ref=f20e123] [cursor=pointer]:
+            - /url: /de/karriere/job-detail.php?job=71166
+            - generic [ref=f20e124]:
+              - text: Job vom 01. September 2026
+              - generic [ref=f20e125]: Abschlussarbeit (m/w/d)* im Bereich Materialwissenschaft
+            - generic [ref=f20e128]:
+              - text: Bereich
+              - generic [ref=f20e129]: Forschung / Entwicklung, Prozesstechnik / Verfahrenstechnik
+            - generic [ref=f20e130]:
+              - text: Unternehmen
+              - generic [ref=f20e131]: Krones AG
+            - generic [ref=f20e132]:
+              - text: Standort
+              - generic [ref=f20e133]: Neutraubling (bei Regensburg), Deutschland
+          - link "Job vom 22. September 2026 Ampco Pumps - Anwendungstechniker (m/w/d)* Bereich Service / Kundendienst / Lifecycle Service / Akademie, Vertrieb Unternehmen Ampco Pumps GmbH Standort Herxheim bei Landau (Pfalz), Deutschland" [ref=f20e135] [cursor=pointer]:
+            - /url: /de/karriere/job-detail.php?job=72140
+            - generic [ref=f20e136]:
+              - text: Job vom 22. September 2026
+              - generic [ref=f20e137]: Ampco Pumps - Anwendungstechniker (m/w/d)*
+            - generic [ref=f20e140]:
+              - text: Bereich
+              - generic [ref=f20e141]: Service / Kundendienst / Lifecycle Service / Akademie, Vertrieb
+            - generic [ref=f20e142]:
+              - text: Unternehmen
+              - generic [ref=f20e143]: Ampco Pumps GmbH
+            - generic [ref=f20e144]:
+              - text: Standort
+              - generic [ref=f20e145]: Herxheim bei Landau (Pfalz), Deutschland
+          - 'link "Job vom 01. Mai 2026 Ausbildung zum Anlagenmechaniker (m/w/d)* (Beginn: 01.09.2027) Bereich Ausbildung Unternehmen Krones AG Standort Neutraubling (bei Regensburg), Deutschland" [ref=f20e147] [cursor=pointer]':
+            - /url: /de/karriere/job-detail.php?job=71566
+            - generic [ref=f20e148]:
+              - text: Job vom 01. Mai 2026
+              - generic [ref=f20e149]: "Ausbildung zum Anlagenmechaniker (m/w/d)* (Beginn: 01.09.2027)"
+            - generic [ref=f20e152]:
+              - text: Bereich
+              - generic [ref=f20e153]: Ausbildung
+            - generic [ref=f20e154]:
+              - text: Unternehmen
+              - generic [ref=f20e155]: Krones AG
+            - generic [ref=f20e156]:
+              - text: Standort
+              - generic [ref=f20e157]: Neutraubling (bei Regensburg), Deutschland
+          - 'link "Job vom 01. Mai 2026 Ausbildung zum Elektroniker (m/w/d)* (Beginn: 01.09.2027) Bereich Ausbildung Unternehmen Krones AG Standort Neutraubling (bei Regensburg), Deutschland" [ref=f20e159] [cursor=pointer]':
+            - /url: /de/karriere/job-detail.php?job=71565
+            - generic [ref=f20e160]:
+              - text: Job vom 01. Mai 2026
+              - generic [ref=f20e161]: "Ausbildung zum Elektroniker (m/w/d)* (Beginn: 01.09.2027)"
+            - generic [ref=f20e164]:
+              - text: Bereich
+              - generic [ref=f20e165]: Ausbildung
+            - generic [ref=f20e166]:
+              - text: Unternehmen
+              - generic [ref=f20e167]: Krones AG
+            - generic [ref=f20e168]:
+              - text: Standort
+              - generic [ref=f20e169]: Neutraubling (bei Regensburg), Deutschland
+          - 'link "Job vom 17. März 2026 Ausbildung zum Elektroniker (m/w/d)* (Beginn: 01.09.2027) Bereich Ausbildung Unternehmen Krones AG Standort Raubling, Deutschland, Rosenheim, Deutschland" [ref=f20e171] [cursor=pointer]':
+            - /url: /de/karriere/job-detail.php?job=71489
+            - generic [ref=f20e172]:
+              - text: Job vom 17. März 2026
+              - generic [ref=f20e173]: "Ausbildung zum Elektroniker (m/w/d)* (Beginn: 01.09.2027)"
+            - generic [ref=f20e176]:
+              - text: Bereich
+              - generic [ref=f20e177]: Ausbildung
+            - generic [ref=f20e178]:
+              - text: Unternehmen
+              - generic [ref=f20e179]: Krones AG
+            - generic [ref=f20e180]:
+              - text: Standort
+              - generic [ref=f20e181]: Raubling, Deutschland, Rosenheim, Deutschland
+          - link "Job vom 01. Mai 2026 Ausbildung zum Elektroniker (m/w/d)* im weltweiten Außendienst (Profil 21) Bereich Ausbildung Unternehmen Krones AG Standort Neutraubling (bei Regensburg), Deutschland" [ref=f20e183] [cursor=pointer]:
+            - /url: /de/karriere/job-detail.php?job=71525
+            - generic [ref=f20e184]:
+              - text: Job vom 01. Mai 2026
+              - generic [ref=f20e185]: Ausbildung zum Elektroniker (m/w/d)* im weltweiten Außendienst (Profil 21)
+            - generic [ref=f20e188]:
+              - text: Bereich
+              - generic [ref=f20e189]: Ausbildung
+            - generic [ref=f20e190]:
+              - text: Unternehmen
+              - generic [ref=f20e191]: Krones AG
+            - generic [ref=f20e192]:
+              - text: Standort
+              - generic [ref=f20e193]: Neutraubling (bei Regensburg), Deutschland
+          - 'link "Job vom 15. September 2026 Ausbildung zum Elektroniker für Betriebstechnik (m/w/d)* (Beginn: 01.09.2027) Bereich Ausbildung Unternehmen System Logistics GmbH Standort Wackersdorf, Deutschland" [ref=f20e195] [cursor=pointer]':
+            - /url: /de/karriere/job-detail.php?job=72119
+            - generic [ref=f20e196]:
+              - text: Job vom 15. September 2026
+              - generic [ref=f20e197]: "Ausbildung zum Elektroniker für Betriebstechnik (m/w/d)* (Beginn: 01.09.2027)"
+            - generic [ref=f20e200]:
+              - text: Bereich
+              - generic [ref=f20e201]: Ausbildung
+            - generic [ref=f20e202]:
+              - text: Unternehmen
+              - generic [ref=f20e203]: System Logistics GmbH
+            - generic [ref=f20e204]:
+              - text: Standort
+              - generic [ref=f20e205]: Wackersdorf, Deutschland
+        - button "weitere Elemente laden" [ref=f20e208] [cursor=pointer]
+    - generic [ref=f20e210]:
+      - generic [ref=f20e211] [cursor=pointer]: close
+      - generic [ref=f20e212]:
+        - generic [ref=f20e213]: Konfigurieren Sie sich jetzt ein unverbindliches Angebot in unserem Krones.shop.
+        - generic [ref=f20e214] [cursor=pointer]: Angebot konfigurieren
+  - generic [ref=f20e221]:
+    - generic [ref=f20e222]: "#BePartofKrones"
+    - generic [ref=f20e223]: MIT KRONES ÜBERTREFFE ICH MICH SELBST.
+    - link "Jobs im Krones Service" [ref=f20e225] [cursor=pointer]:
+      - /url: /de/karriere.php
+  - contentinfo [ref=f20e226]:
+    - generic [ref=f20e229]:
+      - img "Solutions beyond tomorrow" [ref=f20e231]
+      - list [ref=f20e234]:
+        - listitem [ref=f20e235]:
+          - link [ref=f20e236] [cursor=pointer]:
+            - /url: https://www.facebook.com/kronesag
+        - listitem [ref=f20e237]:
+          - link [ref=f20e238] [cursor=pointer]:
+            - /url: https://twitter.com/kronesag
+        - listitem [ref=f20e239]:
+          - link [ref=f20e240] [cursor=pointer]:
+            - /url: https://www.instagram.com/kronesag/
+        - listitem [ref=f20e241]:
+          - link [ref=f20e242] [cursor=pointer]:
+            - /url: https://www.xing.com/companies/kronesag
+        - listitem [ref=f20e243]:
+          - link [ref=f20e244] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/krones-ag
+        - listitem [ref=f20e245]:
+          - link [ref=f20e246] [cursor=pointer]:
+            - /url: https://www.youtube.com/user/kronestv
+    - generic [ref=f20e247]:
+      - generic [ref=f20e248]:
+        - generic [ref=f20e249]:
+          - generic [ref=f20e250]:
+            - generic [ref=f20e253]:
+              - generic [ref=f20e254]: Krones Solutions
+              - list [ref=f20e255]:
+                - listitem [ref=f20e256]:
+                  - generic [ref=f20e257] [cursor=pointer]: Prozesstechnik
+                  - generic:
+                    - list:
+                      - listitem:
+                        - link "Krones":
+                          - /url: https://www.krones.com/de/produkte/gesamtloesungen/anlagen-fuer-prozesstechnik.php
+                      - listitem:
+                        - link "Steinecker":
+                          - /url: https://www.steinecker.com/de/index.php
+                      - listitem:
+                        - link "Evoguard":
+                          - /url: https://www.evoguard.com/de/
+                      - listitem:
+                        - link "Ampco Pumps":
+                          - /url: https://www.ampcopumps.com/de/
+                      - listitem:
+                        - link "HST":
+                          - /url: https://www.hst-homogenizers.com/de/
+                      - listitem:
+                        - link "Milkron":
+                          - /url: https://www.milkron.com/de/
+                      - listitem:
+                        - link "Krones Izumi":
+                          - /url: https://www.krones-izumi.com/en/
+                      - listitem:
+                        - link "Javlyn Process Systems":
+                          - /url: https://www.javlyn.com/en/
+                      - listitem:
+                        - link "Perfinox":
+                          - /url: https://www.perfinox.pt
+                      - listitem:
+                        - link "Krones Process Group North America":
+                          - /url: https://www.krones.com/de/unternehmen/krones-process-group-north-america.php
+                      - listitem:
+                        - link "Krones Processing India Private Limited":
+                          - /url: https://india.krones-processing.com
+                - listitem [ref=f20e260]:
+                  - generic [ref=f20e261] [cursor=pointer]: Abfüll- und Verpackungstechnik
+                  - generic:
+                    - list:
+                      - listitem:
+                        - link "Krones":
+                          - /url: https://www.krones.com/de/produkte/gesamtloesungen/abfuell-und-verpackungslinien.php
+                      - listitem:
+                        - link "Kosme":
+                          - /url: https://www.kosme.com/en/
+                      - listitem:
+                        - link "Konplan":
+                          - /url: https://konplan.cz
+                      - listitem:
+                        - link "Gernep":
+                          - /url: https://www.gernep.de
+                      - listitem:
+                        - link "Netstal":
+                          - /url: https://www.netstal.com
+                      - listitem:
+                        - link "MHT":
+                          - /url: https://www.mht-ag.de
+                      - listitem:
+                        - link "R+D Custom Automation":
+                          - /url: https://rdcustomautomation.com
+                - listitem [ref=f20e264]:
+                  - generic [ref=f20e265] [cursor=pointer]: Intralogistik
+                  - generic:
+                    - list:
+                      - listitem:
+                        - link "Krones":
+                          - /url: https://www.krones.com/de/produkte/gesamtloesungen/intralogistik-gesamtloesungen.php
+                      - listitem:
+                        - link "System Logistics":
+                          - /url: https://www.systemlogistics.com
+                - listitem [ref=f20e268]:
+                  - generic [ref=f20e269] [cursor=pointer]: Kunststoff-Recycling
+                  - generic:
+                    - list:
+                      - listitem:
+                        - link "Krones Recycling":
+                          - /url: https://www.krones.com/de/produkte/kunststoff-recycling.php
+                - listitem [ref=f20e272]:
+                  - generic [ref=f20e273] [cursor=pointer]: Lifecycle Service
+                  - generic:
+                    - list:
+                      - listitem:
+                        - link "Krones":
+                          - /url: https://www.krones.com/de/produkte/lifecycle-service.php
+                      - listitem:
+                        - link "KIC Krones":
+                          - /url: https://www.kic-krones.com/de/
+                      - listitem:
+                        - link "ecomac":
+                          - /url: https://ecomac.de/de/index.php
+                      - listitem:
+                        - link "Krones Service Europe":
+                          - /url: https://www.krones.com/de/unternehmen/krones-service-europe-gmbh.php
+                - listitem [ref=f20e276]:
+                  - generic [ref=f20e277] [cursor=pointer]: Digital Services
+                  - generic:
+                    - list:
+                      - listitem:
+                        - link "Krones":
+                          - /url: https://www.krones.com/de/produkte/innovationen/digitalisierung-bei-krones.php
+                      - listitem:
+                        - link "Syskron":
+                          - /url: https://www.krones.com/de/unternehmen/ueber-uns/syskron-gmbh.php
+                      - listitem:
+                        - link "Process and Data Automation":
+                          - /url: https://www.processanddata.com/
+            - generic [ref=f20e280]:
+              - generic [ref=f20e281]: Sprache
+              - list [ref=f20e282]:
+                - listitem [ref=f20e283]:
+                  - link "Deutsch" [ref=f20e284] [cursor=pointer]:
+                    - /url: /de/karriere/stellenboerse.php
+                  - text: "|"
+                - listitem [ref=f20e286]:
+                  - link "English" [ref=f20e287] [cursor=pointer]:
+                    - /url: /en/career/joboffers.php
+                  - text: "|"
+                - listitem [ref=f20e289]:
+                  - link "Español" [ref=f20e290] [cursor=pointer]:
+                    - /url: /es/carrera/joboffers.php
+                  - text: "|"
+                - listitem [ref=f20e292]:
+                  - link "中文" [ref=f20e293] [cursor=pointer]:
+                    - /url: /zh/career/joboffers.php
+          - generic [ref=f20e295]:
+            - generic [ref=f20e296]:
+              - generic [ref=f20e298]:
+                - generic [ref=f20e299]: Menü
+                - list [ref=f20e300]:
+                  - listitem [ref=f20e301]:
+                    - link "Startseite" [ref=f20e302] [cursor=pointer]:
+                      - /url: /de/index.php
+                  - listitem [ref=f20e303]:
+                    - link "Produkte" [ref=f20e304] [cursor=pointer]:
+                      - /url: /de/produkte.php
+                  - listitem [ref=f20e305]:
+                    - link "Unternehmen" [ref=f20e306] [cursor=pointer]:
+                      - /url: /de/unternehmen.php
+                  - listitem [ref=f20e307]:
+                    - link "Karriere" [ref=f20e308] [cursor=pointer]:
+                      - /url: /de/karriere.php
+                  - listitem [ref=f20e309]:
+                    - link "Kontakt" [ref=f20e310] [cursor=pointer]:
+                      - /url: /de/kontakt.php
+                  - listitem [ref=f20e311]:
+                    - link "Standorte weltweit" [ref=f20e312] [cursor=pointer]:
+                      - /url: /de/standorte-weltweit.php
+              - generic [ref=f20e314]:
+                - generic [ref=f20e315]: Krones Specials
+                - list [ref=f20e316]:
+                  - listitem [ref=f20e317]:
+                    - link "Krones magazine" [ref=f20e318] [cursor=pointer]:
+                      - /url: /de/unternehmen/presse/krones-magazine.php
+                  - listitem [ref=f20e319]:
+                    - 'link "Newsblog: Klimaschutz und Nachhaltigkeit" [ref=f20e320] [cursor=pointer]':
+                      - /url: /de/unternehmen/verantwortung/newsblog.php
+                  - listitem [ref=f20e321]:
+                    - link "Event-Blog 2026" [ref=f20e322] [cursor=pointer]:
+                      - /url: /de/unternehmen/presse/magazine/event/event-blog-2026.php
+              - generic [ref=f20e324]:
+                - generic [ref=f20e325]: Digital Services
+                - list [ref=f20e326]:
+                  - listitem [ref=f20e327]:
+                    - link "Krones.world" [ref=f20e328] [cursor=pointer]:
+                      - /url: https://krones.world
+            - generic [ref=f20e332]:
+              - heading "Newsletter bestellen" [level=4] [ref=f20e333]
+              - link "Jetzt anmelden" [ref=f20e336] [cursor=pointer]:
+                - /url: /de/unternehmen/presse/newsletter-anmeldung.php
+        - text: "| | |"
+      - generic [ref=f20e339]:
+        - generic [ref=f20e340]: © Krones AG 2026
+        - list [ref=f20e342]:
+          - listitem [ref=f20e343]:
+            - link "Impressum" [ref=f20e344] [cursor=pointer]:
+              - /url: /de/impressum.php
+          - listitem [ref=f20e345]:
+            - link "Datenschutz" [ref=f20e346] [cursor=pointer]:
+              - /url: /de/datenschutz.php
+          - listitem [ref=f20e347]:
+            - link "Cookies" [ref=f20e348] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f20e349]:
+            - link "Nutzungsbedingungen" [ref=f20e350] [cursor=pointer]:
+              - /url: /de/nutzungsbedingungen.php
+          - listitem [ref=f20e351]:
+            - link "UK Modern Slavery Act" [ref=f20e352] [cursor=pointer]:
+              - /url: /de/uk-modern-slavery-act.php
+          - listitem [ref=f20e353]:
+            - link "Security Advisories" [ref=f20e354] [cursor=pointer]:
+              - /url: /de/security-advisories.php
+          - listitem [ref=f20e355]:
+            - link "Integrity Meldesystem" [ref=f20e356] [cursor=pointer]:
+              - /url: /de/integrity.php
+  - link "Seite hochscrollen":
+    - /url: "#to-top"

@@ -1,0 +1,300 @@
+- generic [active] [ref=f3e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=f3e2] [cursor=pointer]
+      - link "Accessibility help" [ref=f3e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+  - generic [ref=f3e8]:
+    - search [ref=f3e9]:
+      - generic [ref=f3e11]:
+        - link "Go to Google Home" [ref=f3e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQPHoECAYQBA
+        - generic [ref=f3e22]:
+          - combobox "Search" [ref=f3e24]: Festo Karriere Initiativbewerbung Festo Karriere Initiativbewerbung
+          - generic [ref=f3e25]:
+            - button "Clear" [ref=f3e29] [cursor=pointer]
+            - generic [ref=f3e34]:
+              - button "Search by voice" [ref=f3e37] [cursor=pointer]
+              - button "Search by image" [ref=f3e42] [cursor=pointer]
+    - generic [ref=f3e45]:
+      - button "Settings" [ref=f3e47] [cursor=pointer]
+      - button "Share" [ref=f3e52] [cursor=pointer]
+      - generic [ref=f3e58]:
+        - button "Google apps" [ref=f3e60] [cursor=pointer]
+        - link "Sign in" [ref=f3e65] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3DFesto%2BKarriere%2BInitiativbewerbung&ec=futura_srp_og_si_72236_p
+  - generic [ref=f3e67]:
+    - navigation [ref=f3e73]:
+      - generic [ref=f3e79]:
+        - list [ref=f3e80]:
+          - listitem [ref=f3e81]:
+            - link "AI Mode" [ref=f3e84] [cursor=pointer]:
+              - /url: /search?q=Festo+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&udm=50&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2no1YAFtlsByIZaJlK7yr6gIQnNXX16KI5TUYfGThGd0K097pW4Dj3_IIWo33KfHmQNYkgS9X-wU_4gmVK1qshAi-7vKgupr4bF6yF9ZXgFrTHMujoju_kSF4psc2eH9LjSdRmlgSgIeaXw33ZrOYurmmxhGaA&vsint=&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ2J8OegQIFxAD
+          - listitem [ref=f3e88]:
+            - link "All" [disabled] [ref=f3e89]
+          - listitem [ref=f3e92]:
+            - link "Images" [ref=f3e93] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2no1YAFtlsByIZaJlK7yr6gIQnNXX16KI5TUYfGThGd0K097pW4Dj3_IIWo33KfHmQNYkgS9X-wU_4gmVK1qshAi-7vKgupr4bF6yF9ZXgFrTHMujoju_kSF4psc2eH9LjSdRmlgSgIeaXw33ZrOYurmmxhGaA&q=Festo+Karriere+Initiativbewerbung&sa=X&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQtKgLegQIGhAB
+          - listitem [ref=f3e96]:
+            - link "Videos" [ref=f3e97] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&udm=vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2no1YAFtlsByIZaJlK7yr6gIQnNXX16KI5TUYfGThGd0K097pW4Dj3_IIWo33KfHmQNYkgS9X-wU_4gmVK1qshAi-7vKgupr4bF6yF9ZXgFrTHMujoju_kSF4psc2eH9LjSdRmlgSgIeaXw33ZrOYurmmxhGaA&q=Festo+Karriere+Initiativbewerbung&sa=X&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQtKgLegQIHhAB
+          - listitem [ref=f3e100]:
+            - link "Shopping" [ref=f3e101] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&udm=28&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2no1YAFtlsByIZaJlK7yr6gIQnNXX16KI5TUYfGThGd0K097pW4Dj3_IIWo33KfHmQNYkgS9X-wU_4gmVK1qshAi-7vKgupr4bF6yF9ZXgFrTHMujoju_kSF4psc2eH9LjSdRmlgSgIeaXw33ZrOYurmmxhGaA&q=Festo+Karriere+Initiativbewerbung&ved=1t:220175&ictx=111
+          - listitem [ref=f3e104]:
+            - link "Short videos" [ref=f3e105] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&udm=short_vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2no1YAFtlsByIZaJlK7yr6gIQnNXX16KI5TUYfGThGd0K097pW4Dj3_IIWo33KfHmQNYkgS9X-wU_4gmVK1qshAi-7vKgupr4bF6yF9ZXgFrTHMujoju_kSF4psc2eH9LjSdRmlgSgIeaXw33ZrOYurmmxhGaA&q=Festo+Karriere+Initiativbewerbung&sa=X&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQs6gLegQIHBAB
+          - listitem [ref=f3e108]:
+            - link "News" [ref=f3e109] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&q=Festo+Karriere+Initiativbewerbung&tbm=nws&source=lnms&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2no1YAFtlsByIZaJlK7yr6gIQnNXX16KI5TUYfGThGd0K097pW4Dj3_IIWo33KfHmQNYkgS9X-wU_4gmVK1qshAi-7vKgupr4bF6yF9ZXgFrTHMujoju_kSF4psc2eH9LjSdRmlgSgIeaXw33ZrOYurmmxhGaA&sa=X&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ0pQJegQIGxAB
+          - listitem [ref=f3e112]:
+            - button [ref=f3e113] [cursor=pointer]:
+              - generic "More filters" [ref=f3e114]: More
+        - button "Tools" [ref=f3e121] [cursor=pointer]
+    - heading "Search Results" [level=1] [ref=f3e129]
+    - main [ref=f3e135]:
+      - generic [ref=f3e139]:
+        - generic [ref=f3e142]:
+          - heading "Web results" [level=2] [ref=f3e143]
+          - generic [ref=f3e144]:
+            - generic [ref=f3e147]:
+              - link "Jobs and careers at Festo | Festo IN Festo https://www.festo.com › careers-id_3685" [ref=f3e149] [cursor=pointer]:
+                - /url: /goto?url=CAESaAHrOzAVsLCzxT8B4ZHKfGzxq_n4JV0mKZJNPPun-kU5UuwP-7T_JSDOAiSJ4l7xGU1C41iRA0RMSUGHOyNwH_H6KKWyflwHna8qB-qv9UBWx--HKnZiTxGV2jc9TOZnICMrprMycJIp
+                - heading "Jobs and careers at Festo | Festo IN" [level=3] [ref=f3e150]
+                - generic [ref=f3e156]:
+                  - generic [ref=f3e157]: Festo
+                  - generic [ref=f3e159]: https://www.festo.com › careers-id_3685
+              - button "About this result" [ref=f3e165] [cursor=pointer]
+            - generic [ref=f3e172]:
+              - text: Find out what it&#39;s like to work at Festo and see our
+              - emphasis [ref=f3e173]: current vacancies and career opportunities
+              - text: . Vacancies and applications Apply now
+            - generic [ref=f3e175]:
+              - text: "Missing: Initiativbewerbung ‎| Show results with:"
+              - link "Initiativbewerbung" [ref=f3e176] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&q=Festo+Karriere+%22Initiativbewerbung%22&sa=X&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ5t4CegQIEBAB
+        - generic [ref=f3e177]:
+          - generic [ref=f3e188]:
+            - heading "Searching Thinking a little longer" [level=2] [ref=f3e192]:
+              - generic [ref=f3e193]:
+                - generic [ref=f3e194]: Searching
+                - generic [ref=f3e204]: Thinking a little longer
+            - progressbar "Generating" [ref=f3e207]
+          - generic [ref=f3e261]:
+            - generic [ref=f3e264]:
+              - link "Jobs Festo Festo https://jobs.festo.com" [ref=f3e266] [cursor=pointer]:
+                - /url: /goto?url=CAESUgHrOzAV-Iz8ypGarSXYfmQ6maWENrZShLhSrTvchySjXryMqacwRecx5o-AQRUu8mIwGcdZsDejniqD6MU34ZAs35zm43xnEb98XjqdhnDnlPg
+                - heading "Jobs Festo" [level=3] [ref=f3e267]
+                - generic [ref=f3e273]:
+                  - generic [ref=f3e274]: Festo
+                  - generic [ref=f3e276]: https://jobs.festo.com
+              - generic [ref=f3e278]:
+                - generic [ref=f3e279]: ·
+                - link "Translate this page" [ref=f3e280] [cursor=pointer]:
+                  - /url: /goto?url=CAESmwEB6zswFUIpAQ0UeMjvPmo0kYcLJavPsSxkqHNXjA1dDSuOMl_AZRulq4TNFqVdMBCakMhUgQTaMcoAZleuAvDER1mlyE-YCCYvx1XX2GQEHa6t0ku_Y7siToI3paYP86j7iMu3LTV_XIHTM4fcqdiQIxuzqhJ2arPRh3FmgkGIRIGH3vTo96pnncH1pJQnU0mzotR0Rn-Iv_t5iQ
+              - button "About this result" [ref=f3e285] [cursor=pointer]
+            - generic [ref=f3e292]:
+              - text: Willkommen bei
+              - emphasis [ref=f3e293]: Jobs
+              - text: "@"
+              - emphasis [ref=f3e294]: Festo
+              - text: "- Hier finden Sie alle aktuellen Stellenangebote und Einstiegsmöglichkeiten für unsere deutschen Standorte."
+            - generic [ref=f3e296]:
+              - text: "Missing: Initiativbewerbung ‎| Show results with:"
+              - link "Initiativbewerbung" [ref=f3e297] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&q=Festo+Karriere+%22Initiativbewerbung%22&sa=X&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ5t4CegQIQRAB
+          - generic [ref=f3e301]:
+            - generic [ref=f3e304]:
+              - link "Stellenangebote und Bewerbung - bei Jobs@Festo Festo https://www.festo.com › karriere › s..." [ref=f3e306] [cursor=pointer]:
+                - /url: /goto?url=CAESiAEB6zswFTpznf_U2D9UcChF-FRTnzhNKvcyKkLDN6xNLeGvCQ6EkGFdKlFYdMKmr0votq74XiFiCbcpZzPAmNMspAgIPrfya4oQnqItcWHLjcVRhcBJ9jz6xA7-EpwHz0QyMoxXFiF5WQFxvpAgaEe4SUDKcjZF-AJguidcJc8T0IM_YesL72ma
+                - heading "Stellenangebote und Bewerbung - bei Jobs@Festo" [level=3] [ref=f3e307]
+                - generic [ref=f3e313]:
+                  - generic [ref=f3e314]: Festo
+                  - generic [ref=f3e316]: https://www.festo.com › karriere › s...
+              - generic [ref=f3e318]:
+                - generic [ref=f3e319]: ·
+                - link "Translate this page" [ref=f3e320] [cursor=pointer]:
+                  - /url: /goto?url=CAES0gEB6zswFWnaQ_biKT6fEILhLgFZhARAlkAUgGL16GetTm__ct6y1JF-frTtgjP5VQ-fuHa8MsABPoZ9jVIRgtadt6FPBauiqfSbzOfB29cfb9goBBuv4Un9wK056yfkpLUaS5lhe9QozLsyDQgH9qKtcERMR3lNcGpjqQVWQ-pVkszC1ph1Ig3GStitP-T3i7c-BgctwvGoMPbZ-6Ns8uSObxMgvuzW4u5rvNGvFViIzpkfXpjY8aitJ4RFrmmbKUzGQBCiHd4ttGwTAunvFh5mLQ8
+              - button "About this result" [ref=f3e325] [cursor=pointer]
+            - generic [ref=f3e332]:
+              - text: Bei
+              - emphasis [ref=f3e333]: Jobs
+              - text: "@"
+              - emphasis [ref=f3e334]: Festo
+              - text: finden Sie alle lokalen Stellenausschreibungen – und können sich direkt online darauf bewerben.
+          - generic [ref=f3e338]:
+            - generic [ref=f3e341]:
+              - link "Jobs und Karriere bei Festo | Festo DE Festo https://www.festo.com › karriere-id..." [ref=f3e343] [cursor=pointer]:
+                - /url: /goto?url=CAESaQHrOzAVtwfIAIUS2lJ2HoN8_5h1Mqe8N-JwChmCK_lU9YcPi5Ul87wSjFbwaoRG-nck1fHkAecIJn8DKjkce31UP8Vys4DTf3Rw0NOjUGc4Hk1m9SRKvk4A8ppaLCGopOABxRYmH2IntA
+                - heading "Jobs und Karriere bei Festo | Festo DE" [level=3] [ref=f3e344]
+                - generic [ref=f3e350]:
+                  - generic [ref=f3e351]: Festo
+                  - generic [ref=f3e353]: https://www.festo.com › karriere-id...
+              - generic [ref=f3e355]:
+                - generic [ref=f3e356]: ·
+                - link "Translate this page" [ref=f3e357] [cursor=pointer]:
+                  - /url: /goto?url=CAESsgEB6zswFTDuuGBe4jiiVJG-NC3o3JPNP7WizwBO4NrnCxMKR4MUbPO8_-LWOYnbgr15t0ZP35S-NBZtTkuMlYFKju29w5vQNlOfA9Hi2aP5juiHc9FWCsIY-l7yoVFc_5op-nddaeCN1cU96BMKvujCfXdkNXPlFnMFlBCwoIpXExHaigIAecBfpZYSgOK5rT7oZlfu5o1qakH9OL92q4rXeQZX-SEc3qw9x57rAdZd1rP0
+              - button "About this result" [ref=f3e362] [cursor=pointer]
+            - generic [ref=f3e369]:
+              - text: Sie wollen mit Ihren Ideen die Welt bewegen? Entdecken Sie die Arbeitswelt von
+              - emphasis [ref=f3e370]: Festo
+              - text: ", unsere aktuellen Stellenangebote und Einstiegsmöglichkeiten."
+          - generic [ref=f3e374]:
+            - generic [ref=f3e377]:
+              - link "Jobs and careers at Festo Festo https://www.festo.com › careers-id_3685" [ref=f3e379] [cursor=pointer]:
+                - /url: /goto?url=CAESaAHrOzAVhsN7VXy8PEzz4WUKuvB4D50dzRFaoTr6DKGLNm-w_aclvmZ82D7GHnG4_XRddWRKC_ya2d9IuCvTcWjy7RTOTJKL9CPvMc2uo4vPiqvatnIr7y6XFsR2u6wcEmY8D9iJR3BE
+                - heading "Jobs and careers at Festo" [level=3] [ref=f3e380]
+                - generic [ref=f3e386]:
+                  - generic [ref=f3e387]: Festo
+                  - generic [ref=f3e389]: https://www.festo.com › careers-id_3685
+              - button "About this result" [ref=f3e395] [cursor=pointer]
+            - generic [ref=f3e402]:
+              - text: Find out what it&#39;s like to work at Festo and see our
+              - emphasis [ref=f3e403]: current vacancies and career opportunities
+              - text: . Vacancies and applications Apply now
+            - generic [ref=f3e405]:
+              - text: "Missing: Initiativbewerbung ‎| Show results with:"
+              - link "Initiativbewerbung" [ref=f3e406] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&q=Festo+Karriere+%22Initiativbewerbung%22&sa=X&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ5t4CegQIQxAB
+          - generic [ref=f3e410]:
+            - generic [ref=f3e413]:
+              - link "Students and career starter at Festo | Festo DE Festo https://www.festo.com › careers › students-and-career-sta..." [ref=f3e415] [cursor=pointer]:
+                - /url: /goto?url=CAEShgEB6zswFcIIH80bXXH65BGMjoyNivuBUVD8SM_TQ-F2ZgEsREWuNi-bksfpRwJCQbpE0sTyj7X5xio3Jh_Nf0Sh4IQYsSxaqb1i6uDz1ZHzC8PAm6ntFyl8CAoN-bBLXVXlRtR16irjZvmO2Bhvztu0BdbCW7x940qVlS57CedpnYbEkjg2sg
+                - heading "Students and career starter at Festo | Festo DE" [level=3] [ref=f3e416]
+                - generic [ref=f3e422]:
+                  - generic [ref=f3e423]: Festo
+                  - generic [ref=f3e425]: https://www.festo.com › careers › students-and-career-sta...
+              - button "About this result" [ref=f3e431] [cursor=pointer]
+            - generic [ref=f3e438]:
+              - text: Your entry opportunities during your studies at
+              - emphasis [ref=f3e439]: Festo
+              - text: ": Apply for an internship, your thesis or become a working student. Or start your professional"
+              - emphasis [ref=f3e440]: career
+              - text: ...
+            - generic [ref=f3e442]:
+              - text: "Missing: Initiativbewerbung ‎| Show results with:"
+              - link "Initiativbewerbung" [ref=f3e443] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&q=Festo+Karriere+%22Initiativbewerbung%22&sa=X&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ5t4CegQIQBAB
+          - generic [ref=f3e447]:
+            - generic [ref=f3e450]:
+              - link "Spontanbewerbungen Festo Gewindetriebe AG Festo https://jobs.festo.com › job › Burg-..." [ref=f3e452] [cursor=pointer]:
+                - /url: /goto?url=CAESlQEB6zswFXuZrt2Yf321FtcDmQ8f-1dL_6CrkIE70EEbqqoJ3XlEMRcp-fN4TM4H8XGh1a1dXobdLoMB03-wXXgrsUTqETF3K7amXGbQCgnbwQDyrWorIxRiSpUV5JlKxbyHozI9x3Lf5cZKcTpgcJzYlg8BaDVJpA5AJPebzgYljkdqRZi6M-rjvHccQegQkshvWPWsIw
+                - heading "Spontanbewerbungen Festo Gewindetriebe AG" [level=3] [ref=f3e453]
+                - generic [ref=f3e459]:
+                  - generic [ref=f3e460]: Festo
+                  - generic [ref=f3e462]: https://jobs.festo.com › job › Burg-...
+              - generic [ref=f3e464]:
+                - generic [ref=f3e465]: ·
+                - link "Translate this page" [ref=f3e466] [cursor=pointer]:
+                  - /url: /goto?url=CAES3wEB6zswFUp7yYmh-PpFHjZm61jUa646aBMKqg9dylPkO5nZ21PHuwOQMS5pR592zrgzigQPtRN9uhGXpkX9nW0CpEjJP27YqhMijy4NdBwtcj29bO7HcjVZbR_k9PBP5S37sUZVU3FBIENGQXnlJ6PircFvei6GHNXInealS0uOPQ6lgKed6EmkYQTzYfRfKxMKHdzXvQ_Q2Y2kdnaG0TAzyqaEhxjdEKlaJ2FnnkXDb5pq1j6m9vvCQ0XYwQD81vrCz-8RemdY7K4Q5ryDbg5VymIfW23mkKCz6JNOZmMq
+              - button "About this result" [ref=f3e471] [cursor=pointer]
+            - generic [ref=f3e477]:
+              - generic [ref=f3e478]:
+                - text: Egal ob du bereits Erfahrung in der Branche hast oder gerade am Anfang deiner
+                - emphasis [ref=f3e479]: Karriere
+                - text: stehst, wir sind offen für verschiedene Hintergründe und Qualifikationen.
+              - link "Read more" [ref=f3e480] [cursor=pointer]:
+                - /url: /goto?url=CAESiAIB6zswFR7xVjVRzjT3rMzp_JDV7AhuF5A0QzLTHaaU8eeHGCwg3buaABYGTHekWD4wL_w0SFKyFFMxQo690BX2X1fEBG5LGqkHNI3-6Vmr9nJdFAuaGpULbI8aXPZmY06TAfGkdxDFkJJpDkP2GZi2JITRWSiluK0kDq7MNMbeu_lHf-YvDgmjCtCFDjCMIU8Lj4BYe7Y3dtyxBX5CBjA5u3pUxgmRhYFzQtD1DUt9scT-Zgcp2NOxQMlXxPB3Bxa9jkaQeefcOnL1CfFKNvW-uhK87ij7djUmrLFX9gSoDwm6p9MCUkz9Ylmoq746WC0pFCX2ZNLrBuVutdqiNrrr1Xmm_AHsiNY
+          - generic [ref=f3e484]:
+            - generic [ref=f3e487]:
+              - link "Jobs and careers at Festo | Festo USA Festo https://www.festo.com › careers-id_3685" [ref=f3e489] [cursor=pointer]:
+                - /url: /goto?url=CAESaAHrOzAVZ3VLeglBE9Z9s78k-HI3_8_hqrLHfZF00jbZgNR8ZWBo0PzMjcDIYrit6Tdxw0NTiBYL0OR3ZTac8ZU-NhmEZM_SraNsMOyJx65URuYDMuGtDPUG3oA_Kg3dKfWTBZ-Q8hv2
+                - heading "Jobs and careers at Festo | Festo USA" [level=3] [ref=f3e490]
+                - generic [ref=f3e496]:
+                  - generic [ref=f3e497]: Festo
+                  - generic [ref=f3e499]: https://www.festo.com › careers-id_3685
+              - button "About this result" [ref=f3e505] [cursor=pointer]
+            - generic [ref=f3e512]:
+              - text: Do you want to set the world into motion with your own ideas? Discover employment at Festo along and find about our
+              - emphasis [ref=f3e513]: current vacancies and career opportunities
+              - text: .
+            - generic [ref=f3e515]:
+              - text: "Missing: Initiativbewerbung ‎| Show results with:"
+              - link "Initiativbewerbung" [ref=f3e516] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&q=Festo+Karriere+%22Initiativbewerbung%22&sa=X&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ5t4CegQIQhAB
+          - generic [ref=f3e520]:
+            - generic [ref=f3e523]:
+              - link "Festo als Arbeitgeber | Festo DE Festo https://www.festo.com › karriere › f..." [ref=f3e525] [cursor=pointer]:
+                - /url: /goto?url=CAESgAEB6zswFZStg1uaCRrTjWwCGWcQmAdFyFQ7bBwQ0s_GroKbdLP7wR3WQPTeDfsiHFxVgtJUH5Jv9c0ykFAN1l_BK5ODXPBJ1ARqf2QHrFbc_OBY_efB88Kv9fyb8rS1u8QHRFjc5X1fi59O3Ju9HezMX0CZGNuC5yOZx3FSpxi1WQ
+                - heading "Festo als Arbeitgeber | Festo DE" [level=3] [ref=f3e526]
+                - generic [ref=f3e532]:
+                  - generic [ref=f3e533]: Festo
+                  - generic [ref=f3e535]: https://www.festo.com › karriere › f...
+              - generic [ref=f3e537]:
+                - generic [ref=f3e538]: ·
+                - link "Translate this page" [ref=f3e539] [cursor=pointer]:
+                  - /url: /goto?url=CAESygEB6zswFYcIvP_vvDmbL9gg27lcqxG6YzcVnDw6D0ZEUqu1361dgpXSBnRZZ919gTMZnqJvkn2Wls1WS4___KWC_EjQCP4nIvFAdc09AX2OvRDbqgwbQL68QfqlQ8BPjDbcXlRTdFX8ZHuL5L_KhiZ51MLLfM6bNg-2vJFhOEnWc4h15_XTJIH0UmbglcXJ11Ru17V8-flFEccGukItlso2-JwBo6I4srn_MLsgvRl4sDygDZscvh69ngTnEfgEXfwSnWqswKN57EWC
+              - button "About this result" [ref=f3e544] [cursor=pointer]
+            - generic [ref=f3e551]:
+              - text: "Angebote, Erfahrungsberichte, unsere Werte und vieles mehr: Schauen Sie hinter die Kulissen der Arbeitswelt von"
+              - emphasis [ref=f3e552]: Festo
+              - text: .
+      - generic [ref=f3e554]:
+        - generic [ref=f3e559]:
+          - heading "People also search for" [level=2] [ref=f3e561]
+          - generic [ref=f3e563]:
+            - generic [ref=f3e564]:
+              - link "Festo karriere initiativbewerbung login" [ref=f3e568] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&q=Festo+karriere+initiativbewerbung+login&sa=X&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ1QJ6BAggEAE
+              - link "Festo karriere initiativbewerbung salary" [ref=f3e582] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&q=Festo+karriere+initiativbewerbung+salary&sa=X&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ1QJ6BAg_EAE
+              - link "Festo initiativbewerbung" [ref=f3e596] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&q=Festo+initiativbewerbung&sa=X&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ1QJ6BAg0EAE
+              - link "Festo karriere stellenangebote" [ref=f3e610] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&q=Festo+karriere+stellenangebote&sa=X&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ1QJ6BAgtEAE
+            - generic [ref=f3e621]:
+              - link "Festo Stellenangebote Produktion" [ref=f3e625] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&q=Festo+Stellenangebote+Produktion&sa=X&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ1QJ6BAgsEAE
+              - link "Festo jobs deutschland" [ref=f3e639] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&q=Festo+jobs+deutschland&sa=X&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ1QJ6BAgrEAE
+              - link "Festo Esslingen Stellenangebote" [ref=f3e653] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&q=Festo+Esslingen+Stellenangebote&sa=X&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ1QJ6BAgjEAE
+              - link "Festo Bangalore Careers" [ref=f3e667] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&q=Festo+Bangalore+Careers&sa=X&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ1QJ6BAghEAE
+        - navigation [ref=f3e678]:
+          - heading "Page navigation" [level=1] [ref=f3e679]
+          - text: "1"
+          - link "Page 2" [ref=f3e682] [cursor=pointer]:
+            - /url: /search?q=Festo+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&ei=HZvdap67KuethvcPiuLAmAw&start=10&sa=N&sstk=AS6-VmK7zu-L_yZekd325LT86AMsC4NrEoP4uOspsCQHhj60-WrOVCVp2Q7hyamTW-vSaCgaQWtYno1-eNQDKd3TJmwEOfj7Yl_J6Q&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ8tMDegQIRRAE
+            - text: "2"
+          - link "Page 3" [ref=f3e684] [cursor=pointer]:
+            - /url: /search?q=Festo+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&ei=HZvdap67KuethvcPiuLAmAw&start=20&sa=N&sstk=AS6-VmK7zu-L_yZekd325LT86AMsC4NrEoP4uOspsCQHhj60-WrOVCVp2Q7hyamTW-vSaCgaQWtYno1-eNQDKd3TJmwEOfj7Yl_J6Q&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ8tMDegQIRRAG
+            - text: "3"
+          - link "Page 4" [ref=f3e686] [cursor=pointer]:
+            - /url: /search?q=Festo+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&ei=HZvdap67KuethvcPiuLAmAw&start=30&sa=N&sstk=AS6-VmK7zu-L_yZekd325LT86AMsC4NrEoP4uOspsCQHhj60-WrOVCVp2Q7hyamTW-vSaCgaQWtYno1-eNQDKd3TJmwEOfj7Yl_J6Q&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ8tMDegQIRRAI
+            - text: "4"
+          - link "Page 5" [ref=f3e688] [cursor=pointer]:
+            - /url: /search?q=Festo+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&ei=HZvdap67KuethvcPiuLAmAw&start=40&sa=N&sstk=AS6-VmK7zu-L_yZekd325LT86AMsC4NrEoP4uOspsCQHhj60-WrOVCVp2Q7hyamTW-vSaCgaQWtYno1-eNQDKd3TJmwEOfj7Yl_J6Q&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ8tMDegQIRRAK
+            - text: "5"
+          - link "Page 6" [ref=f3e690] [cursor=pointer]:
+            - /url: /search?q=Festo+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&ei=HZvdap67KuethvcPiuLAmAw&start=50&sa=N&sstk=AS6-VmK7zu-L_yZekd325LT86AMsC4NrEoP4uOspsCQHhj60-WrOVCVp2Q7hyamTW-vSaCgaQWtYno1-eNQDKd3TJmwEOfj7Yl_J6Q&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ8tMDegQIRRAM
+            - text: "6"
+          - link "Page 7" [ref=f3e692] [cursor=pointer]:
+            - /url: /search?q=Festo+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&ei=HZvdap67KuethvcPiuLAmAw&start=60&sa=N&sstk=AS6-VmK7zu-L_yZekd325LT86AMsC4NrEoP4uOspsCQHhj60-WrOVCVp2Q7hyamTW-vSaCgaQWtYno1-eNQDKd3TJmwEOfj7Yl_J6Q&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ8tMDegQIRRAO
+            - text: "7"
+          - heading [level=2] [ref=f3e694]:
+            - link "Next" [ref=f3e695] [cursor=pointer]:
+              - /url: /search?q=Festo+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntKW7bZRY2vJnoEgV-JHpt1gGJT3A:1792908061702&ei=HZvdap67KuethvcPiuLAmAw&start=10&sa=N&sstk=AS6-VmK7zu-L_yZekd325LT86AMsC4NrEoP4uOspsCQHhj60-WrOVCVp2Q7hyamTW-vSaCgaQWtYno1-eNQDKd3TJmwEOfj7Yl_J6Q&ved=2ahUKEwjevYeBv9SXAxXnluEIHQoxEMMQ8NMDegQIRRAQ
+      - navigation
+    - contentinfo [ref=f3e698]:
+      - heading "Footer links" [level=1] [ref=f3e699]
+      - generic [ref=f3e703]:
+        - generic [ref=f3e705]:
+          - text: India
+          - generic [ref=f3e707]:
+            - button "Konappana Agrahara, Karnataka - From your IP address" [ref=f3e709] [cursor=pointer]:
+              - generic [ref=f3e710]: Konappana Agrahara, Karnataka
+              - generic [ref=f3e712]:
+                - text: "-"
+                - generic [ref=f3e713]: From your IP address
+            - text: "-"
+            - button "Update location" [ref=f3e715] [cursor=pointer]
+        - generic [ref=f3e718]:
+          - link "Help" [ref=f3e719] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1
+          - link "Send feedback" [ref=f3e720] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy" [ref=f3e721] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+          - link "Terms" [ref=f3e722] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en-IN&fg=1

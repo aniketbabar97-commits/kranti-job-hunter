@@ -1,0 +1,412 @@
+- generic [ref=f4e1]:
+  - dialog "Willkommen bei Hilti Group Einverständnis-Verwaltung" [ref=f4e4]:
+    - document [active] [ref=f4e5]:
+      - generic [ref=f4e6]:
+        - paragraph [ref=f4e8]:
+          - text: HILTI RESPEKTIERT IHRE PRIVATSPHÄREMit Ihrer Zustimmung verwenden wir und
+          - button "unsere 16 Partner" [ref=f4e9] [cursor=pointer]
+          - text: Cookies oder ähnliche Techniken, um personenbezogene Daten wie Ihren Besuch auf dieser Website, IP-Adressen und Cookie-Identifikatoren zu speichern, darauf zuzugreifen und zu verarbeiten. Einige Partner bitten Sie nicht um Ihre Zustimmung zur Datenverarbeitung, sondern stützen sich auf ihr berechtigtes geschäftliches Interesse. Sie können jederzeit Ihre Zustimmung widerrufen oder der Datenverarbeitung aufgrund berechtigter Interessen widersprechen, indem Sie auf „Mehr erfahren" klicken oder in unserer Datenschutzrichtlinie auf dieser Website.
+        - paragraph [ref=f4e11]:
+          - heading "Wir und unsere Partner führen die folgenden Datenverarbeitungsprozesse durch:" [level=2] [ref=f4e12]
+          - generic [ref=f4e13]: Content performance measurement, content personalization and audience data, Genaue Standortdaten und Identifikation durch Scannen von Endgeräten, Personalisierte Werbung und Inhalte, Messung von Werbeleistung und der Performance von Inhalten, Zielgruppenforschung sowie Entwicklung und Verbesserung von Angeboten, Strictly necessary
+      - generic [ref=f4e14]:
+        - 'button "Mehr Infos: Ihre Zustimmungen konfigurieren" [ref=f4e15] [cursor=pointer]': Mehr Infos
+        - 'button "Ablehnen und Schließen: Unsere Datenverarbeitung ablehnen und schließen" [ref=f4e16] [cursor=pointer]': Ablehnen und Schließen
+        - 'button "Annehmen und Schließen: Unsere Datenverarbeitung akzeptieren und schließen" [ref=f4e17] [cursor=pointer]': Annehmen und Schließen
+  - link "Zum Hauptinhalt springen" [ref=f4e18] [cursor=pointer]:
+    - /url: "#content"
+  - banner [ref=f4e20]:
+    - generic [ref=f4e22]:
+      - link [ref=f4e24] [cursor=pointer]:
+        - /url: /de-de/
+        - img "Hilti Careers logo" [ref=f4e25]
+      - navigation [ref=f4e27]:
+        - generic [ref=f4e28]:
+          - list [ref=f4e29]:
+            - listitem [ref=f4e30]:
+              - button "Über uns" [ref=f4e31] [cursor=pointer]
+            - listitem [ref=f4e32]:
+              - button "Unsere Überzeugungen" [ref=f4e33] [cursor=pointer]
+            - listitem [ref=f4e34]:
+              - button "Unsere Tätigkeitsbereiche" [ref=f4e35] [cursor=pointer]
+            - listitem [ref=f4e36]:
+              - link "Standorte" [ref=f4e37] [cursor=pointer]:
+                - /url: /de-de/standorte/
+            - listitem [ref=f4e38]:
+              - button "Events" [ref=f4e39] [cursor=pointer]
+            - listitem [ref=f4e40]:
+              - link "Jobs" [ref=f4e41] [cursor=pointer]:
+                - /url: /de-de/jobs/
+            - listitem [ref=f4e42]:
+              - link "Life at Hilti" [ref=f4e43] [cursor=pointer]:
+                - /url: /de-de/life-at-hilti/
+          - list [ref=f4e44]:
+            - listitem [ref=f4e45]:
+              - link "Gespeicherte Jobs" [ref=f4e46] [cursor=pointer]:
+                - /url: /de-de/jobs/gespeicherte-jobs/
+                - generic: "0"
+            - listitem [ref=f4e51]:
+              - button "Deutsch (Deutschland)" [ref=f4e52] [cursor=pointer]:
+                - generic [ref=f4e53]: Sprache (de-DE)
+  - generic [ref=f4e56]:
+    - generic [ref=f4e59]:
+      - generic [ref=f4e60]:
+        - heading "Careers made real" [level=1] [ref=f4e61]
+        - paragraph [ref=f4e62]: Hilti ist der Arbeitgeber für individuelle und langanhaltende Karrieren. Hier können Mitarbeitende ihr volles Potenzial entfalten, neue Chancen entdecken, ihre persönliche Entwicklung fördern und jeden Tag einen echten Unterschied machen.
+      - generic [ref=f4e66]:
+        - generic [ref=f4e67]:
+          - generic [ref=f4e68]: "Suchbegriff eingeben:"
+          - searchbox "Suchbegriff eingeben:" [ref=f4e74]
+        - generic [ref=f4e75]:
+          - generic [ref=f4e76]: "Land:"
+          - combobox "Land:" [ref=f4e82]:
+            - option "Alle Standorte" [selected]
+            - option "Ägypten"
+            - option "Algerien"
+            - option "Angola"
+            - option "Argentinien"
+            - option "Aserbaidschan"
+            - option "Australien"
+            - option "Bahrain"
+            - option "Belgien"
+            - option "Brasilien"
+            - option "Bulgarien"
+            - option "Chile"
+            - option "China"
+            - option "Dänemark"
+            - option "Deutschland"
+            - option "Elfenbeinküste"
+            - option "Estland"
+            - option "Finnland"
+            - option "Frankreich"
+            - option "Ghana"
+            - option "Griechenland"
+            - option "Hongkong"
+            - option "Indien"
+            - option "Indonesien"
+            - option "Irak"
+            - option "Irland"
+            - option "Israel"
+            - option "Italien"
+            - option "Japan"
+            - option "Kanada"
+            - option "Katar"
+            - option "Kazakhstan"
+            - option "Kenia"
+            - option "Kolumbien"
+            - option "Korea"
+            - option "Kroatien"
+            - option "Kuwait"
+            - option "Lettland"
+            - option "Liechtenstein"
+            - option "Litauen"
+            - option "Luxemburg"
+            - option "Macau"
+            - option "Malaysia"
+            - option "Marokko"
+            - option "Mexiko"
+            - option "Mozambique"
+            - option "Neuseeland"
+            - option "Niederlande"
+            - option "Norwegen"
+            - option "Österreich"
+            - option "Panama"
+            - option "Peru"
+            - option "Philippinen"
+            - option "Polen"
+            - option "Portugal"
+            - option "Republik Kongo"
+            - option "Ruanda"
+            - option "Rumänien"
+            - option "Sambia"
+            - option "Saudi-Arabien"
+            - option "Schweden"
+            - option "Schweiz"
+            - option "Serbien"
+            - option "Singapur"
+            - option "Slowakei"
+            - option "Slowenien"
+            - option "Spanien"
+            - option "Südafrika"
+            - option "Taiwan"
+            - option "Taiwan"
+            - option "Tansania"
+            - option "Tschechische Republik"
+            - option "Tunesien"
+            - option "Türkei"
+            - option "Uganda"
+            - option "Ukraine"
+            - option "Ungarn"
+            - option "Usbekistan"
+            - option "Vereinigte Arabische Emirate"
+            - option "Vereinigte Staaten"
+            - option "Vereinigtes Königreich"
+            - option "Vietnam"
+            - option "Zimbabwe"
+        - button "Suchen" [ref=f4e84] [cursor=pointer]
+    - main [ref=f4e85]:
+      - generic [ref=f4e86]:
+        - generic [ref=f4e89]:
+          - img "Two Hilti Account Managers on a construction site in Dubai" [ref=f4e94]
+          - generic [ref=f4e95]:
+            - heading "Zusammengehören" [level=2] [ref=f4e96]
+            - heading "Gestalte Deine Zukunft in einem marktführenden Unternehmen mit einer ebenso fürsorglichen wie leistungsorientierten Kultur." [level=3] [ref=f4e97]
+            - link "Über uns" [ref=f4e98] [cursor=pointer]:
+              - /url: /de-de/uber-uns/
+        - generic [ref=f4e101]:
+          - generic [ref=f4e102]: slide 2 of 3
+          - generic [ref=f4e105]:
+            - generic [ref=f4e107]:
+              - img "DSC 3018" [ref=f4e110]
+              - generic [ref=f4e111]:
+                - heading "Über uns" [level=2] [ref=f4e112]
+                - paragraph [ref=f4e113]: "Unsere Mission bei Hilti: die Baubranche besser zu machen."
+                - link "Mehr anzeigen" [ref=f4e114] [cursor=pointer]:
+                  - /url: /de-de/uber-uns/
+            - generic [ref=f4e120]:
+              - heading [level=2] [ref=f4e121]: Kultur & Werte
+              - paragraph [ref=f4e122]: Die Grundlagen unseres Erfolgs sind eine fürsorgliche Unternehmenskultur verbunden mit unserem Fokus auf hohe Leistung.
+              - link [ref=f4e123] [cursor=pointer]:
+                - /url: /de-de/uber-uns/kultur-werte/
+                - text: Mehr anzeigen
+            - generic [ref=f4e129]:
+              - heading [level=2] [ref=f4e130]: Vielfalt, Chancengleichheit & Inklusion
+              - paragraph [ref=f4e131]: Vielfalt, Chancengleichheit und Inklusion spielen bei Hilti eine zentrale Rolle.
+              - link [ref=f4e132] [cursor=pointer]:
+                - /url: /de-de/uber-uns/vielfalt-chancengleichheit-inklusion/
+                - text: Mehr anzeigen
+        - generic [ref=f4e135]:
+          - img "Hilti Tonic Dubai Jennafoxton 02 02 22 104" [ref=f4e140]
+          - generic [ref=f4e141]:
+            - heading "Erforschen eigene Stärken" [level=2] [ref=f4e142]
+            - heading "Bei Hilti ist Dein Potenzial wichtiger als bereits erzielte Erfolge. Wir bauen auf Deine Stärken auf und entwickeln gemeinsam Deine Fähigkeiten weiter." [level=3] [ref=f4e143]
+            - link "Unsere Überzeugungen" [ref=f4e144] [cursor=pointer]:
+              - /url: /de-de/unsere-uberzeugungen/
+        - generic [ref=f4e147]:
+          - generic [ref=f4e148]: slide 2 of 3
+          - generic [ref=f4e151]:
+            - generic [ref=f4e153]:
+              - img "Hiltischaan 302" [ref=f4e156]
+              - generic [ref=f4e157]:
+                - heading "Lebenslanges Lernen" [level=2] [ref=f4e158]
+                - paragraph [ref=f4e159]: Bei uns erhalten alle Mitarbeitenden die Chance, zu lernen, zu wachsen, erfolgreich zu sein und das Beste aus sich herauszuholen bei der Arbeit zu geben.
+                - link "Mehr anzeigen" [ref=f4e160] [cursor=pointer]:
+                  - /url: /de-de/unsere-uberzeugungen/lebenslanges-lernen/
+            - generic [ref=f4e166]:
+              - heading [level=2] [ref=f4e167]: Unser Personalansatz
+              - paragraph [ref=f4e168]: Wir unterstützen alle Mitarbeitenden, die besten Erfahrungen bei Hilti zu machen und wertschätzen ihren Beitrag und ihre Arbeit.
+              - link [ref=f4e169] [cursor=pointer]:
+                - /url: /de-de/unsere-uberzeugungen/unser-personalansatz/
+                - text: Mehr anzeigen
+            - generic [ref=f4e175]:
+              - heading [level=2] [ref=f4e176]: Stärken im Fokus
+              - paragraph [ref=f4e177]: Unser Einstellungs- und Entwicklungsprozess legt den Fokus auf Deine Stärken und dein Potenzial, nicht nur auf bisherige Leistungen.
+              - link [ref=f4e178] [cursor=pointer]:
+                - /url: /de-de/unsere-uberzeugungen/deine-starken-im-fokus/
+                - text: Mehr anzeigen
+        - generic [ref=f4e181]:
+          - img "Content – 3" [ref=f4e186]
+          - generic [ref=f4e187]:
+            - heading "Eine bessere Zukunft gestalten" [level=2] [ref=f4e188]
+            - heading "Seit unserer Gründung setzen wir auf Innovation, um unseren Erfolg zu sichern und die Zukunft für unsere Kund:innen besser zu machen." [level=3] [ref=f4e189]
+            - link "Über uns" [ref=f4e190] [cursor=pointer]:
+              - /url: /de-de/uber-uns/
+        - generic [ref=f4e193]:
+          - generic [ref=f4e194]: slide 2 of 3
+          - generic [ref=f4e197]:
+            - generic [ref=f4e199]:
+              - img "DSC 2440" [ref=f4e202]
+              - generic [ref=f4e203]:
+                - heading "Unsere Geschichte" [level=2] [ref=f4e204]
+                - paragraph [ref=f4e205]: Unsere Reise zu einem der weltbesten Arbeitgeber begann mit einer Fünf-Mann-Werkstatt in Schaan.
+                - link "Mehr anzeigen" [ref=f4e206] [cursor=pointer]:
+                  - /url: /de-de/uber-uns/#timeline
+            - generic [ref=f4e212]:
+              - heading [level=2] [ref=f4e213]: Innovationen
+              - paragraph [ref=f4e214]: Wir setzen seit unserer Gründung auf Innovation und werden auch in Zukunft führend und prägend in unserer Branche sein.
+              - link [ref=f4e215] [cursor=pointer]:
+                - /url: /de-de/uber-uns/unsere-innovation/
+                - text: Mehr anzeigen
+            - generic [ref=f4e221]:
+              - heading [level=2] [ref=f4e222]: Sustainability
+              - paragraph [ref=f4e223]: Wir bauen eine bessere Zukunft durch unser kontinuierliches Engagement für die Umwelt, unsere Mitarbeitenden und unsere Gesellschaft.
+              - link [ref=f4e224] [cursor=pointer]:
+                - /url: /de-de/uber-uns/sustainability/
+                - text: Mehr anzeigen
+        - generic [ref=f4e225]:
+          - generic [ref=f4e227]:
+            - generic [ref=f4e229]:
+              - heading "Unsere Tätigkeitsbereiche" [level=2] [ref=f4e230]
+              - paragraph [ref=f4e231]: Entdecke die Vielfalt an Karrierechancen bei Hilti und erfahre, was es bedeutet, Teil unseres marktführenden Unternehmens zu sein und wie Du zum Erfolg beitragen kannst.
+            - link "Unsere Tätigkeitsbereiche" [ref=f4e233] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/
+          - generic [ref=f4e235]:
+            - generic [ref=f4e236]: slide 2 of 6
+            - generic [ref=f4e239]:
+              - generic [ref=f4e241]:
+                - img "L139792" [ref=f4e243]
+                - generic [ref=f4e244]:
+                  - heading "Vertrieb & Engineering" [level=2] [ref=f4e245]
+                  - paragraph [ref=f4e247]: Du baust starke und vertrauensvolle Kund:innenbeziehungen auf und unterstützt unsere Kund:innen dabei, überdurchschnittliche Ziele zu erreichen.
+                  - link "Mehr anzeigen" [ref=f4e248] [cursor=pointer]:
+                    - /url: /de-de/unsere-tatigkeitsbereiche/vertrieb-engineering/
+              - generic [ref=f4e253]:
+                - heading [level=2] [ref=f4e254]: Digital
+                - paragraph [ref=f4e256]: Arbeite mit Deinem Team an Projekten, die unser Geschäft transformieren und unsere Branche prägen.
+                - link [ref=f4e257] [cursor=pointer]:
+                  - /url: /de-de/unsere-tatigkeitsbereiche/digital/
+                  - text: Mehr anzeigen
+              - generic [ref=f4e262]:
+                - heading [level=2] [ref=f4e263]: Global Operations
+                - paragraph [ref=f4e265]: Hilti ist ein Unternehmen, das das gesamte Produktumfeld von der Herstellung über die Logistik bis zum Kund:innenenservice umfasst.
+                - link [ref=f4e266] [cursor=pointer]:
+                  - /url: /de-de/unsere-tatigkeitsbereiche/global-operations/
+                  - text: Mehr anzeigen
+              - generic [ref=f4e271]:
+                - heading [level=2] [ref=f4e272]: Zentralfunktionen
+                - paragraph [ref=f4e274]: In unseren Zentralbereichen arbeiten weltweit mehr als 3.000 Mitarbeitende in den Bereichen Personal, Finanzen, Recht und anderen Funktionen.
+                - link [ref=f4e275] [cursor=pointer]:
+                  - /url: /de-de/unsere-tatigkeitsbereiche/zentralfunktionen/
+                  - text: Mehr anzeigen
+              - generic [ref=f4e280]:
+                - heading [level=2] [ref=f4e281]: Marketing
+                - paragraph [ref=f4e283]: Unsere globalen Marketing-Teams inspirieren und treiben unser Geschäft mit Ideen und Fachwissen in vielerlei Hinsicht voran.
+                - link [ref=f4e284] [cursor=pointer]:
+                  - /url: /de-de/unsere-tatigkeitsbereiche/marketing/
+                  - text: Mehr anzeigen
+              - generic [ref=f4e289]:
+                - heading [level=2] [ref=f4e290]: Forschung & Entwicklung
+                - paragraph [ref=f4e292]: Werde Teil des Bereichs Forschung und Entwicklung und arbeite an Innovationen eines marktführenden Unternehmens, das neue Wege geht.
+                - link [ref=f4e293] [cursor=pointer]:
+                  - /url: /de-de/unsere-tatigkeitsbereiche/forschung-entwicklung/
+                  - text: Mehr anzeigen
+        - generic [ref=f4e294]:
+          - generic [ref=f4e296]:
+            - generic [ref=f4e298]:
+              - heading "Unsere Standorte" [level=2] [ref=f4e299]
+              - paragraph [ref=f4e300]: Wir sind mit Niederlassungen an mehr als 120 Standorten auf der ganzen Welt vertreten.
+            - link "Alle Standorte anzeigen" [ref=f4e302] [cursor=pointer]:
+              - /url: /de-de/standorte/
+          - generic [ref=f4e304]:
+            - generic [ref=f4e305]: slide 2 of 3
+            - generic [ref=f4e308]:
+              - generic [ref=f4e310]:
+                - img "Landsberg Am Lech 0657 Web" [ref=f4e312]
+                - generic [ref=f4e313]:
+                  - heading "Kaufering, Germany" [level=2] [ref=f4e314]
+                  - link "Mehr anzeigen" [ref=f4e315] [cursor=pointer]:
+                    - /url: /de-de/standorte/kaufering-germany/
+              - generic [ref=f4e320]:
+                - heading [level=2] [ref=f4e321]: Schaan, Liechtenstein
+                - link [ref=f4e322] [cursor=pointer]:
+                  - /url: /de-de/standorte/schaan-liechtenstein/
+                  - text: Mehr anzeigen
+              - generic [ref=f4e327]:
+                - heading [level=2] [ref=f4e328]: Paris, France
+                - link [ref=f4e329] [cursor=pointer]:
+                  - /url: /de-de/standorte/paris-france/
+                  - text: Mehr anzeigen
+        - generic [ref=f4e332]:
+          - img "Copy Of DSC 1071" [ref=f4e337]
+          - generic [ref=f4e339]:
+            - heading "Der passende Job für Dich" [level=2] [ref=f4e340]
+            - paragraph [ref=f4e341]: Erfahre mehr über unsere aktuellen Karrieremöglichkeiten.
+            - link "Stellenangebote" [ref=f4e342] [cursor=pointer]:
+              - /url: /de-de/jobs/
+  - contentinfo [ref=f4e343]:
+    - generic [ref=f4e345]:
+      - generic [ref=f4e346]:
+        - button "Über uns"
+        - list [ref=f4e347]:
+          - listitem [ref=f4e348]:
+            - link "Kultur und Werte" [ref=f4e349] [cursor=pointer]:
+              - /url: /de-de/uber-uns/kultur-werte/
+          - listitem [ref=f4e350]:
+            - link "Sustainability" [ref=f4e351] [cursor=pointer]:
+              - /url: /de-de/uber-uns/sustainability/
+          - listitem [ref=f4e352]:
+            - link "Vielfalt, Chancengleichheit & Inklusion" [ref=f4e353] [cursor=pointer]:
+              - /url: /de-de/uber-uns/vielfalt-chancengleichheit-inklusion/
+          - listitem [ref=f4e354]:
+            - link "Unsere Innovation" [ref=f4e355] [cursor=pointer]:
+              - /url: /de-de/uber-uns/unsere-innovation/
+          - listitem [ref=f4e356]:
+            - link "Unsere Einstellung zur Personalentwicklung" [ref=f4e357] [cursor=pointer]:
+              - /url: /de-de/unsere-uberzeugungen/unser-personalansatz/
+          - listitem [ref=f4e358]:
+            - link "Deine Stärken im Fokus" [ref=f4e359] [cursor=pointer]:
+              - /url: /de-de/unsere-uberzeugungen/deine-starken-im-fokus/
+          - listitem [ref=f4e360]:
+            - link "Lebenslanges Lernen" [ref=f4e361] [cursor=pointer]:
+              - /url: /de-de/unsere-uberzeugungen/lebenslanges-lernen/
+      - generic [ref=f4e362]:
+        - button "Unsere Tätigkeitsbereiche"
+        - list [ref=f4e363]:
+          - listitem [ref=f4e364]:
+            - link "Vertrieb und Engineering" [ref=f4e365] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/vertrieb-engineering/
+          - listitem [ref=f4e366]:
+            - link "Digital" [ref=f4e367] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/digital/
+          - listitem [ref=f4e368]:
+            - link "Forschung & Entwicklung" [ref=f4e369] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/forschung-entwicklung/
+          - listitem [ref=f4e370]:
+            - link "Marketing" [ref=f4e371] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/marketing/
+          - listitem [ref=f4e372]:
+            - link "Global Operations" [ref=f4e373] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/global-operations/
+          - listitem [ref=f4e374]:
+            - link "Zentralfunktionen" [ref=f4e375] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/zentralfunktionen/
+          - listitem [ref=f4e376]:
+            - link "Studierende & Absolvierende" [ref=f4e377] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/studierende-absolvierende/
+          - listitem [ref=f4e378]:
+            - link "Ausbildung" [ref=f4e379] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/auszubildene/
+      - generic [ref=f4e380]:
+        - button "Unser Bewerbungsprozess"
+        - list [ref=f4e381]:
+          - listitem [ref=f4e382]:
+            - link "Tipps für Vorstellungsgespräche" [ref=f4e383] [cursor=pointer]:
+              - /url: /de-de/tipps-fur-vorstellungsgesprache/
+          - listitem [ref=f4e384]:
+            - link "Häufig gestellte Fragen" [ref=f4e385] [cursor=pointer]:
+              - /url: /de-de/faqs-haufig-gestellte-fragen/
+    - generic [ref=f4e388]:
+      - generic [ref=f4e390]:
+        - paragraph [ref=f4e391]: Folge Hilti
+        - list [ref=f4e392]:
+          - listitem [ref=f4e393]:
+            - link "Facebook page (Opens in new window)" [ref=f4e394] [cursor=pointer]:
+              - /url: https://www.facebook.com/hiltikarrieredeutschland
+          - listitem [ref=f4e397]:
+            - link "LinkedIn page (Opens in new window)" [ref=f4e398] [cursor=pointer]:
+              - /url: https://de.linkedin.com/company/hilti-deutschland-ag
+          - listitem [ref=f4e401]:
+            - link "YouTube page (Opens in new window)" [ref=f4e402] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCehvSg5owBDiKQafVpQlGwg
+          - listitem [ref=f4e405]:
+            - link "Instagram page (Opens in new window)" [ref=f4e406] [cursor=pointer]:
+              - /url: https://www.instagram.com/hiltikarrieredeutschland/
+      - list [ref=f4e410]:
+        - listitem [ref=f4e411]:
+          - link "Cookies" [ref=f4e412] [cursor=pointer]:
+            - /url: /de-de/cookies/
+        - listitem [ref=f4e413]:
+          - link "Nutzungsbestimmungen" [ref=f4e414] [cursor=pointer]:
+            - /url: /de-de/access-agreement/
+        - listitem [ref=f4e415]:
+          - link "Seitenverzeichnis" [ref=f4e416] [cursor=pointer]:
+            - /url: /de-de/sitemap/
+        - listitem [ref=f4e417]:
+          - link "Impressum" [ref=f4e418] [cursor=pointer]:
+            - /url: /de-de/impressum/
+        - listitem [ref=f4e419]:
+          - link "Datenschutz" [ref=f4e420] [cursor=pointer]:
+            - /url: /de-de/datenschutzerklarung/
+        - listitem [ref=f4e421]:
+          - link "Einwilligungsmöglichkeiten" [ref=f4e422] [cursor=pointer]:
+            - /url: javascript:Didomi.preferences.show()

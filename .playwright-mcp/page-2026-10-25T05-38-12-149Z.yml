@@ -1,0 +1,208 @@
+- generic [active] [ref=f29e1]:
+  - link [ref=f29e5] [cursor=pointer]:
+    - /url: https://www.krones.com/de/karriere/stellenboerse.php
+    - img "Logo" [ref=f29e6]
+  - main [ref=f29e7]:
+    - generic [ref=f29e10]:
+      - heading "Initiativbewerbung" [level=1] [ref=f29e12]
+      - generic:
+        - paragraph
+      - generic [ref=f29e13]:
+        - generic [ref=f29e14]:
+          - generic [ref=f29e15]: Anrede:*
+          - generic [ref=f29e16]:
+            - combobox [aria-hidden] [ref=f29e17]
+            - combobox "Anrede, Bitte wählen" [ref=f29e20] [cursor=pointer]:
+              - textbox "Bitte wählen" [ref=f29e21]
+        - generic [ref=f29e23]:
+          - generic [ref=f29e24]: "Titel:"
+          - textbox "Titel:" [ref=f29e26]
+        - generic [ref=f29e28]:
+          - generic [ref=f29e29]: Vorname:*
+          - textbox "Vorname:" [ref=f29e31]
+        - generic [ref=f29e33]:
+          - generic [ref=f29e34]: Nachname:*
+          - textbox "Nachname:" [ref=f29e36]
+        - generic [ref=f29e38]:
+          - generic [ref=f29e39]: "Geburtsdatum:"
+          - generic [ref=f29e40]:
+            - generic [ref=f29e41]:
+              - textbox "Geburtsdatum:" [ref=f29e42]
+              - generic [aria-hidden] [ref=f29e44] [cursor=pointer]: 
+            - generic [ref=f29e45]: TT.MM.JJJJ
+        - generic [ref=f29e48]:
+          - generic [ref=f29e49]: "Land:"
+          - generic [ref=f29e50]:
+            - combobox [aria-hidden] [ref=f29e51]
+            - combobox "Land, Bitte wählen" [ref=f29e54] [cursor=pointer]:
+              - textbox "Bitte wählen" [ref=f29e55]
+            - generic [ref=f29e56]: Zur Angabe einer Adresse bitte vorher ein Land auswählen.
+        - generic [ref=f29e59]:
+          - generic [ref=f29e60]: E-Mail-Adresse:*
+          - textbox "E-Mail-Adresse:" [ref=f29e62]
+        - generic [ref=f29e64]:
+          - generic [ref=f29e65]: Telefon:*
+          - textbox "Telefon:" [ref=f29e67]
+        - generic [ref=f29e69]:
+          - generic [ref=f29e70]: "Telefon alternativ:"
+          - textbox "Telefon alternativ:" [ref=f29e72]
+        - generic [ref=f29e74]:
+          - generic [ref=f29e75]: "Frühestmöglicher Beginn:"
+          - textbox "Frühestmöglicher Beginn:" [ref=f29e77]
+        - generic [ref=f29e79]:
+          - generic [ref=f29e80]: "Gehaltsvorstellung:"
+          - textbox "Gehaltsvorstellung:" [ref=f29e82]
+        - generic [ref=f29e84]:
+          - generic [ref=f29e85]: "Staatsangehörigkeit:"
+          - generic [ref=f29e86]:
+            - textbox "Staatsangehörigkeit:" [ref=f29e88]
+            - generic [ref=f29e89]: Diese Information wird in weiteren Prozessen benötigt, falls wir Sie bei einer notwendigen Arbeitserlaubnis unterstützen können.
+        - generic [ref=f29e91]:
+          - generic [ref=f29e92]: Für mich interessante Unternehmensbereiche:*
+          - generic [ref=f29e93]:
+            - listbox [aria-hidden] [ref=f29e94]:
+              - option [ref=f29e95]: Anlagenplanung
+              - option [ref=f29e96]: eBusiness
+              - option [ref=f29e97]: Einkauf
+              - option [ref=f29e98]: Finanzen / Controlling
+              - option [ref=f29e99]: Forschung / Entwicklung
+              - option [ref=f29e100]: IT / Software Engineering
+              - option [ref=f29e101]: Konstruktion - Elektrik
+              - option [ref=f29e102]: Konstruktion - Mechanik
+              - option [ref=f29e103]: Management
+              - option [ref=f29e104]: Marketing / Unternehmenskommunikation
+              - option [ref=f29e105]: Materialwirtschaft / Logistik
+              - option [ref=f29e106]: Personalmanagement
+              - option [ref=f29e107]: Produktion / Montage - Elektrik
+              - option [ref=f29e108]: Produktion / Montage - Mechanik
+              - option [ref=f29e109]: Produktion / Montage - Mechatronik
+              - option [ref=f29e110]: Projekt- und Prozessmanagement
+              - option [ref=f29e111]: Prozesstechnik / Verfahrenstechnik
+              - option [ref=f29e112]: Qualitätsmanagement
+              - option [ref=f29e113]: Service / Kundendienst
+              - option [ref=f29e114]: Vertrieb
+              - option [ref=f29e115]: Sonstiges
+            - list [ref=f29e119] [cursor=pointer]:
+              - listitem [ref=f29e120]:
+                - combobox "Für mich interessante Unternehmensbereiche" [ref=f29e121]
+        - generic [ref=f29e123]:
+          - generic [ref=f29e124]: Für mich interessante Art der Anstellung:*
+          - generic [ref=f29e125]:
+            - combobox [aria-hidden] [ref=f29e126]
+            - combobox "Für mich interessante Art der Anstellung, Bitte wählen" [ref=f29e129] [cursor=pointer]:
+              - textbox "Bitte wählen" [ref=f29e130]
+        - generic [ref=f29e132]:
+          - generic [ref=f29e133]: Für mich interessante Standorte:*
+          - generic [ref=f29e134]:
+            - listbox [aria-hidden] [ref=f29e135]:
+              - option [ref=f29e136]: Neutraubling
+              - option [ref=f29e137]: Flensburg
+              - option [ref=f29e138]: Nittenau
+              - option [ref=f29e139]: Rosenheim
+            - list [ref=f29e143] [cursor=pointer]:
+              - listitem [ref=f29e144]:
+                - combobox "Für mich interessante Standorte" [ref=f29e145]
+        - generic [ref=f29e147]:
+          - generic [ref=f29e148]: In den eingereichten Bewerbungsunterlagen befindet sich ein schriftlicher Hinweis auf eine Schwerbehinderung oder eine Gleichstellung:*
+          - radiogroup "In den eingereichten Bewerbungsunterlagen befindet sich ein schriftlicher Hinweis auf eine Schwerbehinderung oder eine Gleichstellung:" [ref=f29e149]:
+            - generic [ref=f29e150] [cursor=pointer]:
+              - radio "Ja" [ref=f29e151]
+              - text: Ja
+            - generic [ref=f29e152] [cursor=pointer]:
+              - radio "Nein" [ref=f29e153]
+              - text: Nein
+            - generic [ref=f29e154] [cursor=pointer]:
+              - radio "Keine Angabe" [ref=f29e155]
+              - text: Keine Angabe
+        - generic [ref=f29e157]:
+          - generic [ref=f29e158]: Waren Sie innerhalb des Krones Konzerns bereits in Festanstellung beschäftigt:*
+          - radiogroup "Waren Sie innerhalb des Krones Konzerns bereits in Festanstellung beschäftigt:" [ref=f29e159]:
+            - generic [ref=f29e160] [cursor=pointer]:
+              - radio "Ja" [ref=f29e161]
+              - text: Ja
+            - generic [ref=f29e162] [cursor=pointer]:
+              - radio "Nein" [ref=f29e163]
+              - text: Nein
+        - generic [ref=f29e165]:
+          - generic [ref=f29e166]: "Kommentar:"
+          - textbox "Kommentar:" [ref=f29e168]
+        - generic [ref=f29e170]:
+          - generic [ref=f29e171]: Vollständige Bewerbungsunterlagen:*
+          - generic [ref=f29e172]:
+            - generic [ref=f29e173] [cursor=pointer]:
+              - 'button "Vollständige Bewerbungsunterlagen: Klicken oder Dateien hier ablegen" [ref=f29e174]'
+              - generic [ref=f29e175]:
+                - generic [aria-hidden] [ref=f29e176]: 
+                - text: Klicken oder Dateien hier ablegen
+            - generic [ref=f29e177]: "Dokumente zur Bewerbung hinzufügen. Unterstützte Formate: Word, PDF, PPT, jpg, gif, png. Maximal 10 MB pro Datei und 20 MB insgesamt."
+        - generic [ref=f29e180]:
+          - generic [ref=f29e181]: "Bewerbungsfoto:"
+          - generic [ref=f29e182]:
+            - generic [ref=f29e183] [cursor=pointer]:
+              - 'button "Bewerbungsfoto: Klicken oder Datei hier ablegen" [ref=f29e184]'
+              - generic [ref=f29e185]:
+                - generic [aria-hidden] [ref=f29e186]: 
+                - text: Klicken oder Datei hier ablegen
+            - generic [ref=f29e187]: "Es sind folgende Formate möglich: png, gif, jpeg, tiff, bmp.Max. Dateigröße: 10 MB."
+        - generic [ref=f29e190]:
+          - generic [ref=f29e191]: Ich habe von dem Unternehmen durch den folgenden Kanal erfahren:*
+          - generic [ref=f29e192]:
+            - combobox [aria-hidden] [ref=f29e193]
+            - combobox "Ich habe von dem Unternehmen durch den folgenden Kanal erfahren:, Bitte wählen" [ref=f29e196] [cursor=pointer]:
+              - textbox "Bitte wählen" [ref=f29e197]
+        - generic [ref=f29e199]:
+          - generic [ref=f29e200]: Einwilligungserklärung Datenschutz:*
+          - radiogroup "Einwilligungserklärung Datenschutz:" [ref=f29e201]:
+            - generic [ref=f29e204]:
+              - paragraph [ref=f29e205]:
+                - strong [ref=f29e206]: KRONES Konzern
+                - strong [ref=f29e207]: Karriereportal
+                - text: "Zweckbindung der Datenverarbeitung Wir nutzen Ihre persönlichen Angaben und Daten (wie z. B. Name, Anschrift, Kontaktdaten, Bewerbungsunterlagen) ausschließlich zum Zwecke der Bearbeitung Ihrer Bewerbung und zur Stellenbesetzung in diesem konkreten Bewerbungsverfahren. Weitergabe an Dritte Wir geben Ihre persönlichen Daten nicht an Dritte weiter, außer an - Hotel: im Falle einer notwendigen Übernachtung - ggf. Name und Vorname - Reisebüro: z. B. im Falle einer Flugbuchung - ggf. Name, Vorname und Geburtsdatum - Partner für Management-Diagnostik: stellenrelevante Bewerberdaten Rechtsgrundlage Für die Verarbeitung Ihrer Bewerberdaten gilt § 26 Abs. 1 BDSG als Rechtsgrundlage. Soweit Sie in die weitere Verarbeitung Ihrer Daten explizit einwilligen, gilt Art. 6 Abs. 1 lit. a EU-Datenschutzgrundverordnung (DSGVO) als Rechtsgrundlage. Verwaltung Ihre persönlichen Angaben und Daten speichern wir bis zu sechs Monate nach Abschluss des Bewerbungsverfahrens."
+              - paragraph [ref=f29e208]: Nach Ablauf der Speicherfrist wird Ihr Datensatz so reduziert, dass lediglich eine Wiedererkennung bei erneuter Bewerbung vom System durchgeführt werden kann. Dies ist notwendig, um bei einer erneuten Bewerbung eine eindeutige Zuordnung vornehmen zu können.
+              - paragraph [ref=f29e209]: Der Datensatz zu Wiedererkennungszwecken ist zu anderen Zwecken nicht mehr personenbezogen auswertbar und wird nach zwölf Monaten dauerhaft gelöscht.
+              - paragraph [ref=f29e210]
+              - paragraph [ref=f29e211]:
+                - link "Datenschutzerklärung" [ref=f29e212] [cursor=pointer]:
+                  - /url: https://www.krones.com/de/datenschutz.php
+            - paragraph [ref=f29e214]:
+              - strong [ref=f29e215]: Ihre Zustimmung ist die Voraussetzung dafür, dass wir Ihre Onlinebewerbung annehmen und weiterverarbeiten dürfen.
+            - generic [ref=f29e216] [cursor=pointer]:
+              - radio "Ja" [ref=f29e217]
+              - text: Ja
+            - generic [ref=f29e218] [cursor=pointer]:
+              - radio "Nein" [ref=f29e219]
+              - text: Nein
+        - generic [ref=f29e221]:
+          - generic [ref=f29e222]: Einwilligung erweiterte Verwendung:*
+          - radiogroup "Einwilligung erweiterte Verwendung:*" [ref=f29e223]:
+            - generic [ref=f29e226]:
+              - paragraph [ref=f29e227]:
+                - text: Weitergabe Ihrer Daten innerhalb des
+                - strong [ref=f29e228]: KRONES Konzerns
+              - paragraph [ref=f29e229]:
+                - text: Ich bin damit einverstanden, dass die von mir gemachten persönlichen Angaben und Bewerbungsdaten (wie Name, Anschrift, Kontaktdaten, Bewerbungsunterlagen) an die konzernangehörigen in- und ausländischen Tochtergesellschaften sowie den Repräsentanzen zur Bearbeitung meiner Bewerbung zum Zweck der möglichen Stellenbesetzung innerhalb der Europäischen Union weitergeleitet werden. Aufnahme in den
+                - strong [ref=f29e230]: KRONES Bewerberpool
+              - paragraph [ref=f29e231]: Interessante Bewerbungen, die nicht sofort zum Zuge kommen, nehmen wir gerne in unsern Konzern-Bewerberpool auf.
+              - paragraph [ref=f29e232]: "Mit der Aufnahme in unseren Konzern-Bewerberpool verfolgen wir unter anderem das Ziel: - Ihr Profil auf neue Optionen prüfen zu können - uns im Bedarfsfall kurzfristig mit Ihnen in Verbindung setzen zu können - Ihr Interesse an aus unserer Sicht passenden, neuen Option erfragen zu können"
+              - paragraph [ref=f29e233]: Zu diesem Zweck verlängert sich die Speicherung Ihrer Daten um weitere 6 Monate. Sobald wir Ihre Daten aus unserem Konzern-Bewerberpool löschen, erhalten Sie von uns eine Benachrichtigung.
+              - paragraph [ref=f29e234]: Ihre Bewerbung wird bei künftigen Stellen von unserem System jedoch nicht automatisch berücksichtigt, sollte Ihrerseits Interesse bestehen, bewerben Sie sich gerne wieder.
+              - paragraph [ref=f29e235]: Um in unseren Konzern-Bewerberpool aufgenommen werden zu können, ist ein Mindestalter von 16 Jahren erforderlich.
+            - generic [ref=f29e236] [cursor=pointer]:
+              - radio "Ja" [ref=f29e237]
+              - text: Ja
+            - generic [ref=f29e238] [cursor=pointer]:
+              - radio "Nein" [ref=f29e239]
+              - text: Nein
+        - separator [aria-hidden] [ref=f29e241]
+        - generic [ref=f29e243]:
+          - link "Zurück" [ref=f29e244] [cursor=pointer]:
+            - /url: /de/jobs/16/intro
+          - button "Absenden" [ref=f29e245] [cursor=pointer]
+  - contentinfo [ref=f29e246]:
+    - generic [ref=f29e250]:
+      - paragraph [ref=f29e251]:
+        - link "Impressum" [ref=f29e252] [cursor=pointer]:
+          - /url: https://www.krones.com/de/impressum.php
+        - link "Datenschutz" [ref=f29e253] [cursor=pointer]:
+          - /url: https://www.krones.com/de/datenschutz.php
+      - paragraph [ref=f29e254]

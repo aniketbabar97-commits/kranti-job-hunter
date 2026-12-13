@@ -1,0 +1,184 @@
+- generic [ref=f5e4]:
+  - banner [ref=f5e5]:
+    - generic [ref=f5e7]:
+      - generic [ref=f5e8]:
+        - navigation [ref=f5e9]:
+          - list [ref=f5e11]:
+            - listitem [ref=f5e12]:
+              - link "About Us" [ref=f5e13] [cursor=pointer]:
+                - /url: /en/about-us
+            - listitem [ref=f5e15]:
+              - link "Career" [ref=f5e16] [cursor=pointer]:
+                - /url: /en/career
+            - listitem [ref=f5e19]:
+              - link "Partners" [ref=f5e20] [cursor=pointer]:
+                - /url: /en/partners
+            - listitem [ref=f5e23]:
+              - link "Newsroom" [ref=f5e24] [cursor=pointer]:
+                - /url: /en/newsroom
+            - listitem [ref=f5e27]:
+              - link "SCAYLE" [ref=f5e28] [cursor=pointer]:
+                - /url: https://www.scayle.com/
+        - generic [ref=f5e32]:
+          - button "de" [ref=f5e36] [cursor=pointer]
+          - generic [ref=f5e37]:
+            - text: /
+            - button "en" [ref=f5e38] [cursor=pointer]
+      - link "Home" [ref=f5e40] [cursor=pointer]:
+        - /url: /en
+  - main [ref=f5e45]:
+    - generic [ref=f5e46]:
+      - generic [ref=f5e48]:
+        - img "front-desk-final" [ref=f5e51]
+        - generic:
+          - heading "Find the Job That Matches You." [level=1]
+      - generic [ref=f5e52]:
+        - heading "Our Job Listings" [level=2] [ref=f5e53]
+        - generic [ref=f5e54]:
+          - generic [ref=f5e59]:
+            - generic: Job Search
+            - textbox "Job Search" [ref=f5e60]
+          - generic [ref=f5e61]:
+            - button "Location" [ref=f5e62] [cursor=pointer]
+            - button "Company" [ref=f5e67] [cursor=pointer]
+            - button "Department" [ref=f5e72] [cursor=pointer]
+            - button "Team" [ref=f5e77] [cursor=pointer]
+            - button "Level" [ref=f5e82] [cursor=pointer]
+        - generic [ref=f5e88]:
+          - generic [ref=f5e89]: 90 jobs found
+          - generic [ref=f5e90]:
+            - link "Software Engineer - Supply Data Solutions (all genders) Hamburg, Germany" [ref=f5e91] [cursor=pointer]:
+              - /url: /en/career/jobs/software-engineer-supply-data-solutions-all-genders-hamburg-germany
+              - generic [ref=f5e96]: Software Engineer - Supply Data Solutions (all genders)
+              - generic [ref=f5e97]: Hamburg, Germany
+            - link "Intern Fulfillment Services (all genders) Hamburg, Germany" [ref=f5e98] [cursor=pointer]:
+              - /url: /en/career/jobs/intern-fulfillment-services-all-genders-hamburg-germany
+              - generic [ref=f5e103]: Intern Fulfillment Services (all genders)
+              - generic [ref=f5e104]: Hamburg, Germany
+            - link "Intern Markets - English-speaking (all genders) Hamburg, Germany" [ref=f5e105] [cursor=pointer]:
+              - /url: /en/career/jobs/intern-markets-english-speaking-all-genders-hamburg-germany
+              - generic [ref=f5e110]: Intern Markets - English-speaking (all genders)
+              - generic [ref=f5e111]: Hamburg, Germany
+            - link "Project Manager Exclusive Cooperations (all genders) Hamburg, Germany" [ref=f5e112] [cursor=pointer]:
+              - /url: /en/career/jobs/project-manager-exclusive-cooperations-all-genders-hamburg-germany
+              - generic [ref=f5e117]: Project Manager Exclusive Cooperations (all genders)
+              - generic [ref=f5e118]: Hamburg, Germany
+            - link "Interim HR Business Partner (all genders) Hamburg, Germany" [ref=f5e119] [cursor=pointer]:
+              - /url: /en/career/jobs/interim-hr-business-partner-all-genders-hamburg-germany
+              - generic [ref=f5e124]: Interim HR Business Partner (all genders)
+              - generic [ref=f5e125]: Hamburg, Germany
+            - link "Senior Merchandise Planner (all genders) Hamburg, Germany" [ref=f5e126] [cursor=pointer]:
+              - /url: /en/career/jobs/senior-merchandise-planner-all-genders-hamburg-germany
+              - generic [ref=f5e131]: Senior Merchandise Planner (all genders)
+              - generic [ref=f5e132]: Hamburg, Germany
+            - link "Senior Quality Assurance Engineer - Campaign Engine (all genders) Berlin, Germany" [ref=f5e133] [cursor=pointer]:
+              - /url: /en/career/jobs/senior-quality-assurance-engineer-campaign-engine-all-genders-berlin-germany
+              - generic [ref=f5e138]: Senior Quality Assurance Engineer - Campaign Engine (all genders)
+              - generic [ref=f5e139]: Berlin, Germany
+            - link "Working Student - IT-Administration (all genders) Hamburg, Germany" [ref=f5e140] [cursor=pointer]:
+              - /url: /en/career/jobs/working-student-it-administration-all-genders-hamburg-germany
+              - generic [ref=f5e145]: Working Student - IT-Administration (all genders)
+              - generic [ref=f5e146]: Hamburg, Germany
+            - link "Junior Producer (all genders) Hamburg, Germany" [ref=f5e147] [cursor=pointer]:
+              - /url: /en/career/jobs/junior-producer-all-genders-hamburg-germany
+              - generic [ref=f5e152]: Junior Producer (all genders)
+              - generic [ref=f5e153]: Hamburg, Germany
+            - link "Senior Technical Product Manager (all genders) - Storefront Hosting Hamburg, Germany" [ref=f5e154] [cursor=pointer]:
+              - /url: /en/career/jobs/senior-technical-product-manager-all-genders-storefront-hosting-hamburg-germany
+              - generic [ref=f5e160]: Senior Technical Product Manager (all genders) - Storefront Hosting
+              - generic [ref=f5e161]: Hamburg, Germany
+          - generic [ref=f5e162]:
+            - button "Previous page" [disabled] [ref=f5e163]
+            - button "1" [ref=f5e166]
+            - button "2" [ref=f5e167]
+            - button "..." [disabled] [ref=f5e168]
+            - button "9" [ref=f5e169]
+            - button "Next page" [ref=f5e170]
+          - generic [ref=f5e173]:
+            - generic [ref=f5e174]: "Items per page:"
+            - combobox [ref=f5e175]:
+              - option "5"
+              - option "10" [selected]
+              - option "20"
+              - option "50"
+  - contentinfo [ref=f5e176]:
+    - generic [ref=f5e178]:
+      - generic [ref=f5e179]:
+        - link "Compliance" [ref=f5e180] [cursor=pointer]:
+          - /url: /en/footer/compliance
+        - list [ref=f5e181]:
+          - listitem [ref=f5e182]:
+            - link "Business Code of Conduct" [ref=f5e183] [cursor=pointer]:
+              - /url: /en/footer/compliance/business-code-of-conduct
+          - listitem [ref=f5e184]:
+            - link "Business Code of Ethics" [ref=f5e185] [cursor=pointer]:
+              - /url: /en/footer/compliance/business-code-of-ethics
+          - listitem [ref=f5e186]:
+            - link "Human Rights & Environmental Policy" [ref=f5e187] [cursor=pointer]:
+              - /url: /en/footer/compliance/human-rights-environmental-policy
+          - listitem [ref=f5e188]:
+            - link "Whistleblowing" [ref=f5e189] [cursor=pointer]:
+              - /url: /en/footer/compliance/whistleblowing
+          - listitem [ref=f5e190]:
+            - link "Complaints Procedure (Rules of Procedure)" [ref=f5e191] [cursor=pointer]:
+              - /url: /en/footer/compliance/complaints-procedure-rules-of-procedure
+          - listitem [ref=f5e192]:
+            - link "Sustainable Sourcing Policies" [ref=f5e193] [cursor=pointer]:
+              - /url: /en/footer/compliance/sustainable-sourcing-policies
+      - generic [ref=f5e194]:
+        - link "COUPA" [ref=f5e195] [cursor=pointer]:
+          - /url: /en/footer/coupa
+        - list [ref=f5e196]:
+          - listitem [ref=f5e197]:
+            - link "Orders" [ref=f5e198] [cursor=pointer]:
+              - /url: /en/footer/coupa/orders
+          - listitem [ref=f5e199]:
+            - link "Invoicing" [ref=f5e200] [cursor=pointer]:
+              - /url: /en/footer/coupa/invoicing
+          - listitem [ref=f5e201]:
+            - link "FAQ" [ref=f5e202] [cursor=pointer]:
+              - /url: /en/footer/coupa/faq
+      - generic [ref=f5e203]:
+        - link [ref=f5e204] [cursor=pointer]:
+          - /url: "#"
+        - list [ref=f5e205]:
+          - listitem [ref=f5e206]:
+            - link "Sustainability" [ref=f5e207] [cursor=pointer]:
+              - /url: https://en.aboutyou.de/cp/planet-100748
+          - listitem [ref=f5e208]:
+            - link "IT Security" [ref=f5e209] [cursor=pointer]:
+              - /url: /en/footer/it-security
+          - listitem [ref=f5e210]:
+            - link "Service & Contacts" [ref=f5e211] [cursor=pointer]:
+              - /url: /en/footer/service-and-contacts
+          - listitem [ref=f5e212]:
+            - link "ABOUT YOU Online Fashion Store" [ref=f5e213] [cursor=pointer]:
+              - /url: https://en.aboutyou.de
+          - listitem [ref=f5e214]:
+            - link "App Store" [ref=f5e215] [cursor=pointer]:
+              - /url: https://apps.apple.com/app/id985244644
+          - listitem [ref=f5e216]:
+            - link "Play Store" [ref=f5e217] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=de.aboutyou.mobile.app
+      - generic [ref=f5e218]:
+        - paragraph [ref=f5e219]: Social Media
+        - list [ref=f5e220]:
+          - listitem [ref=f5e221]:
+            - link "TikTok" [ref=f5e222] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@aboutyou
+          - listitem [ref=f5e223]:
+            - link "LinkedIn" [ref=f5e224] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/about-you
+          - listitem [ref=f5e225]:
+            - link "Instagram" [ref=f5e226] [cursor=pointer]:
+              - /url: https://www.instagram.com/aboutyou/
+    - separator [ref=f5e228]
+    - generic [ref=f5e230]:
+      - generic [ref=f5e231]: © 2026 ABOUT YOU. ALL RIGHTS RESERVED.
+      - generic [ref=f5e232]:
+        - link "Privacy Policy" [ref=f5e233] [cursor=pointer]:
+          - /url: /en/privacy-policy
+        - link "Privacy Policy for Business Partners & Suppliers" [ref=f5e234] [cursor=pointer]:
+          - /url: /en/privacy-policy-for-business-partners-and-suppliers
+        - link "Legal Notice" [ref=f5e235] [cursor=pointer]:
+          - /url: /en/legal-notice

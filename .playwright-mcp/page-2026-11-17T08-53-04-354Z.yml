@@ -1,0 +1,239 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - dialog "Datenschutz" [ref=e5]:
+        - generic [ref=e7]:
+          - generic [ref=e10]:
+            - text: Wir verwenden Cookies, um Inhalte und Anzeigen zu personalisieren, den Traffic zu analysieren sowie um unsere Dienstleistungen zu verbessern. Darüber hinaus verwenden wir notwendige Cookies, um Arbeitgeber darüber zu informieren, wie viele Klicks ihre Stellenanzeigen erhalten haben. Sie erkennen an, dass Ihre Nutzung von Indeed unseren
+            - link "Richtlinien zur Verwendung von Cookies" [ref=e11] [cursor=pointer]:
+              - /url: https://hrtechprivacy.com/de/brands/about-indeed
+            - text: unterliegt und empfehlen Ihnen, diese zu lesen.
+          - generic [ref=e13]:
+            - button "Cookie-Einstellungen, Öffnet das Einstellungscenter-Dialogfeld" [ref=e14] [cursor=pointer]: Cookie-Einstellungen
+            - button "Alle ablehnen" [ref=e15] [cursor=pointer]
+            - button "Alle Cookies akzeptieren" [ref=e16] [cursor=pointer]
+      - navigation "Primär" [ref=e17]:
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - generic [ref=e21]:
+              - button "Weiter zur Übersicht" [ref=e22] [cursor=pointer]
+              - link "Indeed-Startseite" [ref=e24] [cursor=pointer]:
+                - /url: /?from=gnav-viewjob
+              - list [ref=e28]:
+                - listitem [ref=e29]:
+                  - link "Startseite" [ref=e31] [cursor=pointer]:
+                    - /url: https://de.indeed.com/
+                - listitem [ref=e32]:
+                  - link "Unternehmensbewertungen" [ref=e34] [cursor=pointer]:
+                    - /url: https://de.indeed.com/companies
+                - listitem [ref=e35]:
+                  - link "Gehälter finden" [ref=e37] [cursor=pointer]:
+                    - /url: https://de.indeed.com/career/salaries
+            - generic [ref=e38]:
+              - list [ref=e39]:
+                - listitem [ref=e40]:
+                  - link "Anmelden" [ref=e43] [cursor=pointer]:
+                    - /url: https://secure.indeed.com/auth?hl=de_DE&co=DE&continue=https%3A%2F%2Fde.indeed.com%2Fviewjob%3Fjk%3D15c4e50c9d605f4b&tmpl=desktop&from=gnav-util-viewjob&jsContinue=https%3A%2F%2Fde.indeed.com%2Fonboarding%3Fhl%3Dde_DE%26co%3DDE%26from%3Dgnav-viewjob&empContinue=https%3A%2F%2Faccount.indeed.com%2Fmyaccess
+                - listitem [ref=e44]:
+                  - link "Deutschland (Deutsch)" [ref=e48] [cursor=pointer]:
+                    - /url: https://de.indeed.com/countries
+                    - generic [aria-hidden] [ref=e49]: 🇩🇪
+                    - text: Land und Sprache
+              - link "Arbeitgeber/Jobschaltung" [ref=e54] [cursor=pointer]:
+                - /url: https://de.indeed.com/hire?co=DE&hl=de
+          - generic [ref=e55]: Beginn des Hauptinhalts
+    - generic [ref=e57]:
+      - generic [ref=e61]:
+        - textbox "Was" [ref=e65]:
+          - /placeholder: Jobtitel, Keywords oder Unternehmen
+        - textbox "Wo" [ref=e70]:
+          - /placeholder: Ort, Bundesland, PLZ oder „Homeoffice“
+        - button "Suchen" [ref=e72] [cursor=pointer]
+      - generic [ref=e79]:
+        - heading "MDM Market lead" [level=5] [ref=e81]
+        - generic [ref=e83]:
+          - generic [ref=e84]:
+            - link "Mars (Wird in einem neuen Tab geöffnet)" [ref=e85] [cursor=pointer]:
+              - /url: https://de.indeed.com/cmp/Mars?campaignid=mobvjcmp&from=mobviewjob&tk=1k7kbbaouhc1d800&fromjk=15c4e50c9d605f4b
+              - text: Mars
+            - generic [ref=e89]:
+              - generic [ref=e90]: ·
+              - generic "3.8 von 5 Sternen" [ref=e93]: "3.8"
+          - generic [ref=e97]: Warszawa, mazowieckie
+        - generic [ref=e98]: Vollzeit
+        - generic [ref=e101]:
+          - button "Weiter zur Bewerbung" [ref=e105] [cursor=pointer]
+          - button "Job speichern" [ref=e110] [cursor=pointer]
+          - button "Job teilen" [ref=e113] [cursor=pointer]
+      - generic [ref=e116]:
+        - generic [ref=e117]:
+          - heading "Stellenbeschreibung" [level=4] [ref=e118]
+          - generic [ref=e119]: Keine Gehaltsinformationen angegeben
+          - generic [ref=e127]: Vollzeit
+          - generic [ref=e135]: Warszawa, mazowieckie
+        - generic [ref=e145]:
+          - heading "Vollständige Stellenbeschreibung" [level=4] [ref=e146]
+          - generic [ref=e147]:
+            - text: "Job Description: Data and technology are increasingly changing our relationship with customers consumers, and the way we market, sell and distribute our brands, in an increasingly disruptive Digitization of Commerce. The main purpose of this role is to ensure compliance to data standards and rules and to monitor and improve data quality in the material master data domain. In addition, the role aims to continuously support operations, identify, drive and implement process changes and improvements for simplification and first-time right execution within the European and global system landscape in line withthe DACH Central Europeclusterand regional business strategy. What are we looking for?"
+            - list [ref=e148]:
+              - listitem [ref=e149]: Completed studies (Bachelor’s degree in Informatics, Business Administration) or commercial education in wholesale, retail, industry, logistics or other comparable training
+              - listitem [ref=e150]: Ideally 2-3 year experience in a similar role, preferably in the FMCG industry; functional experience in a local demand/supply chain function or in project/process management is beneficial
+              - listitem [ref=e151]: Solid master data understanding within the E2E processes, x-functional awareness of data, basic understanding of data models
+              - listitem [ref=e152]: Detailed knowledge of SAP data maintenance processes and reporting as well as a good knowledge of PIM solutions and data models
+              - listitem [ref=e153]: Strong analytical and problem-solving skills
+              - listitem [ref=e154]: Digitally savvy and strong learning agility with process and systems, MS Office and Power BI skills
+              - listitem [ref=e155]: Demonstrated capability to work effectively with others/multiple teams in a remote and flexible environment managing multiple activities and priorities
+              - listitem [ref=e156]: "Language skills: English (good written and oral skills). Other languages (market cluster related) beneficial."
+            - text: "What will be your key responsibilities? Within the European Master Data Management Service the MDM Market Lead will be responsible for identifying and deploying master data standards and processes of one or multiple data process elements within the Material Master Data Domain serving defined cluster organizations. Data process elements are data creation, maintenance, aggregation and syndication. The main focus of the role is on the functional and technical implementation of processes (segment specific or x-segment) and system support for users in day-to-day business operations which might be segment specific or x-segment. Key responsibilities depending on assigned areas (clusters, segment and/or data element) include:"
+            - list [ref=e157]:
+              - listitem [ref=e158]: Provision of process technical guidance to the market MDM team and functional stakeholders
+              - listitem [ref=e159]: Evaluation of new data requirements and their sourcing, target market profiling, adjustments of product data to the required formats across multiple channels, platforms and marketplaces
+              - listitem [ref=e160]: Identifying opportunities for synergies and/or integration of standard toolkit solutions where appropriate to harmonize processes, make them more efficient along the value chain and implement best practices through mutual exchange
+              - listitem [ref=e161]: Initiating and implementing continuous improvement of processes or technical procedures to increase efficiency, data quality, speed to market and transparency based on value creation potential. Tracking of priorities, status, cost and value are inherent.
+              - listitem [ref=e162]: Enforcing data quality by performing plausibility checks and ensuring external data quality audits (driven by GS1 entities and retailers) are met, monitoring compliance to data standards and business rules and ensuring adherence to master data related principles, processes, ways of working and tools.
+              - listitem [ref=e163]: Analysing, documenting and rectifying errors, performing and supporting root cause analysis,
+              - listitem [ref=e164]: Coordination of system releases for market operations including functional application testing
+              - listitem [ref=e165]: Planning and implementation of training measures for end users, owning all market activity relevant master data / product information management related training materials,
+              - listitem [ref=e166]: Coordination of system releases for market operations including functional application testing
+              - listitem [ref=e167]: Being first point of contact and ensuring appropriate communication to, and input from, business and Digital Technology counterparts as well as trade partners or external suppliers regarding product data requirements, data quality issues, or new data requirement to support overall data governance. Acting as the team representative for other expert technical process teams (Data Stewards, DT teams)
+              - listitem [ref=e168]: Engaging in defined GS1 local workgroups (e.g. data quality) with the objective to understand externally driven data requirements, supporting on how they will be embedded in the GDSN standard, evaluating impact on the Mars portfolio and preparing internal decision templates.
+            - text: What Can You Expect from Mars?
+            - list [ref=e169]:
+              - listitem [ref=e170]: Work with over 140,000 diverse and talented Associates, all guided by the Five Principles.
+              - listitem [ref=e171]: Join a purpose driven company, where we’re striving to build the world we want tomorrow, today.
+              - listitem [ref=e172]: Best-in-class learning and development support from day one, including access to our in-house Mars University.
+              - listitem [ref=e173]: An industry competitive salary and benefits package, including company bonus
+            - text: "#TBdigital"
+      - generic [ref=e176]:
+        - generic [ref=e178]:
+          - button [ref=e179] [cursor=pointer]:
+            - heading "Fügen Sie Gehaltsangaben hinzu" [level=3] [ref=e180]
+          - generic [ref=e185]:
+            - link [ref=e187] [cursor=pointer]:
+              - /url: /cmp/Mars/salaries
+              - text: Gehaltslink für Mars
+            - link [ref=e189] [cursor=pointer]:
+              - /url: /cmp/Mars/salaries?location=PL%2FMZ%2FWarszawa
+              - text: Salaries for Mars, Warszawa, MZ
+            - link [ref=e191] [cursor=pointer]:
+              - /url: /cmp/Mars/salaries/Market+Leader
+              - text: Salaries for Market Leader at Mars
+            - link [ref=e193] [cursor=pointer]:
+              - /url: /cmp/Mars/salaries/Market+Leader/Warszawa%2C+MZ
+              - text: Salaries for Market Leader at Mars, Warszawa, MZ
+            - link [ref=e195] [cursor=pointer]:
+              - /url: /career/market-leader/salaries
+              - text: Gehaltslink für Market Leader
+            - link [ref=e197] [cursor=pointer]:
+              - /url: /career/market-leader/salaries/Warszawa--MZ
+              - text: Salaries for Market Leader, Warszawa, MZ
+        - generic [ref=e199]:
+          - button [ref=e200] [cursor=pointer]:
+            - heading "Karriere-Guide-Artikel" [level=3] [ref=e201]
+          - generic [ref=e206]:
+            - link [ref=e208] [cursor=pointer]:
+              - /url: /career-advice/rozwoj-kariery/napisac-list-motywacyjny-operatora-maszyn-produkcyjnych?from=viewjob
+              - text: Jak napisać list motywacyjny dla operatora maszyn produkcyjnych
+            - link [ref=e210] [cursor=pointer]:
+              - /url: /career-advice/rozwoj-kariery/napisac-wniosek-o-sprostowanie-swiadectwa-pracy?from=viewjob
+              - text: Jak napisać wniosek o sprostowanie świadectwa pracy
+            - link [ref=e212] [cursor=pointer]:
+              - /url: /career-advice/rozwoj-kariery/odmowic-pracy-po-rozmowie-kwalifikacyjnej?from=viewjob
+              - text: Jak odmówić pracy po rozmowie kwalifikacyjnej?
+            - link [ref=e214] [cursor=pointer]:
+              - /url: /career-advice/rozwoj-kariery/przygotowanie-rozmowa-roczna?from=viewjob
+              - text: Jak przygotować się do rozmowy rocznej?
+            - link [ref=e216] [cursor=pointer]:
+              - /url: /career-advice/rozwoj-kariery/umowa-przedwstepna-prace-sie-wycofac?from=viewjob
+              - text: Jak wycofać się z umowy przedwstępnej o pracę?
+            - link [ref=e218] [cursor=pointer]:
+              - /url: /career-advice/rozwoj-kariery/znalezc-prace-zdalna-za-granica?from=viewjob
+              - text: Jak znaleźć pracę zdalną za granicą?
+            - link [ref=e220] [cursor=pointer]:
+              - /url: /career-advice/rozwoj-kariery/sredni-czas-poszukiwania-pracy?from=viewjob
+              - text: Jaki jest średni czas poszukiwania pracy?
+            - link [ref=e222] [cursor=pointer]:
+              - /url: /career-advice/rozwoj-kariery/realia-ile-osob-rozmowa-kwalifikacyjna?from=viewjob
+              - text: Jakie są realia – ile osób jest zapraszanych na rozmowę kwalifikacyjną?
+            - link [ref=e224] [cursor=pointer]:
+              - /url: /career-advice/rozwoj-kariery/zasady-uzywania-telefonu-w-pracy?from=viewjob
+              - text: Jakie są zasady dotyczące zakazu używania telefonu w pracy?
+            - link [ref=e226] [cursor=pointer]:
+              - /url: /career-advice/rozwoj-kariery/umowa-zlecenie-b-to-b?from=viewjob
+              - text: Umowa zlecenie czy B2B? Porównanie korzyści
+      - button "Diesen Job melden" [ref=e231] [cursor=pointer]
+  - contentinfo [ref=e239]:
+    - generic [ref=e240]:
+      - list [ref=e241]:
+        - listitem [ref=e242]:
+          - link "Hiring Lab" [ref=e244] [cursor=pointer]:
+            - /url: https://www.hiringlab.org/de/
+        - listitem [ref=e245]:
+          - link "Karriere-Guide" [ref=e247] [cursor=pointer]:
+            - /url: https://de.indeed.com/karriere-guide
+        - listitem [ref=e248]:
+          - link "Jobs finden" [ref=e250] [cursor=pointer]:
+            - /url: https://de.indeed.com/browsejobs
+        - listitem [ref=e251]:
+          - link "Unternehmen suchen" [ref=e253] [cursor=pointer]:
+            - /url: https://de.indeed.com/companies/browse-companies
+        - listitem [ref=e254]:
+          - link "Gehalt" [ref=e256] [cursor=pointer]:
+            - /url: https://de.indeed.com/career/salaries
+        - listitem [ref=e257]:
+          - link "Indeed Events" [ref=e259] [cursor=pointer]:
+            - /url: https://www.indeedevents.com/de-de/
+        - listitem [ref=e260]:
+          - link "Karriere bei Indeed" [ref=e262] [cursor=pointer]:
+            - /url: https://de.indeed.com/cmp/Indeed/about
+        - listitem [ref=e263]:
+          - link "Länder" [ref=e265] [cursor=pointer]:
+            - /url: https://de.indeed.com/countries
+        - listitem [ref=e266]:
+          - link "Über uns" [ref=e268] [cursor=pointer]:
+            - /url: https://de.indeed.com/about
+        - listitem [ref=e269]:
+          - link "Hilfe" [ref=e271] [cursor=pointer]:
+            - /url: https://de.indeed.com/help/job-seekers?hl=de&co=de
+      - list [ref=e272]:
+        - listitem [ref=e273]: © 2026 Indeed
+        - listitem [ref=e274]:
+          - link "Impressum" [ref=e276] [cursor=pointer]:
+            - /url: https://de.indeed.com/about/our-company
+        - listitem [ref=e277]:
+          - link "Barrierefreiheit bei Indeed" [ref=e279] [cursor=pointer]:
+            - /url: https://de.indeed.com/esg/accessibility?hl=de
+        - listitem [ref=e280]:
+          - link "Datenschutzzentrum und Ad Choices" [ref=e282] [cursor=pointer]:
+            - /url: https://hrtechprivacy.com/de/brands/about-indeed#privacypolicy
+        - listitem [ref=e283]:
+          - link "Meldung gemäß dem Gesetz über digitale Dienste" [ref=e285] [cursor=pointer]:
+            - /url: https://dsa-reporting-and-appeals.indeed.com/
+        - listitem [ref=e286]:
+          - link "Seite zur Online-Sicherheit" [ref=e288] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal/online-safety-page
+        - listitem [ref=e289]:
+          - link "Cookies" [ref=e291] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal/cookies?hl=de&showOneTrustModal=true
+        - listitem [ref=e292]:
+          - link "Nutzungsbedingungen" [ref=e294] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal?hl=de
+      - list:
+        - listitem
+  - generic [ref=e295]:
+    - generic [ref=e296]:
+      - generic [ref=e302]: Mit Google bei Indeed anmelden
+      - button "Close" [ref=e303] [cursor=pointer]:
+        - img "Close" [ref=e304]
+    - button "Weiter mit Google" [ref=e306] [cursor=pointer]
+    - generic [ref=e317]:
+      - text: Indem Sie auf „Weiter mit Google“ klicken, stimmen Sie den
+      - link "Nutzungsbedingungen" [ref=e318] [cursor=pointer]:
+        - /url: https://de.indeed.com/legal?hl=de_DE#tos
+      - text: sowie den
+      - link "Richtlinien zur Verwendung von Cookies" [ref=e319] [cursor=pointer]:
+        - /url: https://de.indeed.com/legal?hl=de_DE#cookies
+      - text: und der
+      - link "Datenschutzerklärung" [ref=e320] [cursor=pointer]:
+        - /url: https://de.indeed.com/legal?hl=de_DE#privacy
+      - text: von Indeed zu. Mit derselben E-Mail-Adresse, die Sie für Ihr Google-Konto verwenden, wird für Sie ein Indeed-Konto erstellt, wenn unter dieser E-Mail-Adresse noch kein Konto existiert. Indeed sendet Ihnen Marketing-E-Mails, sofern Sie nicht widersprechen. Sie können diese jederzeit abbestellen.

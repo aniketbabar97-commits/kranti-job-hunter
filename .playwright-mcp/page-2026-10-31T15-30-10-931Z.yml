@@ -1,0 +1,766 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link [ref=e6] [cursor=pointer]:
+        - /url: https://www.cbs-consulting.com
+      - navigation "Menü" [ref=e8]:
+        - generic "Menü Umschalter" [ref=e9]:
+          - list [ref=e10]:
+            - listitem [ref=e11]:
+              - generic [ref=e12] [cursor=pointer]:
+                - generic [ref=e13]: Fokusthemen
+                - button "Öffne Fokusthemen" [ref=e15]
+            - listitem [ref=e20]:
+              - generic [ref=e21] [cursor=pointer]:
+                - generic [ref=e22]: Expertise
+                - button "Öffne Expertise" [ref=e24]
+            - listitem [ref=e29]:
+              - link "Kunden" [ref=e31] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/unsere-kunden/
+            - listitem [ref=e33]:
+              - generic [ref=e34] [cursor=pointer]:
+                - generic [ref=e35]: Über cbs
+                - button "Öffne Über cbs" [ref=e37]
+            - listitem [ref=e42]:
+              - generic [ref=e43] [cursor=pointer]:
+                - generic [ref=e44]: Karriere
+                - button "Öffne Karriere" [ref=e46]
+      - generic [ref=e51]:
+        - link "Kontakt" [ref=e53] [cursor=pointer]:
+          - /url: https://www.cbs-consulting.com/kontakt/
+        - generic [ref=e58]:
+          - generic [ref=e59] [cursor=pointer]: D-A-CH
+          - generic:
+            - link "EMEA":
+              - /url: https://www.cbs-consulting.com/en/
+            - link "USA":
+              - /url: https://www.cbs-consulting.com/us/
+            - link "APAC":
+              - /url: https://www.cbs-consulting.com/apac/
+            - link "简体中文":
+              - /url: https://www.cbs-consulting.com/cn/
+            - link "繁体中文":
+              - /url: https://www.cbs-consulting.com/tc/
+            - link "日本語":
+              - /url: https://www.cbs-consulting.com/jp/
+        - link [ref=e65] [cursor=pointer]:
+          - /url: https://www.cbs-consulting.com/?s=
+  - generic [ref=e68]:
+    - generic [ref=e70]:
+      - region "Carousel" [ref=e71]:
+        - generic [ref=e72]:
+          - group [aria-hidden]:
+            - generic:
+              - generic:
+                - generic:
+                  - generic: KI
+                  - generic:
+                    - heading [level=1]: Business AI
+                  - generic: Schnelle Wertschöpfung mit Künstlicher Intelligenz für Weltmarktführer der Industrie
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://www.cbs-consulting.com/business-ai/
+                        - generic: Mehr erfahren
+          - group "1 / 3" [ref=e73]:
+            - generic [ref=e76]:
+              - generic [ref=e77]: Event / 17.11.2026
+              - heading "ONE.TECH 2026" [level=1] [ref=e80]
+              - generic [ref=e81]: Pioneering the Agentic Enterprise
+              - generic [ref=e83]: Erleben Sie, wie führende Industrieunternehmen die Technologietransformation mit der nächsten Generation von SAP-Lösungen gestalten.
+              - link "Mehr erfahren" [ref=e86] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/event/one-tech/
+          - group [aria-hidden]:
+            - generic:
+              - generic:
+                - generic:
+                  - generic: Über uns
+                  - generic:
+                    - heading [level=1]: 30 Jahre Berater der Weltmarktführer
+                  - generic: Wir gestalten digitale Transformation mit Erfahrung, Weitblick und Leidenschaft.
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://www.cbs-consulting.com/30-jahre-cbs/
+                        - generic: Mehr erfahren
+          - group [aria-hidden]:
+            - generic:
+              - generic:
+                - generic:
+                  - generic: KI
+                  - generic:
+                    - heading [level=1]: Business AI
+                  - generic: Schnelle Wertschöpfung mit Künstlicher Intelligenz für Weltmarktführer der Industrie
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://www.cbs-consulting.com/business-ai/
+                        - generic: Mehr erfahren
+          - group [aria-hidden]:
+            - generic:
+              - generic:
+                - generic:
+                  - generic: Event / 17.11.2026
+                  - generic:
+                    - heading [level=1]: ONE.TECH 2026
+                  - generic: Pioneering the Agentic Enterprise
+                  - generic: Erleben Sie, wie führende Industrieunternehmen die Technologietransformation mit der nächsten Generation von SAP-Lösungen gestalten.
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://www.cbs-consulting.com/event/one-tech/
+                        - generic: Mehr erfahren
+      - generic [ref=e92]:
+        - button "Go to slide 1" [ref=e93] [cursor=pointer]
+        - button "Go to slide 2" [ref=e94] [cursor=pointer]
+        - button "Go to slide 3" [ref=e95] [cursor=pointer]
+    - generic [ref=e97]:
+      - generic [ref=e99]:
+        - generic [ref=e100]: DACH-Weltmarktführer im Kundenstamm
+        - generic [ref=e101]:
+          - generic [ref=e102]: ">"
+          - generic [ref=e103]: "0"
+          - generic [ref=e104]: "%"
+      - generic [ref=e106]:
+        - generic [ref=e107]: Jahre Erfahrung
+        - generic [ref=e108]:
+          - generic [ref=e109]: ">"
+          - generic [ref=e110]: "0"
+      - generic [ref=e113]:
+        - generic [ref=e114]: Experten weltweit
+        - generic [ref=e115]:
+          - generic [ref=e116]: ">"
+          - generic [ref=e117]: "0"
+      - generic [ref=e120]:
+        - generic [ref=e121]: Standorte weltweit
+        - generic [ref=e122]:
+          - generic [ref=e123]: ">"
+          - generic [ref=e124]: "0"
+    - generic [ref=e127]:
+      - link [ref=e129] [cursor=pointer]:
+        - /url: "#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJ0eXBlIjoidmlkZW8iLCJ2aWRlb1R5cGUiOiJ5b3V0dWJlIiwidXJsIjoiaHR0cHM6XC9cL3d3dy55b3V0dWJlLmNvbVwvZW1iZWRcL2wwM2NVcnB5YTlVP2ZlYXR1cmU9b2VtYmVkIn0%3D"
+      - generic [ref=e130]:
+        - generic [ref=e131]: Web Special
+        - heading "Maximize Your Transformation Impact" [level=2] [ref=e134]
+        - paragraph [ref=e136]: Transformation ist kein Selbstzweck – sondern der Hebel für langfristigen Geschäftserfolg. In unserem Webcast zeigen wir, wie Unternehmen SAP-Transformation gezielt nutzen, um sich strategisch und operativ nachhaltig aufzustellen und technologisch die Weichen für die Zukunft zu stellen. Erfahren Sie, wie Sie mit einer klaren Strategie, den richtigen Fähigkeiten und passgenauen Lösungen mehr Wirkung erzielen – und echten Mehrwert schaffen.
+        - link "Zum Video" [ref=e138] [cursor=pointer]:
+          - /url: https://youtu.be/l03cUrpya9U
+    - generic [ref=e147]:
+      - heading "Selective Data Transition" [level=2] [ref=e149]
+      - paragraph [ref=e151]: Der SAP S/4HANA-Umstieg ist alternativlos, doch er ist sehr zeitintensiv. Wie lässt er sich beschleunigen? Der individuelle Ansatz der Selective Data Transition verbindet selektives Prozess Re-design und selektive Daten-Transformation. Das Ergebnis ist schnelle Wertschöpfung – in drastisch verkürzter Projektlaufzeit.
+      - link "Mehr erfahren" [ref=e153] [cursor=pointer]:
+        - /url: https://www.cbs-consulting.com/next-one/selective-data-transition/
+    - generic:
+      - generic:
+        - region "Bild Karussell":
+          - generic:
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group "2 / 14":
+              - figure:
+                - img "logo_roche"
+            - group "3 / 14":
+              - figure:
+                - img "gieseckedevrient"
+            - group "4 / 14":
+              - figure:
+                - img "gmh_gruppe_logo_rgb"
+            - group "5 / 14":
+              - figure:
+                - img "villeroy_&_boch_logo_inverse transparent"
+            - group "6 / 14":
+              - figure:
+                - img "kemira.svg"
+            - group "7 / 14":
+              - figure:
+                - img "Phoenix Contact GmbH & Co. KG"
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+            - group [aria-hidden]:
+              - figure
+    - generic [ref=e160]:
+      - heading "Referenzen" [level=2] [ref=e163]
+      - generic [ref=e164]:
+        - generic [ref=e166]:
+          - generic [ref=e167]: der Weltmarktführer aus der DACH-Region vertrauen uns. Mit der Erfahrung aus mehr als 5000 internationalen Projekten und über 30 Jahren Marktpräsenz sind wir der Hidden Champion für globale und digitale End-to-End-Geschäftsprozesslösungen.
+          - generic [ref=e168]:
+            - generic [ref=e169]: "0"
+            - generic [ref=e170]: "%"
+        - link "Mehr erfahren" [ref=e172] [cursor=pointer]:
+          - /url: https://www.cbs-consulting.com/unsere-kunden/
+    - generic [ref=e179]:
+      - region "Carousel" [ref=e180]:
+        - generic [ref=e181]:
+          - group [aria-hidden]:
+            - generic:
+              - generic:
+                - generic:
+                  - generic: "Erfolgsgeschichte: Schott"
+                  - generic:
+                    - heading [level=3]: Next generation finance transformation to S/4HANA
+                  - generic: Eine Finance-getriebene Transformation als Basis für Innovation, Geschwindigkeit und Wachstum.
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://www.cbs-consulting.com/wp-content/uploads/2022_cbs_Success_Story_Schott_de.pdf
+                        - generic: Mehr erfahren
+          - group "1 / 4" [ref=e182]:
+            - generic [ref=e185]:
+              - generic [ref=e186]: "Erfolgsgeschichte: Salzgitter"
+              - heading "Salzgitter AG mit SAP S/4HANA Innovation-ready" [level=3] [ref=e189]
+              - generic [ref=e190]: SAP S/4HANA als Grundlage für nachhaltigen, grünen Stahl und eine zukunftssichere Systemlandschaft.
+              - link "Mehr erfahren" [ref=e193] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/wp-content/uploads/cbs_SuccessStory_SalzgitterAG.pdf
+          - group [aria-hidden]:
+            - generic:
+              - generic:
+                - generic:
+                  - generic: "Erfolgsgeschichte: Kemira"
+                  - generic:
+                    - heading [level=3]: Cloud-based, innovative Solution Landscape on global scale
+                  - generic: Globale Standardisierung und eine digitale Zukunftsplattform mit SAP S/4HANA Private Cloud.
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://www.cbs-consulting.com/wp-content/uploads/cbs_Success_Story_Kemira_de-1.pdf
+                        - generic: Mehr erfahren
+          - group [aria-hidden]:
+            - generic:
+              - generic:
+                - generic:
+                  - generic: "Erfolgsgeschichte: Viessmann"
+                  - generic:
+                    - heading [level=3]: Wegweisende SAP S/4HANA Selective Transition
+                  - generic: Globale Migration mit Big-Bang-Go-Live und nahezu Null-Downtime über 34 Länder hinweg.
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://www.cbs-consulting.com/wp-content/uploads/Viessmann_Success_Story_DE.pdf
+                        - generic: Mehr erfahren
+          - group [aria-hidden]:
+            - generic:
+              - generic:
+                - generic:
+                  - generic: "Erfolgsgeschichte: Schott"
+                  - generic:
+                    - heading [level=3]: Next generation finance transformation to S/4HANA
+                  - generic: Eine Finance-getriebene Transformation als Basis für Innovation, Geschwindigkeit und Wachstum.
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://www.cbs-consulting.com/wp-content/uploads/2022_cbs_Success_Story_Schott_de.pdf
+                        - generic: Mehr erfahren
+          - group [aria-hidden]:
+            - generic:
+              - generic:
+                - generic:
+                  - generic: "Erfolgsgeschichte: Salzgitter"
+                  - generic:
+                    - heading [level=3]: Salzgitter AG mit SAP S/4HANA Innovation-ready
+                  - generic: SAP S/4HANA als Grundlage für nachhaltigen, grünen Stahl und eine zukunftssichere Systemlandschaft.
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://www.cbs-consulting.com/wp-content/uploads/cbs_SuccessStory_SalzgitterAG.pdf
+                        - generic: Mehr erfahren
+      - generic [ref=e199]:
+        - button "Go to slide 1" [ref=e200] [cursor=pointer]
+        - button "Go to slide 2" [ref=e201] [cursor=pointer]
+        - button "Go to slide 3" [ref=e202] [cursor=pointer]
+        - button "Go to slide 4" [ref=e203] [cursor=pointer]
+    - generic [ref=e205]:
+      - generic [ref=e207]:
+        - heading "The Power of Orange" [level=2] [ref=e209]
+        - generic [ref=e210]: Die Kultur bei cbs ist etwas Besonderes. Sie lebt von außergewöhnlichem Zusammenhalt und einem kollegialen, respektvollen Miteinander. Wir sind menschlich, wir sind persönlich, Mitarbeitende der cbs begegnen sich unabhängig von ihrer Herkunft, Position oder Aufgabenstellung auf Augenhöhe. Das macht uns stark und rüstet uns gut für jegliche Herausforderung.
+        - link "Unsere Kultur" [ref=e212] [cursor=pointer]:
+          - /url: https://www.cbs-consulting.com/unsere-kultur
+      - generic [ref=e218]:
+        - heading "Karriere" [level=2] [ref=e220]
+        - generic [ref=e221]: Es begeistert dich, Geschäftsprozesse für global agierende Industrieunternehmen zu gestalten und nachhaltige Lösungen für weltweite Prozesslandschaften zu schaffen? Dann bist du bei cbs richtig.
+      - link "+ 0 Offene Stellen" [ref=e222] [cursor=pointer]:
+        - /url: https://www.cbs-consulting.com/karriere-bei-cbs/stellenangebote/
+        - generic [ref=e225]:
+          - generic [ref=e226]: +
+          - generic [ref=e227]: "0"
+        - generic [ref=e228]: Offene Stellen
+      - img "Raum für Austausch" [ref=e235]
+      - link [ref=e236] [cursor=pointer]:
+        - /url: https://www.cbs-consulting.com/karriere-bei-cbs/
+        - heading "Karriereportal" [level=3] [ref=e238]
+      - link [ref=e244] [cursor=pointer]:
+        - /url: https://www.cbs-consulting.com/arbeiten-bei-uns/
+        - heading "Arbeiten bei uns" [level=3] [ref=e246]
+      - link [ref=e252] [cursor=pointer]:
+        - /url: https://www.cbs-consulting.com/arbeiten-bei-uns/#Einstiegslevel
+        - heading "Dein Einstieg bei cbs" [level=3] [ref=e254]
+    - generic [ref=e261]:
+      - generic [ref=e262]:
+        - heading "Insights & News" [level=2] [ref=e264]
+        - link "Alle Insights & News" [ref=e266] [cursor=pointer]:
+          - /url: https://www.cbs-consulting.com/news-pr/
+      - generic [ref=e272]:
+        - list [ref=e273]:
+          - generic [ref=e274]:
+            - group [aria-hidden]:
+              - link:
+                - /url: https://www.cbs-consulting.com/update/sfs-group-sap-auftragsverarbeitung-ki/
+                - generic:
+                  - generic: News
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic: AI
+                        - generic: Transformation
+                    - generic: "SFS Group: SAP-Auftragsverarbeitung 70 Prozent schneller mit KI"
+                  - generic:
+                    - generic: Weiterlesen
+                    - generic: 12. Oktober 2026
+            - group [aria-hidden]:
+              - link:
+                - /url: https://www.cbs-consulting.com/update/conduct-cbs-strategische-partnerschaft/
+                - generic:
+                  - generic: News
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic: AI
+                        - generic: Transformation
+                    - generic: Conduct und cbs starten strategische Partnerschaft
+                  - generic:
+                    - generic: Weiterlesen
+                    - generic: 7. Oktober 2026
+            - group [aria-hidden]:
+              - link:
+                - /url: https://www.cbs-consulting.com/update/villeroy-boch-baut-zukunftsplattform-mit-s-4hana/
+                - generic:
+                  - generic: News
+                  - generic:
+                    - generic: Transformation
+                    - generic: Villeroy & Boch baut Zukunftsplattform mit S/4HANA
+                  - generic:
+                    - generic: Weiterlesen
+                    - generic: 28. September 2026
+            - group "1 / 6" [ref=e275]:
+              - 'link "News Transformation MANN+HUMMEL: Globaler SAP S/4HANA Big Bang Go-Live an einem Wochenende Weiterlesen 30. Oktober 2026" [ref=e276] [cursor=pointer]':
+                - /url: https://www.cbs-consulting.com/update/mann-hummel-sap-s4hana-big-bang-go-live/
+                - generic [ref=e277]:
+                  - generic [ref=e279]: News
+                  - generic [ref=e281]:
+                    - generic [ref=e282]: Transformation
+                    - generic [ref=e285]: "MANN+HUMMEL: Globaler SAP S/4HANA Big Bang Go-Live an einem Wochenende"
+                  - generic [ref=e286]:
+                    - generic [ref=e287]: Weiterlesen
+                    - generic [ref=e289]: 30. Oktober 2026
+            - group "2 / 6" [ref=e291]:
+              - 'link "News Transformation SAP ETM abgelöst: Leonhard Weiss im CIO Magazin Weiterlesen 22. Oktober 2026" [ref=e292] [cursor=pointer]':
+                - /url: https://www.cbs-consulting.com/update/leonhard-weiss-cio-magazin-sap-etm-geraetemanagement/
+                - generic [ref=e293]:
+                  - generic [ref=e295]: News
+                  - generic [ref=e297]:
+                    - generic [ref=e298]: Transformation
+                    - generic [ref=e301]: "SAP ETM abgelöst: Leonhard Weiss im CIO Magazin"
+                  - generic [ref=e302]:
+                    - generic [ref=e303]: Weiterlesen
+                    - generic [ref=e305]: 22. Oktober 2026
+            - group "3 / 6" [ref=e307]:
+              - link "News AI Trusted Data als Grundlage – André Weller Interview im IT Online Magazin Weiterlesen 15. Oktober 2026" [ref=e308] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/update/andre-weller-interview-trusted-data-agentic-enterprise/
+                - generic [ref=e309]:
+                  - generic [ref=e311]: News
+                  - generic [ref=e313]:
+                    - generic [ref=e314]: AI
+                    - generic [ref=e317]: Trusted Data als Grundlage – André Weller Interview im IT Online Magazin
+                  - generic [ref=e318]:
+                    - generic [ref=e319]: Weiterlesen
+                    - generic [ref=e321]: 15. Oktober 2026
+            - group "4 / 6" [ref=e323]:
+              - 'link "News AI Transformation SFS Group: SAP-Auftragsverarbeitung 70 Prozent schneller mit KI Weiterlesen 12. Oktober 2026" [ref=e324] [cursor=pointer]':
+                - /url: https://www.cbs-consulting.com/update/sfs-group-sap-auftragsverarbeitung-ki/
+                - generic [ref=e325]:
+                  - generic [ref=e327]: News
+                  - generic [ref=e329]:
+                    - generic [ref=e331]:
+                      - generic [ref=e332]: AI
+                      - generic [ref=e333]: Transformation
+                    - generic [ref=e334]: "SFS Group: SAP-Auftragsverarbeitung 70 Prozent schneller mit KI"
+                  - generic [ref=e335]:
+                    - generic [ref=e336]: Weiterlesen
+                    - generic [ref=e338]: 12. Oktober 2026
+            - group "5 / 6" [ref=e340]:
+              - link "News AI Transformation Conduct und cbs starten strategische Partnerschaft Weiterlesen 7. Oktober 2026" [ref=e341] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/update/conduct-cbs-strategische-partnerschaft/
+                - generic [ref=e342]:
+                  - generic [ref=e344]: News
+                  - generic [ref=e346]:
+                    - generic [ref=e348]:
+                      - generic [ref=e349]: AI
+                      - generic [ref=e350]: Transformation
+                    - generic [ref=e351]: Conduct und cbs starten strategische Partnerschaft
+                  - generic [ref=e352]:
+                    - generic [ref=e353]: Weiterlesen
+                    - generic [ref=e355]: 7. Oktober 2026
+            - group "6 / 6" [ref=e357]:
+              - link "News Transformation Villeroy & Boch baut Zukunftsplattform mit S/4HANA Weiterlesen 28. September 2026" [ref=e358] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/update/villeroy-boch-baut-zukunftsplattform-mit-s-4hana/
+                - generic [ref=e359]:
+                  - generic [ref=e361]: News
+                  - generic [ref=e363]:
+                    - generic [ref=e364]: Transformation
+                    - generic [ref=e367]: Villeroy & Boch baut Zukunftsplattform mit S/4HANA
+                  - generic [ref=e368]:
+                    - generic [ref=e369]: Weiterlesen
+                    - generic [ref=e371]: 28. September 2026
+            - group "1 / 6" [ref=e373]:
+              - 'link "News Transformation MANN+HUMMEL: Globaler SAP S/4HANA Big Bang Go-Live an einem Wochenende Weiterlesen 30. Oktober 2026" [ref=e374] [cursor=pointer]':
+                - /url: https://www.cbs-consulting.com/update/mann-hummel-sap-s4hana-big-bang-go-live/
+                - generic [ref=e375]:
+                  - generic [ref=e377]: News
+                  - generic [ref=e379]:
+                    - generic [ref=e380]: Transformation
+                    - generic [ref=e383]: "MANN+HUMMEL: Globaler SAP S/4HANA Big Bang Go-Live an einem Wochenende"
+                  - generic [ref=e384]:
+                    - generic [ref=e385]: Weiterlesen
+                    - generic [ref=e387]: 30. Oktober 2026
+            - group "2 / 6" [ref=e389]:
+              - 'link "News Transformation SAP ETM abgelöst: Leonhard Weiss im CIO Magazin Weiterlesen 22. Oktober 2026" [ref=e390] [cursor=pointer]':
+                - /url: https://www.cbs-consulting.com/update/leonhard-weiss-cio-magazin-sap-etm-geraetemanagement/
+                - generic [ref=e391]:
+                  - generic [ref=e393]: News
+                  - generic [ref=e395]:
+                    - generic [ref=e396]: Transformation
+                    - generic [ref=e399]: "SAP ETM abgelöst: Leonhard Weiss im CIO Magazin"
+                  - generic [ref=e400]:
+                    - generic [ref=e401]: Weiterlesen
+                    - generic [ref=e403]: 22. Oktober 2026
+            - group "3 / 6" [ref=e405]:
+              - link "News AI Trusted Data als Grundlage – André Weller Interview im IT Online Magazin Weiterlesen 15. Oktober 2026" [ref=e406] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/update/andre-weller-interview-trusted-data-agentic-enterprise/
+                - generic [ref=e407]:
+                  - generic [ref=e409]: News
+                  - generic [ref=e411]:
+                    - generic [ref=e412]: AI
+                    - generic [ref=e415]: Trusted Data als Grundlage – André Weller Interview im IT Online Magazin
+                  - generic [ref=e416]:
+                    - generic [ref=e417]: Weiterlesen
+                    - generic [ref=e419]: 15. Oktober 2026
+        - generic [ref=e421]:
+          - button "Go to slide 1" [ref=e422] [cursor=pointer]
+          - button "Go to slide 2" [ref=e423] [cursor=pointer]
+          - button "Go to slide 3" [ref=e424] [cursor=pointer]
+          - button "Go to slide 4" [ref=e425] [cursor=pointer]
+          - button "Go to slide 5" [ref=e426] [cursor=pointer]
+          - button "Go to slide 6" [ref=e427] [cursor=pointer]
+    - generic [ref=e429]:
+      - generic [ref=e430]:
+        - heading "Kommende Events" [level=2] [ref=e432]
+        - link "Alle Events" [ref=e434] [cursor=pointer]:
+          - /url: https://www.cbs-consulting.com/events/
+      - generic [ref=e440]:
+        - list [ref=e441]:
+          - generic [ref=e442]:
+            - group [aria-hidden]:
+              - link:
+                - /url: https://www.cbs-consulting.com/event/von-produktionsdaten-zu-besseren-entscheidungen-echtzeit-einblicke-in-die-fertigung-mit-sap-basierten-dashboards/
+                - generic:
+                  - generic:
+                    - generic: 01.12.2026
+                    - generic: Webinar
+                  - generic:
+                    - generic: Supply Chain
+                    - generic: Von Produktionsdaten zu besseren Entscheidungen – Echtzeit-Einblicke in die Fertigung mit SAP-basierten Dashboards
+                  - generic: Weiterlesen
+            - group [aria-hidden]:
+              - link:
+                - /url: https://www.cbs-consulting.com/event/wie-managen-sie-eigentlich-ihre-logistik/
+                - generic:
+                  - generic:
+                    - generic: 09.12.2026
+                    - generic: Webinar
+                  - generic: Wie managen Sie eigentlich Ihre Logistik?
+                  - generic: Weiterlesen
+            - group [aria-hidden]:
+              - link:
+                - /url: https://www.cbs-consulting.com/event/foreign-trade-forum/
+                - generic:
+                  - generic:
+                    - generic: 15.06.2027
+                    - generic: Event, Konferenz
+                  - generic:
+                    - generic: SAP GTS
+                    - generic: Foreign Trade Forum 2027
+                  - generic: Weiterlesen
+            - group "1 / 12" [ref=e443]:
+              - link "05.11.2026 Messe AI SAP NOW AI Tour Zürich 2026 Weiterlesen" [ref=e444] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/event/sap-now-ai-tour-zuerich/
+                - generic [ref=e445]:
+                  - generic [ref=e447]:
+                    - generic [ref=e448]: 05.11.2026
+                    - generic [ref=e450]: Messe
+                  - generic [ref=e452]:
+                    - generic [ref=e453]: AI
+                    - generic [ref=e456]: SAP NOW AI Tour Zürich 2026
+                  - generic [ref=e457]: Weiterlesen
+            - group "2 / 12" [ref=e460]:
+              - link "05.11.2026 Webinar AI KI-gestützte Überwachung von SAP-Schnittstellen mit cbs ADAM Weiterlesen" [ref=e461] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/event/ki-gestuetzte-ueberwachung-von-sap-schnittstellen-mit-cbs-adam/
+                - generic [ref=e462]:
+                  - generic [ref=e464]:
+                    - generic [ref=e465]: 05.11.2026
+                    - generic [ref=e467]: Webinar
+                  - generic [ref=e469]:
+                    - generic [ref=e470]: AI
+                    - generic [ref=e473]: KI-gestützte Überwachung von SAP-Schnittstellen mit cbs ADAM
+                  - generic [ref=e474]: Weiterlesen
+            - group "3 / 12" [ref=e477]:
+              - link "17.11.2026 Konferenz AI ONE.TECH 2026 Weiterlesen" [ref=e478] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/event/one-tech/
+                - generic [ref=e479]:
+                  - generic [ref=e481]:
+                    - generic [ref=e482]: 17.11.2026
+                    - generic [ref=e484]: Konferenz
+                  - generic [ref=e486]:
+                    - generic [ref=e487]: AI
+                    - generic [ref=e490]: ONE.TECH 2026
+                  - generic [ref=e491]: Weiterlesen
+            - group "4 / 12" [ref=e494]:
+              - link "Factory Visit @ ifm 17.11.2026 Event Supply Chain Factory Visit @ ifm Weiterlesen" [ref=e495] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/event/factory-visit-ifm-sap-digital-manufacturing-in-der-praxis/
+                - generic [ref=e496]:
+                  - img "Factory Visit @ ifm" [ref=e498]
+                  - generic [ref=e499]:
+                    - generic [ref=e500]: 17.11.2026
+                    - generic [ref=e502]: Event
+                  - generic [ref=e504]:
+                    - generic [ref=e505]: Supply Chain
+                    - generic [ref=e508]: Factory Visit @ ifm
+                  - generic [ref=e509]: Weiterlesen
+            - group "5 / 12" [ref=e512]:
+              - link "SCM Discovery Day Pharma & Life Sciences 24.11.2026 Event Supply Chain SAP Exploration Workshop SCM für Pharma und Life-Sciences Weiterlesen" [ref=e513] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/event/sap-exploration-workshop-scm-fuer-die-pharma-und-life-science-industrie/
+                - generic [ref=e514]:
+                  - img "SCM Discovery Day Pharma & Life Sciences" [ref=e516]
+                  - generic [ref=e517]:
+                    - generic [ref=e518]: 24.11.2026
+                    - generic [ref=e520]: Event
+                  - generic [ref=e522]:
+                    - generic [ref=e523]: Supply Chain
+                    - generic [ref=e526]: SAP Exploration Workshop SCM für Pharma und Life-Sciences
+                  - generic [ref=e527]: Weiterlesen
+            - group "6 / 12" [ref=e530]:
+              - 'link "Why is Data Governance Essential for SAP Data Intelligence Success? 23.11.2026 Event Transformation GRC Days 2026: SAP Security, Governance & Compliance erfolgreich gestalten Weiterlesen" [ref=e531] [cursor=pointer]':
+                - /url: https://www.cbs-consulting.com/event/grc-days-2026-sap-security-compliance/
+                - generic [ref=e532]:
+                  - img "Why is Data Governance Essential for SAP Data Intelligence Success?" [ref=e534]
+                  - generic [ref=e535]:
+                    - generic [ref=e536]: 23.11.2026
+                    - generic [ref=e538]: Event
+                  - generic [ref=e540]:
+                    - generic [ref=e541]: Transformation
+                    - generic [ref=e544]: "GRC Days 2026: SAP Security, Governance & Compliance erfolgreich gestalten"
+                  - generic [ref=e545]: Weiterlesen
+            - group "7 / 12" [ref=e548]:
+              - link "24.11.2026 Webinar B2B-Migration nach SAP Integration Suite @ Jungheinrich Weiterlesen" [ref=e549] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/event/b2b-migration-sap-integration-suite-jungheinrich/
+                - generic [ref=e550]:
+                  - generic [ref=e552]:
+                    - generic [ref=e553]: 24.11.2026
+                    - generic [ref=e555]: Webinar
+                  - generic [ref=e557]: B2B-Migration nach SAP Integration Suite @ Jungheinrich
+                  - generic [ref=e559]: Weiterlesen
+            - group "8 / 12" [ref=e562]:
+              - link "SCM Discovery Day Chemie & Consumer Products 25.11.2026 Event Supply Chain SAP Exploration Workshop SCM für Chemie- und Konsumgüterindustrie Weiterlesen" [ref=e563] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/event/sap-exploration-workshop-scm-fuer-chemie-und-konsumgueterindustrie/
+                - generic [ref=e564]:
+                  - img "SCM Discovery Day Chemie & Consumer Products" [ref=e566]
+                  - generic [ref=e567]:
+                    - generic [ref=e568]: 25.11.2026
+                    - generic [ref=e570]: Event
+                  - generic [ref=e572]:
+                    - generic [ref=e573]: Supply Chain
+                    - generic [ref=e576]: SAP Exploration Workshop SCM für Chemie- und Konsumgüterindustrie
+                  - generic [ref=e577]: Weiterlesen
+            - group "9 / 12" [ref=e580]:
+              - link "26.11.2026 Messe AI SAP NOW AI Tour Germany 2026 Weiterlesen" [ref=e581] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/event/sap-now-ai-tour-germany-2026-agentic-enterprise/
+                - generic [ref=e582]:
+                  - generic [ref=e584]:
+                    - generic [ref=e585]: 26.11.2026
+                    - generic [ref=e587]: Messe
+                  - generic [ref=e589]:
+                    - generic [ref=e590]: AI
+                    - generic [ref=e593]: SAP NOW AI Tour Germany 2026
+                  - generic [ref=e594]: Weiterlesen
+            - group "10 / 12" [ref=e597]:
+              - link "Data Driven Manufacturing - Dashboard Webinar 01.12.2026 Webinar Supply Chain Von Produktionsdaten zu besseren Entscheidungen – Echtzeit-Einblicke in die Fertigung mit SAP-basierten Dashboards Weiterlesen" [ref=e598] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/event/von-produktionsdaten-zu-besseren-entscheidungen-echtzeit-einblicke-in-die-fertigung-mit-sap-basierten-dashboards/
+                - generic [ref=e599]:
+                  - img "Data Driven Manufacturing - Dashboard Webinar" [ref=e601]
+                  - generic [ref=e602]:
+                    - generic [ref=e603]: 01.12.2026
+                    - generic [ref=e605]: Webinar
+                  - generic [ref=e607]:
+                    - generic [ref=e608]: Supply Chain
+                    - generic [ref=e611]: Von Produktionsdaten zu besseren Entscheidungen – Echtzeit-Einblicke in die Fertigung mit SAP-basierten Dashboards
+                  - generic [ref=e612]: Weiterlesen
+            - group "11 / 12" [ref=e615]:
+              - link "09.12.2026 Webinar Wie managen Sie eigentlich Ihre Logistik? Weiterlesen" [ref=e616] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/event/wie-managen-sie-eigentlich-ihre-logistik/
+                - generic [ref=e617]:
+                  - generic [ref=e619]:
+                    - generic [ref=e620]: 09.12.2026
+                    - generic [ref=e622]: Webinar
+                  - generic [ref=e624]: Wie managen Sie eigentlich Ihre Logistik?
+                  - generic [ref=e626]: Weiterlesen
+            - group "12 / 12" [ref=e629]:
+              - link "15.06.2027 Event, Konferenz SAP GTS Foreign Trade Forum 2027 Weiterlesen" [ref=e630] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/event/foreign-trade-forum/
+                - generic [ref=e631]:
+                  - generic [ref=e633]:
+                    - generic [ref=e634]: 15.06.2027
+                    - generic [ref=e636]: Event, Konferenz
+                  - generic [ref=e638]:
+                    - generic [ref=e639]: SAP GTS
+                    - generic [ref=e642]: Foreign Trade Forum 2027
+                  - generic [ref=e643]: Weiterlesen
+            - group "1 / 12" [ref=e646]:
+              - link "05.11.2026 Messe AI SAP NOW AI Tour Zürich 2026 Weiterlesen" [ref=e647] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/event/sap-now-ai-tour-zuerich/
+                - generic [ref=e648]:
+                  - generic [ref=e650]:
+                    - generic [ref=e651]: 05.11.2026
+                    - generic [ref=e653]: Messe
+                  - generic [ref=e655]:
+                    - generic [ref=e656]: AI
+                    - generic [ref=e659]: SAP NOW AI Tour Zürich 2026
+                  - generic [ref=e660]: Weiterlesen
+            - group "2 / 12" [ref=e663]:
+              - link "05.11.2026 Webinar AI KI-gestützte Überwachung von SAP-Schnittstellen mit cbs ADAM Weiterlesen" [ref=e664] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/event/ki-gestuetzte-ueberwachung-von-sap-schnittstellen-mit-cbs-adam/
+                - generic [ref=e665]:
+                  - generic [ref=e667]:
+                    - generic [ref=e668]: 05.11.2026
+                    - generic [ref=e670]: Webinar
+                  - generic [ref=e672]:
+                    - generic [ref=e673]: AI
+                    - generic [ref=e676]: KI-gestützte Überwachung von SAP-Schnittstellen mit cbs ADAM
+                  - generic [ref=e677]: Weiterlesen
+            - group "3 / 12" [ref=e680]:
+              - link "17.11.2026 Konferenz AI ONE.TECH 2026 Weiterlesen" [ref=e681] [cursor=pointer]:
+                - /url: https://www.cbs-consulting.com/event/one-tech/
+                - generic [ref=e682]:
+                  - generic [ref=e684]:
+                    - generic [ref=e685]: 17.11.2026
+                    - generic [ref=e687]: Konferenz
+                  - generic [ref=e689]:
+                    - generic [ref=e690]: AI
+                    - generic [ref=e693]: ONE.TECH 2026
+                  - generic [ref=e694]: Weiterlesen
+        - generic [ref=e697]:
+          - button "Go to slide 1" [ref=e698] [cursor=pointer]
+          - button "Go to slide 2" [ref=e699] [cursor=pointer]
+          - button "Go to slide 3" [ref=e700] [cursor=pointer]
+          - button "Go to slide 4" [ref=e701] [cursor=pointer]
+          - button "Go to slide 5" [ref=e702] [cursor=pointer]
+          - button "Go to slide 6" [ref=e703] [cursor=pointer]
+          - button "Go to slide 7" [ref=e704] [cursor=pointer]
+          - button "Go to slide 8" [ref=e705] [cursor=pointer]
+          - button "Go to slide 9" [ref=e706] [cursor=pointer]
+          - button "Go to slide 10" [ref=e707] [cursor=pointer]
+          - button "Go to slide 11" [ref=e708] [cursor=pointer]
+          - button "Go to slide 12" [ref=e709] [cursor=pointer]
+    - generic [ref=e717]:
+      - heading "Kontakt" [level=2] [ref=e719]
+      - generic [ref=e720]: Sprechen Sie mit unseren Experten. Gemeinsam entwickeln wir Ihre maßgeschneiderte Transformationsstrategie.
+      - list [ref=e722]:
+        - listitem [ref=e723]:
+          - generic [ref=e727]: info@cbs-consulting.de
+        - listitem [ref=e728]:
+          - link "+49 6221 3304-0" [ref=e729] [cursor=pointer]:
+            - /url: tel:+49622133040
+        - listitem [ref=e734]:
+          - link "@cbs-consulting" [ref=e735] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/cbs-corporate-business-solutions
+      - link "Zum Kontaktformular" [ref=e741] [cursor=pointer]:
+        - /url: https://www.cbs-consulting.com/kontakt
+  - contentinfo [ref=e748]:
+    - generic [ref=e750]:
+      - link [ref=e752] [cursor=pointer]:
+        - /url: https://partnerfinder.sap.com/profile/0000167549
+      - navigation "Menu" [ref=e754]:
+        - list [ref=e755]:
+          - listitem [ref=e756]:
+            - link "Kontakt" [ref=e757] [cursor=pointer]:
+              - /url: https://www.cbs-consulting.com/kontakt/
+          - listitem [ref=e758]:
+            - link "Gender-Hinweis" [ref=e759] [cursor=pointer]:
+              - /url: https://www.cbs-consulting.com/ueber-cbs/unternehmen/gender-hinweis/
+          - listitem [ref=e760]:
+            - link "Impressum" [ref=e761] [cursor=pointer]:
+              - /url: https://www.cbs-consulting.com/impressum/
+          - listitem [ref=e762]:
+            - link "Datenschutz" [ref=e763] [cursor=pointer]:
+              - /url: https://www.cbs-consulting.com/datenschutz/
+          - listitem [ref=e764]:
+            - link "Compliance" [ref=e765] [cursor=pointer]:
+              - /url: https://www.cbs-consulting.com/compliance/
+          - listitem [ref=e766]:
+            - link "AGB" [ref=e767] [cursor=pointer]:
+              - /url: https://www.cbs-consulting.com/agb/
+          - listitem [ref=e768]:
+            - link "Media Center" [ref=e769] [cursor=pointer]:
+              - /url: https://www.cbs-consulting.com/media-center/
+      - list [ref=e771]:
+        - listitem [ref=e772]:
+          - link [ref=e773] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/cbs-corporate-business-solutions
+        - listitem [ref=e777]:
+          - link [ref=e778] [cursor=pointer]:
+            - /url: https://www.xing.com/pages/cbscorporatebusinesssolutionsunternehmensberatunggmbh
+        - listitem [ref=e782]:
+          - link [ref=e783] [cursor=pointer]:
+            - /url: https://twitter.com/cbs_consultants?lang=de
+        - listitem [ref=e787]:
+          - link [ref=e788] [cursor=pointer]:
+            - /url: https://www.youtube.com/@cbsCorporateBusinessSolutions
+        - listitem [ref=e792]:
+          - link [ref=e793] [cursor=pointer]:
+            - /url: https://de-de.facebook.com/cbsCorporateBusinessSolutions/
+        - listitem [ref=e797]:
+          - link [ref=e798] [cursor=pointer]:
+            - /url: https://www.instagram.com/cbs_consultants/
+  - button "Den Dialog „Datenschutzeinstellungen“ öffnen" [ref=e802] [cursor=pointer]
+  - generic [ref=e805]: desktop

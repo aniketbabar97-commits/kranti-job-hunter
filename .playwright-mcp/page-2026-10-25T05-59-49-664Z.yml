@@ -1,0 +1,167 @@
+- generic [ref=e1]:
+  - generic:
+    - status
+    - status
+  - generic [ref=e9]:
+    - img "Passion for HR" [ref=e10]
+    - generic [ref=e11]:
+      - heading "Initiativbewerbung" [level=1] [ref=e17]
+      - generic [ref=e21]:
+        - heading "Bereits registriert?" [level=2] [ref=e24]
+        - button "Einloggen" [active] [ref=e26] [cursor=pointer]
+    - generic [ref=e29]:
+      - generic [ref=e33]:
+        - heading "Geberit e-Recruiting" [level=2] [ref=e35]
+        - generic [ref=e37]:
+          - paragraph [ref=e38]: "Schnell und einfach bewerben:"
+          - list [ref=e39]:
+            - listitem [ref=e40]: Lebenslauf, Anschreiben und weitere Dokumente hochladen
+            - listitem [ref=e41]: Persönliche Daten eingeben und überprüfen
+            - listitem [ref=e42]: Bewerbung abschicken, automatisch wird ein Profil für dich erstellt
+          - paragraph [ref=e43]: Wir freuen uns auf deine Bewerbung!
+      - generic [ref=e47]:
+        - generic [ref=e180]:
+          - generic [ref=e181]: "1"
+          - generic [ref=e183]: 1. Dokumente hochladen
+        - generic [ref=e185]:
+          - generic [ref=e186]: "2"
+          - generic [ref=e188]: 2. Überprüfen
+        - generic [ref=e58]:
+          - generic [ref=e59]: "3"
+          - generic [ref=e61]: 3. Versendet
+      - generic [ref=e190]:
+        - form [ref=e191]:
+          - heading [level=2] [ref=e192]:
+            - button "Deine Daten" [expanded] [ref=e193]:
+              - generic [aria-hidden] [ref=e194]: 
+          - generic [ref=e197]:
+            - generic [ref=e198]:
+              - generic [ref=e199]: Bitte überprüfe und vervollständige die Angaben, welche wir aus deinem Lebenslauf gewonnen haben. Mit einem * gekennzeichnete Felder müssen vor dem Versand ausgefüllt werden.
+              - generic [ref=e201]: Persönliche Daten
+            - generic [ref=e203]:
+              - generic [ref=e204]:
+                - generic [ref=e207]:
+                  - generic [ref=e208]: Vorname
+                  - generic [aria-hidden] [ref=e209]: "*"
+                - textbox "Vorname" [ref=e213]:
+                  - /placeholder: Bitte gib deinen Vornamen ein
+                  - text: Kranti
+              - generic [ref=e214]:
+                - generic [ref=e217]:
+                  - generic [ref=e218]: Nachname
+                  - generic [aria-hidden] [ref=e219]: "*"
+                - textbox "Nachname" [ref=e223]:
+                  - /placeholder: Bitte gib deinen Nachnamen ein
+                  - text: Chavan
+            - text: "* *"
+            - generic [ref=e225]:
+              - generic [ref=e228]:
+                - generic [ref=e229]: E-Mail
+                - generic [aria-hidden] [ref=e230]: "*"
+              - textbox "E-Mail" [ref=e234]:
+                - /placeholder: Bitte gib deine E-Mail Adresse ein
+                - text: krantichavan198@gmail.com
+            - generic [ref=e236]:
+              - generic [ref=e239]:
+                - generic [ref=e240]: Mobiltelefon
+                - generic [aria-hidden] [ref=e241]: "*"
+              - textbox "Mobiltelefon" [ref=e245]:
+                - /placeholder: Bitte gib deine Mobilnummer ein
+                - text: +49 15750174177
+            - generic [ref=e246]: Adresse
+            - generic [ref=e248]:
+              - generic [ref=e249]: Strasse
+              - textbox "Strasse" [ref=e256]:
+                - /placeholder: Bitte gib deine Strasse ein
+            - generic [ref=e257]:
+              - generic [ref=e258]:
+                - generic [ref=e259]: PLZ
+                - textbox "PLZ" [ref=e266]:
+                  - /placeholder: Bitte gib deine PLZ im Format XXXXX ein
+              - generic [ref=e267]:
+                - generic [ref=e268]: Stadt
+                - textbox "Stadt" [ref=e275]:
+                  - /placeholder: Bitte gib deine Stadt ein
+            - generic [ref=e277]:
+              - generic [ref=e280]:
+                - generic [ref=e281]: Wohnsitz (Land)
+                - generic [aria-hidden] [ref=e282]: "*"
+              - generic [ref=e285]:
+                - combobox "Wohnsitz (Land)" [ref=e286]
+                - button [ref=e288] [cursor=pointer]: 
+        - form [ref=e289]:
+          - heading [level=2] [ref=e290]:
+            - button "Zusätzliche Angaben" [expanded] [ref=e291]:
+              - generic [aria-hidden] [ref=e292]: 
+          - list [ref=e298]:
+            - listitem [ref=e299]:
+              - generic [ref=e301]:
+                - generic [ref=e302]: Anrede
+                - generic [ref=e307] [cursor=pointer]:
+                  - combobox "Anrede" [ref=e308]
+                  - textbox [aria-hidden] [ref=e309]
+                  - generic [aria-hidden] [ref=e311]: 
+            - listitem [ref=e312]:
+              - generic [ref=e314]:
+                - generic [ref=e317]:
+                  - generic [ref=e318]: Wie hast du von dieser Stelle erfahren?
+                  - generic [aria-hidden] [ref=e319]: "*"
+                - generic [ref=e321] [cursor=pointer]:
+                  - combobox "Wie hast du von dieser Stelle erfahren?" [ref=e322]
+                  - textbox [aria-hidden] [ref=e323]
+                  - generic [aria-hidden] [ref=e325]: 
+            - listitem [ref=e326]:
+              - generic [ref=e328]:
+                - generic [ref=e331]:
+                  - generic [ref=e332]: Gewünschter Standort 1
+                  - generic [aria-hidden] [ref=e333]: "*"
+                - generic [ref=e335] [cursor=pointer]:
+                  - combobox "Gewünschter Standort 1" [ref=e336]
+                  - textbox [aria-hidden] [ref=e337]
+                  - generic [aria-hidden] [ref=e339]: 
+            - listitem [ref=e340]:
+              - generic [ref=e342]:
+                - generic [ref=e343]: Gewünschter Standort 2
+                - generic [ref=e348] [cursor=pointer]:
+                  - combobox "Gewünschter Standort 2" [ref=e349]
+                  - textbox [aria-hidden] [ref=e350]
+                  - generic [aria-hidden] [ref=e352]: 
+        - form [ref=e354]:
+          - heading [level=2] [ref=e355]:
+            - button "Weitere Fragen zur Bewerbung" [expanded] [ref=e356]:
+              - generic [aria-hidden] [ref=e357]: 
+          - generic [ref=e361]:
+            - list [ref=e363]:
+              - listitem [ref=e364]:
+                - generic [ref=e365]: Keine Daten
+            - progressbar "Bitte warten" [ref=e367]
+        - form [ref=e372]:
+          - heading [level=2] [ref=e373]:
+            - button "Deine Dokumente" [expanded] [ref=e374]:
+              - generic [aria-hidden] [ref=e375]: 
+          - list [ref=e382]:
+            - listitem [ref=e383]:
+              - generic [ref=e385]:
+                - generic [aria-hidden] [ref=e387]: 
+                - link "CV_Kranti_Chavan.pdf (Ausgewählter Lebenslauf)" [ref=e389] [cursor=pointer]:
+                  - /url: "#"
+            - listitem [ref=e390]:
+              - generic [ref=e392]:
+                - generic [aria-hidden] [ref=e394]: 
+                - link "Anschreiben_Kranti_Chavan.pdf (Ausgewähltes Anschreiben)" [ref=e396] [cursor=pointer]:
+                  - /url: "#"
+        - generic [ref=e398]:
+          - link "Datenschutzhinweise" [ref=e400] [cursor=pointer]:
+            - /url: https://jobs.geberit.com/content/Datenschutz/?locale=de_DE
+          - generic [ref=e402]:
+            - checkbox [ref=e403]
+            - generic [ref=e406]:
+              - text: Ja, ich habe die
+              - link "Datenschutzhinweise" [ref=e407] [cursor=pointer]:
+                - /url: //jobs.geberit.com/content/Datenschutz/?locale=de_DE
+              - text: gelesen.
+              - strong [ref=e408]:
+                - paragraph [ref=e409]: "*"
+        - generic [ref=e410]:
+          - button "Zurück" [ref=e413] [cursor=pointer]
+          - button "Bewerbung absenden" [disabled] [ref=e418] [cursor=pointer]

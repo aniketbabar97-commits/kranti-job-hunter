@@ -1,0 +1,195 @@
+- generic [active] [ref=f1e1]:
+  - link "Skip to content" [ref=f1e2] [cursor=pointer]:
+    - /url: "#content"
+  - banner [ref=f1e3]:
+    - generic [ref=f1e9]:
+      - navigation "Language Switcher" [ref=f1e15]:
+        - list [ref=f1e16]:
+          - listitem [ref=f1e17]:
+            - link "Switch to German" [ref=f1e18] [cursor=pointer]:
+              - /url: https://www.mayercie.com/
+              - text: German
+          - listitem [ref=f1e19]:
+            - link "Switch to English" [ref=f1e20] [cursor=pointer]:
+              - /url: https://www.mayercie.com/en/
+              - text: English
+      - search [ref=f1e25]:
+        - generic [ref=f1e26]:
+          - button "Search" [ref=f1e27] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f1e28]: 
+          - generic:
+            - generic: Search
+            - searchbox "Search"
+            - text: 
+      - list [ref=f1e33]:
+        - listitem [ref=f1e34]:
+          - link "contact" [ref=f1e35] [cursor=pointer]:
+            - /url: mailto:%20info@mayercie.com
+            - generic [aria-hidden] [ref=f1e37]: 
+    - generic [ref=f1e44]:
+      - link [ref=f1e49] [cursor=pointer]:
+        - /url: https://www.mayercie.com/en/
+      - generic [ref=f1e53]:
+        - navigation "Menü" [ref=f1e54]:
+          - list [ref=f1e55]:
+            - listitem [ref=f1e56]:
+              - link "HOME" [ref=f1e57] [cursor=pointer]:
+                - /url: https://www.mayercie.com/en/
+            - listitem [ref=f1e58]:
+              - link [ref=f1e59] [cursor=pointer]:
+                - /url: https://www.mayercie.com/en/circular-knitting-machines/
+                - text: CIRCULAR KNITTING MACHINES
+                - generic [ref=f1e60]:
+                  - generic [aria-hidden]: 
+            - listitem [ref=f1e61]:
+              - link [ref=f1e62] [cursor=pointer]:
+                - /url: https://www.mayercie.com/en/company/
+                - text: COMPANY
+                - generic [ref=f1e63]:
+                  - generic [aria-hidden]: 
+            - listitem [ref=f1e64]:
+              - link [ref=f1e65] [cursor=pointer]:
+                - /url: https://www.mayercie.com/en/career/
+                - text: CAREER
+                - generic [ref=f1e66]:
+                  - generic [aria-hidden]: 
+            - listitem [ref=f1e67]:
+              - link [ref=f1e68] [cursor=pointer]:
+                - /url: https://www.mayercie.com/en/infotheke/
+                - text: INFO
+                - generic [ref=f1e69]:
+                  - generic [aria-hidden]: 
+            - listitem [ref=f1e70]:
+              - link [ref=f1e71] [cursor=pointer]:
+                - /url: https://www.mayercie.com/en/contact/
+                - text: CONTACTS
+                - generic [ref=f1e72]:
+                  - generic [aria-hidden]: 
+        - text:       
+  - main [ref=f1e73]:
+    - generic [ref=f1e75]:
+      - generic [ref=f1e84]:
+        - heading "welcome to Mayer & Cie." [level=2] [ref=f1e87]
+        - heading "WE GO ON AHEAD in Circular knitting!" [level=1] [ref=f1e94]
+        - generic [ref=f1e95]: Mayer & Cie. is a leading premium supplier of circular knitting machines. On our website, we invite you to learn more about our machines for producing single jersey and double jersey fabrics. We are more than happy to personally assist you in any query you may have.
+      - generic [ref=f1e100]:
+        - heading "Products" [level=2] [ref=f1e103]
+        - generic [ref=f1e111]:
+          - 'link "618_Maschinenkopf_Header RSM CIRCULAR KNITTING MACHINES Our portfolio includes electronical and mechanical premium circular knitting machines for producing single jersey and double jersey fabrics, from jacquard to interlock. They surely knit the right fabric: for night- and underwear, sports and fashion as well as for home textiles or technical Find your Circular knitting machine" [ref=f1e114] [cursor=pointer]':
+            - /url: https://www.mayercie.com/en/products/circular-knitting-machines
+            - img "618_Maschinenkopf_Header RSM" [ref=f1e116]
+            - generic [ref=f1e118]:
+              - heading "CIRCULAR KNITTING MACHINES" [level=2] [ref=f1e119]
+              - paragraph [ref=f1e121]: "Our portfolio includes electronical and mechanical premium circular knitting machines for producing single jersey and double jersey fabrics, from jacquard to interlock. They surely knit the right fabric: for night- and underwear, sports and fashion as well as for home textiles or technical"
+              - generic [ref=f1e122]: Find your Circular knitting machine
+          - link "upgrades for your circular knitting machine" [ref=f1e127] [cursor=pointer]:
+            - /url: https://www.mayercie.com/en/circular-knitting-machines/upgrade-for-circular-knitting-machines/
+      - generic [ref=f1e133]:
+        - heading "TOP-NEWS" [level=2] [ref=f1e136]
+        - list [ref=f1e143]:
+          - listitem [ref=f1e144]:
+            - generic [ref=f1e145]:
+              - heading [level=3] [ref=f1e146]:
+                - 'link "Upcoming trade fair: ITMA Asia in Shanghai" [ref=f1e147] [cursor=pointer]':
+                  - /url: https://www.mayercie.com/en/itma-asia-in-shanghai/
+              - generic [ref=f1e148]: 8. October 2026
+              - paragraph [ref=f1e150]: The next major international exhibition is on the horizon – and Mayer & Cie. Global will be present with several machines. At ITMA Asia in Shanghai, November 20–24, we will showcase Mayer & Cie. circular knitting technology in action
+              - 'link "Read more about Upcoming trade fair: ITMA Asia in Shanghai" [ref=f1e151] [cursor=pointer]':
+                - /url: https://www.mayercie.com/en/itma-asia-in-shanghai/
+                - text: Read more »
+          - listitem [ref=f1e152]:
+            - generic [ref=f1e153]:
+              - heading [level=3] [ref=f1e154]:
+                - link "Ten years of MBR – and a shared history with Mayer & Cie. reaching back to 1958" [ref=f1e155] [cursor=pointer]:
+                  - /url: https://www.mayercie.com/en/ten-years-of-mbr-and-a-shared-history-with-mayer-cie-reaching-back-to-1958/
+              - generic [ref=f1e156]: 7. September 2026
+              - paragraph [ref=f1e158]: MBR celebrates its tenth anniversary – and a 68 year old shared history with Mayer & Cie. – and now Mayer & Cie. Global.
+              - link "Read more about Ten years of MBR – and a shared history with Mayer & Cie. reaching back to 1958" [ref=f1e159] [cursor=pointer]:
+                - /url: https://www.mayercie.com/en/ten-years-of-mbr-and-a-shared-history-with-mayer-cie-reaching-back-to-1958/
+                - text: Read more »
+          - listitem [ref=f1e160]:
+            - generic [ref=f1e161]:
+              - heading [level=3] [ref=f1e162]:
+                - 'link "Strong presence in Brazil: Mayer & Cie. Global at Febratex" [ref=f1e163] [cursor=pointer]':
+                  - /url: https://www.mayercie.com/en/strong-presence-in-brazil-mayer-cie-global-at-febratex/
+              - generic [ref=f1e164]: 7. September 2026
+              - paragraph [ref=f1e166]: Mayer & Cie. Global was part of Febratex 2026, together with MBR. The response of the Latin American market to the restart of the Mayer & Cie. brand was conistently. positive. Machines by Mayer & Cie. are perceived to be the best in the market.
+              - 'link "Read more about Strong presence in Brazil: Mayer & Cie. Global at Febratex" [ref=f1e167] [cursor=pointer]':
+                - /url: https://www.mayercie.com/en/strong-presence-in-brazil-mayer-cie-global-at-febratex/
+                - text: Read more »
+      - generic [ref=f1e171]:
+        - heading "company" [level=2] [ref=f1e174]
+        - generic [ref=f1e180]:
+          - img "Mayer & Cie Maschine" [ref=f1e185]
+          - generic [ref=f1e187]:
+            - heading "Since 1905" [level=2] [ref=f1e190]
+            - heading "Traditionally one step ahead" [level=1] [ref=f1e193]
+            - paragraph [ref=f1e196]: Traditionally one step ahead. Premium supplier of circular knitting machines, owner-managed family business in the fourth generation, innovation driver, technology leader … Mayer & Cie. is much more than just a few revs faster.
+      - generic [ref=f1e200]:
+        - heading "Career" [level=2] [ref=f1e203]
+        - generic [ref=f1e215]:
+          - heading "Mayer & Cie. As an" [level=2] [ref=f1e218]
+          - heading "Employer" [level=1] [ref=f1e221]
+          - paragraph [ref=f1e224]: We value long-term relationships. As an employer, as a manufacturer and as a business partner. You do too? Then we should get to know each other.
+          - link "more about Mayer & Cie. as an Employer" [ref=f1e228] [cursor=pointer]:
+            - /url: https://www.mayercie.com/en/career
+        - generic [ref=f1e242]:
+          - heading "Joining Mayer & Cie." [level=2] [ref=f1e245]
+          - heading "Vacancies" [level=1] [ref=f1e248]
+          - paragraph [ref=f1e251]: Our goals are ambitious. In order to achieve them we are looking for determined employees.
+          - link "Go to vacancies" [ref=f1e255] [cursor=pointer]:
+            - /url: https://www.mayercie.com/en/career/#vacancies
+  - contentinfo [ref=f1e262]:
+    - generic [ref=f1e268]:
+      - generic [ref=f1e270]:
+        - heading "SITEMAP" [level=6] [ref=f1e273]
+        - list [ref=f1e276]:
+          - listitem [ref=f1e277]:
+            - link "HOME" [ref=f1e278] [cursor=pointer]:
+              - /url: https://www.mayercie.com/en/
+          - listitem [ref=f1e279]:
+            - link "CIRCULAR KNITTING MACHINES" [ref=f1e280] [cursor=pointer]:
+              - /url: https://www.mayercie.com/en/circular-knitting-machines/
+          - listitem [ref=f1e281]:
+            - link "COMPANY" [ref=f1e282] [cursor=pointer]:
+              - /url: https://www.mayercie.com/en/company/
+          - listitem [ref=f1e283]:
+            - link "CAREER" [ref=f1e284] [cursor=pointer]:
+              - /url: https://www.mayercie.com/en/career/
+          - listitem [ref=f1e285]:
+            - link "INFO" [ref=f1e286] [cursor=pointer]:
+              - /url: https://www.mayercie.com/en/infotheke/
+          - listitem [ref=f1e287]:
+            - link "CONTACT" [ref=f1e288] [cursor=pointer]:
+              - /url: https://www.mayercie.com/en/contact/
+      - generic [ref=f1e290]:
+        - heading "ADDRESS" [level=6] [ref=f1e293]
+        - generic [ref=f1e295]:
+          - paragraph [ref=f1e296]:
+            - strong [ref=f1e297]: Mayer & Cie.®
+            - text: Mayer & Cie. Global GmbHEmil-Mayer-Strasse 1072461 ALBSTADTGERMANY
+          - paragraph [ref=f1e298]:
+            - strong [ref=f1e299]: "Mailing adress:"
+            - text: P.O Box 20158072438 ALBSTADTGERMANY
+          - paragraph [ref=f1e300]:
+            - text: "phone: +49 (0)7432 700-0fax: +49 (0)7432 700-362"
+            - link "info(at)Mayercie.com" [ref=f1e301] [cursor=pointer]:
+              - /url: "mailto: info@mayercie.com"
+      - generic [ref=f1e303]:
+        - heading "General Information" [level=6] [ref=f1e306]
+        - list [ref=f1e309]:
+          - listitem [ref=f1e310]:
+            - link "General Terms and Conditions" [ref=f1e311] [cursor=pointer]:
+              - /url: https://www.mayercie.com/wp-content/uploads/2026/05/AGB-Rundstrick-englisch-April-2026.pdf
+          - listitem [ref=f1e312]:
+            - link "Privacy" [ref=f1e313] [cursor=pointer]:
+              - /url: https://www.mayercie.com/en/privacy-policy-eu/
+          - listitem [ref=f1e314]:
+            - link "Imprint" [ref=f1e315] [cursor=pointer]:
+              - /url: https://www.mayercie.com/en/imprint/
+          - listitem [ref=f1e316]:
+            - link "Cookie Policy (EU)" [ref=f1e317] [cursor=pointer]:
+              - /url: https://www.mayercie.com/en/cookie-policy-eu-2/
+    - generic [ref=f1e318]: "| © Mayer & Cie | 2026 |"
+  - generic: 
+  - generic [ref=f1e324]: desktop

@@ -1,0 +1,41 @@
+- generic [active] [ref=f25e1]:
+  - generic [ref=f25e4]:
+    - banner [ref=f25e5]:
+      - generic:
+        - link "Skip to main content":
+          - /url: "#skipContent"
+      - text: 
+      - navigation "Header" [ref=f25e6]:
+        - generic [ref=f25e12]:
+          - generic:
+            - list:
+              - listitem
+        - img "C & A" [ref=f25e21]
+        - list [ref=f25e30]:
+          - listitem [ref=f25e31]:
+            - link "ABOUT C&A" [ref=f25e32] [cursor=pointer]:
+              - /url: https://www.c-and-a.com/uk/en/corporate/company/about-ca/
+          - listitem [ref=f25e33]:
+            - link "SUSTAINABILITY" [ref=f25e34] [cursor=pointer]:
+              - /url: https://www.c-and-a.com/uk/en/corporate/company/sustainability/
+          - listitem [ref=f25e35]:
+            - link "NEWSROOM" [ref=f25e36] [cursor=pointer]:
+              - /url: https://www.c-and-a.com/uk/en/corporate/company/newsroom/
+          - listitem [ref=f25e37]:
+            - link "CAREERS" [ref=f25e38] [cursor=pointer]:
+              - /url: https://www.c-and-a.com/uk/en/corporate/company/careers/start/
+          - listitem [ref=f25e39]:
+            - link "CONTACT" [ref=f25e40] [cursor=pointer]:
+              - /url: https://www.c-and-a.com/uk/en/corporate/company/contact/
+    - main [ref=f25e42]:
+      - generic [ref=f25e43]:
+        - region "Skip to Main Content"
+    - contentinfo [ref=f25e45]:
+      - list [ref=f25e49]:
+        - listitem [ref=f25e50]:
+          - link "Imprint" [ref=f25e51] [cursor=pointer]:
+            - /url: https://www.c-and-a.com/uk/en/corporate/imprint/
+        - listitem [ref=f25e52]:
+          - link "Data Protection" [ref=f25e53] [cursor=pointer]:
+            - /url: https://www.c-and-a.com/uk/en/corporate/data-protection/
+  - alert [ref=f25e58]: Loading...

@@ -1,0 +1,163 @@
+- generic [active] [ref=f55e1]:
+  - navigation "Skip links":
+    - list:
+      - listitem:
+        - link "Skip to main content" [ref=f55e2] [cursor=pointer]:
+          - /url: "#main-content"
+      - listitem:
+        - link "Skip to main menu" [ref=f55e3] [cursor=pointer]:
+          - /url: "#main-nav"
+      - listitem:
+        - link "Skip to search form" [ref=f55e4] [cursor=pointer]:
+          - /url: "#search-form"
+  - generic [ref=f55e6]:
+    - banner [ref=f55e7]:
+      - generic [ref=f55e13]:
+        - generic [ref=f55e15]:
+          - link "Link to homepage":
+            - /url: /int-en
+            - img [aria-hidden] [ref=f55e16] [cursor=pointer]
+            - img [aria-hidden] [ref=f55e18] [cursor=pointer]
+        - generic [ref=f55e20]:
+          - generic [ref=f55e21]:
+            - button "Locations" [ref=f55e23] [cursor=pointer]
+            - generic [ref=f55e28]:
+              - link "English" [ref=f55e29] [cursor=pointer]:
+                - /url: /int-en/careers/our-jobs
+              - link "French" [ref=f55e30] [cursor=pointer]:
+                - /url: /fr-fr/carriere/nos-offres-demploi
+          - generic [ref=f55e31]:
+            - navigation [ref=f55e33]:
+              - list [ref=f55e34]:
+                - listitem [ref=f55e35]:
+                  - button "Expertise" [ref=f55e36] [cursor=pointer]
+                - listitem [ref=f55e37]:
+                  - link "Case Studies" [ref=f55e38] [cursor=pointer]:
+                    - /url: /int-en/case-studies
+                - listitem [ref=f55e39]:
+                  - link "Insights" [ref=f55e40] [cursor=pointer]:
+                    - /url: /int-en/insights
+                - listitem [ref=f55e41]:
+                  - button "Careers" [ref=f55e42] [cursor=pointer]
+                - listitem [ref=f55e43]:
+                  - button "About" [ref=f55e44] [cursor=pointer]
+              - link "Contact us" [ref=f55e47] [cursor=pointer]:
+                - /url: /int-en/contact-us
+            - search [ref=f55e48]:
+              - generic [ref=f55e49]:
+                - generic [ref=f55e50]: I am searching for
+                - textbox "I am searching for" [ref=f55e52]
+                - button "Search" [ref=f55e53] [cursor=pointer]:
+                  - img "Search" [ref=f55e54]
+    - main [ref=f55e56]:
+      - generic [ref=f55e65]:
+        - generic [ref=f55e66]:
+          - heading "Our jobs" [level=1] [ref=f55e67]
+          - generic [ref=f55e69]:
+            - generic [ref=f55e73]:
+              - generic [ref=f55e74]:
+                - generic [ref=f55e75]: Search for a job title, location, remote work ...
+                - textbox "Search for a job title, location, remote work ..." [ref=f55e76]
+              - button "Appliquer" [ref=f55e78] [cursor=pointer]
+            - generic [ref=f55e79]:
+              - paragraph [ref=f55e80]: Oops no open position in this country at the moment...
+              - paragraph [ref=f55e81]: Would you like to find out about other recruitement oppotunuties ?
+              - link "Discover" [ref=f55e82] [cursor=pointer]:
+                - /url: /int-en/careers/our-jobs?f%5B0%5D=
+        - generic [ref=f55e83]:
+          - paragraph [ref=f55e84]: Spontaneous application
+          - link "Apply" [ref=f55e86] [cursor=pointer]:
+            - /url: /int-en/spontaneous-application
+    - contentinfo [ref=f55e87]:
+      - generic [ref=f55e89]:
+        - list [ref=f55e100]:
+          - listitem [ref=f55e101]:
+            - link [ref=f55e102] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/sqli
+              - img "LinkedIn icon" [ref=f55e104]
+          - listitem [ref=f55e106]:
+            - link [ref=f55e107] [cursor=pointer]:
+              - /url: https://x.com/SQLI_FR
+              - img "X icon" [ref=f55e109]
+          - listitem [ref=f55e111]:
+            - link [ref=f55e112] [cursor=pointer]:
+              - /url: https://www.youtube.com/SQLIGROUP
+              - img "YouTube icon" [ref=f55e114]
+        - list [ref=f55e120]:
+          - listitem [ref=f55e121]:
+            - generic [ref=f55e122]: Expertise
+            - list [ref=f55e123]:
+              - listitem [ref=f55e124]:
+                - link "Experience Strategy, Marketing & Design" [ref=f55e125] [cursor=pointer]:
+                  - /url: /int-en/expertise/experience-strategy-marketing-design
+              - listitem [ref=f55e126]:
+                - link "Customer Activation" [ref=f55e127] [cursor=pointer]:
+                  - /url: /int-en/expertise/customer-activation
+              - listitem [ref=f55e128]:
+                - link "Experience Platform" [ref=f55e129] [cursor=pointer]:
+                  - /url: /int-en/expertise/experience-platform
+              - listitem [ref=f55e130]:
+                - link "Data & AI" [ref=f55e131] [cursor=pointer]:
+                  - /url: /int-en/expertise/data-ai
+              - listitem [ref=f55e132]:
+                - link "Application Engineering" [ref=f55e133] [cursor=pointer]:
+                  - /url: /int-en/expertise/application-engineering
+              - listitem [ref=f55e134]:
+                - link "Digital Continuity" [ref=f55e135] [cursor=pointer]:
+                  - /url: /int-en/expertise/digital-continuity
+          - listitem [ref=f55e136]:
+            - link "Case Studies" [ref=f55e137] [cursor=pointer]:
+              - /url: /int-en/case-studies
+          - listitem [ref=f55e138]:
+            - link "Insights" [ref=f55e139] [cursor=pointer]:
+              - /url: /int-en/insights
+          - listitem [ref=f55e140]:
+            - generic [ref=f55e141]: Careers
+            - list [ref=f55e142]:
+              - listitem [ref=f55e143]:
+                - link "Join SQLI" [ref=f55e144] [cursor=pointer]:
+                  - /url: /int-en/careers
+              - listitem [ref=f55e145]:
+                - link "Jobs" [ref=f55e146] [cursor=pointer]:
+                  - /url: /int-en/careers/our-jobs?f%5B0%5D=
+          - listitem [ref=f55e147]:
+            - generic [ref=f55e148]: About
+            - list [ref=f55e149]:
+              - listitem [ref=f55e150]:
+                - link "SQLI Group" [ref=f55e151] [cursor=pointer]:
+                  - /url: /int-en/sqli-group
+              - listitem [ref=f55e152]:
+                - link "Governance" [ref=f55e153] [cursor=pointer]:
+                  - /url: /int-en/management-committee
+              - listitem [ref=f55e154]:
+                - link "Ethics & Compliance" [ref=f55e155] [cursor=pointer]:
+                  - /url: /int-en/ethics-compliance
+              - listitem [ref=f55e156]:
+                - link "CSR commitments" [ref=f55e157] [cursor=pointer]:
+                  - /url: /int-en/our-csr-policy
+              - listitem [ref=f55e158]:
+                - link "Partners" [ref=f55e159] [cursor=pointer]:
+                  - /url: /int-en/our-partners
+              - listitem [ref=f55e160]:
+                - link "News & Events" [ref=f55e161] [cursor=pointer]:
+                  - /url: /int-en/news-events
+        - generic [ref=f55e165]:
+          - generic [ref=f55e166]: © 2026 SQLI - All rights reserved.
+          - list [ref=f55e167]:
+            - listitem [ref=f55e168]:
+              - link "Legal information" [ref=f55e169] [cursor=pointer]:
+                - /url: /int-en/legal-information
+            - listitem [ref=f55e170]:
+              - link "Privacy center" [ref=f55e171] [cursor=pointer]:
+                - /url: /int-en/privacy-center-hub
+            - listitem [ref=f55e172]:
+              - link "Cookie policy" [ref=f55e173] [cursor=pointer]:
+                - /url: /int-en/cookie-policy
+            - listitem [ref=f55e174]:
+              - 'link "Accessibility : partially-compliant" [ref=f55e175] [cursor=pointer]':
+                - /url: /int-en/accessibility-statement
+            - listitem [ref=f55e176] [cursor=pointer]:
+              - link "Consent choices" [ref=f55e177]:
+                - /url: javascript:Didomi.preferences.show()
+  - status [ref=f55e178]
+  - status [ref=f55e179]

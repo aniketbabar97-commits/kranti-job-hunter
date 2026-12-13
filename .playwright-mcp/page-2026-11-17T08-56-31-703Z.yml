@@ -1,0 +1,197 @@
+- generic [ref=f8e1]:
+  - generic [ref=f8e2]:
+    - list [ref=f8e4]:
+      - listitem [ref=f8e5]:
+        - link [ref=f8e263] [cursor=pointer]:
+          - /url: https://choco.com
+      - listitem [ref=f8e8]:
+        - link [ref=f8e265] [cursor=pointer]:
+          - /url: /choco
+    - generic [ref=f8e12]:
+      - heading [level=1] [ref=f8e266]: Senior Product Manager (E-Commerce)
+      - generic [ref=f8e15]:
+        - generic [aria-hidden] [ref=f8e16]:
+          - generic [ref=f8e17]:
+            - heading [level=2] [ref=f8e267]: Location
+            - paragraph [ref=f8e19]: Berlin
+          - generic [ref=f8e20]:
+            - heading [level=2] [ref=f8e268]: Employment Type
+            - paragraph [ref=f8e22]: Full time
+          - generic [ref=f8e23]:
+            - heading [level=2] [ref=f8e269]: Location Type
+            - paragraph [ref=f8e25]: Hybrid
+          - generic [ref=f8e26]:
+            - heading [level=2] [ref=f8e270]: Department
+            - paragraph [ref=f8e28]: Product
+        - generic [ref=f8e29]:
+          - tablist [aria-hidden] [ref=f8e30]:
+            - tab [ref=f8e271] [cursor=pointer]: Overview
+            - tab [selected] [ref=f8e272] [cursor=pointer]: Application
+          - tabpanel "Application" [ref=f8e34]:
+            - generic [aria-hidden] [ref=f8e56]:
+              - button [ref=f8e273]
+              - generic [ref=f8e59]:
+                - heading [level=3] [ref=f8e274]: Autofill from resume
+                - paragraph [ref=f8e65]: Upload your resume here to autofill key application fields.
+                - button [ref=f8e275] [cursor=pointer]: Upload file
+            - generic [ref=f8e69]:
+              - generic [aria-hidden] [ref=f8e70]:
+                - generic [ref=f8e71]: Name*
+                - textbox [ref=f8e276] [cursor=pointer]:
+                  - /placeholder: Type here...
+                  - text: Kranti Chavan
+              - generic [aria-hidden] [ref=f8e74]:
+                - generic [ref=f8e75]: Email*
+                - textbox [ref=f8e277] [cursor=pointer]:
+                  - /placeholder: hello@example.com...
+                  - text: krantichavan198@gmail.com
+              - generic [aria-hidden] [ref=f8e78]:
+                - generic [ref=f8e79]: Phone Number
+                - textbox [ref=f8e278] [cursor=pointer]:
+                  - /placeholder: Type here...
+                  - text: "+4915750174177"
+              - generic [aria-hidden] [ref=f8e82]:
+                - generic [ref=f8e83]: LinkedIn profile URL*
+                - textbox [ref=f8e279] [cursor=pointer]:
+                  - /placeholder: Type here...
+                  - text: https://www.linkedin.com/in/kranti-chavan-84a155191
+              - generic [ref=f8e86]:
+                - generic [aria-hidden] [ref=f8e87]: Location
+                - generic [ref=f8e88]:
+                  - combobox "Start typing..." [expanded] [active] [ref=f8e89] [cursor=pointer]: Karlsruhe
+                  - button [aria-hidden] [ref=f8e90] [cursor=pointer]
+              - generic [aria-hidden] [ref=f8e93]:
+                - generic [ref=f8e94]: Why are you interested in Choco?
+                - textbox [ref=f8e280] [cursor=pointer]:
+                  - /placeholder: Type here...
+                  - text: Choco's vision of reshaping food commerce through a data-centric, sustainable marketplace resonates with my passion for building technology that connects producers and consumers efficiently. Your focus on AI-driven personalization and transparent supply chains matches my experience delivering AI-assisted, integrated e-commerce solutions at scale. I am eager to apply my SAP Commerce expertise and stakeholder-focused approach to help Choco accelerate growth and delight customers across Europe.
+              - generic [aria-hidden] [ref=f8e96]:
+                - generic [ref=f8e97]: Resume/CV*
+                - button [ref=f8e281]
+                - generic [ref=f8e99]:
+                  - button [ref=f8e282] [cursor=pointer]:
+                    - generic [ref=f8e103]: Upload File
+                  - paragraph [ref=f8e104]: or drag and drop here
+              - generic [aria-hidden] [ref=f8e105]:
+                - generic [ref=f8e106]: Cover Letter
+                - button [ref=f8e283]
+                - generic [ref=f8e108]:
+                  - button [ref=f8e284] [cursor=pointer]:
+                    - generic [ref=f8e112]: Upload File
+                  - paragraph [ref=f8e113]: or drag and drop here
+              - generic [aria-hidden] [ref=f8e114]:
+                - generic [ref=f8e115]: Do you have the Right to Work?*
+                - paragraph [ref=f8e117]:
+                  - emphasis [ref=f8e118]: in the country of your application
+                - generic [ref=f8e119]:
+                  - button [pressed] [ref=f8e285] [cursor=pointer]: "Yes"
+                  - button [ref=f8e286] [cursor=pointer]: "No"
+              - generic [aria-hidden] [ref=f8e122]:
+                - generic [ref=f8e123]: What are your salary expectations?*
+                - textbox [ref=f8e287] [cursor=pointer]:
+                  - /placeholder: Type here...
+                  - text: "60000"
+              - generic [aria-hidden] [ref=f8e126]:
+                - generic [ref=f8e127]: What is your earliest possible start date?*
+                - textbox [ref=f8e288] [cursor=pointer]:
+                  - /placeholder: Type here...
+                  - text: 16.12.2026
+              - group [ref=f8e131]:
+                - generic [ref=f8e132]: How good is your English?*
+                - generic [ref=f8e133]:
+                  - radio [ref=f8e289] [cursor=pointer]
+                  - generic [ref=f8e137]: A1 - Beginner
+                - generic [ref=f8e138]:
+                  - radio [ref=f8e290] [cursor=pointer]
+                  - generic [ref=f8e142]: A2 - Pre-Intermediate
+                - generic [ref=f8e143]:
+                  - radio [ref=f8e291] [cursor=pointer]
+                  - generic [ref=f8e147]: B1 - Intermediate
+                - generic [ref=f8e148]:
+                  - radio [ref=f8e292] [cursor=pointer]
+                  - generic [ref=f8e152]: B2 - Upper-Intermediate
+                - generic [ref=f8e153]:
+                  - radio [ref=f8e293] [cursor=pointer]
+                  - generic [ref=f8e157]: C1 - Proficient
+                - generic [ref=f8e158]:
+                  - radio [checked] [ref=f8e294] [cursor=pointer]
+                  - generic [ref=f8e162]: C2 - Native / Bilingual
+              - group [ref=f8e164]:
+                - generic [ref=f8e165]: How do you identify?*
+                - paragraph [ref=f8e167]: For diversity purposes we'd like to ask you to declare your gender.
+                - generic [ref=f8e168]:
+                  - radio [checked] [ref=f8e295] [cursor=pointer]
+                  - generic [ref=f8e172]: female
+                - generic [ref=f8e173]:
+                  - radio [ref=f8e296] [cursor=pointer]
+                  - generic [ref=f8e177]: male
+                - generic [ref=f8e178]:
+                  - radio [ref=f8e297] [cursor=pointer]
+                  - generic [ref=f8e182]: diverse
+                - generic [ref=f8e183]:
+                  - radio [ref=f8e298] [cursor=pointer]
+                  - generic [ref=f8e187]: prefer not to disclose
+              - group [ref=f8e189]:
+                - generic [ref=f8e190]: Where would you like to work from?*
+                - generic [ref=f8e191]:
+                  - radio [checked] [ref=f8e299] [cursor=pointer]
+                  - generic [ref=f8e195]: Berlin
+                - generic [ref=f8e196]:
+                  - radio [ref=f8e300] [cursor=pointer]
+                  - generic [ref=f8e200]: Chicago
+                - generic [ref=f8e201]:
+                  - radio [ref=f8e301] [cursor=pointer]
+                  - generic [ref=f8e205]: Dubai
+                - generic [ref=f8e206]:
+                  - radio [ref=f8e302] [cursor=pointer]
+                  - generic [ref=f8e210]: London
+                - generic [ref=f8e211]:
+                  - radio [ref=f8e303] [cursor=pointer]
+                  - generic [ref=f8e215]: Paris
+                - generic [ref=f8e216]:
+                  - radio [ref=f8e304] [cursor=pointer]
+                  - generic [ref=f8e220]: Munich
+                - generic [ref=f8e221]:
+                  - radio [ref=f8e305] [cursor=pointer]
+                  - generic [ref=f8e225]: US - Remote
+              - group [ref=f8e227]:
+                - generic [ref=f8e228]: Will you require relocation?*
+                - generic [ref=f8e229]:
+                  - radio [checked] [ref=f8e306] [cursor=pointer]
+                  - generic [ref=f8e233]: "Yes"
+                - generic [ref=f8e234]:
+                  - radio [ref=f8e307] [cursor=pointer]
+                  - generic [ref=f8e238]: "No"
+                - generic [ref=f8e239]:
+                  - radio [ref=f8e308] [cursor=pointer]
+                  - generic [ref=f8e243]: Maybe at a later point in time
+            - group [ref=f8e248]:
+              - generic [ref=f8e249]:
+                - paragraph [ref=f8e250]: I agree to be added to Choco's talent pool in order to be considered and contacted for potential job opportunities in the future
+                - paragraph [ref=f8e251]:
+                  - emphasis [ref=f8e252]: "Note: The consent period lasts for 6 months"
+              - generic [ref=f8e253]:
+                - checkbox [checked] [ref=f8e309] [cursor=pointer]
+                - generic [ref=f8e258]: I agree
+            - button [aria-hidden] [ref=f8e310] [cursor=pointer]: Submit Application
+    - contentinfo [aria-hidden] [ref=f8e43]:
+      - link [ref=f8e311] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com
+        - generic [ref=f8e45]: Powered by
+      - paragraph [ref=f8e52]:
+        - link [ref=f8e313] [cursor=pointer]:
+          - /url: https://www.ashbyhq.com/privacy
+          - text: Privacy Policy
+        - link [ref=f8e314] [cursor=pointer]:
+          - /url: https://www.ashbyhq.com/security
+          - text: Security
+        - link [ref=f8e315] [cursor=pointer]:
+          - /url: https://www.ashbyhq.com/disclosure
+          - text: Vulnerability Disclosure
+  - generic:
+    - listbox [ref=f8e316]:
+      - generic [ref=f8e317]:
+        - option "Karlsruhe, Baden-Württemberg, Germany" [selected] [ref=f8e318] [cursor=pointer]
+        - option "Karlsruhe, North Dakota, United States" [ref=f8e319] [cursor=pointer]
+        - option "Carlsruhe, Victoria, Australia" [ref=f8e320] [cursor=pointer]
+    - button "Dismiss" [ref=f8e321]

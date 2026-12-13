@@ -1,0 +1,811 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e5]:
+        - link "Hoffmann Group Home" [ref=e6] [cursor=pointer]:
+          - /url: /US/en/hus/
+        - generic [ref=e12]:
+          - heading "Search" [level=2] [ref=e13]
+          - generic [ref=e15]:
+            - generic [ref=e19]: Search term, product, article no., category, EAN/GTIN, brand...
+            - searchbox "Search term, product, article no., category, EAN/GTIN, brand..." [ref=e20]
+      - navigation [ref=e22]:
+        - paragraph [ref=e23]: Hoffmann Group site navigation
+        - generic [ref=e24]:
+          - generic [ref=e25]:
+            - button "Menu" [ref=e27] [cursor=pointer]
+            - list [ref=e33]:
+              - listitem [ref=e34]:
+                - button "Products" [ref=e35] [cursor=pointer]
+              - listitem [ref=e36]:
+                - button "Fields of application" [ref=e37] [cursor=pointer]
+              - listitem [ref=e38]:
+                - button "Services" [ref=e39] [cursor=pointer]
+              - listitem [ref=e40]:
+                - button "Guides" [ref=e41] [cursor=pointer]
+              - listitem [ref=e42]:
+                - button "Consulting and support" [ref=e43] [cursor=pointer]
+              - listitem [ref=e44]:
+                - button "Hoffmann Group" [ref=e45] [cursor=pointer]
+          - link "Direct purchase" [ref=e48] [cursor=pointer]:
+            - /url: /US/en/hus/cart
+          - generic [ref=e54]:
+            - link "US (en)" [ref=e55] [cursor=pointer]:
+              - /url: /US/en/hus/language-selection
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - button "Close"
+                  - generic:
+                    - generic:
+                      - navigation:
+                        - heading "Country & language" [level=3]
+                        - generic: Current selection
+                        - list:
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: United States
+                              - generic: American English
+                        - generic: Select country
+                        - list:
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Austria
+                              - generic: Deutsch
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Belgium
+                              - generic:
+                                - generic: Français
+                                - generic: Nederlands
+                                - generic: Deutsch
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Bulgaria
+                              - generic: English
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: China
+                              - generic: 简体中文
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Croatia
+                              - generic: Hrvatski
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Czech Republic
+                              - generic: Čeština
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Denmark
+                              - generic: Dansk
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Finland
+                              - generic:
+                                - generic: Suomi
+                                - generic: English
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: France
+                              - generic: Français
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Germany
+                              - generic: Deutsch
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Great Britain
+                              - generic: English
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Greece
+                              - generic: English
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Hungary
+                              - generic: Magyar
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: India
+                              - generic: English
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Indonesia
+                              - generic: English
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Ireland
+                              - generic: English
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Italia
+                              - generic:
+                                - generic: Italiano
+                                - generic: Deutsch
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Liechtenstein
+                              - generic:
+                                - generic: Deutsch
+                                - generic: Français
+                                - generic: Italiano
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Lithuania
+                              - generic: lietuvių kalba
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Malta
+                              - generic: English
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Mexico
+                              - generic: Español
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Netherlands
+                              - generic: Nederlands
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Norway
+                              - generic: norsk
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Poland
+                              - generic: Polski
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Portugal
+                              - generic: Português
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Romania
+                              - generic: Română
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Slovakia
+                              - generic: Slovenčina
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Slovenia
+                              - generic: Slovenščina
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Spain
+                              - generic: Español
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Sweden
+                              - generic: Svenska
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: Switzerland
+                              - generic:
+                                - generic: Deutsch
+                                - generic: Français
+                                - generic: Italiano
+                                - generic: English
+                        - generic: Is your country not listed?
+                        - list:
+                          - listitem:
+                            - generic:
+                              - generic:
+                                - strong: International
+                              - generic:
+                                - link "Register internationally now":
+                                  - /url: https://www.hoffmann-group.com/registerb2b/b2bcustomer
+          - link "Sign in" [ref=e65] [cursor=pointer]:
+            - /url: /US/en/hus/my-account
+          - link "Shopping cart" [ref=e73] [cursor=pointer]:
+            - /url: /US/en/hus/cart
+    - main [ref=e79]:
+      - generic [ref=e80]:
+        - list
+        - list
+      - generic [ref=e81]:
+        - list [ref=e87]:
+          - listitem [ref=e88]:
+            - generic [ref=e90]:
+              - generic [ref=e91]:
+                - heading "The Hoffmann Group flip catalogue App - All products directly on your mobile phone" [level=3] [ref=e92]
+                - link "Check it out!" [ref=e93] [cursor=pointer]:
+                  - /url: /US/en/hus/services/flip-catalogue/flip-catalogue-app/e/430609/
+              - link [aria-hidden] [ref=e94] [cursor=pointer]:
+                - /url: /US/en/hus/services/flip-catalogue/flip-catalogue-app/e/430609/
+                - text: Check it out!
+          - listitem [ref=e95]:
+            - generic [ref=e97]:
+              - generic [ref=e98]:
+                - heading "ORGANIZATION MADE EASY" [level=2] [ref=e99]
+                - heading "GARANT GridLine" [level=3] [ref=e100]
+                - link "Learn more" [ref=e101] [cursor=pointer]:
+                  - /url: /US/en/hus/areas-of-application/workstations-and-storage/garant-gridline/e/45304/
+              - link [aria-hidden] [ref=e102] [cursor=pointer]:
+                - /url: /US/en/hus/areas-of-application/workstations-and-storage/garant-gridline/e/45304/
+                - text: Learn more
+          - listitem [ref=e103]:
+            - generic [ref=e105]:
+              - generic [ref=e106]:
+                - heading "Wide range of measuring devices!" [level=3] [ref=e107]
+                - link "Check it out!" [ref=e108] [cursor=pointer]:
+                  - /url: https://www.hoffmann-group.com/US/en/hus/Measurement-technology/c/994
+              - link [aria-hidden] [ref=e109] [cursor=pointer]:
+                - /url: https://www.hoffmann-group.com/US/en/hus/Measurement-technology/c/994
+                - text: Check it out!
+        - generic [ref=e112]:
+          - heading "Our assortment. More than 500,000 products." [level=2] [ref=e114]
+          - list [ref=e116]:
+            - listitem [ref=e117]:
+              - link "Machining Machining" [ref=e118] [cursor=pointer]:
+                - /url: /US/en/hus/Machining/c/10-00-00-00-00
+                - img "Machining"
+                - generic [ref=e119]: Machining
+            - listitem [ref=e120]:
+              - link "Clamping technology Clamping technology" [ref=e121] [cursor=pointer]:
+                - /url: /US/en/hus/Clamping-technology/c/30-00-00-00-00
+                - img "Clamping technology"
+                - generic [ref=e122]: Clamping technology
+            - listitem [ref=e123]:
+              - link "Measurement technology Measurement technology" [ref=e124] [cursor=pointer]:
+                - /url: /US/en/hus/Measurement-technology/c/994
+                - img "Measurement technology"
+                - generic [ref=e125]: Measurement technology
+            - listitem [ref=e126]:
+              - link "Grinding & cutting technology Grinding & cutting technology" [ref=e127] [cursor=pointer]:
+                - /url: /US/en/hus/Grinding-cutting-technology/c/50-00-00-00-00
+                - img "Grinding & cutting technology"
+                - generic [ref=e128]: Grinding & cutting technology
+            - listitem [ref=e129]:
+              - link "Hand tools Hand tools" [ref=e130] [cursor=pointer]:
+                - /url: /US/en/hus/Hand-tools/c/60-00-00-00-00
+                - img "Hand tools"
+                - generic [ref=e131]: Hand tools
+            - listitem [ref=e132]:
+              - link "Workstations and storage and factory equipment Workstations and storage and factory equipment" [ref=e133] [cursor=pointer]:
+                - /url: /US/en/hus/Workstations-and-storage-and-factory-equipment/c/90-00-00-00-00
+                - img "Workstations and storage and factory equipment"
+                - generic [ref=e134]: Workstations and storage and factory equipment
+            - listitem [ref=e135]:
+              - link "Power tools and pneumatic tools Power tools and pneumatic tools" [ref=e136] [cursor=pointer]:
+                - /url: /US/en/hus/Power-tools-and-pneumatic-tools/c/07-00-00-00-00
+                - img "Power tools and pneumatic tools"
+                - generic [ref=e137]: Power tools and pneumatic tools
+            - listitem [ref=e138]:
+              - link "Chemical-technical products Chemical-technical products" [ref=e139] [cursor=pointer]:
+                - /url: /US/en/hus/Chemical-technical-products/c/06-00-00-00-00
+                - img "Chemical-technical products"
+                - generic [ref=e140]: Chemical-technical products
+            - listitem [ref=e141]:
+              - link "Personal Protective Equipment Personal Protective Equipment" [ref=e142] [cursor=pointer]:
+                - /url: /US/en/hus/Personal-Protective-Equipment/c/PSA
+                - img "Personal Protective Equipment"
+                - generic [ref=e143]: Personal Protective Equipment
+      - generic [ref=e146]:
+        - heading "Digitalisation in the production" [level=3] [ref=e148]
+        - generic [ref=e149]:
+          - generic [ref=e151]:
+            - img "Hoffmann Group Connected Tools (HCT)"
+            - generic [ref=e152]:
+              - paragraph [ref=e153]: Connected Tools
+              - heading "Optimise your measurement processes" [level=3] [ref=e154]
+              - paragraph [ref=e155]: With the Hoffmann Group Connected Tools (HCT), you can organise your measurement processes faster, more efficiently and with fewer errors than before.
+              - paragraph [ref=e156]:
+                - link "Optimise measurement processes now" [ref=e157] [cursor=pointer]:
+                  - /url: /US/en/hus/areas-of-application/digital-manufacturing-solutions/hct/e/747193/
+          - generic [ref=e162]:
+            - img "Tool issuing systems"
+            - generic [ref=e163]:
+              - paragraph [ref=e164]: GARANT Tool24 & HOLEX 24seven
+              - heading "Manage goods and tool issuing effectively" [level=3] [ref=e165]
+              - paragraph [ref=e166]: Thanks to the intelligent goods issuing systems from GARANT and HOLEX, you can reduce storage space and procurement costs and increase the security of supply for your C-items.
+              - paragraph [ref=e167]:
+                - link "Discover the potential of goods issuing systems" [ref=e168] [cursor=pointer]:
+                  - /url: /US/en/hus/areas-of-application/workstations-and-storage/goods-issuing-systems/e/49610/
+      - generic [ref=e175]:
+        - generic [ref=e176]:
+          - heading "Our complete product range of leading brands" [level=2] [ref=e177]
+          - region "gallery" [ref=e182]:
+            - list [ref=e183]:
+              - listitem [ref=e184]:
+                - link "ALARM" [ref=e186] [cursor=pointer]:
+                  - /url: /US/en/hus/brand/alarm/b/M106
+                  - figure [ref=e187]:
+                    - generic [ref=e188]:
+                      - img "ALARM"
+              - listitem [ref=e189]:
+                - link "amf" [ref=e191] [cursor=pointer]:
+                  - /url: /US/en/hus/brand/amf/b/M69
+                  - figure [ref=e192]:
+                    - generic [ref=e193]:
+                      - img "amf"
+              - listitem [ref=e194]:
+                - link "Bessey®" [ref=e196] [cursor=pointer]:
+                  - /url: /US/en/hus/brand/bessey/b/M114
+                  - figure [ref=e197]:
+                    - generic [ref=e198]:
+                      - img "Bessey®"
+              - listitem [ref=e199]:
+                - link "EWS" [ref=e201] [cursor=pointer]:
+                  - /url: /US/en/hus/brand/ews/b/M243
+                  - figure [ref=e202]:
+                    - generic [ref=e203]:
+                      - img "EWS"
+              - listitem [ref=e204]:
+                - link "FACOM" [ref=e206] [cursor=pointer]:
+                  - /url: /US/en/hus/brand/facom/b/M83
+                  - figure [ref=e207]:
+                    - generic [ref=e208]:
+                      - img "FACOM"
+              - listitem [ref=e209]:
+                - link "Fetra®" [ref=e211] [cursor=pointer]:
+                  - /url: /US/en/hus/brand/fetra/b/M194
+                  - figure [ref=e212]:
+                    - generic [ref=e213]:
+                      - img "Fetra®"
+              - listitem [ref=e214]:
+                - link "HAZET®" [ref=e216] [cursor=pointer]:
+                  - /url: /US/en/hus/brand/hazet/b/M324
+                  - figure [ref=e217]:
+                    - generic [ref=e218]:
+                      - img "HAZET®"
+              - listitem [ref=e219]:
+                - link "LENOX®" [ref=e221] [cursor=pointer]:
+                  - /url: /US/en/hus/brand/lenox/b/M100
+                  - figure [ref=e222]:
+                    - generic [ref=e223]:
+                      - img "LENOX®"
+              - listitem [ref=e224]:
+                - link "LUKAS" [ref=e226] [cursor=pointer]:
+                  - /url: /US/en/hus/brand/lukas/b/M224
+                  - figure [ref=e227]:
+                    - generic [ref=e228]:
+                      - img "LUKAS"
+              - listitem [ref=e229]:
+                - link "PB SWISS TOOLS" [ref=e231] [cursor=pointer]:
+                  - /url: /US/en/hus/brand/pb-swiss-tools/b/M305
+                  - figure [ref=e232]:
+                    - generic [ref=e233]:
+                      - img "PB SWISS TOOLS"
+              - listitem [ref=e234]:
+                - link "Pferd Tools" [ref=e236] [cursor=pointer]:
+                  - /url: /US/en/hus/brand/pferd-tools/b/M91
+                  - figure [ref=e237]:
+                    - generic [ref=e238]:
+                      - img "Pferd Tools"
+              - listitem [ref=e239]:
+                - link "SIMTEK" [ref=e241] [cursor=pointer]:
+                  - /url: /US/en/hus/brand/simtek/b/M785
+                  - figure [ref=e242]:
+                    - generic [ref=e243]:
+                      - img "SIMTEK"
+              - listitem [ref=e244]:
+                - link "Stahlwille®" [ref=e246] [cursor=pointer]:
+                  - /url: /US/en/hus/brand/stahlwille/b/M78
+                  - figure [ref=e247]:
+                    - generic [ref=e248]:
+                      - img "Stahlwille®"
+              - listitem [ref=e249]:
+                - link "STARCKE®" [ref=e251] [cursor=pointer]:
+                  - /url: /US/en/hus/brand/starcke/b/M285
+                  - figure [ref=e252]:
+                    - generic [ref=e253]:
+                      - img "STARCKE®"
+              - listitem [ref=e254]:
+                - link "TYROLIT" [ref=e256] [cursor=pointer]:
+                  - /url: /US/en/hus/brand/tyrolit/b/M97
+                  - figure [ref=e257]:
+                    - generic [ref=e258]:
+                      - img "TYROLIT"
+              - listitem [ref=e259]:
+                - link "VBW®" [ref=e261] [cursor=pointer]:
+                  - /url: /US/en/hus/brand/vbw/b/M107
+                  - figure [ref=e262]:
+                    - generic [ref=e263]:
+                      - img "VBW®"
+            - button "next" [ref=e264] [cursor=pointer]
+        - generic [ref=e267]:
+          - heading "Special offers" [level=2] [ref=e268]
+          - region "gallery" [ref=e273]:
+            - list [ref=e274]:
+              - listitem [ref=e275]:
+                - generic [ref=e276]:
+                  - link "Mitutoyo Fall Promotion" [ref=e277] [cursor=pointer]:
+                    - /url: /US/en/hus/assortment/21026182_en_US-en-US
+                    - figure [ref=e278]:
+                      - img "Mitutoyo Fall Promotion"
+                  - generic [ref=e279]: Valid to Dec 18, 2026
+                  - link "Mitutoyo Fall Promotion" [ref=e280] [cursor=pointer]:
+                    - /url: /US/en/hus/assortment/21026182_en_US-en-US
+      - generic [ref=e296]:
+        - heading "Our highlights" [level=3] [ref=e298]
+        - generic [ref=e299]:
+          - generic [ref=e301]:
+            - img "Hoffmann Group Neuheiten 2026"
+            - generic [ref=e302]:
+              - paragraph [ref=e303]: New solutions. New possibilities. Greater productivity.
+              - heading "Over 2,000 new products to take your production to the next level in 2026!" [level=3] [ref=e304]
+              - paragraph [ref=e305]: Stay at the cutting edge of technology with over 2,000 new high-performance tools, efficient workshop equipment and comfortable PPE!
+              - paragraph [ref=e306]:
+                - link "Discover new products now" [ref=e307] [cursor=pointer]:
+                  - /url: /US/en/hus/services/new-products/e/748656/
+          - generic [ref=e312]:
+            - img "Hoffmann Group Katalog 57 2026/2027"
+            - generic [ref=e313]:
+              - paragraph [ref=e314]: Our complete product range at a glance
+              - heading "New 2026/2027 catalogue" [level=3] [ref=e315]
+              - paragraph [ref=e316]: Discover our entire portfolio of products and all our new products in the new flip catalogue. Explore the range, compare products and order directly – it’s the flexibility you’re looking for.
+              - paragraph [ref=e317]:
+                - link "View the new flip catalogue" [ref=e318] [cursor=pointer]:
+                  - /url: /US/en/hus/services/flip-catalogue/e/66221/
+          - generic [ref=e323]:
+            - img "Hoffmann Group Connected Tools (HCT)"
+            - generic [ref=e324]:
+              - paragraph [ref=e325]: Hoffmann Group Connected Tools (HCT)
+              - heading "Optimise processes with Bluetooth®-enabled tools" [level=3] [ref=e326]
+              - paragraph [ref=e327]: The Hoffmann Group Connected Tools (HCT) make your measurement processes faster, more efficient and more accurate than ever before.
+              - paragraph [ref=e328]:
+                - link "Start now" [ref=e329] [cursor=pointer]:
+                  - /url: /US/en/hus/areas-of-application/digital-manufacturing-solutions/hct/e/747193/
+        - heading "Specialist knowledge from the experts" [level=3] [ref=e334]
+        - generic [ref=e335]:
+          - generic [ref=e338]:
+            - paragraph [ref=e339]: Online guides
+            - heading "Guide on grinding and cutting technology" [level=3] [ref=e340]
+            - paragraph [ref=e341]: Professional grinding and cutting – Reach your goals quickly with our pro tips.
+            - paragraph:
+              - link:
+                - /url: /US/en/hus/know-how/online-guide/guide-on-grinding-and-cutting-technology/e/493664/
+          - generic [ref=e344]:
+            - paragraph [ref=e345]: Online guides
+            - heading "Guide on PPE" [level=3] [ref=e346]
+            - paragraph [ref=e347]: Find all important information about personal protective equipment here.
+            - paragraph:
+              - link:
+                - /url: /US/en/hus/know-how/online-guide/guide-on-personal-protective-equipment/e/45369/
+          - generic [ref=e350]:
+            - paragraph [ref=e351]: Online guides
+            - heading "Guide on workstations and storage" [level=3] [ref=e352]
+            - paragraph [ref=e353]: Learn about what needs to be considered when planning workstations and storage.
+            - paragraph:
+              - link:
+                - /url: /US/en/hus/know-how/online-guide/guide-on-workstations-and-storage/e/61012/
+          - generic [ref=e356]:
+            - paragraph [ref=e357]: Online guides
+            - heading "Guide on ESD" [level=3] [ref=e358]
+            - paragraph [ref=e359]: Learn more about the basics of electrostatic charge.
+            - paragraph:
+              - link:
+                - /url: /US/en/hus/404
+        - heading "Our Brands GARANT and HOLEX" [level=3] [ref=e361]
+        - generic [ref=e362]:
+          - generic [ref=e364]:
+            - img "GARANT"
+            - generic [ref=e365]:
+              - heading "GARANT system tools – for 50 years." [level=3] [ref=e366]
+              - paragraph [ref=e367]: GARANT offers more than 55,000 high-performance top-quality products.
+              - paragraph [ref=e368]:
+                - link "Find out more" [ref=e369] [cursor=pointer]:
+                  - /url: /US/en/hus/hoffmann-group/brands/garant/e/117408/
+          - generic [ref=e371]:
+            - img "HOLEX"
+            - generic [ref=e372]:
+              - heading "Quality tools from HOLEX. For 40 years already." [level=3] [ref=e373]
+              - paragraph [ref=e374]: The right tool for every standard requirement. Fast, simple and clever.
+              - paragraph [ref=e375]:
+                - link "Find out more" [ref=e376] [cursor=pointer]:
+                  - /url: /US/en/hus/hoffmann-group/brands/holex/e/68979/
+        - generic [ref=e380]:
+          - heading "Tools for special applications – The GARANT Master series" [level=3] [ref=e381]
+          - paragraph [ref=e382]: With the GARANT Master tools you break through your production limits, because they bundle the proven features of GARANT. Demanding applications and the machining of special materials are no longer a problem with these problem solvers.
+          - paragraph [ref=e383]:
+            - link "Learn more" [ref=e384] [cursor=pointer]:
+              - /url: /US/en/hus/marken/garant/master/e/920891/
+        - list [ref=e388]:
+          - listitem [ref=e389]:
+            - heading "Hoffmann Group - quality tools" [level=2] [ref=e391] [cursor=pointer]
+    - generic:
+      - generic:
+        - generic:
+          - button "Close"
+        - generic:
+          - generic:
+            - generic:
+              - heading "Direct purchase" [level=3]
+              - generic:
+                - strong: "Add articles directly to the cart:"
+              - generic:
+                - generic: Enter article number / article code
+                - generic: Import CSV file
+                - generic: Fill out order form
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic: Article number / Article code
+                      - generic:
+                        - searchbox "Article number / Article code"
+    - generic:
+      - generic:
+        - generic:
+          - button "Close"
+        - generic:
+          - generic:
+            - heading "Sign in" [level=3]
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic: User name*
+                    - generic:
+                      - generic:
+                        - textbox "User name*":
+                          - /placeholder: User name
+                  - generic:
+                    - generic: Password*
+                    - generic:
+                      - generic:
+                        - textbox "Password*":
+                          - /placeholder: Password
+                      - switch "Reveal password"
+                  - generic:
+                    - button "Sign in"
+                  - link "Forgot your login?":
+                    - /url: /US/en/hus/login/pw/request
+          - generic:
+            - heading "Are you a new customer?" [level=4]
+            - radio [checked]
+            - radio
+            - generic:
+              - link "Create an Account":
+                - /url: /US/en/hus/registerb2b/b2bcustomer
+          - generic:
+            - list:
+              - listitem:
+                - link "Help / FAQ":
+                  - /url: /US/en/hus/e/702203/
+              - listitem:
+                - link "Newsletter":
+                  - /url: https://www.hoffmann-group.com/GB/en/houk/hoffmann-group/newsletter-subscription/e/717724/
+              - listitem:
+                - link "Contact":
+                  - /url: /US/en/hus/e/49120/
+              - listitem:
+                - generic: Chat
+    - generic:
+      - generic:
+        - generic:
+          - button "Close"
+        - generic:
+          - heading "Login" [level=3]
+          - generic:
+            - button "Sign in"
+    - generic:
+      - generic:
+        - generic:
+          - button "Close"
+          - generic: Your contact person
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: "mailto:"
+    - generic:
+      - generic:
+        - generic:
+          - button "Close"
+        - generic:
+          - generic:
+            - generic:
+              - heading "Set commission" [level=3]
+    - generic:
+      - generic:
+        - generic:
+          - button "Close"
+        - generic:
+          - generic:
+            - heading "Your customer card" [level=3]
+            - generic: Please present the QR code at the checkout.
+            - generic: Retrieved on
+    - contentinfo [ref=e403]:
+      - heading "Footer" [level=2] [ref=e404]
+      - navigation [ref=e405]:
+        - generic [ref=e406]:
+          - generic [ref=e407]:
+            - generic [ref=e408]:
+              - heading "Hoffmann Group" [level=3] [ref=e409]
+              - list [ref=e411]:
+                - listitem [ref=e412]:
+                  - link "Careers" [ref=e413] [cursor=pointer]:
+                    - /url: /US/en/hus/hoffmann-group/careers/e/116222/
+                - listitem [ref=e414]:
+                  - link "Locations and partners" [ref=e415] [cursor=pointer]:
+                    - /url: /US/en/hus/hoffmann-group/locations-and-partners/e/65798/
+                - listitem [ref=e416]:
+                  - link "About us" [ref=e417] [cursor=pointer]:
+                    - /url: /US/en/hus/hoffmann-group/ueber-uns/e/63555/
+                - listitem [ref=e418]:
+                  - link "Press" [ref=e419] [cursor=pointer]:
+                    - /url: /US/en/hus/hoffmann-group/press/e/65808/
+                - listitem [ref=e420]:
+                  - link "GARANT" [ref=e421] [cursor=pointer]:
+                    - /url: /US/en/hus/hoffmann-group/brands/garant/e/117408/
+                - listitem [ref=e422]:
+                  - link "GARANT GridLine" [ref=e423] [cursor=pointer]:
+                    - /url: /US/en/hus/areas-of-application/workstations-and-storage/garant-gridline/e/45304/
+                - listitem [ref=e424]:
+                  - link "All brands" [ref=e425] [cursor=pointer]:
+                    - /url: /US/en/hus/hoffmann-group/brands/e/64104/
+            - generic [ref=e426]:
+              - heading "Our services" [level=3] [ref=e427]
+              - list [ref=e429]:
+                - listitem [ref=e430]:
+                  - link "Flip catalogue" [ref=e431] [cursor=pointer]:
+                    - /url: /US/en/hus/services/flip-catalogue/e/66221/
+                - listitem [ref=e432]:
+                  - link "Hoffmann Group ToolScout" [ref=e433] [cursor=pointer]:
+                    - /url: /US/en/hus/services/find-tools-and-data/toolscout/e/37232/
+                - listitem [ref=e434]:
+                  - link "Chuck jaws finder" [ref=e435] [cursor=pointer]:
+                    - /url: https://www.hoffmann-group.com/backenfinder
+                - listitem [ref=e436]:
+                  - link "CAD tool data" [ref=e437] [cursor=pointer]:
+                    - /url: /US/en/hus/services/find-tools-and-data/etool/e/37707/
+                - listitem [ref=e438]:
+                  - link "Inlay configurator" [ref=e439] [cursor=pointer]:
+                    - /url: /US/en/hus/services/configuration/foam-inlays/e/44363/
+                - listitem [ref=e440]:
+                  - link "Calibration service" [ref=e441] [cursor=pointer]:
+                    - /url: /US/en/hus/services/calibration/e/28252/
+            - generic [ref=e442]:
+              - heading "Top product categories" [level=3] [ref=e443]
+              - list [ref=e445]:
+                - listitem [ref=e446]:
+                  - link "Reaming tools" [ref=e447] [cursor=pointer]:
+                    - /url: /US/en/hus/Machining/Drilling/Reaming-tools/c/10-01-04-00-00
+                - listitem [ref=e448]:
+                  - link "Drills" [ref=e449] [cursor=pointer]:
+                    - /url: /US/en/hus/Machining/Drilling/Drills/c/10-01-01-00-00
+                - listitem [ref=e450]:
+                  - link "Calipers" [ref=e451] [cursor=pointer]:
+                    - /url: /US/en/hus/Measurement-technology/Calipers/c/40-01-00-00-00
+                - listitem [ref=e452]: Workbenches
+                - listitem [ref=e453]:
+                  - link "Power tools and pneumatic tools" [ref=e454] [cursor=pointer]:
+                    - /url: /US/en/hus/Power-tools-and-pneumatic-tools/c/07-00-00-00-00
+                - listitem [ref=e455]: Factory equipment
+            - generic [ref=e456]:
+              - heading "We're there for you" [level=3] [ref=e457]
+              - list [ref=e459]:
+                - listitem [ref=e460]:
+                  - link "Contact and orders" [ref=e461] [cursor=pointer]:
+                    - /url: /US/en/hus/consulting-and-support/contact-and-orders/e/49120/
+                - listitem [ref=e462]:
+                  - link "Advice" [ref=e463] [cursor=pointer]:
+                    - /url: /US/en/hus/consulting-and-support/consulting/e/49125/
+                - listitem [ref=e464]:
+                  - link "Help / FAQ" [ref=e465] [cursor=pointer]:
+                    - /url: /US/en/hus/consulting-and-support/order/e/702203/
+                - listitem [ref=e466]:
+                  - link "Downloads and instructions" [ref=e467] [cursor=pointer]:
+                    - /url: /US/en/hus/consulting-and-support/downloads/e/31354/
+                - listitem [ref=e468]:
+                  - link "Newsletter" [ref=e469] [cursor=pointer]:
+                    - /url: https://info.hoffmann-group.com/us-newsletter-subscription/
+                - listitem [ref=e470]:
+                  - link "The German Supply Chain Act (LkSG)" [ref=e471] [cursor=pointer]:
+                    - /url: /US/en/hus/hoffmann-group/about-us/compliance/german-supply-chain-act-lksg/e/1047205/
+          - generic [ref=e472]:
+            - generic [ref=e473]:
+              - heading "Follow us" [level=3] [ref=e474]
+              - generic:
+                - link "linkedin" [ref=e476] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/hoffmann-group-usa
+                - link "facebook" [ref=e481] [cursor=pointer]:
+                  - /url: https://www.facebook.com/hoffmanngroupusa/
+                - link "insta" [ref=e486] [cursor=pointer]:
+                  - /url: https://www.instagram.com/hoffmanngroupusa/
+                - link "twitter" [ref=e493] [cursor=pointer]:
+                  - /url: https://twitter.com/HoffmannGroupUS
+                - link "youtube" [ref=e498] [cursor=pointer]:
+                  - /url: https://www.youtube.com/channel/UCYM94AhSVoTv0dEPDMon-hA
+            - heading "Modes of payment" [level=3] [ref=e503]
+            - generic [ref=e523]:
+              - heading "Quick and easy ordering" [level=3] [ref=e524]
+              - generic [ref=e525]:
+                - img "Logistik"
+                - heading [level=2] [ref=e526]:
+                  - list [ref=e527]:
+                    - listitem [ref=e528]: 500,000 listed articles
+                    - listitem [ref=e529]: Delivery within 48h
+                    - listitem [ref=e530]: Maximum delivery capability
+          - link [ref=e533] [cursor=pointer]:
+            - /url: https://www.sfs.com/ch/en/
+        - generic [ref=e538]:
+          - paragraph [ref=e539]: © Hoffmann SE
+          - list [ref=e540]:
+            - listitem [ref=e541]:
+              - link "Imprint" [ref=e542] [cursor=pointer]:
+                - /url: /US/en/hus/hoffmann-group/imprint/e/116046/
+            - listitem [ref=e543]:
+              - link "General terms and conditions / Terms of use" [ref=e544] [cursor=pointer]:
+                - /url: /US/en/hus/hoffmann-group/general-terms-and-conditions-terms-of-use/e/117558/
+            - listitem [ref=e545]:
+              - link "Privacy" [ref=e546] [cursor=pointer]:
+                - /url: /US/en/hus/hoffmann-group/data-protection/e/120372/
+            - listitem [ref=e547]:
+              - link "Open your privacy settings" [ref=e548] [cursor=pointer]:
+                - /url: /US/en/hus/hoffmann-group/data-protection/e/120372/
+                - text: Cookies
+    - generic:
+      - generic:
+        - generic:
+          - button "Close"
+          - generic:
+            - heading "In Cart" [level=2]
+            - paragraph
+            - link "View shopping cart":
+              - /url: /US/en/hus/cart
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - link "View shopping cart":
+                  - /url: /US/en/hus/cart
+    - generic:
+      - generic:
+        - generic:
+          - button "Close"
+        - generic:
+          - generic:
+            - generic:
+              - heading "Availability" [level=3]
+  - dialog [ref=e549]:
+    - generic [ref=e551]:
+      - heading "Cookie tracking for the best Hoffmann Group experience" [level=4] [ref=e552]
+      - paragraph [ref=e553]:
+        - text: We use cookies on our website to provide you with the best possible service and experience. If you click on the button "Yes, I agree", you agree to the use of cookies and comparable technologies (e.g. pixels) used by us. In addition to technically necessary cookies, cookies are also set which, among other things, improve the performance of the website and offer you personalised content. Under the button "Cookie settings" you can adjust and revoke the use of our cookies at any time and use the website completely without setting cookies. You will also find the link to this in the footer of the website. You can find more information in our
+        - link "privacy policy" [ref=e554] [cursor=pointer]:
+          - /url: https://www.hoffmann-group.com/company/datenschutz
+        - text: .
+    - group [ref=e555]:
+      - button "Yes, I agree!" [ref=e556] [cursor=pointer]
+      - button "Cookie settings" [ref=e557] [cursor=pointer]
+      - link "Imprint" [ref=e559] [cursor=pointer]:
+        - /url: https://www.hoffmann-group.com/company/impressum
+  - iframe [aria-hidden] [ref=e561]

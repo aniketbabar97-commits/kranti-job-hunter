@@ -163,3 +163,4 @@ applied to are marked **↺ Applied at this company before**. Lines starting wit
 - 2026-11-17 https://apply.workable.com/avomind/j/32B4D316C8/ (see posting, website via helper – confirmed)
 - 2026-11-17 https://www.linkedin.com/jobs/view/4489111587 (Choco, website via helper – confirmed)
 - 2026-11-17 https://de.indeed.com/viewjob?jk=04bcd647111cb586 (GWS mbH, website via helper – confirmed)
+- 2026-12-13 https://www.google.com/goto?url=CAESfwHEIkXXxzM2txmAki9iYwOEatUcYwlmsWuQK6f-Z4gjKdoRGWVikXxLsjs-DgCyLMEQ2dzbUbroo4nBiJre5FV1ZyXIdMEzg9Idjf_SGp556rQVSx2pIGCrqNWUoWQQdYmadQXEpt_5TnRQ8qpUNIoLFx1gyLUJRcQFM-lQ5pQ&gsessionid=gPdFBCy15TlTI_3XTQ9uB1jLdI1IUfyO9pm1VWphk0F1vVriRU60LA (see posting, website via helper – confirmed)

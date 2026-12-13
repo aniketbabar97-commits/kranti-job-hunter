@@ -1,0 +1,85 @@
+- generic [active] [ref=f14e1]:
+  - generic [ref=f14e2]:
+    - link [ref=f14e4] [cursor=pointer]:
+      - /url: "#"
+      - img "WMF GROUP Banner" [ref=f14e5]
+    - generic [ref=f14e7]:
+      - generic [ref=f14e9]:
+        - heading "Willkommen. Sie sind nicht angemeldet." [level=2] [ref=f14e11]
+        - link "Anmelden" [ref=f14e13] [cursor=pointer]:
+          - /url: /careersection/gx/jobsearch.ftl?ftlcompclass=LoginComponent
+        - list [ref=f14e14]:
+          - listitem [ref=f14e15]:
+            - link "Stellensuche" [ref=f14e16] [cursor=pointer]:
+              - /url: /careersection/gx/jobsearch.ftl
+          - listitem [ref=f14e17]:
+            - link "Meine Jobseite" [ref=f14e18] [cursor=pointer]:
+              - /url: /careersection/gx/mysubmissions.ftl
+      - generic [ref=f14e19]:
+        - generic [ref=f14e23]:
+          - generic [ref=f14e24]:
+            - generic [ref=f14e25]: Stichwort
+            - textbox "Stichwort" [ref=f14e26]
+          - generic [ref=f14e27]:
+            - generic [ref=f14e28]: Tätigkeit
+            - textbox "Tätigkeit" [ref=f14e29]
+          - button "Nach Stellen suchen" [ref=f14e31] [cursor=pointer]
+          - list [ref=f14e33]:
+            - listitem [ref=f14e34]:
+              - link "Alle Jobs anzeigen" [ref=f14e35] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=f14e36]:
+          - generic:
+            - status [ref=f14e37]:
+              - heading "Freie Stellen" [level=1] [ref=f14e38]
+            - generic [ref=f14e39]:
+              - text: "RSS:"
+              - button [ref=f14e40] [cursor=pointer]:
+                - button "RSS-Feed erstellen" [ref=f14e41]
+        - generic:
+          - generic [ref=f14e42]:
+            - button "Standort" [disabled] [ref=f14e45]
+            - button "Tätigkeitsbereich" [disabled] [ref=f14e48]
+            - button "Vertragsart" [disabled] [ref=f14e51]
+            - button "Arbeitszeit" [disabled] [ref=f14e54]
+          - generic [ref=f14e55]:
+            - list [ref=f14e58]
+            - generic [ref=f14e59]:
+              - link "Diese Suche speichern" [ref=f14e61] [cursor=pointer]:
+                - /url: "#"
+              - button [ref=f14e64]:
+                - img "Onlinehilfe aufrufen" [ref=f14e65]
+              - generic [ref=f14e66]:
+                - generic [ref=f14e67]:
+                  - generic [ref=f14e68]: Sortieren nach
+                  - generic [ref=f14e69]:
+                    - combobox "Sortieren nach" [ref=f14e70]:
+                      - option "Tätigkeit"
+                      - option "Standort"
+                      - option "Relevanz"
+                      - option "Veröffentlichungsdatum" [selected]
+                    - generic [ref=f14e71]: Reihenfolge
+                    - combobox "Reihenfolge" [ref=f14e72]:
+                      - option "Aufsteigend"
+                      - option "Absteigend" [selected]
+                - generic [ref=f14e73]: "Stellen verfügbar in:"
+            - generic [ref=f14e75]:
+              - alert [aria-hidden] [ref=f14e76]
+              - generic:
+                - list
+              - generic [ref=f14e77]:
+                - link "Zurück" [ref=f14e80] [cursor=pointer]:
+                  - /url: "#"
+                - list [ref=f14e82]
+                - link "Weiter" [ref=f14e85] [cursor=pointer]:
+                  - /url: "#"
+  - status [ref=f14e87]
+  - status [ref=f14e88]
+  - status [ref=f14e89]
+  - status [ref=f14e90]
+  - status [ref=f14e91]
+  - status [ref=f14e92]
+  - status [ref=f14e93]
+  - status [ref=f14e94]
+  - status [ref=f14e95]
+  - status [ref=f14e96]

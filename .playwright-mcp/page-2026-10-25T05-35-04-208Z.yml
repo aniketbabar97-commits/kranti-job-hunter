@@ -1,0 +1,37 @@
+- generic [active] [ref=f20e1]:
+  - generic [ref=f20e2]:
+    - link "Zum Hauptinhalt springen" [ref=f20e3] [cursor=pointer]:
+      - /url: "#main-content"
+    - generic [ref=f20e4]:
+      - banner [ref=f20e6]:
+        - link "Lemundo" [ref=f20e9] [cursor=pointer]:
+          - /url: https://lemundo.jobs.personio.de
+          - img "Lemundo" [ref=f20e10]
+      - main [ref=f20e11]:
+        - link "Zurück zur Stelle" [ref=f20e15] [cursor=pointer]:
+          - /url: /job/714658?display=de
+        - generic [ref=f20e20]:
+          - generic [ref=f20e21]:
+            - heading "Zur Zeit nicht das Richtige dabei? Dann bewirb dich doch einfach initiativ!" [level=1] [ref=f20e22]
+            - generic [ref=f20e23]:
+              - generic [ref=f20e24]: Verschiedene Standorte
+              - generic [ref=f20e29]: Voll- oder Teilzeit
+              - generic [ref=f20e33]: Festanstellung
+          - generic [ref=f20e152]:
+            - heading "VIELEN DANK" [level=5] [ref=f20e153]
+            - generic [ref=f20e154]: Wir haben Deine Bewerbung erhalten und werden uns in Kürze bei Dir melden!
+      - contentinfo [ref=f20e131]:
+        - generic [ref=f20e132]:
+          - generic [ref=f20e135]:
+            - img "Powered by Personio" [ref=f20e136]
+            - generic [ref=f20e137]:
+              - text: Powered by
+              - link [ref=f20e138] [cursor=pointer]:
+                - /url: https://www.personio.com
+                - strong [ref=f20e139]: Personio
+          - generic [ref=f20e140]:
+            - link "Datenschutzerklärung" [ref=f20e141] [cursor=pointer]:
+              - /url: /privacy-policy?language=de
+            - link "Impressum" [ref=f20e142] [cursor=pointer]:
+              - /url: https://www.lemundo.de/impressum/
+  - alert [ref=f20e143]

@@ -1,0 +1,123 @@
+- generic [active] [ref=f13e1]:
+  - generic [ref=f13e2]:
+    - navigation [ref=f13e3]:
+      - generic [ref=f13e4]:
+        - link "Zurück zur Stellen Übersicht" [ref=f13e5] [cursor=pointer]:
+          - /url: https://jobs.bechtle.com/default/content/search/?locale=de_DE
+        - button "Menü öffnen" [ref=f13e11] [cursor=pointer]
+      - generic [ref=f13e19]:
+        - generic [ref=f13e20]:
+          - button "België" [ref=f13e21] [cursor=pointer]
+          - generic:
+            - link "Nederlands" [ref=f13e30] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/be/content/search/?locale=nl_NL&addresses%2Fcountry=België
+            - link "Français" [ref=f13e31] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/be/content/search/?locale=fr_FR&addresses%2Fcountry=Belgique
+            - link "English" [ref=f13e32] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/be/content/search/?locale=en_US&addresses%2Fcountry=Belgium
+        - generic [ref=f13e33]:
+          - button "Česko" [ref=f13e34] [cursor=pointer]
+          - generic:
+            - link "Čeština" [ref=f13e43] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/cz/content/search/?locale=cs_CZ&addresses%2Fcountry=Česká+republika
+            - link "English" [ref=f13e44] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/cz/content/search/?locale=en_US&addresses%2Fcountry=Czech+Republic
+        - generic [ref=f13e45]:
+          - button "Deutschland" [ref=f13e46] [cursor=pointer]
+          - generic:
+            - link "Deutsch" [ref=f13e55] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/default/content/search/?locale=de_DE&addresses%2Fcountry=Deutschland
+            - link "English" [ref=f13e56] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/default/content/search/?locale=en_US&addresses%2Fcountry=Germany
+        - generic [ref=f13e57]:
+          - button "España" [ref=f13e58] [cursor=pointer]
+          - generic:
+            - link "Español" [ref=f13e541] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/es/content/search/?locale=es_ES&addresses%2Fcountry=España
+            - link "English" [ref=f13e542] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/es/content/search/?locale=en_US&addresses%2Fcountry=Spain
+        - generic [ref=f13e543]:
+          - button "France" [ref=f13e544] [cursor=pointer]
+          - generic:
+            - link "Français" [ref=f13e553] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/fr/content/search/?locale=fr_FR&addresses%2Fcountry=France
+            - link "English" [ref=f13e554] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/fr/content/search/?locale=en_US&addresses%2Fcountry=France
+        - generic [ref=f13e555]:
+          - button "Great Britain" [ref=f13e556] [cursor=pointer]
+          - link "English" [ref=f13e570] [cursor=pointer]:
+            - /url: https://jobs.bechtle.com/gb/content/search/?locale=en_US&addresses%2Fcountry=United+Kingdom
+        - generic [ref=f13e571]:
+          - button "Éire" [ref=f13e572] [cursor=pointer]
+          - link "English" [ref=f13e581] [cursor=pointer]:
+            - /url: https://jobs.bechtle.com/ie/content/search/?locale=en_US&addresses%2Fcountry=Ireland
+        - generic [ref=f13e582]:
+          - button "Italia" [ref=f13e583] [cursor=pointer]
+          - generic:
+            - link "Italiano" [ref=f13e592] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/it/content/search/?locale=it_IT&addresses%2Fcountry=Italia
+            - link "English" [ref=f13e593] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/it/content/search/?locale=en_US&addresses%2Fcountry=Italy
+        - generic [ref=f13e594]:
+          - button "Magyarország" [ref=f13e595] [cursor=pointer]
+          - generic:
+            - link "Magyar" [ref=f13e604] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/hu/content/search/?locale=hu_HU&addresses%2Fcountry=Magyarország
+            - link "English" [ref=f13e605] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/hu/content/search/?locale=en_US&addresses%2Fcountry=Hungary
+        - generic [ref=f13e606]:
+          - button "Nederland" [ref=f13e607] [cursor=pointer]
+          - generic:
+            - link "Nederlands" [ref=f13e616] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/nl/content/search/?locale=nl_NL&addresses%2Fcountry=Nederland
+            - link "English" [ref=f13e617] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/nl/content/search/?locale=en_US&addresses%2Fcountry=Netherlands
+        - generic [ref=f13e618]:
+          - button "Österreich" [ref=f13e619] [cursor=pointer]
+          - generic:
+            - link "Deutsch" [ref=f13e628] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/at/content/search/?locale=de_DE&addresses%2Fcountry=Österreich
+            - link "English" [ref=f13e629] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/at/content/search/?locale=en_US&addresses%2Fcountry=Austria
+        - generic [ref=f13e630]:
+          - button "Polska" [ref=f13e631] [cursor=pointer]
+          - generic:
+            - link "Polski" [ref=f13e639] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/pl/content/search/?locale=pl_PL&addresses%2Fcountry=Polska
+            - link "English" [ref=f13e640] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/pl/content/search/?locale=en_US&addresses%2Fcountry=Poland
+        - generic [ref=f13e641]:
+          - button "Portugal" [ref=f13e642] [cursor=pointer]
+          - generic:
+            - link "Português" [ref=f13e875] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/pt/content/search/?locale=pt_PT&addresses%2Fcountry=Portugal
+            - link "English" [ref=f13e876] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/pt/content/search/?locale=en_US&addresses%2Fcountry=Portugal
+        - generic [ref=f13e877]:
+          - button "Schweiz" [ref=f13e878] [cursor=pointer]
+          - generic:
+            - link "Deutsch" [ref=f13e886] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/ch/content/search/?locale=de_DE&addresses%2Fcountry=Schweiz
+            - link "Français" [ref=f13e887] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/ch/content/search/?locale=fr_FR&addresses%2Fcountry=Suisse
+            - link "English" [ref=f13e888] [cursor=pointer]:
+              - /url: https://jobs.bechtle.com/ch/content/search/?locale=en_US&addresses%2Fcountry=Switzerland
+    - region "Cookie Einstellungen" [ref=f13e889]:
+      - generic [ref=f13e890]:
+        - paragraph [ref=f13e891]: Wir verwenden Cookies, um unsere Webseite nutzerfreundlich zu gestalten und fortlaufend zu verbessern. Neben technisch notwendigen Diensten (Art. 6 Abs. 1 lit. f EU-DS-GVO, §25 Abs. 2 TTDSG) möchten wir dazu Dienste von Drittanbietern nutzen, die uns helfen, unser Werbeangebot zu verbessern und die statistische Nutzung unserer Internetseite auszuwerten. Um diese Dienste verwenden zu dürfen, benötigen wir Ihre Einwilligung (Art. 6 Abs. 1 lit. a EU-DS-GVO, §25 Abs. 1 TTDSG).
+        - paragraph [ref=f13e892]: Diese können Sie einfach durch einen Klick auf das Feld „Alle akzeptieren“ erteilen. Sollte Sie damit nicht eiverstanden sein, können Sie die Verwendung technisch nicht notwendiger Dienste durch einen Klick auf „Alle ablehnen“ verhindern. Selbstverständlich können Sie einzelne Dienste auch individuell konfigurieren.
+        - button "Privatsphäre-Einstellungen" [ref=f13e893] [cursor=pointer]
+        - generic [ref=f13e894]:
+          - button "Alle ablehnen" [ref=f13e895] [cursor=pointer]
+          - button "Alle akzeptieren" [ref=f13e896] [cursor=pointer]
+    - main [ref=f13e898]:
+      - search [ref=f13e901]:
+        - generic [ref=f13e902]:
+          - generic [ref=f13e904]:
+            - generic "Nach Stichwort suchen" [ref=f13e905]: 
+            - searchbox "Nach Stichwort suchen" [ref=f13e906]: Initiativbewerbung
+          - generic [ref=f13e908]:
+            - generic "Nach Standort suchen" [ref=f13e909]: 
+            - searchbox "Nach Standort suchen" [ref=f13e910]
+          - button "Stellen suchen" [ref=f13e912] [cursor=pointer]
+  - generic: Ja Nein   Ja Nein Ja Nein   Ja Nein Ja Nein   Ja Nein Ja Nein

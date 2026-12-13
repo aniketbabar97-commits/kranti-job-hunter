@@ -1,0 +1,283 @@
+- generic [active] [ref=f57e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=f57e2] [cursor=pointer]
+      - link "Accessibility help" [ref=f57e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+  - generic [ref=f57e8]:
+    - search [ref=f57e9]:
+      - generic [ref=f57e11]:
+        - link "Go to Google Home" [ref=f57e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQPHoECAYQBA
+        - generic [ref=f57e22]:
+          - combobox "Search" [ref=f57e24]: CX Rocket SAP Commerce Karriere CX Rocket SAP Commerce Karriere
+          - generic [ref=f57e25]:
+            - button "Clear" [ref=f57e29] [cursor=pointer]
+            - generic [ref=f57e34]:
+              - button "Search by voice" [ref=f57e37] [cursor=pointer]
+              - button "Search by image" [ref=f57e42] [cursor=pointer]
+    - generic [ref=f57e45]:
+      - button "Settings" [ref=f57e47] [cursor=pointer]
+      - button "Share" [ref=f57e52] [cursor=pointer]
+      - generic [ref=f57e58]:
+        - button "Google apps" [ref=f57e60] [cursor=pointer]
+        - link "Sign in" [ref=f57e65] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3DCX%2BRocket%2BSAP%2BCommerce%2BKarriere&ec=futura_srp_og_si_72236_p
+  - generic [ref=f57e67]:
+    - navigation [ref=f57e73]:
+      - generic [ref=f57e79]:
+        - list [ref=f57e80]:
+          - listitem [ref=f57e81]:
+            - link "AI Mode" [ref=f57e84] [cursor=pointer]:
+              - /url: /search?q=CX+Rocket+SAP+Commerce+Karriere&sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&udm=50&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cbFrr0jGOmUDa5Wr8dJBxFaVCxo7zP0v_p0xO9pEaUTcuTrrkcv2Sk9CNkqI1ac_RdQ_Hp0WDB6GrNozmcIVGR9UR_VNyMijIVsGGo7pzKkJ-At0S_oObmGEID_nasf4t2DLpE83PnePDIWmw14naeLpGo8g6hn5YQSuCvH7_xVRi_XduwUe3k41NEN_h8GrishKglw&vsint=&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQ2J8OegQIExAD
+          - listitem [ref=f57e88]:
+            - link "All" [disabled] [ref=f57e89]
+          - listitem [ref=f57e92]:
+            - link "Jobs" [ref=f57e93] [cursor=pointer]:
+              - /url: /search?sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&udm=jobs&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cbFrr0jGOmUDa5Wr8dJBxFaVCxo7zP0v_p0xO9pEaUTcuTrrkcv2Sk9CNkqI1ac_RdQ_Hp0WDB6GrNozmcIVGR9UR_VNyMijIVsGGo7pzKkJ-At0S_oObmGEID_nasf4t2DLpE83PnePDIWmw14naeLpGo8g6hn5YQSuCvH7_xVRi_XduwUe3k41NEN_h8GrishKglw&q=CX+Rocket+SAP+Commerce+Karriere&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQs6gLegQIGBAB
+          - listitem [ref=f57e96]:
+            - link "Images" [ref=f57e97] [cursor=pointer]:
+              - /url: /search?sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cbFrr0jGOmUDa5Wr8dJBxFaVCxo7zP0v_p0xO9pEaUTcuTrrkcv2Sk9CNkqI1ac_RdQ_Hp0WDB6GrNozmcIVGR9UR_VNyMijIVsGGo7pzKkJ-At0S_oObmGEID_nasf4t2DLpE83PnePDIWmw14naeLpGo8g6hn5YQSuCvH7_xVRi_XduwUe3k41NEN_h8GrishKglw&q=CX+Rocket+SAP+Commerce+Karriere&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQtKgLegQIGRAB
+          - listitem [ref=f57e100]:
+            - link "News" [ref=f57e101] [cursor=pointer]:
+              - /url: /search?sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&q=CX+Rocket+SAP+Commerce+Karriere&tbm=nws&source=lnms&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cbFrr0jGOmUDa5Wr8dJBxFaVCxo7zP0v_p0xO9pEaUTcuTrrkcv2Sk9CNkqI1ac_RdQ_Hp0WDB6GrNozmcIVGR9UR_VNyMijIVsGGo7pzKkJ-At0S_oObmGEID_nasf4t2DLpE83PnePDIWmw14naeLpGo8g6hn5YQSuCvH7_xVRi_XduwUe3k41NEN_h8GrishKglw&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQ0pQJegQIFxAB
+          - listitem [ref=f57e104]:
+            - link "Forums" [ref=f57e105] [cursor=pointer]:
+              - /url: /search?sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&udm=forums&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cbFrr0jGOmUDa5Wr8dJBxFaVCxo7zP0v_p0xO9pEaUTcuTrrkcv2Sk9CNkqI1ac_RdQ_Hp0WDB6GrNozmcIVGR9UR_VNyMijIVsGGo7pzKkJ-At0S_oObmGEID_nasf4t2DLpE83PnePDIWmw14naeLpGo8g6hn5YQSuCvH7_xVRi_XduwUe3k41NEN_h8GrishKglw&q=CX+Rocket+SAP+Commerce+Karriere&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQs6gLegQIFRAB
+          - listitem [ref=f57e108]:
+            - link "Videos" [ref=f57e109] [cursor=pointer]:
+              - /url: /search?sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&udm=vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cbFrr0jGOmUDa5Wr8dJBxFaVCxo7zP0v_p0xO9pEaUTcuTrrkcv2Sk9CNkqI1ac_RdQ_Hp0WDB6GrNozmcIVGR9UR_VNyMijIVsGGo7pzKkJ-At0S_oObmGEID_nasf4t2DLpE83PnePDIWmw14naeLpGo8g6hn5YQSuCvH7_xVRi_XduwUe3k41NEN_h8GrishKglw&q=CX+Rocket+SAP+Commerce+Karriere&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQtKgLegQIFBAB
+          - listitem [ref=f57e112]:
+            - button [ref=f57e113] [cursor=pointer]:
+              - generic "More filters" [ref=f57e114]: More
+        - button "Tools" [ref=f57e121] [cursor=pointer]
+    - navigation [ref=f57e129]:
+      - navigation [ref=f57e132]:
+        - list [ref=f57e139]:
+          - listitem [ref=f57e140]:
+            - link "Add Remote" [ref=f57e141] [cursor=pointer]:
+              - /url: /search?sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&q=CX+Rocket+SAP+Commerce+Karriere+remote&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4r6lclnUuEFz1h_qVdzJ_AduLd8z5XsryevCbBc66qvh-TARKhaT-951A0QgueijdXEPlwv8ijm2u8HmhFHEBgX6IFVFTBdFqSY_1trpgtUNoLNCmj2KQlH-DId--Zcbb4pg3v0EYrZPZhfO4lSL_Rwimdq09r9S_gHji-N6Dm8Xsz-3FB&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQxKsJKAB6BAgcEAE&ictx=0
+              - generic [ref=f57e142]: Remote
+          - listitem [ref=f57e144]:
+            - listitem [ref=f57e146]:
+              - button "Date posted" [ref=f57e148] [cursor=pointer]
+          - listitem [ref=f57e155]:
+            - listitem [ref=f57e157]:
+              - button "Job type" [ref=f57e159] [cursor=pointer]
+    - heading "Search Results" [level=1] [ref=f57e166]
+    - generic [ref=f57e171]:
+      - generic [ref=f57e172]:
+        - generic [ref=f57e179]:
+          - heading "Konappana Agrahara, Karnataka" [level=2] [ref=f57e180]
+          - generic [ref=f57e189]:
+            - text: ∙
+            - button "Choose area" [ref=f57e190] [cursor=pointer]
+          - button "How location is used" [ref=f57e193] [cursor=pointer]
+        - generic [ref=f57e211]:
+          - heading "Thinking" [level=2] [ref=f57e215]
+          - progressbar "Generating" [ref=f57e218]
+      - main [ref=f57e220]:
+        - generic [ref=f57e224]:
+          - generic [ref=f57e227]:
+            - heading "Web results" [level=2] [ref=f57e228]
+            - generic [ref=f57e229]:
+              - generic [ref=f57e232]:
+                - link "SAP Services Careers - Join The Team At Rocket Consulting Rocket Consulting https://www.rocket-consulting.com › careers-sap-digital-s..." [ref=f57e234] [cursor=pointer]:
+                  - /url: /goto?url=CAESfQHrOzAV-WQcMxga9J6JFyagfaBPFLoHJotS9n6WQoQm64G8JUr04F8F-3nJzVLBMm9JPSr98-mxn0U0_3ywGvOLI41UrByCbpkcCw7H0mwUpreJRrIeG3bjqeHLQaNfipt3KeE_gnAygO5Hn_yNkbyParMWwc2AxOuT03eH
+                  - heading "SAP Services Careers - Join The Team At Rocket Consulting" [level=3] [ref=f57e235]
+                  - generic [ref=f57e241]:
+                    - generic [ref=f57e242]: Rocket Consulting
+                    - generic [ref=f57e244]: https://www.rocket-consulting.com › careers-sap-digital-s...
+                - button "About this result" [ref=f57e250] [cursor=pointer]
+              - generic [ref=f57e257]:
+                - text: See our career opportunities and join the Rocket team. We offer
+                - emphasis [ref=f57e258]: exciting opportunities working with leading businesses
+                - text: ", helping grow your skills in ..."
+              - generic [ref=f57e259]: "Missing: CX ‎Commerce"
+          - generic [ref=f57e264]:
+            - generic [ref=f57e267]:
+              - link "22 Sap Cx jobs in Bengaluru LinkedIn India https://in.linkedin.com › jobs › sap-cx-jobs-bengaluru" [ref=f57e269] [cursor=pointer]:
+                - /url: /goto?url=CAESbQHrOzAVIRmMSw8Qiq9SRqCtptZUNSuFTUUjmmkJ2g-c7RUbLEVsOoAR8bSs3BMCW_8UCStHEje5nrUfuBfr1jCJJ3c-ZliC2EK3kN-lW0ujdmq9C6psR3AcPOIiTA8HqcV1-bDJn9t_LtjjrXY
+                - heading "22 Sap Cx jobs in Bengaluru" [level=3] [ref=f57e270]
+                - generic [ref=f57e276]:
+                  - generic [ref=f57e277]: LinkedIn India
+                  - generic [ref=f57e279]: https://in.linkedin.com › jobs › sap-cx-jobs-bengaluru
+              - button "About this result" [ref=f57e285] [cursor=pointer]
+            - generic [ref=f57e292]:
+              - emphasis [ref=f57e293]: 22 Sap Cx jobs in Bengaluru
+              - text: . New Sap Cx jobs added daily. Actively Hiring 5 days ago. SAP Commerce/Hybris Lead developer SAP
+            - generic [ref=f57e295]:
+              - text: "Missing: Rocket ‎| Show results with:"
+              - link "Rocket" [ref=f57e296] [cursor=pointer]:
+                - /url: /search?sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&q=CX+%22Rocket%22+SAP+Commerce+Karriere&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQ5t4CegQIVhAB
+          - generic [ref=f57e300]:
+            - generic [ref=f57e303]:
+              - 'link "SAP Careers: Build a future at SAP SAP Careers https://jobs.sap.com" [ref=f57e305] [cursor=pointer]':
+                - /url: /goto?url=CAESUAHrOzAVqJYwkC7iE7vXAAsPRxqyd3mJRYcuhC9yqVVPsOxwGIWQPjpYz5rFUVE8FULxyS-TuF2Q1qf_nWQv35VKpJL5ffVBk-ybTFTwc2KT
+                - 'heading "SAP Careers: Build a future at SAP" [level=3] [ref=f57e306]'
+                - generic [ref=f57e312]:
+                  - generic [ref=f57e313]: SAP Careers
+                  - generic [ref=f57e315]: https://jobs.sap.com
+              - button "About this result" [ref=f57e321] [cursor=pointer]
+            - generic [ref=f57e328]:
+              - text: Build your career at SAP.
+              - emphasis [ref=f57e329]: Explore roles across technology, consulting, sales, and more
+              - text: — and join a global team powering businesses worldwide.
+            - generic [ref=f57e331]:
+              - text: "Missing: Rocket ‎| Show results with:"
+              - link "Rocket" [ref=f57e332] [cursor=pointer]:
+                - /url: /search?sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&q=CX+%22Rocket%22+SAP+Commerce+Karriere&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQ5t4CegQIThAB
+          - generic [ref=f57e336]:
+            - generic [ref=f57e339]:
+              - link "7 Sap Cx Commerce Hybris Jobs in Bengaluru / Bangalore foundit https://www.foundit.in › search › sap-cx-commerce-hybr..." [ref=f57e341] [cursor=pointer]:
+                - /url: /goto?url=CAESiwEB6zswFc0gfDGtY6s7DCRmwclbhvBelfc8X7tHTpsXl9uAR4RgXk4DWkCQoopmymZ8YkWIqPBPAj5Rz0grwEi0Fg2pDB5jo4hfMN689KBno_yO8rQ-C1-_1aQUToZNHEL7Bvwvu1YCjj019PygLGT0hzu6DkplDy9buvVxdVUHI84xJWDeI2cWVGND
+                - heading "7 Sap Cx Commerce Hybris Jobs in Bengaluru / Bangalore" [level=3] [ref=f57e342]
+                - generic [ref=f57e348]:
+                  - generic [ref=f57e349]: foundit
+                  - generic [ref=f57e351]: https://www.foundit.in › search › sap-cx-commerce-hybr...
+              - button "About this result" [ref=f57e357] [cursor=pointer]
+            - generic [ref=f57e364]:
+              - text: Find
+              - emphasis [ref=f57e365]: 7 Sap Cx Commerce Hybris Jobs in Bengaluru
+              - text: ". Skills: Integrations, Distributed Systems, complex workflows, enterprise SaaS products, AI-driven ..."
+            - generic [ref=f57e367]:
+              - text: "Missing: Rocket ‎| Show results with:"
+              - link "Rocket" [ref=f57e368] [cursor=pointer]:
+                - /url: /search?sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&q=CX+%22Rocket%22+SAP+Commerce+Karriere&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQ5t4CegQIUBAB
+          - generic [ref=f57e372]:
+            - generic [ref=f57e375]:
+              - link "SAP Commerce Cloud Jobs Worldwide sapcommercejobs.com https://www.sapcommercejobs.com › Jobs" [ref=f57e377] [cursor=pointer]:
+                - /url: /goto?url=CAESbAHrOzAVDUll4K7yariV6dLlDCsbKW3oWcZs70m497Ldva4SNg_Iw0o-ATdvbuJkPDkAr2j7T1cF_yAdae4MK__SKhtScsIPplHztkKxE13kzBr4sitDPtNU957DP1VaFn63A20Nj4nOtayYXw
+                - heading "SAP Commerce Cloud Jobs Worldwide" [level=3] [ref=f57e378]
+                - generic [ref=f57e384]:
+                  - generic [ref=f57e385]: sapcommercejobs.com
+                  - generic [ref=f57e387]: https://www.sapcommercejobs.com › Jobs
+              - button "About this result" [ref=f57e393] [cursor=pointer]
+            - generic [ref=f57e400]:
+              - emphasis [ref=f57e401]: Browse curated SAP Commerce jobs
+              - text: for developers, architects, consultants, QA engineers, and SAP CX commerce specialists. USD$160K- $200K Career guide
+            - generic [ref=f57e403]:
+              - text: "Missing: Rocket ‎| Show results with:"
+              - link "Rocket" [ref=f57e404] [cursor=pointer]:
+                - /url: /search?sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&q=CX+%22Rocket%22+SAP+Commerce+Karriere&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQ5t4CegQIURAB
+          - generic [ref=f57e408]:
+            - generic [ref=f57e411]:
+              - link "Sap commerce cloud jobs in Bengaluru, Karnataka Indeed https://in.indeed.com › q-sap-commerce-cloud-l-bengal..." [ref=f57e413] [cursor=pointer]:
+                - /url: /goto?url=CAEShgEB6zswFfydeF-AK9zmsJHheNYP85ij8T5PNWC10AP4FA2EOYlSnTcOaIgZC5-3YCR6JBcv7idD-G_yz4padtCH94Zi5wXGwPZ-GLhBXNsuxvxNdP9O4Ab2n5TJrK_HDx-9k9jpIFoAHSneSXLvqL95af-QYh9OHEYuQpdk5nq5wDLLorLWYw
+                - heading "Sap commerce cloud jobs in Bengaluru, Karnataka" [level=3] [ref=f57e414]
+                - generic [ref=f57e420]:
+                  - generic [ref=f57e421]: Indeed
+                  - generic [ref=f57e423]: https://in.indeed.com › q-sap-commerce-cloud-l-bengal...
+              - button "About this result" [ref=f57e429] [cursor=pointer]
+            - generic [ref=f57e436]:
+              - emphasis [ref=f57e437]: 416 SAP Commerce Cloud jobs available in Bengaluru, Karnataka
+              - text: "-to-end SAP Commerce Cloud, SAP CX, or Hybris implementations/projects."
+            - generic [ref=f57e439]:
+              - text: "Missing: Rocket ‎| Show results with:"
+              - link "Rocket" [ref=f57e440] [cursor=pointer]:
+                - /url: /search?sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&q=CX+%22Rocket%22+SAP+Commerce+Karriere&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQ5t4CegQITxAB
+          - generic [ref=f57e444]:
+            - generic [ref=f57e447]:
+              - link "261 Sap Commerce Job Vacancies In October 2026 Naukri.com https://www.naukri.com › sap-commerce-jobs" [ref=f57e449] [cursor=pointer]:
+                - /url: /goto?url=CAESYwHrOzAVmZtyHnPLAtFmsloUOGNWSK-6se7WYM7N5cWMnE6LZm3thyq54MO8DKfgHu_4HjlZYH95lhjLX1buz-62cDniFdFqqlWhBHhyVfBf6pnocfz7NT771iRoypHd718WuQ
+                - heading "261 Sap Commerce Job Vacancies In October 2026" [level=3] [ref=f57e450]
+                - generic [ref=f57e456]:
+                  - generic [ref=f57e457]: Naukri.com
+                  - generic [ref=f57e459]: https://www.naukri.com › sap-commerce-jobs
+              - button "About this result" [ref=f57e465] [cursor=pointer]
+            - generic [ref=f57e472]:
+              - emphasis [ref=f57e473]: 261 Sap Commerce Jobs Available On Naukri.com
+              - text: . experience 7-10 Yrs. Integration · Merchandising · Cloud · Business analysis. Deep working knowledge of ...
+          - generic [ref=f57e477]:
+            - generic [ref=f57e480]:
+              - link "SAP Commerce Cloud Jobs in Bengaluru AmbitionBox https://www.ambitionbox.com › jobs › sap-commerce-c..." [ref=f57e482] [cursor=pointer]:
+                - /url: /goto?url=CAEShwEB6zswFbMu4FTXoUv4RkkUxS9fyR2dEjA4nlnAVh9TVQNhLYU3oIKZc1EUulfkEI8TFGikOwgICRkKZUbaRYQ_rjqGO5pbePpx9Ul7RzbMEufIYO1JIscXBEM1G-tXAT0KWDzJl12bAatYHcKM9rdnAL2Ub14_GMaqgPRnVIEQvRd6FZ3BVaQ
+                - heading "SAP Commerce Cloud Jobs in Bengaluru" [level=3] [ref=f57e483]
+                - generic [ref=f57e489]:
+                  - generic [ref=f57e490]: AmbitionBox
+                  - generic [ref=f57e492]: https://www.ambitionbox.com › jobs › sap-commerce-c...
+              - button "About this result" [ref=f57e498] [cursor=pointer]
+            - generic [ref=f57e505]:
+              - text: Find 9
+              - emphasis [ref=f57e506]: SAP Commerce Cloud Jobs in Bengaluru
+              - text: ", India. Explore openings with company ratings, salaries, and interview insights on AmbitionBox."
+          - generic [ref=f57e510]:
+            - generic [ref=f57e513]:
+              - link "13 sap cx developer jobs in India, October 2026 | Glassdoor glassdoor.co.in https://www.glassdoor.co.in › Job › india-sap-cx-develo..." [ref=f57e515] [cursor=pointer]:
+                - /url: /goto?url=CAESkwEB6zswFerufK6fz6n5duYhzPLlpjPUtQFBVFnmBcAd2QfcZZPWTCsJ3n7xSijtFRDpjjSd-LJdYr3ZaPTSVyOHs_8m5dOK9Xs82EplrMMW42whCCEk3jx8zU0JBhhfrFjA4KP8hY8eoBx7M-FxXSGX-ucXjzVIFLllVM9ZRGO561NzIKpg5laUpAcvwYA00Y9pmfI
+                - heading "13 sap cx developer jobs in India, October 2026 | Glassdoor" [level=3] [ref=f57e516]
+                - generic [ref=f57e522]:
+                  - generic [ref=f57e523]: glassdoor.co.in
+                  - generic [ref=f57e525]: https://www.glassdoor.co.in › Job › india-sap-cx-develo...
+              - button "About this result" [ref=f57e531] [cursor=pointer]
+            - generic [ref=f57e538]:
+              - emphasis [ref=f57e539]: "Hiring: Backend Java Developer (SAP CX / Commerce Cloud"
+              - text: ") Location: Remote / India Experience: 5+ Years. We are looking for a strong Backend Java Developer ..."
+            - generic [ref=f57e541]:
+              - text: "Missing: Rocket ‎| Show results with:"
+              - link "Rocket" [ref=f57e542] [cursor=pointer]:
+                - /url: /search?sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&q=CX+%22Rocket%22+SAP+Commerce+Karriere&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQ5t4CegQITRAB
+          - generic [ref=f57e547]:
+            - heading "People also ask" [level=2] [ref=f57e549]
+            - generic [ref=f57e550]:
+              - button "Is SAP a good career in 2026?" [ref=f57e556] [cursor=pointer]
+              - button "Which SAP jobs are in demand?" [ref=f57e570] [cursor=pointer]
+              - button "Does SAP provide work from home?" [ref=f57e584] [cursor=pointer]
+              - button "What are the top 5 SAP consulting companies?" [ref=f57e598] [cursor=pointer]
+        - generic [ref=f57e607]:
+          - generic [ref=f57e612]:
+            - heading "People also search for" [level=2] [ref=f57e614]
+            - generic [ref=f57e616]:
+              - generic [ref=f57e617]:
+                - link "Cx rocket sap commerce karriere salary" [ref=f57e621] [cursor=pointer]:
+                  - /url: /search?sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&q=Cx+rocket+sap+commerce+karriere+salary&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQ1QJ6BAhfEAE
+                - link "Career22 sapsf com career" [ref=f57e635] [cursor=pointer]:
+                  - /url: /search?sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&q=Career22+sapsf+com+career&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQ1QJ6BAhlEAE
+                - link "Careers success factor" [ref=f57e649] [cursor=pointer]:
+                  - /url: /search?sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&q=Careers+success+factor&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQ1QJ6BAhmEAE
+                - link "Careerfactors" [ref=f57e663] [cursor=pointer]:
+                  - /url: /search?sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&q=Careerfactors&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQ1QJ6BAhkEAE
+              - generic [ref=f57e674]:
+                - link "SAP nextgen" [ref=f57e678] [cursor=pointer]:
+                  - /url: /search?sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&q=SAP+nextgen&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQ1QJ6BAhgEAE
+                - link "SAP Labs interview process for experienced" [ref=f57e692] [cursor=pointer]:
+                  - /url: /search?sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&q=SAP+Labs+interview+process+for+experienced&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQ1QJ6BAhhEAE
+                - link "SAP Software Engineer interview process" [ref=f57e706] [cursor=pointer]:
+                  - /url: /search?sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&q=SAP+Software+Engineer+interview+process&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQ1QJ6BAhiEAE
+                - link "SAP programme" [ref=f57e720] [cursor=pointer]:
+                  - /url: /search?sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&q=SAP+programme&sa=X&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQ1QJ6BAhjEAE
+          - navigation [ref=f57e731]:
+            - heading "Page navigation" [level=1] [ref=f57e732]
+            - text: "1"
+            - link "Page 2" [ref=f57e735] [cursor=pointer]:
+              - /url: /search?q=CX+Rocket+SAP+Commerce+Karriere&sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&ei=p6DdaumnGe-WhvcP7ZSIyQ0&start=10&sa=N&sstk=AS6-VmKfzdu536PRZI2yCmyHFIodwP7JYttdlFe1CCvAi43V6xImJc67iu8Kv2Q_tTzhU-D2t1QNr-iyWvWjQR_KsXNS7EYoDr-SLQ&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQ8tMDegQIWRAE
+              - text: "2"
+            - link "Page 3" [ref=f57e737] [cursor=pointer]:
+              - /url: /search?q=CX+Rocket+SAP+Commerce+Karriere&sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&ei=p6DdaumnGe-WhvcP7ZSIyQ0&start=20&sa=N&sstk=AS6-VmKfzdu536PRZI2yCmyHFIodwP7JYttdlFe1CCvAi43V6xImJc67iu8Kv2Q_tTzhU-D2t1QNr-iyWvWjQR_KsXNS7EYoDr-SLQ&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQ8tMDegQIWRAG
+              - text: "3"
+            - heading [level=2] [ref=f57e739]:
+              - link "Next" [ref=f57e740] [cursor=pointer]:
+                - /url: /search?q=CX+Rocket+SAP+Commerce+Karriere&sca_esv=d334bbde0c3057be&sxsrf=APpeQnsipxH9zOMmCq3flo_H3etkNDySQQ:1792909479423&ei=p6DdaumnGe-WhvcP7ZSIyQ0&start=10&sa=N&sstk=AS6-VmKfzdu536PRZI2yCmyHFIodwP7JYttdlFe1CCvAi43V6xImJc67iu8Kv2Q_tTzhU-D2t1QNr-iyWvWjQR_KsXNS7EYoDr-SLQ&ved=2ahUKEwipl4qlxNSXAxVvi-EIHW0KItkQ8NMDegQIWRAI
+        - navigation
+    - contentinfo [ref=f57e743]:
+      - heading "Footer links" [level=1] [ref=f57e744]
+      - generic [ref=f57e748]:
+        - generic [ref=f57e750]:
+          - text: India
+          - generic [ref=f57e752]:
+            - button "Konappana Agrahara, Karnataka - From your IP address" [ref=f57e754] [cursor=pointer]:
+              - generic [ref=f57e755]: Konappana Agrahara, Karnataka
+              - generic [ref=f57e757]:
+                - text: "-"
+                - generic [ref=f57e758]: From your IP address
+            - text: "-"
+            - button "Update location" [ref=f57e760] [cursor=pointer]
+        - generic [ref=f57e763]:
+          - link "Help" [ref=f57e764] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1
+          - link "Send feedback" [ref=f57e765] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy" [ref=f57e766] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+          - link "Terms" [ref=f57e767] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en-IN&fg=1

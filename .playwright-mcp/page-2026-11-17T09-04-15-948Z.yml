@@ -1,0 +1,317 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=e2] [cursor=pointer]
+      - link "Accessibility help" [ref=e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+  - generic [ref=e8]:
+    - search [ref=e9]:
+      - generic [ref=e11]:
+        - link "Go to Google Home" [ref=e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwjWv7Tt0o6YAxXVJUQIHT3QCtAQPHoECAYQBA
+        - generic [ref=e22]:
+          - combobox "Search" [ref=e24]: "\"Customer Success Partner\" eCommerce EU Gore careers \"Customer Success Partner\" eCommerce EU Gore careers"
+          - generic [ref=e25]:
+            - button "Clear" [ref=e29] [cursor=pointer]
+            - generic [ref=e34]:
+              - button "Search by voice" [ref=e37] [cursor=pointer]
+              - button "Search by image" [ref=e42] [cursor=pointer]
+    - generic [ref=e45]:
+      - button "Settings" [ref=e47] [cursor=pointer]
+      - button "Share" [ref=e52] [cursor=pointer]
+      - generic [ref=e58]:
+        - button "Google apps" [ref=e60] [cursor=pointer]
+        - link "Sign in" [ref=e65] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3D%2522Customer%2BSuccess%2BPartner%2522%2BeCommerce%2BEU%2BGore%2Bcareers&ec=futura_srp_og_si_72236_p
+  - generic [ref=e67]:
+    - navigation [ref=e73]:
+      - generic [ref=e79]:
+        - list [ref=e80]:
+          - listitem [ref=e81]:
+            - link "AI Mode" [ref=e84] [cursor=pointer]:
+              - /url: /search?q=%22Customer+Success+Partner%22+eCommerce+EU+Gore+careers&sca_esv=f293058f26f9cb73&sxsrf=AKL5yDhTo-IjUcSH7GtXB2Bapux-jjtpaw:1794906254031&udm=50&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_kthDCX9Dky5lnTf1rfnnaDtx_7Qj-cPGMF1qt153xnOg-T9DUCIN8ERO3NQQioluKJCt3AkgUx9LlkRbyFKyHW0P_rdWDz406LoD-UdMRlXEnvfHyXZc2jTcuNuazUf1g22d2ESfrLrdskOBP0WKu3a40jOYRy2skEakyFeR-IMHWl2FofjvggYQdJQRVmkgTslkMww&vsint=&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwjWv7Tt0o6YAxXVJUQIHT3QCtAQ2J8OegQIEhAD
+          - listitem [ref=e88]:
+            - link "All" [disabled] [ref=e89]
+          - listitem [ref=e92]:
+            - link "Jobs" [ref=e93] [cursor=pointer]:
+              - /url: /search?sca_esv=f293058f26f9cb73&sxsrf=AKL5yDhTo-IjUcSH7GtXB2Bapux-jjtpaw:1794906254031&udm=jobs&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_kthDCX9Dky5lnTf1rfnnaDtx_7Qj-cPGMF1qt153xnOg-T9DUCIN8ERO3NQQioluKJCt3AkgUx9LlkRbyFKyHW0P_rdWDz406LoD-UdMRlXEnvfHyXZc2jTcuNuazUf1g22d2ESfrLrdskOBP0WKu3a40jOYRy2skEakyFeR-IMHWl2FofjvggYQdJQRVmkgTslkMww&q=%22Customer+Success+Partner%22+eCommerce+EU+Gore+careers&sa=X&ved=2ahUKEwjWv7Tt0o6YAxXVJUQIHT3QCtAQs6gLegQIExAB
+          - listitem [ref=e96]:
+            - link "News" [ref=e97] [cursor=pointer]:
+              - /url: /search?sca_esv=f293058f26f9cb73&sxsrf=AKL5yDhTo-IjUcSH7GtXB2Bapux-jjtpaw:1794906254031&q=%22Customer+Success+Partner%22+eCommerce+EU+Gore+careers&tbm=nws&source=lnms&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_kthDCX9Dky5lnTf1rfnnaDtx_7Qj-cPGMF1qt153xnOg-T9DUCIN8ERO3NQQioluKJCt3AkgUx9LlkRbyFKyHW0P_rdWDz406LoD-UdMRlXEnvfHyXZc2jTcuNuazUf1g22d2ESfrLrdskOBP0WKu3a40jOYRy2skEakyFeR-IMHWl2FofjvggYQdJQRVmkgTslkMww&sa=X&ved=2ahUKEwjWv7Tt0o6YAxXVJUQIHT3QCtAQ0pQJegQIGBAB
+          - listitem [ref=e100]:
+            - link "Forums" [ref=e101] [cursor=pointer]:
+              - /url: /search?sca_esv=f293058f26f9cb73&sxsrf=AKL5yDhTo-IjUcSH7GtXB2Bapux-jjtpaw:1794906254031&udm=forums&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_kthDCX9Dky5lnTf1rfnnaDtx_7Qj-cPGMF1qt153xnOg-T9DUCIN8ERO3NQQioluKJCt3AkgUx9LlkRbyFKyHW0P_rdWDz406LoD-UdMRlXEnvfHyXZc2jTcuNuazUf1g22d2ESfrLrdskOBP0WKu3a40jOYRy2skEakyFeR-IMHWl2FofjvggYQdJQRVmkgTslkMww&q=%22Customer+Success+Partner%22+eCommerce+EU+Gore+careers&sa=X&ved=2ahUKEwjWv7Tt0o6YAxXVJUQIHT3QCtAQs6gLegQIFRAB
+          - listitem [ref=e104]:
+            - link "Images" [ref=e105] [cursor=pointer]:
+              - /url: /search?sca_esv=f293058f26f9cb73&sxsrf=AKL5yDhTo-IjUcSH7GtXB2Bapux-jjtpaw:1794906254031&udm=2&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_kthDCX9Dky5lnTf1rfnnaDtx_7Qj-cPGMF1qt153xnOg-T9DUCIN8ERO3NQQioluKJCt3AkgUx9LlkRbyFKyHW0P_rdWDz406LoD-UdMRlXEnvfHyXZc2jTcuNuazUf1g22d2ESfrLrdskOBP0WKu3a40jOYRy2skEakyFeR-IMHWl2FofjvggYQdJQRVmkgTslkMww&q=%22Customer+Success+Partner%22+eCommerce+EU+Gore+careers&sa=X&ved=2ahUKEwjWv7Tt0o6YAxXVJUQIHT3QCtAQtKgLegQIFhAB
+          - listitem [ref=e108]:
+            - link "Short videos" [ref=e109] [cursor=pointer]:
+              - /url: /search?sca_esv=f293058f26f9cb73&sxsrf=AKL5yDhTo-IjUcSH7GtXB2Bapux-jjtpaw:1794906254031&udm=short_vids&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_kthDCX9Dky5lnTf1rfnnaDtx_7Qj-cPGMF1qt153xnOg-T9DUCIN8ERO3NQQioluKJCt3AkgUx9LlkRbyFKyHW0P_rdWDz406LoD-UdMRlXEnvfHyXZc2jTcuNuazUf1g22d2ESfrLrdskOBP0WKu3a40jOYRy2skEakyFeR-IMHWl2FofjvggYQdJQRVmkgTslkMww&q=%22Customer+Success+Partner%22+eCommerce+EU+Gore+careers&sa=X&ved=2ahUKEwjWv7Tt0o6YAxXVJUQIHT3QCtAQs6gLegQIFBAB
+          - listitem [ref=e112]:
+            - button [ref=e113] [cursor=pointer]:
+              - generic "More filters" [ref=e114]: More
+        - button "Tools" [ref=e121] [cursor=pointer]
+    - navigation [ref=e129]:
+      - navigation [ref=e132]:
+        - list [ref=e139]:
+          - listitem [ref=e140]:
+            - link "Add Remote" [ref=e141] [cursor=pointer]:
+              - /url: /search?sca_esv=f293058f26f9cb73&sxsrf=AKL5yDhTo-IjUcSH7GtXB2Bapux-jjtpaw:1794906254031&q=%22Customer+Success+Partner%22+eCommerce+EU+Gore+careers+remote&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXHmd0siLEZ4FtqGKrHGItyo1a8T8SH9FauTxYBXif9GSEtdoNQwmS45zhfK1JZ5c08sfz1WfJJFlyOfZzNpGwRUCRzxpDfwinfHTUOZylaPbQorVXvD9Ng7Pf1jTnHnn_qLFcAaquoZhr7rv08dW6Ney5xq3ecWKLgr05AVJrUQ8A2D2Y6Czl8ZM_mmqhozTaH8hX5Q&sa=X&ved=2ahUKEwjWv7Tt0o6YAxXVJUQIHT3QCtAQxKsJKAB6BAgZEAE&ictx=0
+              - generic [ref=e142]: Remote
+          - listitem [ref=e144]:
+            - listitem [ref=e146]:
+              - button "Job type" [ref=e148] [cursor=pointer]
+          - listitem [ref=e155]:
+            - listitem [ref=e157]:
+              - button "Date posted" [ref=e159] [cursor=pointer]
+    - heading "Search Results" [level=1] [ref=e166]
+    - main [ref=e172]:
+      - generic [ref=e173]:
+        - generic [ref=e179]:
+          - heading "Chinchwad, Pimpri-Chinchwad" [level=2] [ref=e180]
+          - generic [ref=e189]:
+            - text: ∙
+            - button "Choose area" [ref=e190] [cursor=pointer]
+          - button "How location is used" [ref=e193] [cursor=pointer]
+        - generic [ref=e210]:
+          - heading "Thinking" [level=2] [ref=e214]
+          - progressbar "Generating" [ref=e217]
+      - generic [ref=e219]:
+        - generic [ref=e223]:
+          - generic [ref=e226]:
+            - heading "Webergebnisse" [level=2] [ref=e227]
+            - generic [ref=e228]:
+              - generic [ref=e231]:
+                - link "Customer Success Partner (m/f/d) - eCommerce EU JobLeads https://www.jobleads.com › job › customer-success-part..." [ref=e233] [cursor=pointer]:
+                  - /url: /goto?url=CAEStAEBxCJF10S-fbHrZYw9KTsOpuJhddzqFK9wYfyReDMs0dVYbxrGogtF29_bM6QYZczPC8tRYmgo3chr3Nds7xr4Gq6dQZFjzY0nLgSWV3BCREFolP9TiPcS8UUQJSYDnHE69RZ9vmBpyhzmb4h_RjUBkDjeBz9g_IciFWT53vKms34W2MpzigaqKnzcOoOi6va2Csq-P1Sv0MW761lud68AmGjclaHmK0krz8VOzeWzpGLcXaw&gsessionid=mWikCZkMIv9fR05t_p2dro837jmrjePZ9iwH5rbTxmLXSB9dI2z7Tg
+                  - heading "Customer Success Partner (m/f/d) - eCommerce EU" [level=3] [ref=e234]
+                  - generic [ref=e240]:
+                    - generic [ref=e241]: JobLeads
+                    - generic [ref=e243]: https://www.jobleads.com › job › customer-success-part...
+                - button "About this result" [ref=e249] [cursor=pointer]
+              - generic [ref=e255]:
+                - generic [ref=e256]: 5 days ago —
+                - generic [ref=e257]:
+                  - text: W. L.
+                  - emphasis [ref=e258]: Gore
+                  - text: "& Associates is seeking a"
+                  - emphasis [ref=e259]: Customer Success Partner
+                  - text: –
+                  - emphasis [ref=e260]: eCommerce EU
+                  - text: for ELIXIR Strings to drive profitable growth across
+                  - emphasis [ref=e261]: EU
+                  - text: digital ...
+                - link "Read more" [ref=e262] [cursor=pointer]:
+                  - /url: /goto?url=CAESjwIBxCJF19QghUzu8_xHECf-CkNbOUU_hFBrvaayAJ33ez3LsS-BlPFsedkNWO7go82gdCBm5KJXFch0D1j7bTeoFolXT38LCxtuzBsD78PCnP_X4HOSqnYkAijI65-vG80HG1OHbpLHvP7isYYn7u3Wixyx0zHO0Rfy_nRrhRvyCTNT8baITZClVeoMhF9X4aP-j5R994brGjnlz7LCTm0r_B8kLRoFYvWTmnkK7cvK1qAo-XdLtejU2jGzLDnh3UF0ZFmg85tdffIGioQCvx_LsYveyy6KLwEWLqWDW6BbXXOSxfTFFORxerh-EVkCcBfrxuAoVXudEvQ6Z8eYaOUw4YzgW92lsEjJPrfAFRPT&gsessionid=mWikCZkMIv9fR05t_p2dro837jmrjePZ9iwH5rbTxmLXSB9dI2z7Tg
+          - generic [ref=e266]:
+            - generic [ref=e269]:
+              - link "Customer Success Partner (m/f/d) - eCommerce EU Indeed Deutschland https://de.indeed.com › viewjob" [ref=e271] [cursor=pointer]:
+                - /url: /goto?url=CAESbgHEIkXXJdrXbmSBKwhk7074E78Snpan17Tj2t2ohaZ8ITHuAl-Zt43d1q88T3cFUkFdqoSR-lc0XyPj4TY0hCGe2wifDtVtQCEWI9DSFUkw_p1PWwsR14J8v9Z49gJyRGf8LzlTpOWbJvkgiS4b&gsessionid=mWikCZkMIv9fR05t_p2dro837jmrjePZ9iwH5rbTxmLXSB9dI2z7Tg
+                - heading "Customer Success Partner (m/f/d) - eCommerce EU" [level=3] [ref=e272]
+                - generic [ref=e278]:
+                  - generic [ref=e279]: Indeed Deutschland
+                  - generic [ref=e281]: https://de.indeed.com › viewjob
+              - button "About this result" [ref=e287] [cursor=pointer]
+            - generic [ref=e293]:
+              - generic [ref=e294]:
+                - text: Vollständige Stellenbeschreibung ·
+                - emphasis [ref=e295]: Customer Success Partner
+                - text: (m/f/d) -
+                - emphasis [ref=e296]: eCommerce EU
+                - text: "· Req Id: 2518 · State/Province: Bayern · City: Putzbrunn · Business:"
+                - emphasis [ref=e297]: Gore
+                - text: Elixir.
+              - link "Read more" [ref=e298] [cursor=pointer]:
+                - /url: /goto?url=CAES2AIBxCJF1_i3dAMr5FKZkJTh34BVL2-JaoBeZLS12K4oeyEE3M2skqeHYNn_0ueOK7OrWEsKR2yUiT0iQjl4w69SFM9BuS2JXKByVwTSRBYho7M_Xxoi-lf2VzmYe7n5lwAskZqLLf0RfXGUOvPb37RGfKCwXeuxobFga5HLCuEyC5hrN3zay_ZGMqo92WkaveM8MJB0LoBnKan8FjsLbN_AfYrfeerq00_NpAbxhRrbMx1dmzuguI0enTWh7mdYbbvuWAGGFxS_bxYQ4pAD3547GLHDTGefoXx-5ADEQOhQmc1VLWwoDFAhlk8WSLl0-gbt8RbkVe9f2NPk_dZiiXK7wfa3nybeA11Q60_dkLNeLrhpwDc80ziSsT6eImL6mlSdm5IGsI-lUatRJpyJg13ZLf8JPQWuWYl1-A_SMv31qoJaZMStZJO-n5b-I9UAJpOUDZCdpI8kVA&gsessionid=mWikCZkMIv9fR05t_p2dro837jmrjePZ9iwH5rbTxmLXSB9dI2z7Tg
+          - generic [ref=e302]:
+            - generic [ref=e305]:
+              - 'link "W. L. Gore & Associates: Jobs LinkedIn https://ca.linkedin.com › company › gore › jobs" [ref=e307] [cursor=pointer]':
+                - /url: /goto?url=CAESZgHEIkXX0E9jZ15eTied7P1HCttX6wa-hrRWTc76cVN4evYr4YJSOcpltuzyMfv1B9nBPlC5EqERKWNqUlo5iPD3g5uLvH6ppMRrmhhbJkpkX01eHYq4EAT0oubRPlY_GmVvZjLiZA&gsessionid=mWikCZkMIv9fR05t_p2dro837jmrjePZ9iwH5rbTxmLXSB9dI2z7Tg
+                - 'heading "W. L. Gore & Associates: Jobs" [level=3] [ref=e308]'
+                - generic [ref=e314]:
+                  - generic [ref=e315]: LinkedIn
+                  - generic [ref=e317]: https://ca.linkedin.com › company › gore › jobs
+              - button "About this result" [ref=e323] [cursor=pointer]
+            - generic [ref=e329]:
+              - generic [ref=e330]:
+                - emphasis [ref=e331]: Jobs
+                - text: at W. L.
+                - emphasis [ref=e332]: Gore
+                - text: "& Associates. ELIXIR Strings"
+                - emphasis [ref=e333]: Customer Success Partner
+                - text: ...
+                - emphasis [ref=e334]: Customer Success Partner
+                - text: (m/f/d) -
+                - emphasis [ref=e335]: eCommerce EU
+                - text: . W. L.
+                - emphasis [ref=e336]: Gore
+                - text: "& Associates."
+              - link "Read more" [ref=e337] [cursor=pointer]:
+                - /url: /goto?url=CAES8wEBxCJF1xd2BpPC-cJJt-aVHy05A6oyMSVGaSvXfQmylkIF9a0cRPo5hi5LwZU52JRHQ5galYlEx_rkEqSpyEyvIjoaYouiiK-0lrNf0HhN9tMOOGy3hrpzi8hVCAYEc8PHJ04q9Ubbigtr-gEgtipCb127LjFAxV5nfFCTAtfhxilRlasSbtB2t34DKfW2fCscWE6ZHIBleezhQFh2eIlfnp57l0OKkE-0ji30BFSoDqkfxeIL_6QIWIZzlTk-tP0tjNqcEZpazMC6IK9C5mxFUOpyTO-nYuiSsApHFTBOQ9Wh6pVogHrzYXzhCcM7wqU5EPM&gsessionid=mWikCZkMIv9fR05t_p2dro837jmrjePZ9iwH5rbTxmLXSB9dI2z7Tg
+          - generic [ref=e341]:
+            - generic [ref=e344]:
+              - link "Customer Success Partner in Putzbrunn, Bayern Trabajo.org https://de.trabajo.org › ..." [ref=e346] [cursor=pointer]:
+                - /url: /goto?url=CAESiAEBxCJF17POnruA9_T7mcPWDZyFzWSral02CEsyoCY87UEGPU21gty5OQBj8xTKYAZ8-I8_VebVYlOPRxWvGlmiZLkxAC2isy9nZsEnenN7jSNZQasTVhX9YBNNXPs_nHMybAIm1CLn8CccDVijitfz2pMAUif8wrpwQgoYN6oLisFVvzri8A7N&gsessionid=mWikCZkMIv9fR05t_p2dro837jmrjePZ9iwH5rbTxmLXSB9dI2z7Tg
+                - heading "Customer Success Partner in Putzbrunn, Bayern" [level=3] [ref=e347]
+                - generic [ref=e353]:
+                  - generic [ref=e354]: Trabajo.org
+                  - generic [ref=e356]: https://de.trabajo.org › ...
+              - generic [ref=e358]:
+                - generic [ref=e359]: ·
+                - link "Translate this page" [ref=e360] [cursor=pointer]:
+                  - /url: /goto?url=CAES0gEBxCJF13K7ogo662SPe1YBIW3RFv2mJDgSjiNkAjwozWe0xh0gCnZUPx-etIZ9T8byGZQHTyX4kn0S8djOAZ_8D3IowHNaMI0l50SWkX0aVrVsYFjtTjShyqbkcTMUY9_vRINKRfEVXg98Uz8B6H2-A1MMYmXB7xS0QNu257fbk469YyGeDzBxcvXjsY-hrT_FY9IAxDMuxMjAshuP0uk_zCzaaDpWMkgLOtD-JCn6Eha-DVV1SxrlqCWA5rP89GfNjLKgMN2W9orBDZJlTahHx_8&gsessionid=mWikCZkMIv9fR05t_p2dro837jmrjePZ9iwH5rbTxmLXSB9dI2z7Tg
+              - button "About this result" [ref=e365] [cursor=pointer]
+            - generic [ref=e371]:
+              - generic [ref=e372]: 6 days ago —
+              - generic [ref=e373]:
+                - emphasis [ref=e374]: Customer Success Partner
+                - text: "- W. L."
+                - emphasis [ref=e375]: Gore
+                - text: "& Associates - Putzbrunn, Bayern."
+                - emphasis [ref=e376]: Customer Success Partner
+                - text: (m/f/d) -
+                - emphasis [ref=e377]: eCommerce EU Job
+                - text: Description Customer
+          - generic [ref=e381]:
+            - generic [ref=e384]:
+              - link "W. L. Gore & Associates Jobs - 21 Stellenangebote Glassdoor Jobsuche https://www.glassdoor.de › Jobs" [ref=e386] [cursor=pointer]:
+                - /url: /goto?url=CAESgQEBxCJF1z_CcDyYg97EW_agD3F1Eco6EBenfF4QfdNykXoFu6l0tn-m73rxs9YXqPVYPcjKaSfSKWvbN6rPtmY698GC8q3Wk5GN8tO88k1T8HzYdrwrild90gIT4cWvExDOyR1uWA4XsANiuLOCBl-cNJdJbMygZYf-vrBfOmRYVeY&gsessionid=mWikCZkMIv9fR05t_p2dro837jmrjePZ9iwH5rbTxmLXSB9dI2z7Tg
+                - heading "W. L. Gore & Associates Jobs - 21 Stellenangebote" [level=3] [ref=e387]
+                - generic [ref=e393]:
+                  - generic [ref=e394]: Glassdoor Jobsuche
+                  - generic [ref=e396]: https://www.glassdoor.de › Jobs
+              - generic [ref=e398]:
+                - generic [ref=e399]: ·
+                - link "Translate this page" [ref=e400] [cursor=pointer]:
+                  - /url: /goto?url=CAESywEBxCJF10uY7g-MGw1fr1liZh5yHRRiAnsiTg-Yn6LR7aUM_cUeuMal51w1ly_eSqDWagI-7dcfV1Tj3t-1J7Cdqw-yDB2ybxX9q06G5xvbFtgktUUT_UTt50--2CG6OvjdzhYa6i32RDwbtgoFKq9EAYb8j8ZWhZA3_7EiAIcVVqxOVv_rO35IYgvsqfiTBBaaZhMEXm5Bz_X6CRFBJ_7HInvJmaBK_uUAulfol0aVsfi4fO3ZltPiSYfHyu0cFoydhy5VGnkzH8B6WA&gsessionid=mWikCZkMIv9fR05t_p2dro837jmrjePZ9iwH5rbTxmLXSB9dI2z7Tg
+              - button "About this result" [ref=e405] [cursor=pointer]
+            - generic [ref=e411]:
+              - generic [ref=e412]:
+                - text: Putzbrunn. 30T+.
+                - emphasis [ref=e413]: Customer Success Partner
+                - text: (m/f/d) -
+                - emphasis [ref=e414]: eCommerce EU
+                - text: . Putzbrunn. 9T. Werkstudent (w/m/d) im Bereich Sondermaschinenbau. Putzbrunn. 30T+. Intern/ ...
+              - link "Read more" [ref=e415] [cursor=pointer]:
+                - /url: /goto?url=CAESyAEBxCJF18quXpIL_faViMzlEV8YNKyDU4xmgPV6bipmUTEfqGeOcHKx9lpmmD39bLVpyUCZYS6tQhRD48gqEq5MD81QPweGvdEswmO2HljHjzOUUQlqm8bZWDcfOaHlXTHbOU9XVVxHPa0uQNtlWwLqFqEIiPkpoQyR0NfEKed6LYDEVTqdyAeS_7EbKP_fvzDIj8OAcgS2Nbyhdf2Y5RrpJ1WangM-5hR79yrjnxEq-jZ4p4JotCbqwzAIng6f2s7Vv5g5H7_JUQ&gsessionid=mWikCZkMIv9fR05t_p2dro837jmrjePZ9iwH5rbTxmLXSB9dI2z7Tg
+          - generic [ref=e419]:
+            - generic [ref=e422]:
+              - link "Elixir jobs in Remote Indeed https://www.indeed.com › q-Elixir-l-Work-At-Home-jobs" [ref=e424] [cursor=pointer]:
+                - /url: /goto?url=CAESdQHEIkXXqVvVW7VxlMIL5CmBWeUv7nt7RjnV99-cVNLYgNrosHAGyWvo1PtJnK0_cKjZ2sk8MX7vMqc-stGHobpB1d7fVuVeOp2Jay-trzoTXgP3AEywYLdRSobpEoLYs8-KQzx2e0RFdD1joDyIEPJoY8zV7Q&gsessionid=mWikCZkMIv9fR05t_p2dro837jmrjePZ9iwH5rbTxmLXSB9dI2z7Tg
+                - heading "Elixir jobs in Remote" [level=3] [ref=e425]
+                - generic [ref=e431]:
+                  - generic [ref=e432]: Indeed
+                  - generic [ref=e434]: https://www.indeed.com › q-Elixir-l-Work-At-Home-jobs
+              - button "About this result" [ref=e440] [cursor=pointer]
+            - generic [ref=e446]:
+              - generic [ref=e447]:
+                - text: ELIXIR Strings
+                - emphasis [ref=e448]: Customer Success Partner
+                - text: "-"
+                - emphasis [ref=e449]: eCommerce
+                - text: Americas. W. L.
+                - emphasis [ref=e450]: Gore
+                - text: "& Associates. Remote in Elkton, MD 21922. $137,000 - $164,000 a year. We're looking for ..."
+              - link "Read more" [ref=e451] [cursor=pointer]:
+                - /url: /goto?url=CAESxAEBxCJF1-6HYFbIY50wIv9NlFZC7K_ITahVI8Q6jG4_UVEsNsnfS6CC0DwvaxG36J9oPc5gUeKIkjNWm7h723NERC_LRTPYtoNYmGjuuMkzEanmApINUoSc4My80K8vf8EE9e3JKFMtoL8c9guiNK0qadBFRhTM_m26ZWgkrzk_1zhds8pO4rmd6AW_4vrtAtodjLykYfD35AVJ0fqJutMvrcmKCejwzuTJHfWiem5gadlKiVESAzQo4B2iVsQiFjCM6m6k&gsessionid=mWikCZkMIv9fR05t_p2dro837jmrjePZ9iwH5rbTxmLXSB9dI2z7Tg
+          - generic [ref=e455]:
+            - generic [ref=e458]:
+              - link "ELIXIR Strings Customer Success Partner - eCommerce Americas Learn4Good https://www.learn4good.com › online_remote › sales" [ref=e460] [cursor=pointer]:
+                - /url: /goto?url=CAESfgHEIkXXG9s3IQy3VH3_xrIegidRTx5Njjxa2fuCLyA5lliN-XOZP5beInw0yfgCMxWmJw9zHTnc4wKnVtxDeSTsP-G8VpZyo33NczFiuBMSTcRG93gh1vEdOAtdXCnMxW0wghLSW3OA_iF_K7jlIQ46bl-t9ORuOsZUC07A2A&gsessionid=mWikCZkMIv9fR05t_p2dro837jmrjePZ9iwH5rbTxmLXSB9dI2z7Tg
+                - heading "ELIXIR Strings Customer Success Partner - eCommerce Americas" [level=3] [ref=e461]
+                - generic [ref=e467]:
+                  - generic [ref=e468]: Learn4Good
+                  - generic [ref=e470]: https://www.learn4good.com › online_remote › sales
+              - button "About this result" [ref=e476] [cursor=pointer]
+            - generic [ref=e483]:
+              - text: Ready to help guitarists everywhere discover and experience better strings? ELIXIR Strings is seeking a
+              - emphasis [ref=e484]: Customer Success Partner
+              - text: "-"
+              - emphasis [ref=e485]: eCommerce
+              - text: Americas to ...
+          - generic [ref=e492]:
+            - link "https://bebee.com/de/jobs/customer-success-partner... BeBee https://bebee.com › jobs › customer-success-partner-eco..." [ref=e494] [cursor=pointer]:
+              - /url: /goto?url=CAESqgEBxCJF1w9Y7SmwOUCLpAWatSzoYBSzn-2j1V05hnUUBXsqZErTM5kGfuc9h2hyMaj8tVM8HT2L_TbrblOUvJ5baTi9i-Lz5W879hT9MAHMchqwzxTyBmkQ2lViyFDsuO4859RyKmWyy6QdYGSpIzHBObHdaGX3rAxma6QPTmYfrfx7ao_l_FeMAXco-WyxRdx9EIY9HM4XwJHv-gl9LiAgJuwphde7co3QUg&gsessionid=mWikCZkMIv9fR05t_p2dro837jmrjePZ9iwH5rbTxmLXSB9dI2z7Tg
+              - heading "https://bebee.com/de/jobs/customer-success-partner..." [level=3] [ref=e495]
+              - generic [ref=e501]:
+                - generic [ref=e502]: BeBee
+                - generic [ref=e504]: https://bebee.com › jobs › customer-success-partner-eco...
+            - button "About this result" [ref=e510] [cursor=pointer]
+          - generic [ref=e518]:
+            - generic [ref=e521]:
+              - link "Ecommerce Platforms Jobs - 270 Stellenangebote JobRobot https://www.jobrobot.de › jobs-eco..." [ref=e523] [cursor=pointer]:
+                - /url: /goto?url=CAEScQHEIkXXoesaPK_ou3Uz5eYUnrVphVHHExeNxoK3ioHWCu1ZYPLDmIFbRlJZcVdXCGWcUvfUzT-gsH5BIMH3H9giRF83Pp3DbG--jw0hmC9ACDYQNbetCrrbICRyYgjtCUquS3xA6YDbQ8FfreVnvn64&gsessionid=mWikCZkMIv9fR05t_p2dro837jmrjePZ9iwH5rbTxmLXSB9dI2z7Tg
+                - heading "Ecommerce Platforms Jobs - 270 Stellenangebote" [level=3] [ref=e524]
+                - generic [ref=e530]:
+                  - generic [ref=e531]: JobRobot
+                  - generic [ref=e533]: https://www.jobrobot.de › jobs-eco...
+              - generic [ref=e535]:
+                - generic [ref=e536]: ·
+                - link "Translate this page" [ref=e537] [cursor=pointer]:
+                  - /url: /goto?url=CAESugEBxCJF1wZcJtcXWvySKAeLEGfgRDWSuUTT-UsZzlhY7DT-FHhSlh5-yIJrtxhubKuaaxqpVF-pu-HQ9CVK8-YlVIPsFts6wY38OXdLN02crGsbAkDeTQ7-MCGA30BUrgCwI_7FvLRLm5ZXlJX8Beq1_RgGCAc9zjqo6YtSUsAmxB0qrLDfSDyu2IbXLFRXG-alOhhPTaZWgA3geWdOpKbW-CIz2dCKk0z0RzvJTX0IWHmax1llZvB8794&gsessionid=mWikCZkMIv9fR05t_p2dro837jmrjePZ9iwH5rbTxmLXSB9dI2z7Tg
+              - button "About this result" [ref=e542] [cursor=pointer]
+            - generic [ref=e549]:
+              - text: Neu
+              - emphasis [ref=e550]: Job
+              - text: vor 3 Std. bei Jobleads gefunden
+              - emphasis [ref=e551]: Customer Success Partner
+              - text: (m/f/d) -
+              - emphasis [ref=e552]: eCommerce EU
+              - text: "[. .. ] ELIXIR Strings, a W. L."
+              - emphasis [ref=e553]: Gore
+              - text: Associates business. This ...
+        - navigation [ref=e556]:
+          - heading "Page navigation" [level=1] [ref=e557]
+          - text: "1"
+          - link "Page 2" [ref=e560] [cursor=pointer]:
+            - /url: /search?q=%22Customer+Success+Partner%22+eCommerce+EU+Gore+careers&sca_esv=f293058f26f9cb73&sxsrf=AKL5yDhTo-IjUcSH7GtXB2Bapux-jjtpaw:1794906254031&ei=jhj8atbAAdXLkPIPvaCrgA0&start=10&sa=N&sstk=AYl2yk-ZepiUTY2mKWVipOKy-_2WpZjoHJofw4d92qOvMFRHI3DzoWr469ZJi6rbU7HQ7iegH4MpyM_3h9ZhnefM5AZ6CQ1sq6jzuw&ved=2ahUKEwjWv7Tt0o6YAxXVJUQIHT3QCtAQ8tMDegQIThAE
+            - text: "2"
+          - link "Page 3" [ref=e562] [cursor=pointer]:
+            - /url: /search?q=%22Customer+Success+Partner%22+eCommerce+EU+Gore+careers&sca_esv=f293058f26f9cb73&sxsrf=AKL5yDhTo-IjUcSH7GtXB2Bapux-jjtpaw:1794906254031&ei=jhj8atbAAdXLkPIPvaCrgA0&start=20&sa=N&sstk=AYl2yk-ZepiUTY2mKWVipOKy-_2WpZjoHJofw4d92qOvMFRHI3DzoWr469ZJi6rbU7HQ7iegH4MpyM_3h9ZhnefM5AZ6CQ1sq6jzuw&ved=2ahUKEwjWv7Tt0o6YAxXVJUQIHT3QCtAQ8tMDegQIThAG
+            - text: "3"
+          - link "Page 4" [ref=e564] [cursor=pointer]:
+            - /url: /search?q=%22Customer+Success+Partner%22+eCommerce+EU+Gore+careers&sca_esv=f293058f26f9cb73&sxsrf=AKL5yDhTo-IjUcSH7GtXB2Bapux-jjtpaw:1794906254031&ei=jhj8atbAAdXLkPIPvaCrgA0&start=30&sa=N&sstk=AYl2yk-ZepiUTY2mKWVipOKy-_2WpZjoHJofw4d92qOvMFRHI3DzoWr469ZJi6rbU7HQ7iegH4MpyM_3h9ZhnefM5AZ6CQ1sq6jzuw&ved=2ahUKEwjWv7Tt0o6YAxXVJUQIHT3QCtAQ8tMDegQIThAI
+            - text: "4"
+          - link "Page 5" [ref=e566] [cursor=pointer]:
+            - /url: /search?q=%22Customer+Success+Partner%22+eCommerce+EU+Gore+careers&sca_esv=f293058f26f9cb73&sxsrf=AKL5yDhTo-IjUcSH7GtXB2Bapux-jjtpaw:1794906254031&ei=jhj8atbAAdXLkPIPvaCrgA0&start=40&sa=N&sstk=AYl2yk-ZepiUTY2mKWVipOKy-_2WpZjoHJofw4d92qOvMFRHI3DzoWr469ZJi6rbU7HQ7iegH4MpyM_3h9ZhnefM5AZ6CQ1sq6jzuw&ved=2ahUKEwjWv7Tt0o6YAxXVJUQIHT3QCtAQ8tMDegQIThAK
+            - text: "5"
+          - link "Page 6" [ref=e568] [cursor=pointer]:
+            - /url: /search?q=%22Customer+Success+Partner%22+eCommerce+EU+Gore+careers&sca_esv=f293058f26f9cb73&sxsrf=AKL5yDhTo-IjUcSH7GtXB2Bapux-jjtpaw:1794906254031&ei=jhj8atbAAdXLkPIPvaCrgA0&start=50&sa=N&sstk=AYl2yk-ZepiUTY2mKWVipOKy-_2WpZjoHJofw4d92qOvMFRHI3DzoWr469ZJi6rbU7HQ7iegH4MpyM_3h9ZhnefM5AZ6CQ1sq6jzuw&ved=2ahUKEwjWv7Tt0o6YAxXVJUQIHT3QCtAQ8tMDegQIThAM
+            - text: "6"
+          - link "Page 7" [ref=e570] [cursor=pointer]:
+            - /url: /search?q=%22Customer+Success+Partner%22+eCommerce+EU+Gore+careers&sca_esv=f293058f26f9cb73&sxsrf=AKL5yDhTo-IjUcSH7GtXB2Bapux-jjtpaw:1794906254031&ei=jhj8atbAAdXLkPIPvaCrgA0&start=60&sa=N&sstk=AYl2yk-ZepiUTY2mKWVipOKy-_2WpZjoHJofw4d92qOvMFRHI3DzoWr469ZJi6rbU7HQ7iegH4MpyM_3h9ZhnefM5AZ6CQ1sq6jzuw&ved=2ahUKEwjWv7Tt0o6YAxXVJUQIHT3QCtAQ8tMDegQIThAO
+            - text: "7"
+          - link "Page 8" [ref=e572] [cursor=pointer]:
+            - /url: /search?q=%22Customer+Success+Partner%22+eCommerce+EU+Gore+careers&sca_esv=f293058f26f9cb73&sxsrf=AKL5yDhTo-IjUcSH7GtXB2Bapux-jjtpaw:1794906254031&ei=jhj8atbAAdXLkPIPvaCrgA0&start=70&sa=N&sstk=AYl2yk-ZepiUTY2mKWVipOKy-_2WpZjoHJofw4d92qOvMFRHI3DzoWr469ZJi6rbU7HQ7iegH4MpyM_3h9ZhnefM5AZ6CQ1sq6jzuw&ved=2ahUKEwjWv7Tt0o6YAxXVJUQIHT3QCtAQ8tMDegQIThAQ
+            - text: "8"
+          - link "Page 9" [ref=e574] [cursor=pointer]:
+            - /url: /search?q=%22Customer+Success+Partner%22+eCommerce+EU+Gore+careers&sca_esv=f293058f26f9cb73&sxsrf=AKL5yDhTo-IjUcSH7GtXB2Bapux-jjtpaw:1794906254031&ei=jhj8atbAAdXLkPIPvaCrgA0&start=80&sa=N&sstk=AYl2yk-ZepiUTY2mKWVipOKy-_2WpZjoHJofw4d92qOvMFRHI3DzoWr469ZJi6rbU7HQ7iegH4MpyM_3h9ZhnefM5AZ6CQ1sq6jzuw&ved=2ahUKEwjWv7Tt0o6YAxXVJUQIHT3QCtAQ8tMDegQIThAS
+            - text: "9"
+          - link "Page 10" [ref=e576] [cursor=pointer]:
+            - /url: /search?q=%22Customer+Success+Partner%22+eCommerce+EU+Gore+careers&sca_esv=f293058f26f9cb73&sxsrf=AKL5yDhTo-IjUcSH7GtXB2Bapux-jjtpaw:1794906254031&ei=jhj8atbAAdXLkPIPvaCrgA0&start=90&sa=N&sstk=AYl2yk-ZepiUTY2mKWVipOKy-_2WpZjoHJofw4d92qOvMFRHI3DzoWr469ZJi6rbU7HQ7iegH4MpyM_3h9ZhnefM5AZ6CQ1sq6jzuw&ved=2ahUKEwjWv7Tt0o6YAxXVJUQIHT3QCtAQ8tMDegQIThAU
+            - text: "10"
+          - heading [level=2] [ref=e578]:
+            - link "Next" [ref=e579] [cursor=pointer]:
+              - /url: /search?q=%22Customer+Success+Partner%22+eCommerce+EU+Gore+careers&sca_esv=f293058f26f9cb73&sxsrf=AKL5yDhTo-IjUcSH7GtXB2Bapux-jjtpaw:1794906254031&ei=jhj8atbAAdXLkPIPvaCrgA0&start=10&sa=N&sstk=AYl2yk-ZepiUTY2mKWVipOKy-_2WpZjoHJofw4d92qOvMFRHI3DzoWr469ZJi6rbU7HQ7iegH4MpyM_3h9ZhnefM5AZ6CQ1sq6jzuw&ved=2ahUKEwjWv7Tt0o6YAxXVJUQIHT3QCtAQ8NMDegQIThAW
+        - navigation
+    - contentinfo [ref=e582]:
+      - heading "Footer links" [level=1] [ref=e583]
+      - generic [ref=e587]:
+        - generic [ref=e589]:
+          - text: India
+          - generic [ref=e591]:
+            - button "Chinchwad, Pimpri-Chinchwad, Maharashtra - From your IP address" [ref=e593] [cursor=pointer]:
+              - generic [ref=e594]: Chinchwad, Pimpri-Chinchwad, Maharashtra
+              - generic [ref=e596]:
+                - text: "-"
+                - generic [ref=e597]: From your IP address
+            - text: "-"
+            - button "Update location" [ref=e599] [cursor=pointer]
+        - generic [ref=e602]:
+          - link "Help" [ref=e603] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1
+          - button "Send feedback" [ref=e605] [cursor=pointer]
+          - link "Privacy" [ref=e607] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+          - link "Terms" [ref=e608] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en-IN&fg=1

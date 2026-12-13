@@ -1,0 +1,105 @@
+- generic [ref=f59e3]:
+  - generic [ref=f59e4]:
+    - banner [ref=f59e5]:
+      - generic:
+        - link "Skip to main content":
+          - /url: "#skipContent"
+      - navigation "Header" [ref=f59e6]:
+        - generic [ref=f59e13]:
+          - link [ref=f59e16] [cursor=pointer]:
+            - /url: https://careers.kaercher.com/
+          - list [ref=f59e21]:
+            - listitem
+            - listitem
+    - main [ref=f59e24]:
+      - generic [ref=f59e25]:
+        - region "Skip to Main Content"
+        - region "Job Application Form" [ref=f59e44]:
+          - list [ref=f59e45]:
+            - listitem [ref=f59e46]:
+              - link "Sign Out" [ref=f59e47] [cursor=pointer]:
+                - /url: javascript:logoutUrl('/portalcareer?company=C0001089410P&site=&lang=en_US&login_ns=logout&loginFlowRequired=true&_s.crb=kaRB7AphIDh53oz3qMjkgaoOtvymkuWWF4PfhLWfAmk%253d&showLogOutMsg=true&brandUrl=','https://careers.kaercher.com/services/security/logoutp?callback=callback&locale=en_US');
+            - listitem [ref=f59e48]:
+              - button "Options" [ref=f59e50] [cursor=pointer]:
+                - text: Options
+                - button ""
+            - listitem [ref=f59e51]:
+              - combobox "Language" [ref=f59e52] [cursor=pointer]:
+                - text: English US ‎(English US)‎
+                - button ""
+          - heading "Initiativbewerbung Festanstellung (34839)" [level=1] [ref=f59e54]
+          - note [ref=f59e56]: Dear candidate,Thank you for expressing your interest in our company and vacancies.This page contains the basic information from your application, like your contact details and your CV. We will keep this data in the system to make sure we can follow up your file and keep in touch. When your application has been filled out, you will not need to fill out any other data in your profile.Your Recruiting Team
+          - generic [ref=f59e57]:
+            - button "Expand all sections" [ref=f59e58] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f59e59]: +
+              - text: Expand all sections
+            - button "Collapse all sections" [ref=f59e60] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f59e61]: −
+              - text: Collapse all sections
+          - alert
+          - generic [ref=f59e63]:
+            - heading "My Documents" [level=2]:
+              - button "My Documents" [expanded] [ref=f59e64] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f59e65]: 
+                - text: My Documents  
+            - group "My Documents" [ref=f59e67]:
+              - generic [ref=f59e68]: "Accepted file types: DOCX, PDF, Image and Text (MSG, PPT and XLS file types are not accepted for resume or cover letters)"
+              - generic [ref=f59e71]:
+                - generic [ref=f59e72]:
+                  - generic [ref=f59e74]:
+                    - generic [ref=f59e75]:
+                      - generic [aria-hidden] [ref=f59e76]: "*"
+                      - text: Resume/CV
+                    - generic [ref=f59e80] [cursor=pointer]:
+                      - text: 
+                      - tooltip "Upload a Resume Required" [ref=f59e81]
+                      - generic [ref=f59e82]: Upload a Resume
+                      - generic [ref=f59e83]:
+                        - button "Resume/CV Upload a Resume Opens a dialog" [ref=f59e84]: 
+                        - tooltip "Upload a Resume Opens a dialog" [ref=f59e85]
+                  - generic [ref=f59e88]:
+                    - text: Cover Letter
+                    - generic [ref=f59e92] [cursor=pointer]:
+                      - text: 
+                      - tooltip "Attach a Cover Letter" [ref=f59e93]
+                      - generic [ref=f59e94]: Attach a Cover Letter
+                      - generic [ref=f59e95]:
+                        - button "Cover Letter Attach a Cover Letter Opens a dialog" [ref=f59e96]: 
+                        - tooltip "Attach a Cover Letter Opens a dialog" [ref=f59e97]
+                - generic [ref=f59e100]:
+                  - text: Other Documents
+                  - generic [ref=f59e104] [cursor=pointer]:
+                    - text: 
+                    - tooltip "Add a Document" [ref=f59e105]
+                    - generic [ref=f59e106]: Add a Document
+                    - generic [ref=f59e107]:
+                      - button "Other Documents Add a Document Opens a dialog" [ref=f59e108]: 
+                      - tooltip "Add a Document Opens a dialog" [ref=f59e109]
+          - generic [ref=f59e112]:
+            - heading "Profile Information" [level=2]:
+              - button "Profile Information" [ref=f59e113] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f59e114]: 
+                - text: Profile Information  
+          - generic [ref=f59e116]:
+            - heading "Job-Specific Information" [level=2]:
+              - button "Job-Specific Information" [ref=f59e117] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f59e118]: 
+                - text: Job-Specific Information  
+          - note [ref=f59e120]:
+            - text: Kärcher © All rights reserved
+            - paragraph
+            - paragraph
+          - generic:
+            - button "View Profile" [ref=f59e121] [cursor=pointer]
+            - generic [ref=f59e122]:
+              - button "Save" [ref=f59e123] [cursor=pointer]
+              - button "Apply" [ref=f59e124] [cursor=pointer]
+  - contentinfo [ref=f59e27]:
+    - list [ref=f59e31]:
+      - listitem [ref=f59e32]:
+        - link "Data Privacy" [ref=f59e33] [cursor=pointer]:
+          - /url: https://careers.kaercher.com/content/Data-Privacy-EN/?locale=en_US
+      - listitem [ref=f59e34]:
+        - link "Imprint" [ref=f59e35] [cursor=pointer]:
+          - /url: https://careers.kaercher.com/content/Imprint/?locale=de_DE
+    - paragraph [ref=f59e38]: © 2026 Alfred Kärcher SE & Co. KG

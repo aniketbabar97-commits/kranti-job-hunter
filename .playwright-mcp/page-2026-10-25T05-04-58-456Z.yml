@@ -1,0 +1,193 @@
+- generic [active] [ref=f28e1]:
+  - generic:
+    - generic:
+      - link "Zu Inhalten springen" [ref=f28e2] [cursor=pointer]:
+        - /url: "#main"
+      - link "Zur Fußzeile springen" [ref=f28e4] [cursor=pointer]:
+        - /url: "#footer"
+  - banner [ref=f28e6]:
+    - generic [ref=f28e10]:
+      - link "Stellenangebote Stellenangebote" [ref=f28e12] [cursor=pointer]:
+        - /url: https://corporate.stihl.de/de/karriere/stellenangebote
+        - img "Stellenangebote" [ref=f28e13]
+        - generic [ref=f28e14]: Stellenangebote
+      - tablist [ref=f28e17] [cursor=pointer]:
+        - generic [ref=f28e18]:
+          - textbox [ref=f28e19]
+          - generic [ref=f28e20]: Suche
+        - link [ref=f28e22]:
+          - /url: "#top"
+      - button "globe icon Deutsch ArrowRightIcon" [ref=f28e27] [cursor=pointer]:
+        - img "globe icon" [ref=f28e28]
+        - generic [ref=f28e33]: Deutsch
+        - img "ArrowRightIcon" [ref=f28e34]
+  - navigation "Menu" [ref=f28e38]:
+    - list [ref=f28e41]:
+      - listitem [ref=f28e42]:
+        - link [ref=f28e43] [cursor=pointer]:
+          - /url: /de
+          - img "stihl-logo" [ref=f28e44]
+      - listitem [ref=f28e45]:
+        - link [ref=f28e46] [cursor=pointer]:
+          - /url: https://100.stihl.de/
+          - img "100 Jahre STIHL Jubiläumslogo" [ref=f28e47]
+      - listitem [ref=f28e48]:
+        - button "Über STIHL" [ref=f28e51] [cursor=pointer]
+      - listitem [ref=f28e53]:
+        - button "Nachhaltigkeit" [ref=f28e56] [cursor=pointer]
+      - listitem [ref=f28e58]:
+        - button "Karriere" [ref=f28e61] [cursor=pointer]
+      - listitem [ref=f28e63]:
+        - link "STIHL Journal" [ref=f28e66] [cursor=pointer]:
+          - /url: /de/stihl-journal
+      - listitem [ref=f28e67]:
+        - button "Presse" [ref=f28e70] [cursor=pointer]
+  - main [ref=f28e73]:
+    - generic [ref=f28e74]:
+      - list [ref=f28e77]:
+        - listitem [ref=f28e78]:
+          - link "Die Welt von STIHL" [ref=f28e79] [cursor=pointer]:
+            - /url: /de
+        - listitem [ref=f28e80]:
+          - link "Karriere" [ref=f28e81] [cursor=pointer]:
+            - /url: /de/karriere
+        - listitem [ref=f28e82]:
+          - link "Stellenangebote" [ref=f28e83] [cursor=pointer]:
+            - /url: /de/karriere/stellenangebote
+        - listitem [ref=f28e84]:
+          - generic [ref=f28e85]: Initiativbewerbung
+      - generic [ref=f28e89]:
+        - generic [ref=f28e92]:
+          - img "Initiativbewerbung" [ref=f28e93]
+          - heading "Initiativbewerbung" [level=1] [ref=f28e95]
+        - generic [ref=f28e97]:
+          - heading "Die Initiative ergreifen!" [level=2] [ref=f28e98]
+          - paragraph [ref=f28e99]: Voller Leidenschaft und Tatendrang, aber aktuell ist kein passendes Stellenangebot dabei? Kein Problem. Bei uns sind auch Initiativbewerbungen willkommen.
+        - generic [ref=f28e102]:
+          - generic [ref=f28e103]:
+            - button [ref=f28e104] [cursor=pointer]
+            - button [ref=f28e106] [cursor=pointer]
+            - generic [ref=f28e108]: 1 | 3
+          - generic [ref=f28e111]:
+            - generic [ref=f28e112]: "01"
+            - generic [ref=f28e113]: "02"
+            - generic [ref=f28e114]: "03"
+          - generic [ref=f28e115]:
+            - generic [ref=f28e116]: Und so funktioniert's
+            - generic [ref=f28e118]:
+              - paragraph [ref=f28e121]: Die Wunsch-Position so genau wie möglich beschreiben und das mögliche Einstiegsdatum vermerken.
+              - paragraph [ref=f28e124]: Bewerbungsformular ausfüllen, abschicken – fertig.
+              - paragraph [ref=f28e127]: Sobald wir eine Übereinstimmung finden, melden wir uns schnellstmöglich. Dabei kann etwas Zeit vergehen.
+        - heading "Initiativbewerbungen sind an den folgenden Standorten möglich:" [level=3] [ref=f28e132]
+        - heading "Waiblingen, Ludwigsburg und Fellbach" [level=4] [ref=f28e137]
+        - generic [ref=f28e139]:
+          - img "Standort Waiblingen, Ludwigsburg und Fellbach" [ref=f28e143]
+          - generic [ref=f28e144]:
+            - paragraph [ref=f28e147]: An unseren Standorten nordöstlich von Stuttgart gibt es Ausbildungs-, Studien- und Arbeitsplätze in praktisch allen Arbeitsbereichen von STIHL.
+            - link "Jetzt initiativ bewerben" [ref=f28e152] [cursor=pointer]:
+              - /url: https://career5.successfactors.eu/sfcareer/jobreqcareerpvt?jobId=53380&company=STIHLPROD&st=9E09D13E7D7304DB447145BC70B0637EEC9F5329
+        - heading "Tengen" [level=4] [ref=f28e157]
+        - generic [ref=f28e159]:
+          - img "Standort Tengen" [ref=f28e163]
+          - generic [ref=f28e164]:
+            - paragraph [ref=f28e167]: Das Werk Tengen beliefert STIHL Werke auf der ganzen Welt mit Komponenten für Proﬁ-Geräte. Die Produktion ist auf dem neuesten Stand der Technik und hochautomatisiert. Zudem ﬁndet hier die Montage von Akku-Motorsägen statt.
+            - link "Jetzt initiativ bewerben" [ref=f28e172] [cursor=pointer]:
+              - /url: https://career5.successfactors.eu/sfcareer/jobreqcareerpvt?jobId=37982&company=STIHLPROD&st=7D1A65DC020D252110BB8F974383FE495A46AEC8
+        - heading "Dieburg" [level=4] [ref=f28e177]
+        - generic [ref=f28e179]:
+          - img "Standort Dieburg" [ref=f28e183]
+          - generic [ref=f28e184]:
+            - paragraph [ref=f28e187]: Die Vertriebszentrale Dieburg verbindet STIHL mit dem deutschen Fachhandel. Vom Dieburger Logistikzentrum liefern wir Motorsägen, Geräte, Zubehör und Ersatzteile.
+            - link "Jetzt initiativ bewerben" [ref=f28e192] [cursor=pointer]:
+              - /url: https://stihl-jobs.dvinci-easy.com/de/jobs/19/form?_gl=1*1vn47ax*_ga*MjczMjI1MTI1LjE1OTI4MTE3NjU.*_ga_G8ZD67Y14Z*MTY1MzQ2Nzg4NS42OTYuMS4xNjUzNDY3OTAwLjQ1
+        - generic [ref=f28e194]:
+          - heading "STIHL Weinsheim, STIHL direct und SDP Digitale Produkte" [level=4] [ref=f28e195]
+          - paragraph [ref=f28e196]: STIHL Weinsheim, STIHL direct und SDP Digitale Produkte nehmen aktuell keine Initiativbewerbungen entgegen. Alle zu besetzenden Stellen sind ausgeschrieben.
+        - generic [ref=f28e198]:
+          - generic [ref=f28e200]:
+            - link "Ferienjobs bei STIHL":
+              - /url: /de/karriere/stellenangebote/ferienjobs
+              - img "Ferienjobs bei STIHL" [ref=f28e202] [cursor=pointer]
+          - generic [ref=f28e203]:
+            - generic [ref=f28e205]:
+              - heading "Ferienjobs bei STIHL" [level=4] [ref=f28e206]
+              - paragraph [ref=f28e207]: "Für einen Ferienjob bei STIHL ganz einfach online bewerben: Bewerbungsformular ausfüllen, abschicken – fertig. Wenn alles passt, kann es schon kurz danach losgehen. Wichtig: Das Bewerbungsformular ist nur dann freigeschaltet, wenn auch Ferienjobs zur Verfügung stehen."
+            - link "Für einen Ferienjob bewerben" [ref=f28e212] [cursor=pointer]:
+              - /url: /de/karriere/stellenangebote/ferienjobs
+  - contentinfo [ref=f28e214]:
+    - generic [ref=f28e215]:
+      - generic [ref=f28e216]:
+        - generic [ref=f28e217]:
+          - link "Informationen für Lieferanten" [ref=f28e218] [cursor=pointer]:
+            - /url: /de/footer/lieferanten-stihl
+          - link "Produkte" [ref=f28e219] [cursor=pointer]:
+            - /url: https://www.stihl.de/de
+          - link "Kontakt" [ref=f28e220] [cursor=pointer]:
+            - /url: /de/footer/kontakt
+          - link "Karriere" [ref=f28e221] [cursor=pointer]:
+            - /url: /de/karriere
+          - link "Hinweisgebersystem" [ref=f28e222] [cursor=pointer]:
+            - /url: https://stihl.integrityline.com/frontpage
+        - paragraph
+        - generic [ref=f28e224]:
+          - link [ref=f28e225] [cursor=pointer]:
+            - /url: https://www.xing.com/pages/stihl
+            - img "Xing" [ref=f28e226]
+          - link [ref=f28e227] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/stihl/
+            - img "LinkedIn" [ref=f28e228]
+          - link [ref=f28e229] [cursor=pointer]:
+            - /url: https://www.facebook.com/StihlKarriere
+            - img "FaceBook" [ref=f28e230]
+          - link [ref=f28e231] [cursor=pointer]:
+            - /url: https://www.instagram.com/stihl.inside/
+            - img "Instagram" [ref=f28e232]
+      - generic [ref=f28e234]:
+        - paragraph [ref=f28e235]: Auszeichnungen
+        - generic [ref=f28e236]:
+          - link "Top 10 Attraktivste Arbeitgeber 2021" [ref=f28e237] [cursor=pointer]:
+            - /url: /de
+            - img "Top 10 Attraktivste Arbeitgeber 2021"
+          - link "Best Recruiters 2021" [ref=f28e238] [cursor=pointer]:
+            - /url: /de
+            - img "Best Recruiters 2021"
+          - link "Attraktivste Arbeitgeber 2021" [ref=f28e239] [cursor=pointer]:
+            - /url: /de
+            - img "Attraktivste Arbeitgeber 2021"
+          - link "Attraktivste Arbeitgeber 2021" [ref=f28e240] [cursor=pointer]:
+            - /url: /de
+            - img "Attraktivste Arbeitgeber 2021"
+          - link "Top Karrierechancen Focus Money" [ref=f28e241] [cursor=pointer]:
+            - /url: /de
+            - img "Top Karrierechancen Focus Money"
+    - generic [ref=f28e243]:
+      - generic [ref=f28e244]:
+        - link "Impressum" [ref=f28e245] [cursor=pointer]:
+          - /url: /de/footer/impressum
+        - link "Datenschutz" [ref=f28e246] [cursor=pointer]:
+          - /url: /de/footer/datenschutz
+        - link "Cookie Informationen" [ref=f28e247] [cursor=pointer]:
+          - /url: /de/footer/cookie-informationen?opencookies=true
+        - link "AGB" [ref=f28e248] [cursor=pointer]:
+          - /url: /de/footer/agb
+      - paragraph [ref=f28e249]: ANDREAS STIHL AG & Co. KG ©2022
+  - generic "Datenschutz" [ref=f28e251]:
+    - dialog "Datenschutz" [ref=f28e252]:
+      - generic [ref=f28e254]:
+        - generic [ref=f28e257]:
+          - paragraph [ref=f28e258]: Unsere Webseite verwendet Cookies und ähnliche Technologien („Cookies“). Zur Bereitstellung unserer Webseite setzen wir bestimmte „unbedingt erforderliche Cookies" auch ohne deine Einwilligung. Andere Cookies, die wir zur Optimierung der Nutzerfreundlichkeit und Bereitstellung personalisierter Inhalte nutzen, einschließlich Untersuchung von Nutzerverhalten, Werbeeffektivität, Personalisierung von Werbeanzeigen und Erstellung umfassender Nutzerprofile, werden nur mit deiner Einwilligung gesetzt. Cookies werden von uns und Dritten (z.B. Google oder Tealium) eingesetzt. Diese Dritten können deine personenbezogenen Daten auch außerhalb des Europäischen Wirtschaftsraums verarbeiten. Unter „Einstellungen" und „Cookie Informationen“ findest du Details zu den von uns und Dritten eingesetzten Cookies. Mit „Alle akzeptieren“ willigst du in die Nutzung aller Cookies und die damit verbundene Datenverarbeitung ein. Mit „Alle ablehnen“, verweigerst du den Einsatz von allen nicht unbedingt erforderlichen Cookies. Unter „Einstellungen“ kannst du einzelnen Cookies zustimmen oder diese ablehnen. Du kannst deine Einwilligung in den Einsatz von einzelnen oder allen Cookies jederzeit mit Wirkung für die Zukunft unter “Cookies“ in der Fußzeile widerrufen.
+          - paragraph [ref=f28e259]:
+            - text: Weitere Informationen erhältst du in unseren
+            - link "Datenschutzhinweisen" [ref=f28e260] [cursor=pointer]:
+              - /url: https://corporate.stihl.de/de/footer/datenschutz
+            - text: sowie in unseren
+            - link "Cookie-Informationen" [ref=f28e261] [cursor=pointer]:
+              - /url: https://corporate.stihl.de/de/footer/cookie-informationen
+            - text: .
+          - paragraph [ref=f28e262]:
+            - link "Impressum" [ref=f28e263] [cursor=pointer]:
+              - /url: https://corporate.stihl.de/de/footer/impressum
+        - generic [ref=f28e265]:
+          - button "Alle akzeptieren" [ref=f28e267] [cursor=pointer]
+          - button "Alle ablehnen" [ref=f28e269] [cursor=pointer]
+          - button "Einstellungen öffnen, Öffnet das Einstellungscenter-Dialogfeld" [ref=f28e271] [cursor=pointer]: Einstellungen öffnen

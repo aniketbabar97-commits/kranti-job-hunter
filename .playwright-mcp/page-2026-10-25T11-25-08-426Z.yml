@@ -1,0 +1,94 @@
+- generic [ref=f2e4]:
+  - link "Skip to main content" [ref=f2e5] [cursor=pointer]:
+    - /url: ""
+  - banner [ref=f2e8]:
+    - generic [ref=f2e10]:
+      - link [ref=f2e13] [cursor=pointer]:
+        - /url: https://www.sartorius.com/en/company/career/vacancies-job-opportunities
+        - img "careers home" [ref=f2e14]
+      - generic [ref=f2e15]:
+        - heading [level=1]
+      - generic [ref=f2e17]:
+        - generic [ref=f2e18]:
+          - button "English" [ref=f2e20] [cursor=pointer]
+          - button "Settings" [ref=f2e217] [cursor=pointer]
+          - button "krantichavan198@gmail.com" [ref=f2e225] [cursor=pointer]
+        - navigation [ref=f2e32]:
+          - button "Corporate Website" [ref=f2e33] [cursor=pointer]
+          - button "Search for Jobs" [ref=f2e34] [cursor=pointer]
+          - button "Candidate Home" [ref=f2e231] [cursor=pointer]
+          - button "Job Alerts" [ref=f2e232] [cursor=pointer]
+  - main [ref=f2e94]:
+    - generic [ref=f2e95]:
+      - generic [ref=f2e96]:
+        - link "Back to Job Posting" [ref=f2e98] [cursor=pointer]
+        - heading "Initiativbewerbung (x|w|m)" [level=2] [ref=f2e103]
+      - generic "Application Progress" [ref=f2e104]:
+        - list [ref=f2e105]:
+          - listitem [ref=f2e106]:
+            - generic: completed step 1 of 5
+            - generic [ref=f2e112]: My Information
+          - listitem [ref=f2e113]:
+            - generic: completed step 2 of 5
+            - generic [ref=f2e119]: My Experience
+          - listitem [ref=f2e120]:
+            - generic: completed step 3 of 5
+            - generic [ref=f2e126]: Application Questions
+          - listitem [ref=f2e127]:
+            - generic: current step 4 of 5
+            - generic [ref=f2e133]: Voluntary Disclosures
+          - listitem [ref=f2e134]:
+            - generic: step 5 of 5
+            - generic [ref=f2e140]: Review
+      - generic [ref=f2e148]:
+        - generic [ref=f2e149]:
+          - heading "Voluntary Disclosures" [active] [level=3] [ref=f2e1178]
+          - generic [ref=f2e234]: "* Indicates a required field"
+          - generic [ref=f2e1179]:
+            - group [ref=f2e1180]:
+              - heading "Severe Disability or the Equivalent" [level=4] [ref=f2e1181]
+              - generic [ref=f2e1183]:
+                - paragraph [ref=f2e1184]: Generally, we do not ask if you have a severe disability or a degree of disability that is recognized as the equivalent of such under German law. In Germany, employers need to inform the Representative Committee for Employees with Disabilities and the Employees’ Council (works council) immediately upon receipt of any applications from candidates with such disabilities (Section 164 (1), sentence 4, of the German Social Code SGB IX). There are also other obligations to be observed throughout the application process. If you explicitly request that we should be made aware of any disability, you have the option of stating this below.
+                - paragraph [ref=f2e1185]
+                - paragraph [ref=f2e1186]: I have a severe disability or have a degree of disability recognized under German law as such and would like the Representative Committee for Employees with Disabilities to be informed about my application as this falls in the category of applications from people with disabilities.
+              - generic [ref=f2e1188]:
+                - generic [ref=f2e1189]: Disability
+                - generic [ref=f2e1195] [cursor=pointer]:
+                  - textbox "Disability" [ref=f2e1196]:
+                    - /placeholder: Search
+                  - generic [aria-hidden] [ref=f2e1197]: 0 items selected
+            - group [ref=f2e1202]:
+              - heading "Terms and Conditions" [level=4] [ref=f2e1203]
+              - generic [ref=f2e1204]:
+                - generic [ref=f2e1207]:
+                  - paragraph [ref=f2e1208]: The following information gives you an overview of our handling of your personal data (hereinafter referred to as “data”) and your data protection rights in the context of the application process. The specific data we process from you results from the recruitment process.
+                  - paragraph [ref=f2e1209]
+                  - paragraph [ref=f2e1210]: Please also pass on this information to persons who are involved on your side in the context of the employment relationship, such as family members.
+                  - paragraph [ref=f2e1211]
+                  - paragraph [ref=f2e1212]:
+                    - link "Privacy Information" [ref=f2e1213] [cursor=pointer]:
+                      - /url: https://www.sartorius.com/resource/static/celum/247345/Privacy%20Notice%20for%20the%20Candidate%20Portal.pdf
+                - generic [ref=f2e1214]:
+                  - generic [ref=f2e1215]: Yes, I have read and consent to the terms and conditions*
+                  - checkbox "Yes, I have read and consent to the terms and conditions" [ref=f2e1221] [cursor=pointer]
+        - generic [ref=f2e376]:
+          - button "Back" [ref=f2e1015] [cursor=pointer]
+          - button "Save and Continue" [ref=f2e379] [cursor=pointer]
+  - generic [ref=f2e41]:
+    - heading "Follow Us" [level=4] [ref=f2e42]
+    - list [ref=f2e43]:
+      - listitem [ref=f2e44] [cursor=pointer]:
+        - link "YouTube" [ref=f2e45]:
+          - /url: https://www.youtube.com/user/SartoriusTV
+      - listitem [ref=f2e51] [cursor=pointer]:
+        - link "Glassdoor" [ref=f2e52]:
+          - /url: https://www.glassdoor.com/Overview/Working-at-Sartorius-EI_IE264283.11,20.htm
+      - listitem [ref=f2e57] [cursor=pointer]:
+        - link "X" [ref=f2e58]:
+          - /url: https://twitter.com/SartoriusGlobal
+      - listitem [ref=f2e62] [cursor=pointer]:
+        - link "LinkedIn" [ref=f2e63]:
+          - /url: https://www.linkedin.com/company/sartorius/
+    - link "Privacy Notice" [ref=f2e68] [cursor=pointer]:
+      - /url: https://www.sartorius.com/download/445504/privacy-information-careerportal-sartorius-av-data.pdf
+    - generic [ref=f2e69]: © 2026 Workday, Inc. All rights reserved.

@@ -1,0 +1,150 @@
+- generic [active] [ref=f68e1]:
+  - region [ref=f68e2]:
+    - generic [ref=f68e3]:
+      - link "Cookiebot by Usercentrics - opens in a new window" [ref=f68e6] [cursor=pointer]:
+        - /url: https://www.cookiebot.com/en/what-is-behind-powered-by-cookiebot/?utm_source=banner_cb&utm_medium=referral&utm_content=v2
+      - tablist [ref=f68e34]:
+        - tab "Consent" [selected] [ref=f68e35] [cursor=pointer]
+        - tab "Details" [ref=f68e36] [cursor=pointer]
+        - tab "About" [ref=f68e37] [cursor=pointer]
+      - tabpanel "Consent" [ref=f68e39]:
+        - generic [ref=f68e41]:
+          - heading "This website uses cookies" [level=2] [ref=f68e42]
+          - generic [ref=f68e43]: We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services.
+        - group "Consent Selection" [ref=f68e50]:
+          - generic [ref=f68e52]:
+            - generic [ref=f68e53]:
+              - strong [ref=f68e55]: Necessary
+              - generic [ref=f68e56]:
+                - checkbox "Necessary" [checked] [disabled]
+            - generic [ref=f68e57]:
+              - strong [ref=f68e59] [cursor=pointer]: Preferences
+              - switch "Preferences" [ref=f68e61] [cursor=pointer]
+            - generic [ref=f68e62]:
+              - strong [ref=f68e64] [cursor=pointer]: Statistics
+              - switch "Statistics" [ref=f68e66] [cursor=pointer]
+            - generic [ref=f68e67]:
+              - strong [ref=f68e69] [cursor=pointer]: Marketing
+              - switch "Marketing" [ref=f68e71] [cursor=pointer]
+      - generic [ref=f68e75]:
+        - button "Deny" [ref=f68e76] [cursor=pointer]
+        - button "Allow selection" [ref=f68e77] [cursor=pointer]
+        - button "Allow all" [ref=f68e78] [cursor=pointer]
+  - banner [ref=f68e79]:
+    - generic [ref=f68e80]:
+      - link "Zum Inhalt springen" [ref=f68e81] [cursor=pointer]:
+        - /url: "#maincontent"
+      - link "Zur Startseite" [ref=f68e83] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f68e92]:
+        - button "Sprache wechseln" [ref=f68e94] [cursor=pointer]:
+          - generic [ref=f68e95]: DE
+        - button "Hauptnavigation" [ref=f68e99] [cursor=pointer]
+  - main [ref=f68e101]:
+    - generic [ref=f68e103]:
+      - heading "Initiativbewerbung" [level=1] [ref=f68e104]
+      - generic [ref=f68e105]:
+        - generic [ref=f68e107]:
+          - paragraph [ref=f68e108]: Sie sehen bei Intershop keine passende Stelle, aber spüren, dass Sie zu Intershop gehören? Intershop ist immer auf der Suche nach Menschen, die etwas bewegen wollen. Senden Sie Ihre Initiativbewerbung – und Intershop nimmt sich die Zeit für ein persönliches Gespräch.
+          - paragraph [ref=f68e109]
+          - paragraph [ref=f68e110]: Bitte ergänzen Sie Ihre Kontaktdaten und laden Sie Ihre vollständigen Bewerbungsunterlagen über das Upload-Feld hoch.
+        - generic [ref=f68e111]:
+          - generic [ref=f68e113] [cursor=pointer]:
+            - generic: Bewerbungsunterlagen hier ablegen oder klicken, um Dateien auszuwählen. (nur PDF, ZIP, Office, Bilder, Video, Audio / max. 10 Dateien, max. 25 MB)
+            - button "Bewerbungsunterlagen hier ablegen oder klicken, um Dateien auszuwählen. (nur PDF, ZIP, Office, Bilder, Video, Audio / max. 10 Dateien, max. 25 MB)" [ref=f68e114]
+          - generic [ref=f68e115]:
+            - group [ref=f68e116]:
+              - generic [ref=f68e117]:
+                - generic [ref=f68e119]:
+                  - generic [ref=f68e120]: Anrede
+                  - combobox "Anrede" [ref=f68e121]:
+                    - option "Herr" [selected]
+                    - option "Frau"
+                    - option "Divers"
+                - generic [ref=f68e122]:
+                  - generic [ref=f68e123]: Vorname
+                  - textbox "Vorname" [ref=f68e124]
+                - generic [ref=f68e125]:
+                  - generic [ref=f68e126]: Nachname
+                  - textbox "Nachname" [ref=f68e127]
+              - generic [ref=f68e128]:
+                - generic [ref=f68e129]:
+                  - generic [ref=f68e130]: E-Mail
+                  - textbox "E-Mail" [ref=f68e131]
+                - generic [ref=f68e132]:
+                  - generic [ref=f68e133]: Telefon
+                  - textbox "Telefon" [ref=f68e134]
+              - generic [ref=f68e137]:
+                - generic [ref=f68e138]: Gewünschtes Pensum
+                - combobox "Gewünschtes Pensum" [ref=f68e139]:
+                  - option "Bitte wählen" [selected]
+                  - option "< 60 Prozent"
+                  - option "60 Prozent"
+                  - option "80 Prozent"
+                  - option "100 Prozent"
+              - generic [ref=f68e142]:
+                - generic [ref=f68e143]: Empfohlen von (Optional)
+                - combobox "Empfohlen von (Optional)" [ref=f68e144]:
+                  - option "Bitte wählen" [selected]
+                  - option "Intershop Webseite"
+                  - option "LinkedIn"
+                  - option "jobs.ch"
+                  - option "Print-/Fachmedien"
+                  - option "Empfehlung durch Mitarbeitende"
+                  - option "Branchenkontakte"
+                  - option "Networking-Events"
+                  - option "Sonstiges"
+              - generic [ref=f68e147]:
+                - generic [ref=f68e148]: Bemerkung (Optional)
+                - textbox "Bemerkung (Optional)" [ref=f68e149]
+            - button "Bewerbung abschicken" [ref=f68e150]
+        - generic [ref=f68e153]:
+          - heading "Kontakt" [level=2] [ref=f68e154]
+          - generic [ref=f68e155]:
+            - img "Jelena Suter" [ref=f68e156]
+            - generic [ref=f68e157]:
+              - paragraph [ref=f68e158]: Jelena Suter
+              - generic [ref=f68e159]: Human Resources
+              - link "+41 44 544 10 84" [ref=f68e160] [cursor=pointer]:
+                - /url: tel:+41 44 544 10 84
+              - link "jelena.suter@intershop.ch" [ref=f68e164] [cursor=pointer]:
+                - /url: mailto:jelena.suter@intershop.ch
+  - contentinfo [ref=f68e168]:
+    - generic [ref=f68e169]:
+      - generic [ref=f68e170]:
+        - generic [ref=f68e171]:
+          - heading "Intershop Holding AG" [level=3] [ref=f68e172]
+          - generic [ref=f68e173]: Puls 5 – Giessereistrasse 18 CH-8031 Zürich
+          - link "+41 44 544 10 00" [ref=f68e174] [cursor=pointer]:
+            - /url: tel:+41 44 544 10 00
+          - link "info@intershop.ch" [ref=f68e175] [cursor=pointer]:
+            - /url: mailto:info@intershop.ch
+        - 'navigation "Footer Navigation: Services" [ref=f68e176]':
+          - heading "Services" [level=3] [ref=f68e177]
+          - list [ref=f68e178]:
+            - listitem [ref=f68e179]:
+              - link "Adressen & Kontakte" [ref=f68e180] [cursor=pointer]:
+                - /url: /de/footer/services/adressen-kontakte
+            - listitem [ref=f68e181]:
+              - link "Informations-Service" [ref=f68e182] [cursor=pointer]:
+                - /url: /de/footer/services/informations-service
+            - listitem [ref=f68e183]:
+              - link "Mieterservice" [ref=f68e184] [cursor=pointer]:
+                - /url: /de/footer/services/mieterservice
+        - 'navigation "Footer Navigation: Rechtliches" [ref=f68e185]':
+          - heading "Rechtliches" [level=3] [ref=f68e186]
+          - list [ref=f68e187]:
+            - listitem [ref=f68e188]:
+              - link "Impressum" [ref=f68e189] [cursor=pointer]:
+                - /url: /de/footer/rechtliches/impressum
+            - listitem [ref=f68e190]:
+              - link "Datenschutzerklärung" [ref=f68e191] [cursor=pointer]:
+                - /url: /de/footer/rechtliches/datenschutzerklaerung
+            - listitem [ref=f68e192]:
+              - link "Disclaimer" [ref=f68e193] [cursor=pointer]:
+                - /url: /de/footer/rechtliches/disclaimer
+      - generic [ref=f68e194]:
+        - generic [ref=f68e195]: © 2026 Intershop Holding AG. Alle Rechte vorbehalten
+        - link "linkedin" [ref=f68e197] [cursor=pointer]:
+          - /url: https://ch.linkedin.com/company/intershop-holding-ag-ch
+  - iframe [aria-hidden] [ref=f68e201]

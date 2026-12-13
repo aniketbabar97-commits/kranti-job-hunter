@@ -1,0 +1,233 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Zum Inhalt springen" [ref=e4] [cursor=pointer]:
+      - /url: "#content"
+    - generic [ref=e5]:
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - link "ABRIO GmbH Logo Link zur ABRIO Homepage Karrierebereich" [ref=e14] [cursor=pointer]:
+            - /url: https://abrio.de/pages/karriere
+            - img "ABRIO GmbH Logo" [ref=e15]
+            - generic [ref=e16]: Link zur ABRIO Homepage Karrierebereich
+          - link "ABRIO GmbH Logo Link zur ABRIO Homepage Karrierebereich" [ref=e17] [cursor=pointer]:
+            - /url: https://abrio.de/pages/karriere
+            - img "ABRIO GmbH Logo" [ref=e18]
+            - generic [ref=e19]: Link zur ABRIO Homepage Karrierebereich
+        - navigation [ref=e21]:
+          - list [ref=e22]:
+            - listitem [ref=e23]:
+              - link "instagram" [ref=e24] [cursor=pointer]:
+                - /url: https://www.instagram.com/abrio.de/
+            - listitem [ref=e25]:
+              - link "linkedin" [ref=e26] [cursor=pointer]:
+                - /url: https://de.linkedin.com/company/abrio-consulting
+            - listitem [ref=e27]:
+              - link "kununu" [ref=e28] [cursor=pointer]:
+                - /url: https://www.kununu.com/de/abrio
+      - main [ref=e29]:
+        - generic [ref=e39]:
+          - heading "Senior E-Commerce Consultant (m/w/d)" [level=1] [ref=e40]
+          - list [ref=e41]:
+            - listitem [ref=e42]: Hybrid
+            - listitem [ref=e44]:
+              - list [ref=e47]:
+                - listitem [ref=e48]:
+                  - text: Frankfurt
+                  - generic [ref=e49]: ","
+                  - text: Hessen
+                  - generic [ref=e50]: ","
+                  - text: Deutschland
+            - listitem [ref=e51]: Consulting
+        - generic [ref=e61]:
+          - tablist [ref=e64]:
+            - tab "Jobdetails" [ref=e65] [cursor=pointer]
+            - tab "Bewerbung" [selected] [ref=e66] [cursor=pointer]
+          - text: • • • • • • • • • • • • • • • • • • • • •
+          - tabpanel "Bewerbung" [ref=e67]:
+            - generic [ref=e68]:
+              - group "Meine Daten" [ref=e70]:
+                - paragraph [ref=e72]: Bitte gebe hier deine Kontaktdaten an
+                - generic [ref=e74]:
+                  - generic [ref=e75]:
+                    - text: Allgemeine Anrede
+                    - generic [aria-hidden] [ref=e76]: "*"
+                  - button "Allgemeine Anrede" [ref=e77] [cursor=pointer]:
+                    - generic [ref=e78]: Auswählen
+                  - listbox "Allgemeine Anrede"
+                  - alert [ref=e81]
+                - generic [ref=e83]:
+                  - generic [ref=e84]:
+                    - text: Vor- und Nachname
+                    - generic [aria-hidden] [ref=e85]: "*"
+                  - textbox "Vor- und Nachname" [ref=e86]
+                  - alert [ref=e87]
+                - generic [ref=e89]:
+                  - generic [ref=e90]:
+                    - text: E-Mail-Adresse
+                    - generic [aria-hidden] [ref=e91]: "*"
+                  - textbox "E-Mail-Adresse" [ref=e92]:
+                    - /placeholder: Ihre E-Mail-Adresse
+                  - alert [ref=e93]
+                - generic [ref=e94]:
+                  - generic [ref=e95]:
+                    - text: Telefonnummer
+                    - generic [aria-hidden] [ref=e96]: "*"
+                  - generic [ref=e97]:
+                    - generic [ref=e98]:
+                      - 'button "Ländervorwahl auswählen: Deutschland" [ref=e99] [cursor=pointer]':
+                        - generic [ref=e100]: Deutschland
+                      - 'listbox "Ländervorwahl auswählen: Deutschland"'
+                    - textbox "Telefonnummer" [ref=e110]: "+49"
+                  - alert [ref=e111]
+              - generic [ref=e112]:
+                - generic [ref=e113]:
+                  - text: Lebenslauf
+                  - generic [aria-hidden] [ref=e114]: "*"
+                - paragraph [ref=e115]: Lebenslauf hochladen
+                - generic [ref=e117]:
+                  - generic [ref=e118] [cursor=pointer]:
+                    - button "Lebenslauf" [ref=e119]
+                    - generic [aria-hidden] [ref=e120]: Datei hochladen oder Datei hier hinziehen
+                    - generic [ref=e121]:
+                      - generic [ref=e122]: Datei hochladen oder Datei hier hinziehen
+                      - text: "Akzeptierte Dateien: PDF, DOC, DOCX, JPEG und PNG bis zu 50 MB."
+                  - alert [ref=e123]
+              - generic [ref=e124]:
+                - generic [ref=e125]: Anschreiben
+                - paragraph [ref=e126]: Lade hier dein Anschreiben hoch
+                - generic [ref=e127]:
+                  - generic [ref=e128] [cursor=pointer]:
+                    - button "Anschreiben" [ref=e129]
+                    - generic [aria-hidden] [ref=e130]: Datei hochladen oder Datei hier hinziehen
+                    - generic [ref=e131]:
+                      - generic [ref=e132]: Datei hochladen oder Datei hier hinziehen
+                      - text: "Akzeptierte Dateien: PDF, DOC, DOCX, JPEG und PNG bis zu 50 MB."
+                  - alert [ref=e133]
+                - button "Stattdessen hier schreiben" [ref=e134] [cursor=pointer]
+              - group "Fragen" [ref=e137]:
+                - paragraph [ref=e139]: Fast fertig! Wir haben ein paar weitere Fragen für dich
+                - generic [ref=e140]:
+                  - generic [ref=e141]:
+                    - generic [ref=e142]:
+                      - generic [ref=e143]:
+                        - text: Wann wäre dein frühestmögliches Startdatum?
+                        - generic [aria-hidden] [ref=e144]: "*"
+                      - generic [ref=e145]:
+                        - textbox "Wann wäre dein frühestmögliches Startdatum?" [ref=e146]
+                        - button "Löschen" [ref=e147] [cursor=pointer]
+                    - alert [ref=e148]
+                  - generic [ref=e149]:
+                    - generic [ref=e150]:
+                      - text: Was ist deine jährliche Gehaltsvorstellung (brutto)?
+                      - generic [aria-hidden] [ref=e151]: "*"
+                    - generic [ref=e152]:
+                      - spinbutton "Was ist deine jährliche Gehaltsvorstellung (brutto)?" [ref=e153]
+                      - generic [ref=e154]: EUR
+                    - alert [ref=e155]
+                  - generic [ref=e157]:
+                    - group [ref=e158]:
+                      - generic [ref=e159]:
+                        - text: Wie hoch ist deine Reisebereitschaft?
+                        - generic [aria-hidden] [ref=e160]: "*"
+                      - generic [ref=e161]:
+                        - generic [ref=e162]:
+                          - radio "mehr als 80%" [ref=e163]
+                          - generic [ref=e164] [cursor=pointer]: mehr als 80%
+                        - generic [ref=e166]:
+                          - radio "60% bis 80%" [ref=e167]
+                          - generic [ref=e168] [cursor=pointer]: 60% bis 80%
+                        - generic [ref=e170]:
+                          - radio "40% bis 60%" [ref=e171]
+                          - generic [ref=e172] [cursor=pointer]: 40% bis 60%
+                        - generic [ref=e174]:
+                          - radio "20% bis 40%" [ref=e175]
+                          - generic [ref=e176] [cursor=pointer]: 20% bis 40%
+                        - generic [ref=e178]:
+                          - radio "weniger als 20%" [ref=e179]
+                          - generic [ref=e180] [cursor=pointer]: weniger als 20%
+                    - alert [ref=e182]
+                  - generic [ref=e184]:
+                    - group [ref=e185]:
+                      - generic [ref=e186]:
+                        - text: Wie gut sind deine Deutschkenntnisse?
+                        - generic [aria-hidden] [ref=e187]: "*"
+                      - generic [ref=e188]:
+                        - generic [ref=e189]:
+                          - radio "Muttersprache (C2)" [ref=e190]
+                          - generic [ref=e191] [cursor=pointer]: Muttersprache (C2)
+                        - generic [ref=e193]:
+                          - radio "Sehr gut bis verhandlungssicher (C1 bis C2)" [ref=e194]
+                          - generic [ref=e195] [cursor=pointer]: Sehr gut bis verhandlungssicher (C1 bis C2)
+                        - generic [ref=e197]:
+                          - radio "Gute Kenntnisse (B1 bis B2)" [ref=e198]
+                          - generic [ref=e199] [cursor=pointer]: Gute Kenntnisse (B1 bis B2)
+                        - generic [ref=e201]:
+                          - radio "Grundkenntnisse (A1 bis A2)" [ref=e202]
+                          - generic [ref=e203] [cursor=pointer]: Grundkenntnisse (A1 bis A2)
+                    - alert [ref=e205]
+                  - generic [ref=e207]:
+                    - group [ref=e208]:
+                      - generic [ref=e209]:
+                        - text: Wie gut sind deine Englischkenntnisse?
+                        - generic [aria-hidden] [ref=e210]: "*"
+                      - generic [ref=e211]:
+                        - generic [ref=e212]:
+                          - radio "Muttersprache (C2)" [ref=e213]
+                          - generic [ref=e214] [cursor=pointer]: Muttersprache (C2)
+                        - generic [ref=e216]:
+                          - radio "Sehr gut bis verhandlungssicher (C1 bis C2)" [ref=e217]
+                          - generic [ref=e218] [cursor=pointer]: Sehr gut bis verhandlungssicher (C1 bis C2)
+                        - generic [ref=e220]:
+                          - radio "Gute Kenntnisse (B1 bis B2)" [ref=e221]
+                          - generic [ref=e222] [cursor=pointer]: Gute Kenntnisse (B1 bis B2)
+                        - generic [ref=e224]:
+                          - radio "Grundkenntnisse (A1 bis A2)" [ref=e225]
+                          - generic [ref=e226] [cursor=pointer]: Grundkenntnisse (A1 bis A2)
+                    - alert [ref=e228]
+                  - generic [ref=e230]:
+                    - group [ref=e231]:
+                      - generic [ref=e232]:
+                        - text: Wie viele Tage pro Woche würdest du aus dem Homeoffice arbeiten wollen?
+                        - generic [aria-hidden] [ref=e233]: "*"
+                      - generic [ref=e234]:
+                        - generic [ref=e235]:
+                          - radio "Immer" [ref=e236]
+                          - generic [ref=e237] [cursor=pointer]: Immer
+                        - generic [ref=e239]:
+                          - radio "An 3 bis 4 Tagen pro Woche" [ref=e240]
+                          - generic [ref=e241] [cursor=pointer]: An 3 bis 4 Tagen pro Woche
+                        - generic [ref=e243]:
+                          - radio "An 2 bis 3 Tagen pro Woche" [ref=e244]
+                          - generic [ref=e245] [cursor=pointer]: An 2 bis 3 Tagen pro Woche
+                        - generic [ref=e247]:
+                          - radio "An 1 bis 2 Tagen pro Woche" [ref=e248]
+                          - generic [ref=e249] [cursor=pointer]: An 1 bis 2 Tagen pro Woche
+                        - generic [ref=e251]:
+                          - radio "Gelegentlich" [ref=e252]
+                          - generic [ref=e253] [cursor=pointer]: Gelegentlich
+                    - alert [ref=e255]
+              - group "Rechtliche Vereinbarungen" [ref=e257]:
+                - generic [ref=e260]:
+                  - checkbox "Einwilligung zur Verarbeitung meiner Bewerbungsdaten Ich willige ein, dass die von mir im Rahmen meiner Bewerbung übermittelten personenbezogenen Daten von der ABRIO GmbH zum Zwecke der Durchführung des Bewerbungsverfahrens verarbeitet werden. Ich habe die Datenschutzerklärung unter https://www.abrio.de/datenschutz zur Kenntnis genommen und stimme dieser zu. Die Verarbeitung erfolgt gemäß Art. 6 Abs. 1 lit. b DSGVO sowie § 26 BDSG. Meine Daten werden ausschließlich für das Bewerbungsverfahren verwendet und nach Abschluss des Verfahrens gemäß den gesetzlichen Vorgaben gelöscht, sofern keine gesetzlichen Aufbewahrungspflichten bestehen. Mir ist bekannt, dass ich meine Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen kann. *" [ref=e261]
+                  - generic [ref=e264] [cursor=pointer]:
+                    - paragraph [ref=e265]:
+                      - strong [ref=e268]: Einwilligung zur Verarbeitung meiner Bewerbungsdaten
+                      - generic [ref=e269]: Ich willige ein, dass die von mir im Rahmen meiner Bewerbung übermittelten personenbezogenen Daten von der ABRIO GmbH zum Zwecke der Durchführung des Bewerbungsverfahrens verarbeitet werden.
+                    - paragraph [ref=e271]:
+                      - generic [ref=e272]: Ich habe die Datenschutzerklärung unter
+                      - link "https://www.abrio.de/datenschutz" [ref=e274]:
+                        - /url: https://www.abrio.de/datenschutz
+                      - generic [ref=e277]: zur Kenntnis genommen und stimme dieser zu.
+                    - paragraph [ref=e279]:
+                      - generic [ref=e280]: Die Verarbeitung erfolgt gemäß Art. 6 Abs. 1 lit. b DSGVO sowie § 26 BDSG. Meine Daten werden ausschließlich für das Bewerbungsverfahren verwendet und nach Abschluss des Verfahrens gemäß den gesetzlichen Vorgaben gelöscht, sofern keine gesetzlichen Aufbewahrungspflichten bestehen.
+                    - paragraph [ref=e282]:
+                      - generic [ref=e283]:
+                        - generic [ref=e284]: Mir ist bekannt, dass ich meine Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen kann.
+                        - text: "*"
+                  - alert [ref=e285]
+              - alert [ref=e286]
+              - paragraph [ref=e288]: Alle mit * gekennzeichneten Felder sind Pflichtfelder.
+              - button "Senden" [ref=e290] [cursor=pointer]
+      - link "Hiring with Recruitee" [ref=e292] [cursor=pointer]:
+        - /url: https://recruitee.com
+  - status [ref=e327]

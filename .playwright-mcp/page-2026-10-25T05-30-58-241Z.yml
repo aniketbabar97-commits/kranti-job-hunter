@@ -1,0 +1,121 @@
+- generic [ref=f18e4]:
+  - link "Skip to main content" [ref=f18e5] [cursor=pointer]:
+    - /url: ""
+  - banner [ref=f18e8]:
+    - generic [ref=f18e10]:
+      - link [ref=f18e65] [cursor=pointer]:
+        - /url: https://www.melitta-group.com/de/karriere
+        - img "careers home" [ref=f18e66]
+      - generic [ref=f18e12]:
+        - heading [level=1]
+      - generic [ref=f18e14]:
+        - generic [ref=f18e15]:
+          - button "English" [ref=f18e17] [cursor=pointer]
+          - button "Sign In" [ref=f18e23] [cursor=pointer]
+        - navigation [ref=f18e29]:
+          - button "Careers Home" [ref=f18e30] [cursor=pointer]
+          - button "Search for Jobs" [ref=f18e31] [cursor=pointer]
+  - main [ref=f18e67]:
+    - generic [ref=f18e68]:
+      - generic [ref=f18e69]:
+        - link "Back to Job Posting" [ref=f18e71] [cursor=pointer]
+        - heading "Initiativbewerbung / Unsolicited Application (m/w/d)" [level=2] [ref=f18e76]
+      - generic "Application Progress" [ref=f18e77]:
+        - list [ref=f18e78]:
+          - listitem [ref=f18e79]:
+            - generic: current step 1 of 5
+            - generic [ref=f18e85]: My Information
+          - listitem [ref=f18e86]:
+            - generic: step 2 of 5
+            - generic [ref=f18e92]: My Experience
+          - listitem [ref=f18e93]:
+            - generic: step 3 of 5
+            - generic [ref=f18e99]: Application Questions
+          - listitem [ref=f18e100]:
+            - generic: step 4 of 5
+            - generic [ref=f18e106]: Voluntary Disclosures
+          - listitem [ref=f18e107]:
+            - generic: step 5 of 5
+            - generic [ref=f18e113]: Review
+      - generic [ref=f18e118]:
+        - generic [ref=f18e119]:
+          - heading "My Information" [level=3] [ref=f18e120]
+          - generic [ref=f18e121]: "* Indicates a required field"
+          - generic [ref=f18e122]:
+            - group [ref=f18e123]:
+              - generic [ref=f18e125]:
+                - generic [ref=f18e126]: How Did You Hear About Us?*
+                - generic [ref=f18e133] [cursor=pointer]:
+                  - textbox "How Did You Hear About Us?" [ref=f18e134]:
+                    - /placeholder: Search
+                  - generic [aria-hidden] [ref=f18e135]: 0 items selected
+            - group [ref=f18e139]:
+              - group [ref=f18e142]:
+                - generic [ref=f18e143]: Have you previously worked for the Melitta Group? If so, please answer the questions below. If no, please continue to the next page.*
+                - generic "Have you previously worked for the Melitta Group? If so, please answer the questions below. If no, please continue to the next page." [ref=f18e148]:
+                  - generic [ref=f18e149]:
+                    - radio "Yes" [ref=f18e151] [cursor=pointer]
+                    - generic [ref=f18e152]: "Yes"
+                  - generic [ref=f18e153]:
+                    - radio "No" [checked] [ref=f18e155] [cursor=pointer]
+                    - generic [ref=f18e156]: "No"
+            - group [ref=f18e157]:
+              - generic [ref=f18e159]:
+                - generic [ref=f18e160]: Country*
+                - button "Country Germany Required" [active] [ref=f18e784]: Germany
+            - group [ref=f18e167]:
+              - heading "Legal Name" [level=4] [ref=f18e168]
+              - generic [ref=f18e169]:
+                - generic [ref=f18e785]:
+                  - generic [ref=f18e786]: Title
+                  - button "Title Select One" [ref=f18e790]: Select One
+                - generic [ref=f18e170]:
+                  - generic [ref=f18e171]: Given Name*
+                  - textbox "Given Name" [ref=f18e791]: Kranti
+                - generic [ref=f18e176]:
+                  - generic [ref=f18e177]: Family Name*
+                  - textbox "Family Name" [ref=f18e275]: Chavan
+                - generic [ref=f18e191]:
+                  - generic [ref=f18e192]: I have a preferred name
+                  - checkbox "I have a preferred name" [ref=f18e197] [cursor=pointer]
+            - group [ref=f18e199]:
+              - heading "Address" [level=4] [ref=f18e200]
+              - generic [ref=f18e201]:
+                - generic [ref=f18e202]:
+                  - generic [ref=f18e203]: Address Line 1*
+                  - textbox "Address Line 1" [ref=f18e794]
+                - generic [ref=f18e212]:
+                  - generic [ref=f18e213]: Postal Code*
+                  - textbox "Postal Code" [ref=f18e796]
+                - generic [ref=f18e207]:
+                  - generic [ref=f18e208]: City*
+                  - textbox "City" [ref=f18e798]
+            - group [ref=f18e218]:
+              - heading "Email Address" [level=4] [ref=f18e219]
+              - generic [ref=f18e221]:
+                - generic [ref=f18e222]: Email*
+                - textbox "Email" [ref=f18e279]: krantichavan198@gmail.com
+            - group [ref=f18e228]:
+              - heading "Phone" [level=4] [ref=f18e229]
+              - generic [ref=f18e230]:
+                - generic [ref=f18e231]:
+                  - generic [ref=f18e232]: Phone Device Type*
+                  - button "Phone Device Type Mobile Required" [ref=f18e237]: Mobile
+                - generic [ref=f18e238]:
+                  - generic [ref=f18e239]: Country Phone Code*
+                  - generic [ref=f18e245] [cursor=pointer]:
+                    - generic:
+                      - textbox "Country Phone Code" [ref=f18e246]:
+                        - /placeholder: Search
+                      - generic [aria-hidden] [ref=f18e247]: 1 item selected, Germany (+49)
+                    - listbox "items selected" [ref=f18e249]:
+                      - option "Germany (+49), press delete to clear value." [ref=f18e799]:
+                        - paragraph [ref=f18e804]: Germany (+49)
+                - generic [ref=f18e259]:
+                  - generic [ref=f18e260]: Phone Number*
+                  - textbox "Phone Number" [ref=f18e280]: "15750174177"
+                - generic [ref=f18e265]:
+                  - generic [ref=f18e266]: Phone Extension
+                  - textbox "Phone Extension" [ref=f18e269]
+        - button "Next" [ref=f18e273] [cursor=pointer]
+  - generic [ref=f18e38]: © 2026 Workday, Inc. All rights reserved.

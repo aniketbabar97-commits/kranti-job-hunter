@@ -1,0 +1,167 @@
+- generic [active] [ref=f7e1]:
+  - link "logo" [ref=f7e2] [cursor=pointer]:
+    - /url: https://karriere.miele.de/
+  - generic [ref=f7e12]:
+    - banner [ref=f7e13]:
+      - link "Zum Hauptinhalt springen" [ref=f7e14] [cursor=pointer]:
+        - /url: "#cr-main-content"
+      - generic [ref=f7e18]:
+        - generic [ref=f7e19]:
+          - link [ref=f7e20] [cursor=pointer]:
+            - /url: https://karriere.miele.de/
+            - img "Zur Startseite" [ref=f7e21]
+          - navigation "Hauptnavigation" [ref=f7e22]:
+            - list [ref=f7e23]:
+              - listitem [ref=f7e24]:
+                - navigation "International" [ref=f7e25]:
+                  - button "International" [ref=f7e26] [cursor=pointer]
+              - listitem [ref=f7e29]:
+                - navigation "Unsere Standorte" [ref=f7e30]:
+                  - button "Unsere Standorte" [ref=f7e31] [cursor=pointer]
+              - listitem [ref=f7e34]:
+                - navigation "Young Talents" [ref=f7e35]:
+                  - button "Young Talents" [ref=f7e36] [cursor=pointer]
+              - listitem [ref=f7e39]:
+                - navigation "Professionals" [ref=f7e40]:
+                  - button "Professionals" [ref=f7e41] [cursor=pointer]
+              - listitem [ref=f7e44]:
+                - link "Leadership" [ref=f7e45] [cursor=pointer]:
+                  - /url: https://karriere.miele.de/leadership
+        - generic [ref=f7e46]:
+          - navigation "Deutsch" [ref=f7e48]:
+            - button "Deutsch" [ref=f7e49] [cursor=pointer]
+          - link "Alle Jobs" [ref=f7e52] [cursor=pointer]:
+            - /url: https://karriere.miele.de/search
+    - main [ref=f7e54]:
+      - generic [ref=f7e64]:
+        - generic [ref=f7e65]:
+          - paragraph [ref=f7e67]: 42 / 42 jobs
+          - button "Clear all filters" [disabled] [ref=f7e69] [cursor=pointer]
+        - list [ref=f7e73]:
+          - listitem [ref=f7e74]
+          - listitem [ref=f7e88]
+          - listitem [ref=f7e102]
+          - listitem [ref=f7e116]
+          - listitem [ref=f7e130]
+          - listitem [ref=f7e144]
+          - listitem [ref=f7e158]
+          - listitem [ref=f7e172]
+          - listitem [ref=f7e186]
+          - listitem [ref=f7e200]
+    - contentinfo [ref=f7e214]:
+      - generic [ref=f7e215]:
+        - generic [ref=f7e216]:
+          - generic [ref=f7e217]:
+            - link "Logo mit Link zur Startseite":
+              - /url: https://karriere.miele.de/
+              - img "Logo mit Link zur Startseite"
+            - generic [ref=f7e218]:
+              - link "linkedin" [ref=f7e219] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/miele/
+              - link "xing" [ref=f7e223] [cursor=pointer]:
+                - /url: https://www.xing.com/pages/mieledeutschland
+              - link "youtube" [ref=f7e227] [cursor=pointer]:
+                - /url: https://www.youtube.com/playlist?list=PLnOINKoeKN5q4bqn9igcSeucgN6NyCuE4
+          - generic [ref=f7e231]:
+            - generic [ref=f7e232]:
+              - generic [ref=f7e233]: International
+              - list [ref=f7e234]:
+                - listitem [ref=f7e235]:
+                  - link "International Page" [ref=f7e236] [cursor=pointer]:
+                    - /url: https://career.miele.com
+                - listitem [ref=f7e237]:
+                  - link "Americas" [ref=f7e238] [cursor=pointer]:
+                    - /url: https://career.miele.com/americas
+                - listitem [ref=f7e239]:
+                  - link "Asia" [ref=f7e240] [cursor=pointer]:
+                    - /url: https://career.miele.com/asia
+                - listitem [ref=f7e241]:
+                  - link "Australia & New Zealand" [ref=f7e242] [cursor=pointer]:
+                    - /url: https://career.miele.com/anz
+                - listitem [ref=f7e243]:
+                  - link "DACH" [ref=f7e244] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/
+                - listitem [ref=f7e245]:
+                  - link "Eastern Europe" [ref=f7e246] [cursor=pointer]:
+                    - /url: https://career.miele.com/eastern-europe
+                - listitem [ref=f7e247]:
+                  - link "Nordics" [ref=f7e248] [cursor=pointer]:
+                    - /url: https://career.miele.com/nordics
+                - listitem [ref=f7e249]:
+                  - link "Western Europe" [ref=f7e250] [cursor=pointer]:
+                    - /url: https://career.miele.com/western-europe
+                - listitem [ref=f7e251]:
+                  - link "Southern Europe" [ref=f7e252] [cursor=pointer]:
+                    - /url: https://career.miele.com/southern-europe
+                - listitem [ref=f7e253]:
+                  - link "South Africa" [ref=f7e254] [cursor=pointer]:
+                    - /url: https://career.miele.com/south-africa
+            - generic [ref=f7e255]:
+              - generic [ref=f7e256]: Unsere Standorte
+              - list [ref=f7e257]:
+                - listitem [ref=f7e258]:
+                  - link "Jobs in Deutschland" [ref=f7e259] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/deutschland
+                - listitem [ref=f7e260]:
+                  - link "Jobs in der Schweiz" [ref=f7e261] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/schweiz
+                - listitem [ref=f7e262]:
+                  - link "Emplois en Suisse" [ref=f7e263] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/suisse
+                - listitem [ref=f7e264]:
+                  - link "Jobs in der VG Österreich" [ref=f7e265] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/vg-oesterreich
+                - listitem [ref=f7e266]:
+                  - link "Jobs im Werk Bürmoos" [ref=f7e267] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/buermoos
+            - generic [ref=f7e268]:
+              - generic [ref=f7e269]: Young Talents
+              - list [ref=f7e270]:
+                - listitem [ref=f7e271]:
+                  - link "Young Talents Startseite" [ref=f7e272] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/young-talents
+                - listitem [ref=f7e273]:
+                  - link "Ausbildung" [ref=f7e274] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/young-talents/ausbildung
+                - listitem [ref=f7e275]:
+                  - link "Im Studium" [ref=f7e276] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/young-talents/abschlussarbeit-praktikum-werkstudierendenjob
+                - listitem [ref=f7e277]:
+                  - link "Duales Studium" [ref=f7e278] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/young-talents/duales-studium
+                - listitem [ref=f7e279]:
+                  - link "Schulpraktikum" [ref=f7e280] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/young-talents/schuelerpraktikum
+            - generic [ref=f7e281]:
+              - generic [ref=f7e282]: Professionals
+              - list [ref=f7e283]:
+                - listitem [ref=f7e284]:
+                  - link "Professionals Startseite" [ref=f7e285] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/professionals
+                - listitem [ref=f7e286]:
+                  - link "Administration" [ref=f7e287] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/professionals/administration
+                - listitem [ref=f7e288]:
+                  - link "Digital Talents" [ref=f7e289] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/professionals/digital-talents
+                - listitem [ref=f7e290]:
+                  - link "Engineering" [ref=f7e291] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/professionals/engineering
+                - listitem [ref=f7e292]:
+                  - link "Kundenservice" [ref=f7e293] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/professionals/kundenservice
+                - listitem [ref=f7e294]:
+                  - link "Marketing, Sales & Communication" [ref=f7e295] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/professionals/marketing-sales-communications
+                - listitem [ref=f7e296]:
+                  - link "Produktion & Logistik" [ref=f7e297] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/professionals/produktion-logistik
+            - link "Leadership" [ref=f7e299] [cursor=pointer]:
+              - /url: https://karriere.miele.de/leadership
+        - generic [ref=f7e302]:
+          - generic [ref=f7e303]:
+            - link "Impressum" [ref=f7e304] [cursor=pointer]:
+              - /url: https://www.miele.de/p/impressum-2237.htm
+            - link "Datenschutz" [ref=f7e305] [cursor=pointer]:
+              - /url: https://www.miele.com/de/com/datenschutz-bewerber-7467.htm
+          - button "Cookie Einstellungen" [ref=f7e307] [cursor=pointer]

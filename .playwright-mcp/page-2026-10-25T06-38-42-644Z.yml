@@ -1,0 +1,54 @@
+- generic [active] [ref=f7e1]:
+  - banner [ref=f7e2]:
+    - navigation "Newsfeed" [ref=f7e3]:
+      - list [ref=f7e4]:
+        - listitem [ref=f7e5]:
+          - generic [ref=f7e6]: 
+          - link "News" [ref=f7e7] [cursor=pointer]:
+            - /url: https://arineo.com/en/news-en/
+        - listitem [ref=f7e8]: Language
+    - navigation "Main" [ref=f7e9]:
+      - link [ref=f7e11] [cursor=pointer]:
+        - /url: https://arineo.com/en/
+        - img "Arineo GmbH" [ref=f7e12]
+      - generic [ref=f7e13] [cursor=pointer]: 
+  - generic [ref=f7e14]:
+    - img "arineo-swing" [ref=f7e15]
+    - heading "Thank you for your application!" [level=1] [ref=f7e16]
+    - paragraph [ref=f7e17]: We have received your application and will get back to you shortly.
+  - contentinfo [ref=f7e18]:
+    - generic [ref=f7e22]:
+      - generic [ref=f7e23]:
+        - link [ref=f7e25] [cursor=pointer]:
+          - /url: https://arineo.com/en/
+          - img "Logo" [ref=f7e26]
+        - navigation "Footer" [ref=f7e27]:
+          - list [ref=f7e28]:
+            - listitem [ref=f7e29]:
+              - link "Privacy Policy" [ref=f7e30] [cursor=pointer]:
+                - /url: /privacy-policy
+            - listitem [ref=f7e31]:
+              - link "Legal Notice" [ref=f7e32] [cursor=pointer]:
+                - /url: https://arineo.com/en/legal-disclosure/
+            - listitem [ref=f7e33]:
+              - link "Blog" [ref=f7e34] [cursor=pointer]:
+                - /url: https://arineo.com/en/blog-en/
+          - list [ref=f7e35]:
+            - listitem [ref=f7e36]:
+              - link "LinkedIn" [ref=f7e37] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/arineo/
+                - generic [aria-hidden] [ref=f7e38]: 
+            - listitem [ref=f7e39]:
+              - link "Xing" [ref=f7e40] [cursor=pointer]:
+                - /url: https://www.xing.com/pages/arineogmbh
+                - generic [aria-hidden] [ref=f7e41]: 
+      - navigation "Settings" [ref=f7e43]:
+        - list [ref=f7e44]:
+          - listitem [ref=f7e45]: © by Arineo GmbH 2026
+          - listitem [ref=f7e46]:
+            - link "Diversity Statement" [ref=f7e47] [cursor=pointer]:
+              - /url: https://arineo.com/en/diversity-statement/
+  - complementary:
+    - group "Consent Management Platform Interface":
+      - generic "Privacy settings" [ref=f7e48]:
+        - button "Privacy" [ref=f7e49] [cursor=pointer]

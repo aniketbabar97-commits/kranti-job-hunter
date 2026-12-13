@@ -1,0 +1,65 @@
+- generic [ref=f1e1]:
+  - generic [ref=f1e4]:
+    - link "Zum Hauptinhalt überspringen" [ref=f1e6] [cursor=pointer]:
+      - /url: "#main"
+    - banner [ref=f1e8]:
+      - generic [ref=f1e9]:
+        - generic [ref=f1e10]:
+          - button "open menu" [ref=f1e11]
+          - link "Go to C&A corporate homepage" [ref=f1e15] [cursor=pointer]:
+            - /url: /de/de/corporate/company
+        - link "C&A Online-Shop" [ref=f1e20] [cursor=pointer]:
+          - /url: https://www.c-and-a.com/de/de/shop
+    - main [ref=f1e21]:
+      - generic [ref=f1e22]:
+        - heading "Leider haben wir die von dir gesuchte Seite nicht gefunden." [level=1] [ref=f1e23]
+        - link "Zurück zur Startseite" [ref=f1e24] [cursor=pointer]:
+          - /url: /de/de/corporate
+    - contentinfo [ref=f1e25]:
+      - generic [ref=f1e26]:
+        - link "Facebook Logo Facebook" [ref=f1e27] [cursor=pointer]:
+          - /url: https://www.facebook.com/ca
+          - img "Facebook Logo" [ref=f1e28]
+          - generic [ref=f1e29]: Facebook
+        - link "Pinterest Logo Pinterest" [ref=f1e30] [cursor=pointer]:
+          - /url: https://www.pinterest.de/candaeurope/
+          - img "Pinterest Logo" [ref=f1e31]
+          - generic [ref=f1e32]: Pinterest
+        - link "Youtube Logo Youtube" [ref=f1e33] [cursor=pointer]:
+          - /url: https://www.youtube.com/user/candacom
+          - img "Youtube Logo" [ref=f1e34]
+          - generic [ref=f1e35]: Youtube
+        - link "Instagram Logo Instagram" [ref=f1e36] [cursor=pointer]:
+          - /url: https://www.instagram.com/ca/
+          - img "Instagram Logo" [ref=f1e37]
+          - generic [ref=f1e38]: Instagram
+        - link "Tiktok Logo Tiktok" [ref=f1e39] [cursor=pointer]:
+          - /url: https://www.tiktok.com/@ca
+          - img "Tiktok Logo" [ref=f1e40]
+          - generic [ref=f1e41]: Tiktok
+        - link "Linkedin Logo Linkedin" [ref=f1e42] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/c&a/
+          - img "Linkedin Logo" [ref=f1e43]
+          - generic [ref=f1e44]: Linkedin
+      - generic [ref=f1e45]:
+        - link "Kontakt" [ref=f1e46] [cursor=pointer]:
+          - /url: https://www.c-and-a.com/de/de/corporate/company/kontakt
+        - link "Impressum" [ref=f1e47] [cursor=pointer]:
+          - /url: https://www.c-and-a.com/de/de/corporate/impressum
+        - link "Datenschutz" [ref=f1e48] [cursor=pointer]:
+          - /url: https://www.c-and-a.com/de/de/corporate/datenschutz
+        - link "Verbraucherschlichtung" [ref=f1e49] [cursor=pointer]:
+          - /url: /de/de/corporate/verbraucherschlichtung
+        - link "Hinweis zur Betrugsbekämpfung" [ref=f1e50] [cursor=pointer]:
+          - /url: https://www.c-and-a.com/de/de/corporate/company/karrierejobs/anti-fraud
+        - link "Rechtliche Informationen" [ref=f1e51] [cursor=pointer]:
+          - /url: https://www.c-and-a.com/de/de/corporate/company/rechtliche-informationen
+        - button "Cookie Settings" [ref=f1e52] [cursor=pointer]
+      - img "C&A Logo" [ref=f1e53]
+  - region "Cookie banner" [ref=f1e57]:
+    - alertdialog "Datenschutz" [ref=f1e58]:
+      - generic [ref=f1e60]:
+        - generic [ref=f1e61]: Mit dem Klick auf "Akzeptieren" erklärst Du dich mit der Speicherung von Cookies auf Deinem Gerät einverstanden, um die Navigation auf der Website zu verbessern, die Nutzung der Website zu analysieren und unsere Marketingaktivitäten zu unterstützen.
+        - generic [ref=f1e65]:
+          - button "Cookie-Einstellungen" [active] [ref=f1e66] [cursor=pointer]
+          - button "Alle Cookies akzeptieren" [ref=f1e67] [cursor=pointer]

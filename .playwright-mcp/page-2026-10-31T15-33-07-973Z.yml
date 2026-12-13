@@ -1,0 +1,62 @@
+- generic [active] [ref=f11e1]:
+  - generic [ref=f11e2]:
+    - banner [ref=f11e3]:
+      - generic:
+        - link "Zum Hauptinhalt":
+          - /url: "#content"
+      - navigation "Header" [ref=f11e4]:
+        - generic [ref=f11e6]:
+          - link "B. Braun" [ref=f11e11] [cursor=pointer]:
+            - /url: https://jobs.bbraun.com/?locale=de_DE
+          - list [ref=f11e15]:
+            - listitem [ref=f11e16]:
+              - button "Sprache" [ref=f11e17] [cursor=pointer]
+            - listitem [ref=f11e19]:
+              - link "Profil anzeigen" [ref=f11e21] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f11e22]:
+              - link "Mitarbeiter-Anmeldung" [ref=f11e24] [cursor=pointer]:
+                - /url: javascript:;
+    - main [ref=f11e27]:
+      - search [ref=f11e30]:
+        - generic [ref=f11e31]:
+          - generic [ref=f11e33]:
+            - generic "Nach Stichwort suchen" [ref=f11e34]: 
+            - searchbox "Nach Stichwort suchen" [ref=f11e35]: Commerce
+          - generic [ref=f11e37]:
+            - generic "Nach Standort suchen" [ref=f11e38]: 
+            - searchbox "Nach Standort suchen" [ref=f11e39]
+          - button "Stellen suchen" [ref=f11e41] [cursor=pointer]
+    - contentinfo [ref=f11e42]:
+      - generic [ref=f11e45]:
+        - list [ref=f11e46]:
+          - listitem [ref=f11e47]:
+            - link "Impressum" [ref=f11e48] [cursor=pointer]:
+              - /url: https://www.bbraun.com/en/imprint.html
+          - listitem [ref=f11e49]:
+            - link "Nutzungsbedingungen" [ref=f11e50] [cursor=pointer]:
+              - /url: https://www.bbraun.com/en/terms-of-use.html
+          - listitem [ref=f11e51]:
+            - link "Datenschutz" [ref=f11e52] [cursor=pointer]:
+              - /url: https://www.bbraun.com/en/privacy-policy.html
+          - listitem [ref=f11e53]:
+            - button "Cookies" [ref=f11e54] [cursor=pointer]
+        - list [ref=f11e56]:
+          - listitem [ref=f11e57]:
+            - link "Besuchen Sie unsere Facebook-Seite" [ref=f11e58] [cursor=pointer]:
+              - /url: http://www.facebook.com/bbrauninternational
+              - generic [ref=f11e59]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f11e62]:
+            - link "Besuchen Sie unseren YouTube-Kanal" [ref=f11e63] [cursor=pointer]:
+              - /url: http://www.youtube.com/BBraunMelsungenAG
+              - generic [ref=f11e64]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f11e67]:
+            - link "Folgen Sie uns auf Instagram" [ref=f11e68] [cursor=pointer]:
+              - /url: https://www.instagram.com/bbraun_de/
+              - generic [ref=f11e69]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f11e73]:
+            - link "Folgen Sie uns auf LinkedIn" [ref=f11e74] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/6773
+              - generic [ref=f11e75]: Wird auf einer neuen Registerkarte geöffnet.
+      - paragraph [ref=f11e80]: Copyright © B. Braun SE
+  - generic: Ja Nein   Ja Nein

@@ -1,0 +1,109 @@
+- generic [active] [ref=f70e1]:
+  - generic [ref=f70e2]:
+    - region "Manager für Cookie-Einwilligungen" [ref=f70e3]:
+      - generic [ref=f70e4]:
+        - paragraph [ref=f70e5]: Wir verwenden Cookies, um Ihnen die bestmögliche Erfahrung mit der Website bieten zu können. Ihre Cookie-Einstellungen werden im lokalen Speicher Ihres Browsers gespeichert. Dazu gehören Cookies, die für die Website technisch notwendig sind. Darüber hinaus können Sie frei entscheiden, ob Sie Cookies akzeptieren, und dies jederzeit ändern. Sie können auch Cookies zur Verbesserung der Website-Leistung sowie Cookies zum Anzeigen von Inhalten, die auf Ihre Interessen zugeschnitten sind, ablehnen. Wenn Sie nicht alle Cookies akzeptieren, kann dies Auswirkungen auf Ihre Erfahrung auf der Site und die von uns angebotenen Services haben.
+        - button "Cookie-Einstellungen ändern" [ref=f70e6] [cursor=pointer]
+        - button "Alle Cookies akzeptieren" [ref=f70e8] [cursor=pointer]
+    - banner [ref=f70e9]:
+      - heading "adesso SE Stellenportal" [level=1]
+      - generic:
+        - link "Zum Hauptinhalt":
+          - /url: "#content"
+      - text: 
+      - navigation "Header" [ref=f70e10]:
+        - generic [ref=f70e12]:
+          - link "Logo" [ref=f70e17] [cursor=pointer]:
+            - /url: https://jobs.adesso-group.com/
+          - list [ref=f70e23]:
+            - listitem [ref=f70e24]:
+              - link "Alle Jobs" [ref=f70e25] [cursor=pointer]:
+                - /url: https://jobs.adesso-group.com/
+            - listitem [ref=f70e26]:
+              - button "Unternehmen" [ref=f70e27] [cursor=pointer]
+            - listitem [ref=f70e29]:
+              - link "Unternehmensseite" [ref=f70e30] [cursor=pointer]:
+                - /url: https://www.adesso.de/de/index.jsp
+          - list [ref=f70e33]:
+            - listitem [ref=f70e34]:
+              - button "Sprache" [ref=f70e35] [cursor=pointer]
+            - listitem [ref=f70e37]:
+              - generic [ref=f70e38]:
+                - link "Profil anzeigen" [ref=f70e39] [cursor=pointer]:
+                  - /url: /content/profile/?locale=de_DE
+                - button "Anmelden" [ref=f70e42] [cursor=pointer]
+    - main [ref=f70e45]:
+      - generic [ref=f70e50]:
+        - img "Drei Mitarbeitende von adesso (zwei Männer und eine Frau) sitzen zusammen und schauen einander freundlich an." [ref=f70e53]
+        - generic [ref=f70e55]:
+          - generic [ref=f70e57]:
+            - textbox "Stichwort" [ref=f70e62]
+            - textbox "Standort oder PLZ (+ 30km Umkreissuche)" [ref=f70e67]
+            - button "Suchen" [ref=f70e69] [cursor=pointer]
+          - generic [ref=f70e71]:
+            - generic [ref=f70e73]:
+              - button "Standort" [disabled] [ref=f70e74]
+              - list [ref=f70e79]
+            - generic [ref=f70e81]:
+              - button "Karrierelevel" [disabled] [ref=f70e82]
+              - list [ref=f70e87]
+            - generic [ref=f70e89]:
+              - button "Berufsfeld" [disabled] [ref=f70e90]
+              - list [ref=f70e95]
+            - generic [ref=f70e97]:
+              - button "Branche" [disabled] [ref=f70e98]
+              - list [ref=f70e103]
+            - generic [ref=f70e105]:
+              - button "Unternehmen" [disabled] [ref=f70e106]
+              - list [ref=f70e111]
+            - generic [ref=f70e113]:
+              - button "Flexibilität" [disabled] [ref=f70e114]
+              - list [ref=f70e119]
+            - generic [ref=f70e121]:
+              - button "Reisebereitschaft" [disabled] [ref=f70e122]
+              - list [ref=f70e127]
+        - generic [ref=f70e130]:
+          - heading "0 Jobs" [level=3] [ref=f70e131]
+          - generic [ref=f70e132]:
+            - heading "Ansicht" [level=3] [ref=f70e133]
+            - button "list_view_button_title" [ref=f70e134] [cursor=pointer]
+            - button "tile_view_button_title" [ref=f70e137] [cursor=pointer]
+    - contentinfo [ref=f70e141]:
+      - generic [ref=f70e144]:
+        - list [ref=f70e145]:
+          - listitem [ref=f70e146]:
+            - link "Alle Stellen anzeigen" [ref=f70e147] [cursor=pointer]:
+              - /url: https://jobs.adesso-group.com/
+          - listitem [ref=f70e148]:
+            - link "Impressum" [ref=f70e149] [cursor=pointer]:
+              - /url: https://www.adesso.de/de/impressum/index.jsp
+          - listitem [ref=f70e150]:
+            - link "Datenschutz" [ref=f70e151] [cursor=pointer]:
+              - /url: https://jobs.adesso-group.com/content/Datenschutz/?locale=de_DE
+          - listitem [ref=f70e152]:
+            - link "Kontakt" [ref=f70e153] [cursor=pointer]:
+              - /url: https://jobs.adesso-group.com/content/Kontakt/?locale=de_DE
+        - list [ref=f70e155]:
+          - listitem [ref=f70e156]:
+            - link "Folgen Sie uns auf LinkedIn" [ref=f70e157] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/adesso-se/
+              - generic [ref=f70e158]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f70e161]:
+            - link "Besuchen Sie unsere Facebook-Seite" [ref=f70e162] [cursor=pointer]:
+              - /url: https://www.facebook.com/adessoSE/
+              - generic [ref=f70e163]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f70e166]:
+            - link "Folgen Sie uns auf Instagram" [ref=f70e167] [cursor=pointer]:
+              - /url: https://www.instagram.com/adesso_se/
+              - generic [ref=f70e168]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f70e172]:
+            - link "Finden Sie uns auf Xing" [ref=f70e173] [cursor=pointer]:
+              - /url: https://www.xing.com/pages/adessose
+              - generic [ref=f70e174]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f70e177]:
+            - link "Besuchen Sie unseren YouTube-Kanal" [ref=f70e178] [cursor=pointer]:
+              - /url: https://www.youtube.com/c/adessoSE
+              - generic [ref=f70e179]: Wird auf einer neuen Registerkarte geöffnet.
+      - paragraph [ref=f70e184]: adesso SE Adessoplatz 1 44269 Dortmund
+  - generic: Ja Nein   Ja Nein Ja Nein   Ja Nein Ja Nein   Ja Nein Ja Nein   Ja Nein
+  - generic: Schließen

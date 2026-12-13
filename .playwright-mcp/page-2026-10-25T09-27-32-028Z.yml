@@ -1,0 +1,267 @@
+- generic [active] [ref=f36e1]:
+  - banner "Top bar menu" [ref=f36e2]:
+    - generic:
+      - link "Skip to main content" [ref=f36e3] [cursor=pointer]:
+        - /url: "#start-content"
+      - link [ref=f36e6] [cursor=pointer]:
+        - /url: https://www.cgi.com/en
+        - img "CGI official logo" [ref=f36e7]
+      - button "Access to main navigation" [ref=f36e14] [cursor=pointer]
+  - generic [ref=f36e17]:
+    - banner [ref=f36e18]:
+      - generic [ref=f36e19]:
+        - generic [ref=f36e20]:
+          - heading "Suche" [level=1] [ref=f36e21]
+          - heading "Stellenangebote durchsuchen" [level=2] [ref=f36e22]
+        - img "Careers" [ref=f36e24]
+    - region "Main content" [ref=f36e27]:
+      - generic [ref=f36e36]:
+        - list [ref=f36e38]:
+          - listitem [ref=f36e39]:
+            - link "Profil anlegen | Anmelden" [ref=f36e40] [cursor=pointer]:
+              - /url: xweb.asp?NTKN=c&clid=21001&page=login
+          - listitem [ref=f36e41]:
+            - link "Karriere-Newsletter aktivieren" [ref=f36e42] [cursor=pointer]:
+              - /url: xweb.asp?NTKN=c&clid=21001&page=JobMatchSubscription
+        - generic [ref=f36e44]:
+          - generic [ref=f36e46]:
+            - complementary [ref=f36e47]:
+              - generic [ref=f36e49]:
+                - link [ref=f36e50] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/shareArticle?url=https%3A%2F%2Fcgi.njoyn.com%2Fcorp%2Fxweb%2Fxweb.asp%3Fclid%3D21001%26page%3Djobdetails%26jobid%3DJ1026-0889%26BRID%3D0%26SBDID%3D943%26LANG%3D4
+                  - img "linkedin sharing link" [ref=f36e51]
+                - link [ref=f36e52] [cursor=pointer]:
+                  - /url: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcgi.njoyn.com%2Fcorp%2Fxweb%2Fxweb.asp%3Fclid%3D21001%26page%3Djobdetails%26jobid%3DJ1026-0889%26BRID%3D0%26SBDID%3D970%26LANG%3D4
+                  - img "facebook sharing link" [ref=f36e53]
+                - link [ref=f36e54] [cursor=pointer]:
+                  - /url: https://twitter.com/share?url=https%3A%2F%2Fcgi.njoyn.com%2Fcorp%2Fxweb%2Fxweb.asp%3Fclid%3D21001%26page%3Djobdetails%26jobid%3DJ1026-0889%26BRID%3D0%26SBDID%3D961%26LANG%3D4
+                  - img "X sharing link" [ref=f36e55]
+                - link [ref=f36e56] [cursor=pointer]:
+                  - /url: mailto:?subject=sharing&body=https%3A%2F%2Fcgi.njoyn.com%2Fcorp%2Fxweb%2Fxweb.asp%3Fclid%3D21001%26page%3Djobdetails%26jobid%3DJ1026-0889%26BRID%3D0%26SBDID%3D21812%26LANG%3D4
+                  - img "email sharing link" [ref=f36e57]
+                - link [ref=f36e58] [cursor=pointer]:
+                  - /url: https://www.xing.com/social/share/spi?url=https%3A%2F%2Fcgi.njoyn.com%2Fcorp%2Fxweb%2Fxweb.asp%3Fclid%3D21001%26page%3Djobdetails%26jobid%3DJ1026-0889%26BRID%3D0%26SBDID%3D21451%26LANG%3D4
+                  - img "xing sharing link" [ref=f36e59]
+            - link " Ähnliche Stellenangebote finden" [ref=f36e61] [cursor=pointer]:
+              - /url: xweb.asp?NTKN=c&page=jobmatches&txtJobId=J1026-0889&clid=21001&jid=1478238
+              - generic [ref=f36e62]: 
+              - text: Ähnliche Stellenangebote finden
+            - generic [ref=f36e63]:
+              - generic [ref=f36e64]:
+                - button "Bewirb dich jetzt!" [ref=f36e66] [cursor=pointer]
+                - heading "Infra / DevOps Lead - eCommerce (m/w/d)" [level=1] [ref=f36e67]
+                - generic [ref=f36e68]: "Kategorie: Infrastruktur/Cloud"
+                - generic [ref=f36e69]: "Hauptstandort: Deutschland, Nordrhein-Westfalen, Düsseldorf, Köln oder Bochum"
+                - generic [ref=f36e70]: "Stellen-ID: J1026-0889"
+                - generic [ref=f36e71]: "Anstellungsart: Vollzeit"
+              - generic [ref=f36e72]:
+                - generic [ref=f36e73]:
+                  - heading "Stellenbeschreibung:" [level=2] [ref=f36e74]
+                  - paragraph
+                  - list [ref=f36e75]:
+                    - paragraph [ref=f36e76]:
+                      - text: "Der eCommerce-Bereich befindet sich in einem tiefgreifenden Wandel: Steigende Anforderungen an Verfügbarkeit, Skalierbarkeit und Kundenerlebnis treffen auf den Weg in Richtung Cloud. Gleichzeitig wachsen die Anforderungen an moderne, PHP-basierte Plattformarchitekturen, die stabil betrieben und gleichzeitig weiterentwickelt werden müssen. Als Infra / DevOps Lead (m/w/d) übernimmst du eine zentrale Rolle beim Betrieb und der technologischen Weiterentwicklung einer geschäftskritischen B2B-eCommerce-Plattform auf Basis von Magento 2. Die Plattform wird aktuell in einer On-Premises-Infrastruktur betrieben und soll zeitnah in die Adobe Commerce Cloud migriert werden. Du verantwortest die technische Führung des Infrastruktur- und DevOps-Bereichs und arbeitest eng mit Development, Operations, Security und weiteren Stakeholdern zusammen. Wenn du technische Verantwortung für eine geschäftskritische Systemlandschaft übernehmen, die Transformation in Richtung Cloud aktiv mitgestalten und ein Team fachlich führen möchtest, bist du bei uns genau richtig. CGI gehört zu den weltweit führenden Unternehmen für Business- und IT-Beratung. Mit über 94.000 Partnern arbeiten wir in lokal verankerten Teams und verbinden globale Expertise mit regionaler Nähe. Unser Portfolio umfasst Business Consulting, Systemintegration und Managed Services – wir begleiten unsere Kunden End-to-End durch ihre digitale Transformation."
+                      - iframe [ref=f36e77]:
+                        - generic [ref=f37e1]:
+                          - generic [ref=f37e6]:
+                            - 'img "Folge 4: Dein Weg, dein Tempo – Matthias erklärt, warum Karriere bei CGI vielfältig ist cover" [ref=f37e9] [cursor=pointer]'
+                            - button "Play on Spotify" [ref=f37e11] [cursor=pointer]
+                            - generic [ref=f37e14]:
+                              - heading [level=1] [ref=f37e15]:
+                                - 'link "Folge 4: Dein Weg, dein Tempo – Matthias erklärt, warum Karriere bei CGI vielfältig ist" [ref=f37e19] [cursor=pointer]':
+                                  - /url: https://open.spotify.com/episode/3nTTaIoSzZIQktw1Mt6iI6?go=1&sp_cid=66bb965e6f598974f468d944fb3a1b3f&utm_source=embed_player_p&utm_medium=desktop
+                              - heading "Mar 26 Klartext – Dein Karriere-Podcast von CGI" [level=2] [ref=f37e21]:
+                                - generic [ref=f37e25]:
+                                  - generic [ref=f37e26]: Mar 26
+                                  - generic [aria-hidden] [ref=f37e27]: ·
+                                  - link "Klartext – Dein Karriere-Podcast von CGI" [ref=f37e28] [cursor=pointer]:
+                                    - /url: https://open.spotify.com/show/2yevC2TRAf9CtWgaeLQQ4l?go=1&sp_cid=66bb965e6f598974f468d944fb3a1b3f&utm_source=embed_player_p&utm_medium=desktop
+                              - button "Save on Spotify" [ref=f37e30] [cursor=pointer]
+                            - generic [ref=f37e36]:
+                              - generic [ref=f37e37]:
+                                - generic [ref=f37e38]:
+                                  - button "Skip back 15 seconds" [disabled] [ref=f37e39]
+                                  - generic [ref=f37e45]:
+                                    - text: Change progress
+                                    - slider "Change progress" [disabled] [ref=f37e46]: "0"
+                                  - button "Skip forward 15 seconds" [disabled] [ref=f37e50]
+                                - button "18:03 remaining time. Toggle to elapsed." [disabled] [pressed] [ref=f37e55] [cursor=pointer]:
+                                  - generic [ref=f37e56]: 18:03
+                                - button "More" [ref=f37e57] [cursor=pointer]
+                              - button "Something went wrong" [ref=f37e61] [cursor=pointer]:
+                                - img "Something went wrong" [ref=f37e62]
+                          - alert [ref=f37e64]
+                - generic [ref=f36e78]:
+                  - heading "Aufgaben:" [level=2] [ref=f36e79]
+                  - paragraph
+                  - list [ref=f36e80]:
+                    - paragraph [ref=f36e81]: "In deiner Rolle als Infra / DevOps Lead (m/w/d) verantwortest du den stabilen Betrieb sowie die Weiterentwicklung der Infrastruktur- und DevOps-Architektur einer komplexen eCommerce-Plattform. Deine Aufgaben umfassen insbesondere:"
+                    - listitem [ref=f36e82]: Technische Verantwortung für Infrastruktur und stabilen Betrieb der Magento-2-Plattform in der aktuellen On-Premises-Umgebung sowie in der zukünftigen Adobe Commerce Cloud
+                    - listitem [ref=f36e83]: Weiterentwicklung und Optimierung der Infrastruktur- und DevOps-Architektur mit Fokus auf Verfügbarkeit, Performance, Skalierbarkeit, Security und Wartbarkeit
+                    - listitem [ref=f36e84]: Technische und fachliche Führung des Operations-/DevOps-Teams sowie Unterstützung anderer Engineers bei komplexen technischen Fragestellungen
+                    - listitem [ref=f36e85]: Analyse und Lösung komplexer Infrastruktur-, Performance- und Produktionsprobleme, insbesondere entlang der Magento-/PHP-Laufzeitumgebung
+                    - listitem [ref=f36e86]: Technische Leitung strukturierter Root Cause Analysen und Ableitung nachhaltiger Maßnahmen zur Stabilisierung und Verbesserung der Plattform
+                    - listitem [ref=f36e87]: Technische Begleitung und Mitgestaltung der geplanten Migration von On-Premises zu
+                    - listitem [ref=f36e88]: Verantwortung fuer CI/CD-, Configuration-Management-, Deployment- und Release-Prozesse, insbesondere mit Jenkins sowie Puppet / Ansible
+                    - listitem [ref=f36e89]: Planung und Koordination von Releases, Patches, Infrastrukturveränderungen und Wartungsarbeiten inklusive Risiko- und Abhaengigkeitsbewertung
+                    - listitem [ref=f36e90]: Aufbau und Weiterentwicklung von Monitoring, Alerting und Observability sowie Nutzung geeigneter Telemetrie fuer Fehleranalyse und Performance-Optimierung
+                    - listitem [ref=f36e91]: Proaktive Identifikation von Capacity-, Lifecycle-, Security- und Obsolescence-Risiken und Einleitung geeigneter Gegenmassnahmen
+                    - listitem [ref=f36e92]: Zusammenarbeit mit Development, QA, Architecture, Security, Service Management sowie externen Infrastruktur- und Hosting-Providern
+                    - listitem [ref=f36e93]:
+                      - text: Unterstuetzung bei Business Continuity, Backup/Restore und Disaster-Recovery-Konzepten sowie bei entsprechenden Tests
+                      - paragraph
+                - generic [ref=f36e94]:
+                  - heading "Qualifikation:" [level=2] [ref=f36e95]
+                  - paragraph
+                  - list [ref=f36e96]:
+                    - paragraph [ref=f36e97]: Du bringst fundierte Erfahrung im Bereich DevOps und Infrastructure Engineering sowie die Fähigkeit mit, eine komplexe, geschäftskritische Plattform technisch zu führen und strukturiert weiterzuentwickeln.
+                    - listitem [ref=f36e98]: Mehrjährige Erfahrung im Bereich DevOps, Infrastructure Engineering oder Platform Operations, idealerweise in einer Lead- oder Senior-Rolle
+                    - listitem [ref=f36e99]: Sehr gute Kenntnisse von Magento 2 und der zugrunde liegenden technischen Architektur
+                    - listitem [ref=f36e100]: Sehr gute PHP-Kenntnisse sowie fundiertes Verständnis von PHP-FPM, PHP-Konfiguration, Worker-Modellen, Memory Management, Timeouts und Performance-Tuning
+                    - listitem [ref=f36e101]: Sehr gute Linux-Kenntnisse, idealerweise RHEL / Rocky Linux, sowie sehr gute Kenntnisse von Nginx und dem Betrieb PHP-basierter Web-Applikationen
+                    - listitem [ref=f36e102]: Erfahrung mit CI/CD, insbesondere Jenkins, sowie mit Build-, Deployment- und Release-Prozessen in komplexen Systemlandschaften
+                    - listitem [ref=f36e103]: Erfahrung mit Configuration Management und Infrastructure-as-Code, idealerweise Puppet und ergänzend Ansible
+                    - listitem [ref=f36e104]: Gute Kenntnisse mehrerer für Magento typischer Backend-Komponenten wie Redis / Sentinel, RabbitMQ, Elasticsearch / OpenSearch sowie MySQL / MariaDB
+                    - listitem [ref=f36e105]: Erfahrung mit Monitoring und Observability, beispielsweise New Relic, Kibana und Filebeat
+                    - listitem [ref=f36e106]: Sehr gutes Verständnis von Networking, DNS, TLS/SSL, Firewalls, Load Balancing und Reverse Proxies
+                    - listitem [ref=f36e107]: Erfahrung im Troubleshooting komplexer verteilter Systemlandschaften und in der strukturierten Root Cause Analysis
+                    - listitem [ref=f36e108]: Erfahrung mit Adobe Commerce Cloud bzw. Adobe Commerce on Cloud Infrastructure oder vergleichbare praktische Erfahrung mit dem Betrieb und der Migration komplexer eCommerce-Plattformen in Cloud-Umgebungen
+                    - listitem [ref=f36e109]: Verstaendnis von Cloud-Architekturen und Cloud-Betriebsmodellen sowie der Unterschiede zu klassischen On-Premises-Infrastrukturen
+                    - listitem [ref=f36e110]: Sehr gute Englischkenntnisse, Deutsch von Vorteil Von Vorteil
+                    - listitem [ref=f36e111]: Erfahrung mit VMware / ESXi sowie SAN-/NAS-Infrastrukturen
+                    - listitem [ref=f36e112]: Kenntnisse in Cloudflare sowie CDN-, WAF- und Web-Security-Konzepten
+                    - listitem [ref=f36e113]: Erfahrung mit F5 BIG-IP sowie Cisco- oder Palo-Alto-Firewalls
+                    - listitem [ref=f36e114]: Kenntnisse in LDAP / 389 Directory Server / SSSD bzw. zentralem Identity Management
+                    - listitem [ref=f36e115]: Erfahrung mit High-Availability-, Backup-/Restore- und Disaster-Recovery-Konzepten
+                    - listitem [ref=f36e116]:
+                      - text: Erfahrung im Betrieb grosser oder geschaeftskritischer B2B-eCommerce-Plattformen Technisches Umfeld Magento 2 · PHP / PHP-FPM · Linux / RHEL / Rocky Linux · Nginx · Jenkins · Puppet · Ansible · Git / Gitea · Redis / Sentinel · RabbitMQ · OpenSearch / Elasticsearch · MySQL / MariaDB · New Relic · Kibana · Filebeat · VMware / ESXi · Cloudflare · F5 · LDAP Neben deinem fachlichen Know-how überzeugst du durch unternehmerisches Denken, strategische Weitsicht und die Fähigkeit, komplexe Sachverhalte verständlich zu kommunizieren. Du arbeitest eigenverantwortlich, bringst dich aktiv ins Team ein und gestaltest Themen mit.
+                      - heading "Was wir bieten" [level=2] [ref=f36e117]
+                    - listitem [ref=f36e118]: Bei uns findest du Kolleg:innen, mit denen die Zusammenarbeit Spaß macht. Wir begegnen uns offen, duzen uns über alle Positionen hinweg und denken nicht in Hierarchien oder Silos.
+                    - listitem [ref=f36e119]: Du arbeitest meist direkt an deinem Heimatort – weil wir Kundennähe wörtlich nehmen und uns Work-Life-Balance am Herzen liegt.
+                    - listitem [ref=f36e120]: Du profitierst von flexiblen Arbeitszeiten und hast je nach Kundensituation die Möglichkeit, von zuhause zu arbeiten.
+                    - listitem [ref=f36e121]: Die richtigen Trainings und Zertifikate bringen deine Weiterbildung voran. Unsere E-Learning-Plattform Academia ermöglicht dir das Lernen, wo und wann du willst.
+                    - listitem [ref=f36e122]: Einen Teil deines Bruttogehalts kannst du in CGI Aktien investieren – bis maximal 3 % des Monatsgehalts geben wir für jeden Euro einen weiteren hinzu.
+                    - listitem [ref=f36e123]: "Außerdem beteiligen wir dich am Unternehmenserfolg: Du erhältst eine Gewinnbeteiligung, die sich nach deiner individuellen Leistung richtet, sowie danach, wie wir als Unternehmen unsere finanziellen Ziele erreichen konnten."
+                    - listitem [ref=f36e124]: Mit Jobticket und Jobbike fördern wir umweltfreundliche Mobilität. Abhängig von deiner Rolle und Projektsituation sind auch Bahncard oder Elektro-Firmenwagen möglich.
+                    - listitem [ref=f36e125]: Sabbatical oder Elternzeit werden unterstützt. Sie sind bei uns kein Karriere-Stopper!
+                    - listitem [ref=f36e126]: "Wir sind an deiner Seite, auch wenn es einmal nicht so gut läuft: Du kannst Sonderurlaub nehmen, und unsere Beratungshotline steht dir immer zur Verfügung."
+                    - listitem [ref=f36e127]:
+                      - text: Eine Vielzahl an gemeinsamen Events und Freizeitaktivitäten stärkt deine Verbundenheit mit deinen Kolleg:innen.#LI-MH21
+                      - paragraph
+                - generic [ref=f36e128]:
+                  - heading "Was kann man von CGI erwarten?:" [level=2] [ref=f36e129]
+                  - paragraph [ref=f36e130]:
+                    - strong [ref=f36e131]: Together, as owners, let’s turn meaningful insights into action.
+                    - text: 1976 gegründet und nach wie vor familiengeführt, ist CGI heute einer der weltweit größten unabhängigen Anbieter von IT und Business Consulting. Ein hohes Maß an Eigenverantwortung, Teamwork, Respekt und Zusammenhalt machen das Arbeiten bei uns besonders. Bei uns kannst du dein volles Potenzial entfalten!Du darfst dich vom ersten Tag an als Miteigentümer:in von CGI verstehen. Wir lassen unsere Vision gemeinsam Wirklichkeit werden. Wir profitieren von unserem gemeinsamen Erfolg und haben die Möglichkeit und die Verantwortung, die Strategie und Ausrichtung unseres Unternehmens aktiv mitzugestalten.Deine Arbeit schafft Mehrwert. Du findest innovative Lösungen und stärkst dein Netzwerk aus Kolleg:innen und Kunden. Gleichzeitig hast du Zugang zu globalen Ressourcen, um große Ideen zu verwirklichen, neue Chancen zu nutzen und von der immensen Branchen- und Technologie-Kompetenz zu profitieren.Du bringst deine Karriere voran, da du in einem Unternehmen arbeitest, das auf Wachstum und Langlebigkeit ausgelegt ist. Du wirst von Führungskräften unterstützt, die deine Gesundheit und Zufriedenheit fördern – und dir Möglichkeiten bieten, deine Fähigkeiten zu vertiefen und deinen Horizont zu erweitern.
+              - button "Bewirb dich jetzt!" [ref=f36e134] [cursor=pointer]
+              - generic:
+                - generic:
+                  - complementary
+          - paragraph [ref=f36e135]: Das CGI-Recruiting Team steht dir bei Rückfragen oder für ein telefonisches Erstgespräch gerne zur Verfügung. Du erreichst uns unter 06196 / 77 42 420. Wir freuen uns auf deine Bewerbung!
+    - contentinfo [ref=f36e136]:
+      - generic [ref=f36e138]:
+        - generic [ref=f36e141]:
+          - heading "Fragen? Gerne helfen wir weiter." [level=2] [ref=f36e142]
+          - link "Kontakt" [ref=f36e144] [cursor=pointer]:
+            - /url: https://www.cgi.com/de/de/kontakt
+        - generic [ref=f36e147]:
+          - generic [ref=f36e149]:
+            - img "CGI official logo" [ref=f36e151]
+            - heading "Insights you can act on" [level=2] [ref=f36e157]
+            - paragraph [ref=f36e158]: CGI wurde 1976 gegründet und gehört zu den größten Unternehmen für IT und Business Consulting weltweit. Wir kennen Ihre Branche, handeln ergebnisorientiert und helfen Ihnen so, den ROI zu steigern.
+            - paragraph [ref=f36e159]: © 2026 CGI Inc.
+          - generic [ref=f36e160]:
+            - heading "Unternehmen" [level=2] [ref=f36e161]
+            - navigation [ref=f36e163]:
+              - heading "Useful links GERMANY" [level=2] [ref=f36e164]
+              - list [ref=f36e165]:
+                - listitem [ref=f36e166]:
+                  - link "Über uns" [ref=f36e167] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/unternehmen
+                - listitem [ref=f36e168]:
+                  - link "Verantwortung" [ref=f36e169] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/verantwortung
+                - listitem [ref=f36e170]:
+                  - link "Management" [ref=f36e171] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/management-team-deutschland
+                - listitem [ref=f36e172]:
+                  - link "Standorte" [ref=f36e173] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/Lokationen
+                - listitem [ref=f36e174]:
+                  - link "Allianzen" [ref=f36e175] [cursor=pointer]:
+                    - /url: https://www.cgi.com/en/alliances
+                - listitem [ref=f36e176]:
+                  - link "Merger" [ref=f36e177] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/merger
+          - generic [ref=f36e178]:
+            - heading "Mediathek" [level=2] [ref=f36e179]
+            - navigation [ref=f36e181]:
+              - heading "Library Links GERMANY" [level=2] [ref=f36e182]
+              - list [ref=f36e183]:
+                - listitem [ref=f36e184]:
+                  - link "Aktuelles" [ref=f36e185] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter
+                - listitem [ref=f36e186]:
+                  - link "Artikel" [ref=f36e187] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/articles
+                - listitem [ref=f36e188]:
+                  - link "Blogs" [ref=f36e189] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/blogs
+                - listitem [ref=f36e190]:
+                  - link "Events" [ref=f36e191] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/events
+                - listitem [ref=f36e192]:
+                  - link "Podcasts" [ref=f36e193] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/podcasts
+                - listitem [ref=f36e194]:
+                  - link "Presse" [ref=f36e195] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/press-releases
+                - listitem [ref=f36e196]:
+                  - link "Standpunkt" [ref=f36e197] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/mediacenter/standpunkte
+          - generic [ref=f36e198]:
+            - heading "Rechtliches" [level=2] [ref=f36e199]
+            - navigation [ref=f36e201]:
+              - heading "Legal GERMANY" [level=2] [ref=f36e202]
+              - list [ref=f36e203]:
+                - listitem [ref=f36e204]:
+                  - link "Beschwerden/Hinweise" [ref=f36e205] [cursor=pointer]:
+                    - /url: https://app.convercent.com/de-de/Anonymous/IssueIntake/LandingPage/c430ea19-76ad-e911-a96a-000d3ab9f062?_=1571951870663
+                - listitem [ref=f36e206]:
+                  - link "Compliance" [ref=f36e207] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/verantwortung/unternehmensfuehrung
+                - listitem [ref=f36e208]:
+                  - link "Datenschutz" [ref=f36e209] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/de/datenschutz
+                - listitem [ref=f36e210]:
+                  - link "Impressum" [ref=f36e211] [cursor=pointer]:
+                    - /url: https://www.cgi.com/de/impressum
+                - listitem [ref=f36e212]:
+                  - link "Cookie-Einstellungen" [ref=f36e213] [cursor=pointer]
+          - generic [ref=f36e214]:
+            - generic [ref=f36e218]:
+              - heading "CGI abonnieren" [level=2] [ref=f36e219]
+              - heading "Wir informieren Sie" [level=3] [ref=f36e220]
+              - link "Abonnieren" [ref=f36e221] [cursor=pointer]:
+                - /url: https://www.cgi.com/de/de/content-subscription
+            - generic [ref=f36e222]:
+              - heading "Folgen Sie uns" [level=2] [ref=f36e223]
+              - navigation [ref=f36e225]:
+                - heading "Social Media GERMANY" [level=2] [ref=f36e226]
+                - generic [ref=f36e227]:
+                  - list:
+                    - listitem [ref=f36e228]:
+                      - link " Xing" [ref=f36e229] [cursor=pointer]:
+                        - /url: https://www.xing.com/companies/cgi
+                    - listitem [ref=f36e230]:
+                      - link " LinkedIn" [ref=f36e231] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/cgi/?originalSubdomain=de
+                    - listitem [ref=f36e232]:
+                      - link " Twitter" [ref=f36e233] [cursor=pointer]:
+                        - /url: https://twitter.com/cgi_de?lang=de
+                    - listitem [ref=f36e234]:
+                      - link " Facebook" [ref=f36e235] [cursor=pointer]:
+                        - /url: https://www.facebook.com/CGIDeutschland/
+                    - listitem [ref=f36e236]:
+                      - link " Youtube" [ref=f36e237] [cursor=pointer]:
+                        - /url: https://www.youtube.com/channel/UCGQHK_7t782ivIcar8PIsTw

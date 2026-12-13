@@ -1,0 +1,110 @@
+- generic [active] [ref=f60e1]:
+  - generic [ref=f60e2]:
+    - region "Cookie Consent Manager" [ref=f60e3]:
+      - generic [ref=f60e4]:
+        - paragraph [ref=f60e5]: We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.
+        - button "Modify Cookie Preferences" [ref=f60e6] [cursor=pointer]
+        - button "Accept All Cookies" [ref=f60e8] [cursor=pointer]
+    - banner [ref=f60e9]:
+      - heading [level=1]
+      - generic:
+        - link "Skip to main content":
+          - /url: "#content"
+      - text: 
+      - navigation "Header" [ref=f60e10]:
+        - generic [ref=f60e17]:
+          - link [ref=f60e20] [cursor=pointer]:
+            - /url: https://jobs.vorwerkgroup.com/
+            - img "Vorwerk" [ref=f60e21]
+          - list [ref=f60e27]:
+            - listitem [ref=f60e28]:
+              - link "Who we are" [ref=f60e29] [cursor=pointer]:
+                - /url: /content/whoweare/?locale=en_US
+            - listitem [ref=f60e30]:
+              - link "Who we look for" [ref=f60e31] [cursor=pointer]:
+                - /url: /content/whowelookfor/?locale=en_US
+            - listitem [ref=f60e32]:
+              - link "What we offer" [ref=f60e33] [cursor=pointer]:
+                - /url: /content/whatweoffer/?locale=en_US
+            - listitem [ref=f60e34]:
+              - link "All jobs" [ref=f60e35] [cursor=pointer]:
+                - /url: https://jobs.vorwerkgroup.com/search
+            - listitem [ref=f60e36]:
+              - link "Vorwerk Group" [ref=f60e37] [cursor=pointer]:
+                - /url: https://www.vorwerk-group.com/en/home
+          - list [ref=f60e40]:
+            - listitem [ref=f60e41]:
+              - button "Language" [ref=f60e42] [cursor=pointer]
+            - listitem [ref=f60e44]:
+              - link "Candidate Profile" [ref=f60e46] [cursor=pointer]:
+                - /url: "#"
+    - main [ref=f60e54]:
+      - generic [ref=f60e55]:
+        - search [ref=f60e61]:
+          - generic [ref=f60e63]:
+            - generic [ref=f60e64]:
+              - generic [ref=f60e65]:
+                - generic [ref=f60e66]:
+                  - generic [aria-hidden] [ref=f60e67]: Search by Keyword
+                  - textbox "Search by Keyword" [ref=f60e68]
+                - generic [ref=f60e69]:
+                  - generic [aria-hidden] [ref=f60e70]: Search by Location
+                  - textbox "Search by Location" [ref=f60e71]
+              - button "Show More Options" [ref=f60e74] [cursor=pointer]
+            - button "Search Jobs" [ref=f60e79] [cursor=pointer]
+        - generic [ref=f60e80]: Welcome to the Vorwerk Job Portal
+        - generic [ref=f60e85]:
+          - paragraph [ref=f60e86]: Imagine working for a company that has been living innovation, passion, and shared values for over 140 years.
+          - paragraph [ref=f60e87]: It’s a place where your ideas can help shape our future. At Vorwerk, you’re not just part of a team, you’re part of a family. Here, innovation, quality, and passion come together.
+          - paragraph [ref=f60e88]: Vorwerk makes life easier and more beautiful – whether through our latest Thermomix® or the smart cleaning solutions of our Kobold products. With exciting career opportunities, it’s also a chance to be part of our success story.
+          - paragraph [ref=f60e89]: Discover your future with us and help shape tomorrow’s world with your passion – with ideas that inspire and a team that sticks together.
+          - paragraph [ref=f60e90]: Curious? Then explore your career opportunities at Vorwerk now!
+        - generic [ref=f60e91]: Our Brands
+        - generic [ref=f60e97]:
+          - paragraph [ref=f60e98]:
+            - strong [ref=f60e99]: akf bank
+            - text: is a medium-sized bank with over 55 years of experience in investment and sales financing, based in Wuppertal.
+          - paragraph [ref=f60e100]:
+            - strong [ref=f60e101]:
+              - link "Click here to visit the akf-Group Job Portal." [ref=f60e102] [cursor=pointer]:
+                - /url: https://jobs.vorwerkgroup.com/akf/?locale=en_US
+        - generic [ref=f60e106]:
+          - paragraph [ref=f60e107]:
+            - strong [ref=f60e108]: Nexaro GmbH
+            - text: is a subsidiary of the Vorwerk Group, offering expertise in robotics for professional building cleaning.
+            - strong [ref=f60e109]:
+              - link "Click here to visit the Nexaro Job Portal." [ref=f60e110] [cursor=pointer]:
+                - /url: https://jobs.vorwerkgroup.com/nexaro/
+          - paragraph [ref=f60e111]
+    - contentinfo [ref=f60e112]:
+      - generic [ref=f60e115]:
+        - list [ref=f60e116]:
+          - listitem [ref=f60e117]:
+            - link "Terms of Use/Privacy Policy" [ref=f60e118] [cursor=pointer]:
+              - /url: /content/Data-Privacy/?locale=en_US
+          - listitem [ref=f60e119]:
+            - link "Legal Disclaimer" [ref=f60e120] [cursor=pointer]:
+              - /url: https://www.vorwerk-group.com/en/home/meta/legal-disclaimer
+          - listitem [ref=f60e121]:
+            - link "Imprint" [ref=f60e122] [cursor=pointer]:
+              - /url: https://www.vorwerk-group.com/en/home/meta/Imprint
+          - listitem [ref=f60e123]:
+            - button "Cookie Consent Manager" [ref=f60e124] [cursor=pointer]
+        - list [ref=f60e126]:
+          - listitem [ref=f60e127]:
+            - link "Visit our Facebook page" [ref=f60e128] [cursor=pointer]:
+              - /url: https://www.facebook.com/vorwerkgroup
+              - generic [ref=f60e129]: Opens in a new tab.
+          - listitem [ref=f60e132]:
+            - link "Visit our YouTube channel" [ref=f60e133] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/VorwerkGroup
+              - generic [ref=f60e134]: Opens in a new tab.
+          - listitem [ref=f60e137]:
+            - link "Follow us on LinkedIn" [ref=f60e138] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/vorwerk-&-co--kg
+              - generic [ref=f60e139]: Opens in a new tab.
+          - listitem [ref=f60e142]:
+            - link "Follow us on Instagram" [ref=f60e143] [cursor=pointer]:
+              - /url: https://www.instagram.com/vorwerk_gruppe/
+              - generic [ref=f60e144]: Opens in a new tab.
+  - generic: Yes No   Yes No Yes No   Yes No

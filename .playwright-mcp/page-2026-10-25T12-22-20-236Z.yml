@@ -1,0 +1,184 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - region "Manager für Cookie-Einwilligungen" [ref=e3]:
+      - generic [ref=e4]:
+        - paragraph [ref=e5]:
+          - strong [ref=e6]: Festo verwendet Cookies
+        - paragraph [ref=e7]:
+          - text: Wir verwenden Cookies, um unsere Websites für Sie ständig zu verbessern, sie benutzerfreundlicher zu gestalten und Ihnen Inhalte anzubieten, die auf Ihre Interessen zugeschnitten sind. Mit der Bestätigung des Buttons "Alle Cookies akzeptieren" erklären Sie sich mit der Verwendung von Cookies einverstanden. Über den Link "Einstellungen" können Sie wählen, welche Cookies Sie akzeptieren möchten. Weitere Informationen finden Sie in unserer
+          - link "Datenschutzerklärung" [ref=e8] [cursor=pointer]:
+            - /url: https://www.festo.com/group/de/cms/10195.htm
+          - text: .
+        - button "Cookie-Einstellungen" [ref=e9] [cursor=pointer]
+        - button "Alle Cookies akzeptieren" [ref=e11] [cursor=pointer]
+    - banner [ref=e12]:
+      - generic:
+        - link "Zum Hauptinhalt":
+          - /url: "#content"
+      - navigation "Header" [ref=e13]:
+        - generic [ref=e15]:
+          - generic [ref=e16]: Festo Job Portal
+          - list [ref=e21]:
+            - listitem [ref=e22]:
+              - img "profile icon" [ref=e23]
+              - button "Sprache" [ref=e24] [cursor=pointer]
+            - listitem [ref=e26]:
+              - generic [ref=e27]:
+                - img "profile icon" [ref=e28]
+                - link "Profil anzeigen" [ref=e29] [cursor=pointer]:
+                  - /url: "#"
+          - link "Festo" [ref=e33] [cursor=pointer]:
+            - /url: https://jobs.festo.com/locale=de_DE
+            - img "Festo"
+    - main [ref=e35]:
+      - generic [ref=e36]:
+        - navigation "Breadcrumb" [ref=e38]:
+          - list [ref=e39]:
+            - listitem [ref=e40]:
+              - link "Startseite" [ref=e41] [cursor=pointer]:
+                - /url: /
+            - listitem [aria-hidden] [ref=e42]: "|"
+            - listitem [ref=e43]:
+              - text: Initiativ bei Festo SE & Co. KG
+              - generic [ref=e44]: (aktuelle Seite)
+        - heading "Suchergebnisse für \"Initiativ\"." [level=1] [ref=e45]
+        - generic [ref=e46]:
+          - generic [ref=e48]:
+            - mark [ref=e49]: Es sind momentan keine passenden Stellen offen für
+            - mark [ref=e50]: "\"Initiativ\"."
+          - generic [ref=e51]: Die 10 letzten von Festo SE & Co. KG veröffentlichten Stellen sind nachfolgend aufgeführt.
+        - search [ref=e55]:
+          - generic [ref=e57]:
+            - generic [ref=e58]:
+              - generic [ref=e59]:
+                - generic [ref=e60]:
+                  - generic [ref=e61]: Nach Stichwort suchen
+                  - textbox "Nach Stichwort suchen" [ref=e63]: Initiativ
+                - generic [ref=e64]:
+                  - generic [ref=e65]: Nach Standort suchen
+                  - textbox "Nach Standort suchen" [ref=e66]
+                  - button "Stattdessen nach Postleitzahl suchen" [ref=e69] [cursor=pointer]: Nach Postleitzahl suchen
+              - button "Mehr Optionen anzeigen" [ref=e72] [cursor=pointer]
+            - generic [ref=e75]:
+              - button "Stellen suchen" [ref=e77] [cursor=pointer]
+              - button [ref=e78] [cursor=pointer]:
+                - img "profile icon" [ref=e79]
+                - text: Löschen
+        - generic [ref=e84]:
+          - text: 
+          - generic [ref=e85]:
+            - generic [aria-hidden] [ref=e86]: "Wählen Sie aus, wie oft (in Tagen) Sie eine Benachrichtigung erhalten möchten:"
+            - spinbutton "Wählen Sie aus, wie oft (in Tagen) Sie eine Benachrichtigung erhalten möchten:" [ref=e87]: "7"
+          - button "Benachrichtigung erstellen" [ref=e89] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e90]: ✉
+            - text: Benachrichtigung erstellen
+        - generic [ref=e91]:
+          - generic "Ergebnisse 1 – 10" [ref=e93]: Ergebnisse 10
+          - table "Suchergebnisse für Initiativ. Seite 1 von 1, Ergebnisse 1 bis 10 von 10" [ref=e94]:
+            - rowgroup [ref=e95]:
+              - row [ref=e96]:
+                - columnheader [ref=e97]:
+                  - button "Stellenbezeichnung" [ref=e99] [cursor=pointer]
+                - columnheader [ref=e100]:
+                  - button "Standort" [ref=e102] [cursor=pointer]
+                - columnheader [ref=e103]:
+                  - button "Tätigkeitsbereich" [ref=e105] [cursor=pointer]
+            - rowgroup [ref=e106]:
+              - row [ref=e107]:
+                - cell [ref=e108]:
+                  - link "Senior Java Backend Developer" [ref=e110] [cursor=pointer]:
+                    - /url: /job/Barcelona-Senior-Java-Backend-Developer-08908/1389918333/
+                - cell "Barcelona, ES, 08908" [ref=e111]
+                - cell "Information Technology" [ref=e112]
+              - row [ref=e113]:
+                - cell [ref=e114]:
+                  - link "Quality Auditor" [ref=e116] [cursor=pointer]:
+                    - /url: /job/Mason-Quality-Auditor-IL-45039/1390056333/
+                - cell "Mason, US, 45039" [ref=e117]
+                - cell "Quality Management" [ref=e118]
+              - row [ref=e119]:
+                - cell [ref=e120]:
+                  - link "Duales Studium - Maschinenbau - Produktionstechnik (B.Eng.) (m/w/d) 2027" [ref=e122] [cursor=pointer]:
+                    - /url: /job/St_-Ingbert-Duales-Studium-Maschinenbau-Produktionstechnik-%28B_Eng_%29-%28mwd%29-2027-66386/1399808833/
+                - cell "St. Ingbert, DE, 66386" [ref=e123]
+                - cell "Ausbildung & Duales Studium" [ref=e124]
+              - row [ref=e125]:
+                - cell [ref=e126]:
+                  - link "Ausbildung Fachkraft für Metalltechnik Fachrichtung Montagetechnik (m/w/d) 2027" [ref=e128] [cursor=pointer]:
+                    - /url: /job/St_-Ingbert-Ausbildung-Fachkraft-f%C3%BCr-Metalltechnik-Fachrichtung-Montagetechnik-%28mwd%29-2027-66386/1399798233/
+                - cell "St. Ingbert, DE, 66386" [ref=e129]
+                - cell "Ausbildung & Duales Studium" [ref=e130]
+              - row [ref=e131]:
+                - cell [ref=e132]:
+                  - link "Ausbildung Kaufleute Büromanagement (m/w/d) 2027" [ref=e134] [cursor=pointer]:
+                    - /url: /job/St_-Ingbert-Ausbildung-Kaufleute-B%C3%BCromanagement-%28mwd%29-2027-66386/1399803733/
+                - cell "St. Ingbert, DE, 66386" [ref=e135]
+                - cell "Ausbildung & Duales Studium" [ref=e136]
+              - row [ref=e137]:
+                - cell [ref=e138]:
+                  - link "Ausbildung Zerspanungsmechaniker (m/w/d) 2027" [ref=e140] [cursor=pointer]:
+                    - /url: /job/St_-Ingbert-Ausbildung-Zerspanungsmechaniker-%28mwd%29-2027-66386/1399784033/
+                - cell "St. Ingbert, DE, 66386" [ref=e141]
+                - cell "Ausbildung & Duales Studium" [ref=e142]
+              - row [ref=e143]:
+                - cell [ref=e144]:
+                  - link "Ausbildung Fachlagerist (m/w/d) 2027" [ref=e146] [cursor=pointer]:
+                    - /url: /job/St_-Ingbert-Ausbildung-Fachlagerist-%28mwd%29-2027-66386/1399788833/
+                - cell "St. Ingbert, DE, 66386" [ref=e147]
+                - cell "Ausbildung & Duales Studium" [ref=e148]
+              - row [ref=e149]:
+                - cell [ref=e150]:
+                  - link "Kalıp Bakım Teknisyeni" [ref=e152] [cursor=pointer]:
+                    - /url: /job/Yunusemre-Manisa-Kal%C4%B1p-Bak%C4%B1m-Teknisyeni-45030/1441377833/
+                - cell "Yunusemre/ Manisa, TR, 45030" [ref=e153]
+                - cell "Research, Development & Engineering" [ref=e154]
+              - row [ref=e155]:
+                - cell [ref=e156]:
+                  - link "Product Care Engineer (Ürün Mühendisi)" [ref=e158] [cursor=pointer]:
+                    - /url: /job/Yunusemre-Manisa-Product-Care-Engineer-%28%C3%9Cr%C3%BCn-M%C3%BChendisi%29-45030/1419093333/
+                - cell "Yunusemre/ Manisa, TR, 45030" [ref=e159]
+                - cell "Research, Development & Engineering" [ref=e160]
+              - row [ref=e161]:
+                - cell [ref=e162]:
+                  - link "Quality Engineer (m/w/d)" [ref=e164] [cursor=pointer]:
+                    - /url: /job/Burg-Quality-Engineer-%28mwd%29-5736/1409944933/
+                - cell "Burg, CH, 5736" [ref=e165]
+                - cell "Qualitätsmanagement" [ref=e166]
+    - contentinfo [ref=e173]:
+      - generic [ref=e176]:
+        - list [ref=e177]:
+          - listitem [ref=e178]:
+            - link "Startseite" [ref=e179] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e180]:
+            - link "Datenschutz" [ref=e181] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/datenschutz-id_3749/
+          - listitem [ref=e182]:
+            - link "Impressum" [ref=e183] [cursor=pointer]:
+              - /url: https://www.festo.com/imprint
+          - listitem [ref=e184]:
+            - link "festo.com/karriere" [ref=e185] [cursor=pointer]:
+              - /url: https://www.festo.com/karriere
+        - list [ref=e187]:
+          - listitem [ref=e188]:
+            - link "Besuchen Sie unsere Facebook-Seite" [ref=e189] [cursor=pointer]:
+              - /url: https://www.facebook.com/festo.global
+              - generic [ref=e190]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=e193]:
+            - link "Folgen Sie uns auf LinkedIn" [ref=e194] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/8570
+              - generic [ref=e195]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=e198]:
+            - link "Folgen Sie uns auf Instagram" [ref=e199] [cursor=pointer]:
+              - /url: https://www.instagram.com/festo_global
+              - generic [ref=e200]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=e204]:
+            - link "Besuchen Sie unseren YouTube-Kanal" [ref=e205] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCHn6sgbOb_cq_oGtyGv9E8g
+              - generic [ref=e206]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=e209]:
+            - link "Finden Sie uns auf Xing" [ref=e210] [cursor=pointer]:
+              - /url: https://www.xing.com/company/festo
+              - generic [ref=e211]: Wird auf einer neuen Registerkarte geöffnet.
+      - paragraph [ref=e216]: © 2024 Festo Corporation. All Rights Reserved.
+  - generic: Ja Nein   Ja Nein Ja Nein   Ja Nein Ja Nein Ja Nein   Ja Nein Ja Nein

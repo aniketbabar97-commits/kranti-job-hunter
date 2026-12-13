@@ -1,0 +1,55 @@
+- generic [active] [ref=f92e1]:
+  - generic [ref=f92e2]:
+    - banner [ref=f92e3]:
+      - heading [level=1]
+      - generic:
+        - link "Zum Hauptinhalt":
+          - /url: "#content"
+      - navigation "Header" [ref=f92e4]:
+        - list [ref=f92e12]:
+          - listitem [ref=f92e13]:
+            - button "Sprache" [ref=f92e14] [cursor=pointer]
+          - listitem [ref=f92e16]:
+            - link "Profil anzeigen" [ref=f92e18] [cursor=pointer]:
+              - /url: "#"
+        - link [ref=f92e27] [cursor=pointer]:
+          - /url: https://jobs.valantic.com
+    - main [ref=f92e32]:
+      - paragraph [ref=f92e37]:
+        - link "HIER" [ref=f92e38] [cursor=pointer]:
+          - /url: https://www.valantic.com/de/karriere/jobboerse/
+        - text: findest Du alle Jobs - jetzt bewerben!
+    - contentinfo [ref=f92e41]:
+      - generic [ref=f92e44]:
+        - list [ref=f92e45]:
+          - listitem [ref=f92e46]:
+            - link "Datenschutzerklärung für Bewerber" [ref=f92e47] [cursor=pointer]:
+              - /url: /content/Datenschutz/?locale=de_DE
+          - listitem [ref=f92e48]:
+            - link "Impressum" [ref=f92e49] [cursor=pointer]:
+              - /url: /content/Impressum/?locale=de_DE
+          - listitem [ref=f92e50]:
+            - link "valantic" [ref=f92e51] [cursor=pointer]:
+              - /url: https://www.valantic.com/de/
+        - list [ref=f92e53]:
+          - listitem [ref=f92e54]:
+            - link "Besuchen Sie unsere Facebook-Seite" [ref=f92e55] [cursor=pointer]:
+              - /url: https://www.facebook.com/valanticworld
+              - generic [ref=f92e56]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f92e59]:
+            - link "Folgen Sie uns auf Instagram" [ref=f92e60] [cursor=pointer]:
+              - /url: https://www.instagram.com/valanticworld/
+              - generic [ref=f92e61]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f92e65]:
+            - link "Folgen Sie uns auf LinkedIn" [ref=f92e66] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/valantic/
+              - generic [ref=f92e67]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f92e70]:
+            - link "Folgen Sie uns auf X" [ref=f92e71] [cursor=pointer]:
+              - /url: https://twitter.com/valantic_Com
+              - generic [ref=f92e72]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f92e75]:
+            - link "Besuchen Sie unseren YouTube-Kanal" [ref=f92e76] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCd_DkfDbl8MeM1eO72z-ILg
+              - generic [ref=f92e77]: Wird auf einer neuen Registerkarte geöffnet.
+  - generic: Ja Nein   Ja Nein

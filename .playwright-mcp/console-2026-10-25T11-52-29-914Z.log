@@ -1,0 +1,50 @@
+[    1775ms] [WARNING] The resource https://www.hugoboss.com/on/demandware.static/Sites-WW-Site/-/en_IN/v1792878930280/js/compiled/modules/common.js was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.hugoboss.com/in/en/home:0
+[    4893ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://cdn-prod-static.phenompeople.com/CareerConnectResources/HUBOGLOBAL/jtc/external/careersite/singlepage/bundles/Messages_default.json:0
+[    6534ms] [WARNING] A11y autocomplete setup is improper.Check errors  [Missing aria-haspopup attribute on parent div, Missing  aria-owns attribute on parent div, Missing  aria-owns attribute on parent div, Missing widget elem] @ https://careers.hugoboss.com/global/en/phenomtrack.min.js:1
+[    6535ms] [LOG] Language selector monitoring started - will continue for 10 seconds @ https://cdn.phenompeople.com/CareerConnectResources/canvas/common/widgets/scripts/1791443188579_phw-language-selector-default-default-v1.umd.js:0
+[    6763ms] [LOG] applying roles @ https://cdn.phenompeople.com/CareerConnectResources/common/js/globalplatform/1790781001727_ph-common-bundle-part1-5.0.js:32
+[   16543ms] [LOG] Language selector monitoring stopped after 10 seconds @ https://cdn.phenompeople.com/CareerConnectResources/canvas/common/widgets/scripts/1791443188579_phw-language-selector-default-default-v1.umd.js:0
+[   17260ms] Uncaught TypeError: Cannot read properties of null (reading 'querySelector')
+    at <anonymous> (https://cdn.phenompeople.com/CareerConnectResources/HUBOGLOBAL/en_global/desktop/assets/scripts/1655304170241-custom.js:134:44)
+[   17262ms] Uncaught TypeError: Cannot read properties of null (reading 'querySelector')
+    at <anonymous> (https://cdn.phenompeople.com/CareerConnectResources/HUBOGLOBAL/en_global/desktop/assets/scripts/1655304170241-custom.js:134:44)
+    at <anonymous> (https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:4633:4426)
+    at <anonymous> (https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:4633:5034)
+    at <anonymous> (https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:4631:2072)
+    at <anonymous> (https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:4631:2037)
+    at l (https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:1483:510)
+    at s (https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:1483:653)
+    at f (https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:1483:707)
+    at h (https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:1483:887)
+    at st (https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:1483:16684)
+    at ut (https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:1483:16494)
+    at ft (https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:1483:16850)
+    at vt (https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:1483:18057)
+    at R (https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:1483:115178)
+    at A (https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:1483:2211)
+    at ln (https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:1483:24117)
+    at rn (https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:1483:23679)
+    at exports.unstable_runWithPriority (https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:1479:3995)
+    at ri (https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:1483:45695)
+    at F (https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:1483:115033)
+    at tn (https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:1483:23495)
+[   25677ms] [LOG] Resume click server track event success {data: Object, status: 200, statusText: , headers: d, config: Object} @ https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/jtc/v3/JTC_form_renderer.js:4639
+[   36116ms] Uncaught TypeError: Cannot read properties of null (reading 'querySelector')
+    at <anonymous> (https://cdn.phenompeople.com/CareerConnectResources/HUBOGLOBAL/en_global/desktop/assets/scripts/1655304170241-custom.js:134:44)
+    at eval (:0:416)
+    at eval (:3:49)
+    at evaluate (:369:15)
+    at <anonymous> (:0:43)
+[   37329ms] Uncaught TypeError: Cannot read properties of null (reading 'querySelector')
+    at <anonymous> (https://cdn.phenompeople.com/CareerConnectResources/HUBOGLOBAL/en_global/desktop/assets/scripts/1655304170241-custom.js:134:44)
+[   42993ms] Uncaught TypeError: Cannot read properties of null (reading 'querySelector')
+    at <anonymous> (https://cdn.phenompeople.com/CareerConnectResources/HUBOGLOBAL/en_global/desktop/assets/scripts/1655304170241-custom.js:134:44)
+[   46087ms] Uncaught TypeError: Cannot read properties of null (reading 'querySelector')
+    at <anonymous> (https://cdn.phenompeople.com/CareerConnectResources/HUBOGLOBAL/en_global/desktop/assets/scripts/1655304170241-custom.js:134:44)
+[   47440ms] Failed to set the 'domain' property on 'Document': 'phenompro.com' is not a suffix of 'careers.hugoboss.com'.
+[   47520ms] Uncaught TypeError: Cannot read properties of null (reading 'style')
+    at <anonymous> (https://cdn.phenompeople.com/CareerConnectResources/HUBOGLOBAL/en_global/desktop/assets/scripts/1655304170241-custom.js:579:16)
+[   48169ms] [LOG] applying roles @ https://cdn.phenompeople.com/CareerConnectResources/common/js/globalplatform/1790781001727_ph-common-bundle-part1-5.0.js:32
+[   49538ms] [WARNING] A11y autocomplete setup is improper.Check errors  [Missing aria-haspopup attribute on parent div, Missing  aria-owns attribute on parent div, Missing  aria-owns attribute on parent div, Missing widget elem] @ https://careers.hugoboss.com/global/en/phenomtrack.min.js:1
+[   49539ms] [LOG] Language selector monitoring started - will continue for 10 seconds @ https://cdn.phenompeople.com/CareerConnectResources/canvas/common/widgets/scripts/1791443188579_phw-language-selector-default-default-v1.umd.js:0
+[   59545ms] [LOG] Language selector monitoring stopped after 10 seconds @ https://cdn.phenompeople.com/CareerConnectResources/canvas/common/widgets/scripts/1791443188579_phw-language-selector-default-default-v1.umd.js:0

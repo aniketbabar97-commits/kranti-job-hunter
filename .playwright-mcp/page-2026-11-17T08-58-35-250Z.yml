@@ -1,0 +1,200 @@
+- generic [ref=f3e1]:
+  - banner [ref=f3e2]:
+    - link [ref=f3e5] [cursor=pointer]:
+      - /url: /list
+      - img "Platzhalter" [ref=f3e6]
+  - generic [ref=f3e9]:
+    - heading "Du suchst einen 'Great Place To Work'?" [level=4] [ref=f3e10]
+    - heading "Dann komm zu uns!" [level=1] [ref=f3e11]
+  - generic [ref=f3e12]:
+    - list [ref=f3e13]:
+      - listitem [ref=f3e14]:
+        - link "Jobsuche" [ref=f3e15] [cursor=pointer]:
+          - /url: /list?keywords=
+    - generic:
+      - generic [ref=f3e16]:
+        - text: Tätigkeitsgebiet
+        - generic [ref=f3e18]:
+          - listbox "Tätigkeitsgebiet" [ref=f3e19]:
+            - option "Consulting" [ref=f3e20]
+            - option "IT & Entwicklung" [ref=f3e21]
+            - option "Produktmanagement" [ref=f3e22]
+            - option "Vertrieb & Marketing" [ref=f3e23]
+            - option "Kaufmännischer Bereich" [ref=f3e24]
+          - paragraph [ref=f3e25]:
+            - generic [ref=f3e26]: Bitte wählen
+            - generic [ref=f3e27] [cursor=pointer]
+      - generic [ref=f3e30]:
+        - text: Karrierestufe
+        - generic [ref=f3e32]:
+          - listbox "Karrierestufe" [ref=f3e33]:
+            - option "Fach- und Führungskräfte" [ref=f3e34]
+            - option "Werkstudenten / Praktika / Abschlussarbeiten" [ref=f3e35]
+            - option "Ausbildung / Duales Studium" [ref=f3e36]
+            - option "Trainee" [ref=f3e37]
+          - paragraph [ref=f3e38]:
+            - generic [ref=f3e39]: Bitte wählen
+            - generic [ref=f3e40] [cursor=pointer]
+    - generic:
+      - generic [ref=f3e43]:
+        - text: Stichwort oder Jobtitel
+        - textbox "Stichwort oder Jobtitel" [ref=f3e45]
+      - generic [ref=f3e47]:
+        - text: Ort
+        - generic [ref=f3e49]:
+          - listbox "Ort" [ref=f3e50]:
+            - option "Essen (Nordrhein-Westfalen)" [ref=f3e51]
+            - option "Lauf an der Pegnitz (Bayern)" [ref=f3e52]
+            - option "München (Bayern)" [ref=f3e53]
+            - option "Münster (Nordrhein-Westfalen)" [ref=f3e54]
+            - option "Stuttgart (Baden-Württemberg)" [ref=f3e55]
+          - paragraph [ref=f3e56]:
+            - generic [ref=f3e57]: Bitte wählen
+            - generic [ref=f3e58] [cursor=pointer]
+      - link "Stellen suchen" [ref=f3e62] [cursor=pointer]:
+        - /url: javascript:void(0)
+  - generic [ref=f3e66]:
+    - generic:
+      - generic:
+        - heading "Die neuesten Stellenangebote für dich:" [level=1] [ref=f3e67]
+        - generic [ref=f3e68]:
+          - generic [ref=f3e69]:
+            - heading [level=3] [ref=f3e72]:
+              - link "Lead People Experience (m/w/d)" [ref=f3e73] [cursor=pointer]:
+                - /url: /detail/36251620-e19e-11f1-8e61-005056017160
+            - heading [level=3] [ref=f3e76]:
+              - link "Backend Developer (m/w/d) Service & Integration" [ref=f3e77] [cursor=pointer]:
+                - /url: /detail/fb46298e-dc0d-11f1-9cd4-005056017160
+            - heading [level=3] [ref=f3e80]:
+              - 'link "(Senior) IT Consultant (m/w/d) Schwerpunkt: Dokumentenmanagementsysteme" [ref=f3e81] [cursor=pointer]':
+                - /url: /detail/251976b2-ecbb-11ec-9c7a-005056a97e4b
+            - heading [level=3] [ref=f3e84]:
+              - link "Senior Enterprise Account Executive (m/w/d) - Neukundengeschäft ERP & Cloud" [ref=f3e85] [cursor=pointer]:
+                - /url: /detail/eb683883-c8a4-11f1-9cd4-005056017160
+            - heading [level=3] [ref=f3e88]:
+              - link "Senior Sales Manager (m/w/d) Neukundenvertrieb" [ref=f3e89] [cursor=pointer]:
+                - /url: /detail/297eaf0c-c09b-11f1-9115-005056017160
+            - heading [level=3] [ref=f3e92]:
+              - link "Senior Sales Consultant (m/w/d) E-Commerce - gevis COMMERCE | FORESIGHT" [ref=f3e93] [cursor=pointer]:
+                - /url: /detail/3abfa1ea-a12d-11f1-9115-005056017160
+            - heading [level=3] [ref=f3e96]:
+              - 'link "IT Consultant (m/w/d) Schwerpunkt: Finance" [ref=f3e97] [cursor=pointer]':
+                - /url: /detail/0d4a83c4-4d58-11ee-987f-005056a97e4b
+            - heading [level=3] [ref=f3e100]:
+              - link "Werkstudent (m/w/d) E-Learning" [ref=f3e101] [cursor=pointer]:
+                - /url: /detail/ef1e8343-3469-11ef-9cd0-005056a97e4b
+            - heading [level=3] [ref=f3e104]:
+              - 'link "Duales Studium der Wirtschaftsinformatik - Start: 01.08.2027" [ref=f3e105] [cursor=pointer]':
+                - /url: /detail/239090f8-4768-11f0-9a03-005056a97e4b
+            - heading [level=3] [ref=f3e108]:
+              - 'link "EDI Consultant (m/w/d) Schwerpunkt: Microsoft Dynamics Business Central" [ref=f3e109] [cursor=pointer]':
+                - /url: /detail/1ca12b99-8cc3-11f1-91b7-005056017160
+            - generic [ref=f3e111]:
+              - generic [ref=f3e112]: "1"
+              - link "2" [ref=f3e113] [cursor=pointer]:
+                - /url: /list?keywords=&page=2#navigation
+              - link "Vorwärts" [ref=f3e114] [cursor=pointer]:
+                - /url: /list?keywords=&page=2#navigation
+          - generic [ref=f3e115]:
+            - generic [ref=f3e116]:
+              - heading "Stellen weiter eingrenzen" [level=2] [ref=f3e117]
+              - generic [ref=f3e118]:
+                - generic [ref=f3e119]:
+                  - generic [ref=f3e120]: Vollzeit
+                  - generic [ref=f3e122]: Teilzeit
+                  - generic [ref=f3e124]: Home-Office flexibel
+                  - generic [ref=f3e126]: Home-Office 100%
+                - button "Aktualisieren" [ref=f3e128] [cursor=pointer]
+            - generic [ref=f3e129]:
+              - heading "GWS-Benefits" [level=2] [ref=f3e130]
+              - generic [ref=f3e131]:
+                - generic [ref=f3e132]:
+                  - group "1 / 2" [ref=f3e133]:
+                    - generic [ref=f3e134]:
+                      - generic [ref=f3e135]: Vielseitiges
+                      - generic [ref=f3e136]: Sportangebot
+                      - img "Vielseitiges Sportangebot" [ref=f3e138]
+                    - generic [ref=f3e139]:
+                      - generic [ref=f3e140]: Attraktive
+                      - generic [ref=f3e141]: Sonderleistungen
+                      - img "Attraktive Sonderleistungen" [ref=f3e143]
+                    - generic [ref=f3e144]:
+                      - generic [ref=f3e145]: Events und
+                      - generic [ref=f3e146]: Teamveranstaltungen
+                      - img "Events und Teamveranstaltungen" [ref=f3e148]
+                    - generic [ref=f3e149]:
+                      - generic [ref=f3e150]: Immer
+                      - generic [ref=f3e151]: Familienfreundlich
+                      - img "Immer Familienfreundlich" [ref=f3e153]
+                    - generic [ref=f3e154]:
+                      - generic [ref=f3e155]: Alles für die
+                      - generic [ref=f3e156]: Gesundheit
+                      - img "Alles für die Gesundheit" [ref=f3e158]
+                    - generic [ref=f3e159]:
+                      - generic [ref=f3e160]: Für den Fall der
+                      - generic [ref=f3e161]: Fälle
+                      - img "Für den Fall der Fälle" [ref=f3e163]
+                    - generic [ref=f3e164]:
+                      - generic [ref=f3e165]: Immer
+                      - generic [ref=f3e166]: Mobil
+                      - img "Immer Mobil" [ref=f3e168]
+                    - generic [ref=f3e169]:
+                      - generic [ref=f3e170]: Flexibles
+                      - generic [ref=f3e171]: Arbeiten
+                      - img "Flexibles Arbeiten" [ref=f3e173]
+                  - group "2 / 2" [ref=f3e174]:
+                    - generic [ref=f3e175]:
+                      - generic [ref=f3e176]: Bestens
+                      - generic [ref=f3e177]: Abgesichert
+                      - img "Bestens Abgesichert" [ref=f3e179]
+                    - generic [ref=f3e180]:
+                      - generic [ref=f3e181]: Bestens
+                      - generic [ref=f3e182]: Versorgt
+                      - img "Bestens Versorgt" [ref=f3e184]
+                    - generic [ref=f3e185]:
+                      - generic [ref=f3e186]: Besonderes
+                      - generic [ref=f3e187]: Miteinander
+                      - img "Besonderes Miteinander" [ref=f3e189]
+                    - generic [ref=f3e190]:
+                      - generic [ref=f3e191]: Transparenz und
+                      - generic [ref=f3e192]: Beteiligung
+                      - img "Transparenz und Beteiligung" [ref=f3e194]
+                    - generic [ref=f3e195]:
+                      - generic [ref=f3e196]: Top
+                      - generic [ref=f3e197]: Arbeitsumfeld
+                      - img "Top Arbeitsumfeld" [ref=f3e199]
+                - button "Previous slide" [ref=f3e200] [cursor=pointer]: 
+                - button "Next slide" [ref=f3e201] [cursor=pointer]: 
+  - generic [ref=f3e203]:
+    - heading "Fragen erwünscht!" [level=2] [ref=f3e204]
+    - img "Gruppenbild der Ansprechpartner" [ref=f3e206]
+    - generic [ref=f3e207]:
+      - paragraph [ref=f3e208]: Du hast Fragen oder wünschst dir weitere Informationen zu uns und deinen Möglichkeiten? Dann kontaktiere uns! Unser HR-Team steht dir gerne für weitere Auskünfte zur Verfügung.
+      - list [ref=f3e209]:
+        - listitem [ref=f3e210]:
+          - strong [ref=f3e211]: Kathrin Aulich
+          - text: "Tel.:"
+          - link "+49 251 7000-6554" [ref=f3e212] [cursor=pointer]:
+            - /url: tel:+4925170006554
+          - link "kathrin.aulich@gws.ms" [ref=f3e213] [cursor=pointer]:
+            - /url: mailto:kathrin.aulich@gws.ms
+        - listitem [ref=f3e214]:
+          - strong [ref=f3e215]: Matthias Reis
+          - text: "Tel.:"
+          - link "+49 251 7000-6531" [ref=f3e216] [cursor=pointer]:
+            - /url: tel:+4925170006531
+          - link "matthias.reis@gws.ms" [ref=f3e217] [cursor=pointer]:
+            - /url: mailto:matthias.reis@gws.ms
+  - contentinfo [ref=f3e218]:
+    - generic:
+      - list [ref=f3e219]:
+        - listitem [ref=f3e220]:
+          - link "Impressum" [ref=f3e221] [cursor=pointer]:
+            - /url: /imprint
+        - listitem [ref=f3e222]:
+          - link "Datenschutz" [ref=f3e223] [cursor=pointer]:
+            - /url: /privacy
+        - listitem [ref=f3e224]:
+          - link "Barrierefreiheitserklärung" [ref=f3e225] [cursor=pointer]:
+            - /url: /accessibility_declaration
+      - paragraph [ref=f3e226]: © Stellenbörse der GWS Gesellschaft für Warenwirtschafts-Systeme mbH

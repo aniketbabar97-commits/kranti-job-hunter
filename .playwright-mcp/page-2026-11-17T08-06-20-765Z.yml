@@ -1,0 +1,45 @@
+- generic [ref=f48e2]:
+  - navigation [ref=f48e3]:
+    - generic [ref=f48e4]:
+      - link "Indeed Home" [ref=f48e5] [cursor=pointer]:
+        - /url: https://www.indeed.com/
+        - img "Indeed logo" [ref=f48e6]
+      - list [ref=f48e7]:
+        - listitem [ref=f48e8]:
+          - link "Find jobs" [ref=f48e9] [cursor=pointer]:
+            - /url: https://www.indeed.com/
+        - listitem [ref=f48e10]:
+          - link "Company Reviews" [ref=f48e11] [cursor=pointer]:
+            - /url: https://www.indeed.com/companies
+        - listitem [ref=f48e12]:
+          - link "Find salaries" [ref=f48e13] [cursor=pointer]:
+            - /url: https://www.indeed.com/career/salaries
+    - list [ref=f48e15]:
+      - listitem [ref=f48e16]:
+        - link "Upload your resume" [ref=f48e17] [cursor=pointer]:
+          - /url: https://www.indeed.com/promo/resume
+      - listitem [ref=f48e18]:
+        - link "Sign in" [ref=f48e19] [cursor=pointer]:
+          - /url: https://secure.indeed.com/account/login?hl=en&continue=https%3A%2F%2Fwww.indeed.com
+      - listitem [ref=f48e20]:
+        - link "Employers / Post Job" [ref=f48e21] [cursor=pointer]:
+          - /url: https://www.indeed.com/hire?hl=en&ikw=gnav-header-hire&isid=employerlink
+  - main [ref=f48e22]:
+    - heading "Additional Verification Required" [level=1] [ref=f48e23]
+    - paragraph [ref=f48e24]: Your Ray ID for this request is a5bd3c460e5ad7f8
+    - generic:
+      - main:
+        - generic:
+          - heading [level=2]
+          - paragraph
+    - link "Return home →" [ref=f48e25] [cursor=pointer]:
+      - /url: https://www.indeed.com/
+      - text: Return home
+      - generic [ref=f48e26]: →
+    - paragraph [ref=f48e27]:
+      - link "Troubleshooting Cloudflare Errors" [ref=f48e28] [cursor=pointer]:
+        - /url: https://www.indeed.com/help/job-seekers/articles/33465379855501-cloudflare-errors-basic-troubleshooting?hl=en
+    - paragraph [ref=f48e29]:
+      - text: Need more help?
+      - link "Contact us" [ref=f48e30] [cursor=pointer]:
+        - /url: https://www.indeed.com/support/contact

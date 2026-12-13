@@ -1,0 +1,346 @@
+- generic [ref=f11e4]:
+  - banner [ref=f11e5]:
+    - generic:
+      - link "Zum Hauptinhalt":
+        - /url: "#skipContent"
+    - text: 
+    - navigation "Header" [ref=f11e6]:
+      - generic [ref=f11e8]:
+        - link [ref=f11e11] [cursor=pointer]:
+          - /url: https://www.orbis.de/
+          - img "ORBIS Group" [ref=f11e12]
+        - list [ref=f11e18]:
+          - listitem [ref=f11e19]:
+            - link "Unternehmen" [ref=f11e20] [cursor=pointer]:
+              - /url: https://www.orbis.de/unternehmen/
+          - listitem [ref=f11e21]:
+            - link "SAP by ORBIS" [ref=f11e22] [cursor=pointer]:
+              - /url: https://www.orbis.de/sap/
+          - listitem [ref=f11e23]:
+            - link "Microsoft by ORBIS" [ref=f11e24] [cursor=pointer]:
+              - /url: https://www.orbis.de/microsoft/
+          - listitem [ref=f11e25]:
+            - link "Karriere" [ref=f11e26] [cursor=pointer]:
+              - /url: https://www.orbis.de/karriere/
+      - generic [ref=f11e34]:
+        - generic:
+          - list:
+            - listitem
+  - main [ref=f11e36]:
+    - generic [ref=f11e37]:
+      - region "Zum Hauptinhalt"
+      - region "Karrierechancen:Konto anlegen" [ref=f11e40]:
+        - generic [ref=f11e42]:
+          - 'heading "Karrierechancen: Konto anlegen" [level=1] [ref=f11e44]'
+          - generic [ref=f11e47]:
+            - paragraph
+            - generic [ref=f11e48]:
+              - text: Bist Du bereits als Benutzer registriert?
+              - link "Bitte melde Dich hier an." [ref=f11e49] [cursor=pointer]:
+                - /url: /career?company=orbisag&site=&lang=de_DE&requestParams=5j3w8nUbvHLTg9LRB%2boCOIsSlG542m1R3UqCQRCd%2fElNKSXorleQ1Miki5LMEgqCqJsuvsb9Jt3Y%0d%0adj93xzSCnqgeInqCuuwFooveodWCPqmFXZZzzsycs%2fvwCWlnoXSFN1geslTlA3T9I4zSmben55WL%0d%0alyQk2rCgDIZtFGxsB3Lct%2bT6RoXjaHsHJqswyvqz6HeeIeUk09DC8vnhtKtC3SufsJW6t%2fX4evb%2b%0d%0asXq3nwAYR14%2bxwAMWaEkae6EwwHcQ%2fIbz16ZrquOqMtQEmiJbOCRwNIgkDPCVLWxvsmQd0ZIVM0o%0d%0aUrdxOn2JypHnffWxjEhJTXF%2bviUtCWZYFMZaUsjS6GDWS6FSa9Sr9Y1Grb5W8UrpOprJalSnjux%2f%0d%0a0zLCXEeof50kPGZsVzrsxW%2b5n2jaxbssTZKiTyLF1I4POXnFmUEhBa09hqL%2fiVFTkeVdS8gU%2fnUz%0d%0a%2fgKpIYmm&career_ns=job%5fapplication&career_job_req_id=2948&jobPipeline=Direct&clientId=jobs2web&navBarLevel=JOB%5fSEARCH&_s.crb=bB37BcShm0RGy021itVbuh1LQzu1h1Ut1%2fNhgaOk0ok%3d
+              - text: Bei den Anmeldedaten wird zwischen Groß- und Kleinschreibung unterschieden
+              - generic [ref=f11e50]: "*weist auf ein erforderliches Feld hin."
+            - paragraph
+            - generic "Erforderlich" [ref=f11e52]: "E-Mail-Adresse: *"
+            - 'textbox "E-Mail-Adresse: *" [ref=f11e53]': krantichavan198@gmail.com
+            - generic "Erforderlich" [ref=f11e54]: "E-Mail-Adresse erneut eingeben: *"
+            - 'textbox "E-Mail-Adresse erneut eingeben: *" [ref=f11e55]': krantichavan198@gmail.com
+            - generic "Erforderlich" [ref=f11e56]: "Wählen Sie ein Kennwort: *"
+            - generic [ref=f11e57]:
+              - 'textbox "Wählen Sie ein Kennwort: *" [ref=f11e58]': Kranti97h@
+              - button "Anzeigen" [ref=f11e59] [cursor=pointer]
+            - generic [ref=f11e112]:
+              - text: 
+              - generic [ref=f11e113]: Kennwort akzeptiert
+            - list [ref=f11e62]:
+              - listitem [ref=f11e63]: Das Kennwort muss mindestens 8 Zeichen enthalten.
+              - listitem [ref=f11e64]: Das Kennwort darf nicht mehr als 18 Zeichen enthalten.
+              - listitem [ref=f11e65]: Das Kennwort muss mindestens einen Großbuchstaben und einen Kleinbuchstaben enthalten.
+              - listitem [ref=f11e66]: Das Kennwort muss mindestens eine Ziffer oder ein Satzzeichen enthalten.
+              - listitem [ref=f11e67]: Das Kennwort darf keine Leerzeichen oder Unicode-Zeichen enthalten.
+            - generic "Erforderlich" [ref=f11e68]: "Kennwort erneut eingeben: *"
+            - generic [ref=f11e69]:
+              - 'textbox "Kennwort erneut eingeben: *" [ref=f11e70]': Kranti97h@
+              - button "Anzeigen" [ref=f11e71] [cursor=pointer]
+            - generic [ref=f11e114]:
+              - generic [ref=f11e115]: 
+              - generic [ref=f11e116]: Kennwort stimmt überein
+            - generic "Erforderlich" [ref=f11e72]: "Vorname: *"
+            - 'textbox "Vorname: *" [ref=f11e73]': Kranti
+            - generic "Erforderlich" [ref=f11e74]: "Nachname: *"
+            - 'textbox "Nachname: *" [ref=f11e75]': Chavan
+            - generic "Erforderlich" [ref=f11e77]: Land/Region des Wohnorts:*
+            - combobox "Land/Region des Wohnorts" [ref=f11e80]:
+              - option "- Bitte auswählen -"
+              - option "Afghanistan"
+              - option "Ägypten"
+              - option "Åland-Inseln"
+              - option "Albanien"
+              - option "Algerien"
+              - option "Amerikanisch-Ozeanien"
+              - option "Amerikanisch-Samoa"
+              - option "Andorra"
+              - option "Angola"
+              - option "Anguilla"
+              - option "Antarktis"
+              - option "Antigua und Barbuda"
+              - option "Äquatorialguinea"
+              - option "Argentinien"
+              - option "Armenien"
+              - option "Aruba"
+              - option "Aserbaidschan"
+              - option "Äthiopien"
+              - option "Australien"
+              - option "Bahamas"
+              - option "Bahrain"
+              - option "Bangladesch"
+              - option "Barbados"
+              - option "Belarus"
+              - option "Belgien"
+              - option "Belize"
+              - option "Benin"
+              - option "Bermuda"
+              - option "Bhutan"
+              - option "Bolivien, Plurinationaler Staat"
+              - option "Bosnien-Herzegowina"
+              - option "Botswana"
+              - option "Bouvetinsel"
+              - option "Brasilien"
+              - option "Britisches Territorium im Indischen Ozean"
+              - option "Brunei"
+              - option "Bulgarien"
+              - option "Burkina Faso"
+              - option "Burundi"
+              - option "Chile"
+              - option "China"
+              - option "Cookinseln"
+              - option "Costa Rica"
+              - option "Côte d'Ivoire"
+              - option "Dänemark"
+              - option "Deutschland" [selected]
+              - option "Dominica"
+              - option "Dominikanische Republik"
+              - option "Dschibuti"
+              - option "Ecuador"
+              - option "El Salvador"
+              - option "Eritrea"
+              - option "Estland"
+              - option "Eswatini"
+              - option "Falklandinseln (Malwinen)"
+              - option "Färöerinseln"
+              - option "Fidschi"
+              - option "Finnland"
+              - option "Frankreich"
+              - option "Französische Süd- und Antarktisgebiete"
+              - option "Französisch-Guyana"
+              - option "Französisch-Polynesien"
+              - option "Gabun"
+              - option "Gambia"
+              - option "Georgia"
+              - option "Ghana"
+              - option "Gibraltar"
+              - option "Grenada"
+              - option "Griechenland"
+              - option "Grönland"
+              - option "Großbritannien"
+              - option "Guadeloupe"
+              - option "Guam"
+              - option "Guatemala"
+              - option "Guernsey"
+              - option "Guinea"
+              - option "Guinea-Bissau"
+              - option "Guyana"
+              - option "Haiti"
+              - option "Heard und McDonaldinseln"
+              - option "Heiliger Stuhl (Staat der Vatikanstadt)"
+              - option "Honduras"
+              - option "Hongkong"
+              - option "Indien"
+              - option "Indonesien"
+              - option "Irak"
+              - option "Iran, Islamische Republik"
+              - option "Irland"
+              - option "Island"
+              - option "Isle of Man"
+              - option "Israel"
+              - option "Italien"
+              - option "Jamaika"
+              - option "Japan"
+              - option "Jemen"
+              - option "Jersey"
+              - option "Jordanien"
+              - option "Jungferninseln, Britisch"
+              - option "Jungferninseln, USA"
+              - option "Kaimaninseln"
+              - option "Kambodscha (Kampuchea)"
+              - option "Kamerun"
+              - option "Kanada"
+              - option "Kapverden"
+              - option "Kasachstan"
+              - option "Kenia"
+              - option "Kirgisistan"
+              - option "Kiribati"
+              - option "Kokosinseln"
+              - option "Kolumbien"
+              - option "Komoren"
+              - option "Kongo, Demokratische Republik"
+              - option "Korea, Demokratische Volksrepublik"
+              - option "Korea, Republik"
+              - option "Kroatien"
+              - option "Kuba"
+              - option "Kuwait"
+              - option "Laos, Demokratische Volksrepublik"
+              - option "Lesotho"
+              - option "Lettland"
+              - option "Libanon"
+              - option "Liberia"
+              - option "Libyen"
+              - option "Liechtenstein"
+              - option "Litauen"
+              - option "Luxemburg"
+              - option "Macau"
+              - option "Madagaskar"
+              - option "Malawi"
+              - option "Malaysia"
+              - option "Malediven"
+              - option "Mali"
+              - option "Malta"
+              - option "Marokko"
+              - option "Marshallinseln"
+              - option "Martinique"
+              - option "Mauretanien"
+              - option "Mauritius"
+              - option "Mayotte"
+              - option "Mexiko"
+              - option "Mikronesien, Föderierte Staaten von"
+              - option "Moldawien, Republik"
+              - option "Monaco"
+              - option "Mongolei"
+              - option "Montenegro"
+              - option "Montserrat"
+              - option "Mosambik"
+              - option "Myanmar"
+              - option "Namibia"
+              - option "Nauru"
+              - option "Nepal"
+              - option "Neukaledonien"
+              - option "Neuseeland"
+              - option "Nicaragua"
+              - option "Niederlande"
+              - option "Niederländische Antillen"
+              - option "Niger"
+              - option "Nigeria"
+              - option "Niue"
+              - option "Nördliche Marianen"
+              - option "Norfolkinsel"
+              - option "Norwegen"
+              - option "Oman"
+              - option "Österreich"
+              - option "Osttimor"
+              - option "Pakistan"
+              - option "Palästina"
+              - option "Palau"
+              - option "Panama"
+              - option "Papua Neuguinea"
+              - option "Paraguay"
+              - option "Peru"
+              - option "Philippinen"
+              - option "Pitcairn"
+              - option "Polen"
+              - option "Portugal"
+              - option "Puerto Rico"
+              - option "Qatar"
+              - option "Republik Kongo"
+              - option "Réunion"
+              - option "Ruanda"
+              - option "Rumänien"
+              - option "Russische Föderation"
+              - option "Saint Barthélemy"
+              - option "Saint Helena"
+              - option "Saint-Martin"
+              - option "Saint Pierre und Miquelon"
+              - option "Salomonen"
+              - option "Sambia"
+              - option "Samoa"
+              - option "San Marino"
+              - option "Sao Tome und Principe"
+              - option "Saudi-Arabien"
+              - option "Schweden"
+              - option "Schweiz"
+              - option "Senegal"
+              - option "Serbien"
+              - option "Seychellen"
+              - option "Sierra Leone"
+              - option "Simbabwe"
+              - option "Singapur"
+              - option "Slowakei"
+              - option "Slowenien"
+              - option "Somalia"
+              - option "Spanien"
+              - option "Sri Lanka"
+              - option "St. Kitts und Nevis"
+              - option "St. Lucia"
+              - option "St. Vincent und die Grenadinen"
+              - option "Südafrika"
+              - option "Sudan"
+              - option "Südgeorgien und die Südlichen Sandwichinseln"
+              - option "Suriname"
+              - option "Svalbard und Jan Mayen"
+              - option "Syrien, Arabische Republik"
+              - option "Tadschikistan"
+              - option "Taiwan"
+              - option "Tansania, Vereinigte Republik"
+              - option "Thailand"
+              - option "Togo"
+              - option "Tokelau"
+              - option "Tonga"
+              - option "Trinidad und Tobago"
+              - option "Tschad"
+              - option "Tschechische Republik"
+              - option "Tunesien"
+              - option "Turkmenistan"
+              - option "Turks- und Caicosinseln"
+              - option "Tuvalu"
+              - option "Uganda"
+              - option "Ukraine"
+              - option "Ungarn"
+              - option "Uruguay"
+              - option "USA"
+              - option "Usbekistan"
+              - option "Vanuatu"
+              - option "Venezuela, Bolivarische Republik"
+              - option "Vereinigte Arabische Emirate"
+              - option "Vietnam"
+              - option "Wallis und Futuna"
+              - option "Weihnachtsinsel"
+              - option "Westsahara"
+              - option "Zentralafrikanische Republik"
+              - option "Zypern"
+            - generic [ref=f11e81]: Eigenes Profil sichtbar machen für:*
+            - radiogroup "Eigenes Profil sichtbar machen für:*" [ref=f11e82]:
+              - generic [ref=f11e83]:
+                - radio "Alle Recruiter der ORBIS (Weiterleitung auf andere passende Stellen möglich)." [checked] [ref=f11e85]
+                - generic [ref=f11e86]: Alle Recruiter der ORBIS (Weiterleitung auf andere passende Stellen möglich).
+              - generic [ref=f11e87]:
+                - radio "Nur Recruiter, der entsprechenden Stelle (Weiterleitung auf andere passende Stellen nicht möglich)." [ref=f11e89]
+                - generic [ref=f11e90]: Nur Recruiter, der entsprechenden Stelle (Weiterleitung auf andere passende Stellen nicht möglich).
+            - text: "Benachrichtigung:"
+            - generic [ref=f11e92]:
+              - checkbox "Benachrichtigung:" [active] [ref=f11e93]
+              - generic [ref=f11e94]: Benachrichtigungen über neue Stellenausschreibungen erhalten
+            - generic "Erforderlich" [ref=f11e95]: Ich bin kein Roboter:*
+            - generic "Ich bin kein Roboter:" [ref=f11e97]:
+              - iframe [ref=f11e100]:
+                - generic [ref=f12e2]:
+                  - generic [ref=f12e3]:
+                    - checkbox "Ich bin kein Roboter." [ref=f12e7]
+                    - generic [aria-hidden] [ref=f12e11]: Ich bin kein Roboter.
+                  - generic [ref=f12e12]: reCAPTCHA
+            - generic [ref=f11e101]: Nutzungsbedingungen:*
+            - button "Nutzungsbedingungen Lies und akzeptiere die Datenschutzerklärung. Erforderlich" [ref=f11e103] [cursor=pointer]: Lies und akzeptiere die Datenschutzerklärung.
+            - button "Konto anlegen" [ref=f11e108] [cursor=pointer]
+  - contentinfo [ref=f11e109]:
+    - generic [ref=f11e110]:
+      - generic:
+        - generic:
+          - list

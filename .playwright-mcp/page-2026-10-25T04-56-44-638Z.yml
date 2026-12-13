@@ -1,0 +1,112 @@
+- generic [active] [ref=f91e1]:
+  - generic [ref=f91e2]:
+    - region "Manager für Cookie-Einwilligungen" [ref=f91e3]:
+      - generic [ref=f91e4]:
+        - paragraph [ref=f91e5]: Wir verwenden Cookies, um Ihnen die bestmögliche Erfahrung mit der Website bieten zu können. Ihre Cookie-Einstellungen werden im lokalen Speicher Ihres Browsers gespeichert. Dazu gehören Cookies, die für die Website technisch notwendig sind. Darüber hinaus können Sie frei entscheiden, ob Sie Cookies akzeptieren, und dies jederzeit ändern. Sie können auch Cookies zur Verbesserung der Website-Leistung sowie Cookies zum Anzeigen von Inhalten, die auf Ihre Interessen zugeschnitten sind, ablehnen. Wenn Sie nicht alle Cookies akzeptieren, kann dies Auswirkungen auf Ihre Erfahrung auf der Site und die von uns angebotenen Services haben.
+        - button "Cookie-Einstellungen ändern" [ref=f91e6] [cursor=pointer]
+        - button "Alle Cookies akzeptieren" [ref=f91e8] [cursor=pointer]
+    - banner [ref=f91e9]:
+      - generic:
+        - link "Zum Hauptinhalt":
+          - /url: "#content"
+      - navigation "Header" [ref=f91e10]:
+        - list [ref=f91e18]:
+          - listitem [ref=f91e19]:
+            - button "Sprache" [ref=f91e20] [cursor=pointer]
+          - listitem [ref=f91e22]:
+            - link "Profil anzeigen" [ref=f91e24] [cursor=pointer]:
+              - /url: "#"
+        - link [ref=f91e33] [cursor=pointer]:
+          - /url: https://jobs.valantic.com
+    - main [ref=f91e38]:
+      - generic [ref=f91e39]:
+        - generic [ref=f91e40]:
+          - search [ref=f91e42]:
+            - generic [ref=f91e44]:
+              - generic [ref=f91e47]:
+                - generic [aria-hidden] [ref=f91e48]: Nach Stichwort suchen
+                - textbox "Nach Stichwort suchen" [ref=f91e49]
+              - generic [ref=f91e52]:
+                - button "Stellen suchen" [ref=f91e54] [cursor=pointer]
+                - button "Löschen" [ref=f91e56] [cursor=pointer]
+          - generic [ref=f91e61]:
+            - text: 
+            - generic [ref=f91e62]:
+              - generic [aria-hidden] [ref=f91e63]: "Wählen Sie aus, wie oft (in Tagen) Sie eine Benachrichtigung erhalten möchten:"
+              - spinbutton "Wählen Sie aus, wie oft (in Tagen) Sie eine Benachrichtigung erhalten möchten:" [ref=f91e64]: "7"
+            - button "Benachrichtigung erstellen" [ref=f91e66] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f91e67]: ✉
+              - text: Benachrichtigung erstellen
+        - generic [ref=f91e68]:
+          - generic [ref=f91e69]:
+            - heading "Initiativbewerbung" [level=1] [ref=f91e70]
+            - link "Hier anmelden »" [ref=f91e72] [cursor=pointer]:
+              - /url: /talentcommunity/apply/956111855/?locale=de_DE
+          - paragraph [ref=f91e73]:
+            - strong [ref=f91e74]: "Datum:"
+            - text: 01.10.2026
+          - paragraph [ref=f91e75]:
+            - strong [ref=f91e76]: "Standort:"
+            - text: München, DE
+          - paragraph [ref=f91e77]:
+            - strong [ref=f91e78]: "Unternehmen:"
+            - text: valantic GmbH
+          - generic [ref=f91e79]:
+            - generic [ref=f91e81]:
+              - generic [ref=f91e82]:
+                - heading "Dein Wirkungsfeld" [level=2] [ref=f91e84]
+                - paragraph [ref=f91e86]: Der Tätigkeitsbereich, der dich interessiert ist nicht bei den ausgeschriebenen Stellen zu finden? Dann bist du hier richtig. Du kannst dich bei uns jederzeit initiativ für deinen gewünschten Arbeitsbereich bewerben. Dein tatsächliches Wirkungsfeld stimmen wir dann in einem gemeinsamen Gespräch mit dir ab.
+              - generic [ref=f91e87]:
+                - heading "Was Dich auszeichnet" [level=2] [ref=f91e89]
+                - generic [ref=f91e90]:
+                  - paragraph [ref=f91e91]: Genauso wie dein tatsächliches Wirkungsfeld sind auch unsere Anforderungen an deine Voraussetzungen abhängig von deinem gewünschten Tätigkeitsbereich. Grundsätzlich sollten dich aber mindestens folgende Aspekte auszeichnen
+                  - list [ref=f91e92]:
+                    - listitem [ref=f91e93]: Leidenschaft bei dem, was du tust
+                    - listitem [ref=f91e94]: Hohes Maß an Qualitätsbewusstsein, Engagement und Lernbereitschaft
+                    - listitem [ref=f91e95]: Spaß an Teamarbeit
+                    - listitem [ref=f91e96]: Sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift
+              - generic [ref=f91e97]:
+                - heading "Darauf kannst Du Dich freuen" [level=2] [ref=f91e99]
+                - list [ref=f91e101]:
+                  - listitem [ref=f91e102]: Ein professionelles Umfeld mit herausfordernden Digitalen Projekten bei namhaften Kunden und Hidden Champions
+                  - listitem [ref=f91e103]: Ein leidenschaftliches Team mit Can-Do Attitude, das dich mit offenen Armen empfängt
+                  - listitem [ref=f91e104]: Eine moderne Arbeitsumgebung mit Wohlfühlfaktor
+                  - listitem [ref=f91e105]: Weiterentwicklungsmöglichkeiten, die zu dir passen
+                  - listitem [ref=f91e106]: Flexible Arbeitszeiten, attraktive Benefits und natürlich jede Menge Spaß
+            - paragraph
+          - link "Hier anmelden »" [ref=f91e108] [cursor=pointer]:
+            - /url: /talentcommunity/apply/956111855/?locale=de_DE
+    - contentinfo [ref=f91e110]:
+      - generic [ref=f91e113]:
+        - list [ref=f91e114]:
+          - listitem [ref=f91e115]:
+            - link "Datenschutzerklärung für Bewerber" [ref=f91e116] [cursor=pointer]:
+              - /url: /content/Datenschutz/?locale=de_DE
+          - listitem [ref=f91e117]:
+            - link "Impressum" [ref=f91e118] [cursor=pointer]:
+              - /url: /content/Impressum/?locale=de_DE
+          - listitem [ref=f91e119]:
+            - link "valantic" [ref=f91e120] [cursor=pointer]:
+              - /url: https://www.valantic.com/de/
+        - list [ref=f91e122]:
+          - listitem [ref=f91e123]:
+            - link "Besuchen Sie unsere Facebook-Seite" [ref=f91e124] [cursor=pointer]:
+              - /url: https://www.facebook.com/valanticworld
+              - generic [ref=f91e125]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f91e128]:
+            - link "Folgen Sie uns auf Instagram" [ref=f91e129] [cursor=pointer]:
+              - /url: https://www.instagram.com/valanticworld/
+              - generic [ref=f91e130]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f91e134]:
+            - link "Folgen Sie uns auf LinkedIn" [ref=f91e135] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/valantic/
+              - generic [ref=f91e136]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f91e139]:
+            - link "Folgen Sie uns auf X" [ref=f91e140] [cursor=pointer]:
+              - /url: https://twitter.com/valantic_Com
+              - generic [ref=f91e141]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f91e144]:
+            - link "Besuchen Sie unseren YouTube-Kanal" [ref=f91e145] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCd_DkfDbl8MeM1eO72z-ILg
+              - generic [ref=f91e146]: Wird auf einer neuen Registerkarte geöffnet.
+  - generic: Ja Nein   Ja Nein

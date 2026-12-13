@@ -1,0 +1,274 @@
+- generic [ref=f126e2]:
+  - banner:
+    - generic [ref=f126e3]:
+      - list [ref=f126e5]:
+        - listitem [ref=f126e6]:
+          - link "Direkt zum Inhalt" [ref=f126e7] [cursor=pointer]:
+            - /url: "#content"
+        - listitem [ref=f126e8]:
+          - link "Weiter zur Suche" [ref=f126e9] [cursor=pointer]:
+            - /url: "#suche-global-popover-searchbox-input"
+      - generic [ref=f126e15]:
+        - link "Zur Startseite von Thalia" [ref=f126e18] [cursor=pointer]:
+          - /url: https://www.thalia.de/
+        - search [ref=f126e23]:
+          - generic [ref=f126e24]: Nach Titel, Autor, Stichwort oder ISBN suchen
+          - searchbox "Nach Titel, Autor, Stichwort oder ISBN suchen" [ref=f126e25]
+          - button "Suche abschicken" [ref=f126e27] [cursor=pointer]
+        - generic [ref=f126e30]:
+          - link "Vor Ort" [ref=f126e33] [cursor=pointer]:
+            - /url: /buchhandlung/uebersichtsseite
+          - link "Mein Konto" [ref=f126e36] [cursor=pointer]:
+            - /url: /shop/home/kunde/
+          - 'link "Merkzettel: 0 Artikel" [ref=f126e39] [cursor=pointer]':
+            - /url: /shop/home/merkliste/
+            - generic [ref=f126e40]: Merkzettel
+            - text: "0"
+          - 'link "Warenkorb: 0 Artikel" [ref=f126e42] [cursor=pointer]':
+            - /url: /warenkorb/anzeigen
+            - generic [ref=f126e43]: Warenkorb
+            - text: "0"
+        - navigation "Main" [ref=f126e47]:
+          - menubar [ref=f126e48]:
+            - menuitem "Weihnachten" [ref=f126e49] [cursor=pointer]
+            - menuitem "Bücher" [ref=f126e50] [cursor=pointer]
+            - menuitem "Englische Bücher" [ref=f126e51] [cursor=pointer]
+            - menuitem "Kalender" [ref=f126e52] [cursor=pointer]
+            - menuitem "Gebrauchte Bücher" [ref=f126e53] [cursor=pointer]
+            - menuitem "eBooks" [ref=f126e54] [cursor=pointer]
+            - menuitem "tolino" [ref=f126e55] [cursor=pointer]
+            - menuitem "Hörbücher" [ref=f126e56] [cursor=pointer]
+            - menuitem "Spielzeug" [ref=f126e57] [cursor=pointer]
+            - menuitem "Schreibwaren" [ref=f126e58] [cursor=pointer]
+            - menuitem "SALE" [ref=f126e59] [cursor=pointer]
+            - menuitem "Geschenke" [ref=f126e60] [cursor=pointer]
+            - menuitem "Club" [ref=f126e61] [cursor=pointer]
+            - menuitem "Gutschein" [ref=f126e62] [cursor=pointer]
+            - menuitem "Unterhaltung" [ref=f126e63] [cursor=pointer]
+            - menuitem "Inspiration" [ref=f126e64] [cursor=pointer]
+          - list:
+            - listitem
+            - listitem:
+              - button [aria-hidden] [ref=f126e65] [cursor=pointer]: Weiter
+  - main [ref=f126e67]:
+    - generic [ref=f126e71]:
+      - heading "Da ist etwas schief gelaufen." [level=2] [ref=f126e72]
+      - paragraph [ref=f126e73]
+      - paragraph [ref=f126e74]: Die von Ihnen besuchte Seite konnte leider nicht gefunden werden. Aber entdecken Sie viele weitere tolle Produkte in unserem Sortiment.
+  - contentinfo [ref=f126e79]:
+    - generic [ref=f126e84]:
+      - generic [ref=f126e85]: Begeistert schon über 2,5 Mio. Mal
+      - paragraph [ref=f126e86]: Immer ein Kapitel voraus – mit dem Thalia Newsletter
+      - generic [ref=f126e87]: Jetzt anmelden und 10% Willkommensgutschein sichern! Freuen Sie sich auf exklusive Angebote, besondere Events und aktuelle Neuheiten – der Rabatt gilt bei Ihrer ersten Anmeldung (ausgenommen preisgebundene Artikel).
+      - button "Rechtliche Hinweise" [ref=f126e89] [cursor=pointer]
+      - generic [ref=f126e91]:
+        - generic [ref=f126e92]: E-Mail-Adresse
+        - generic [ref=f126e93]:
+          - textbox "E-Mail-Adresse" [ref=f126e94]:
+            - /placeholder: E-Mail-Adresse eingeben
+          - button "Anmelden und sparen" [ref=f126e95] [cursor=pointer]
+      - alert
+      - alert [ref=f126e96]
+    - generic [ref=f126e98]:
+      - paragraph [ref=f126e99]: Haben Sie Fragen?
+      - list [ref=f126e100]:
+        - listitem [ref=f126e101]: Wir sind 24 Stunden für Sie da.
+      - list [ref=f126e102]:
+        - listitem [ref=f126e103]:
+          - link "Allgemeine Anfragen +49 (0) 251 / 5 30 93 30" [ref=f126e105] [cursor=pointer]:
+            - /url: tel:+492515309330
+            - generic [ref=f126e106]: Allgemeine Anfragen
+            - generic [ref=f126e107]: +49 (0) 251 / 5 30 93 30
+        - listitem [ref=f126e108]:
+          - 'link "eBook & eReader: Mo-Fr 9-18, Sa 9:30-18 Uhr +49 (0) 251 / 5 30 94 44" [ref=f126e110] [cursor=pointer]':
+            - /url: tel:+492515309444
+            - generic [ref=f126e111]: "eBook & eReader: Mo-Fr 9-18, Sa 9:30-18 Uhr"
+            - generic [ref=f126e112]: +49 (0) 251 / 5 30 94 44
+        - listitem [ref=f126e113]:
+          - link "Kontakt per E-Mail info@thalia.de" [ref=f126e115] [cursor=pointer]:
+            - /url: mailto:info@thalia.de
+            - generic [ref=f126e116]: Kontakt per E-Mail
+            - generic [ref=f126e117]: info@thalia.de
+        - listitem [ref=f126e118]:
+          - button "Anfragen per Chat Service Chat starten" [ref=f126e120] [cursor=pointer]:
+            - generic [ref=f126e121]: Anfragen per Chat
+            - generic [ref=f126e122]: Service Chat starten
+      - link "Vertrag widerrufen" [ref=f126e124] [cursor=pointer]:
+        - /url: /widerruf
+    - generic [ref=f126e127]:
+      - group [ref=f126e128]:
+        - generic "Über uns" [ref=f126e129]
+        - list [ref=f126e130]:
+          - listitem [ref=f126e131]:
+            - link "Thalia als Unternehmen" [ref=f126e132] [cursor=pointer]:
+              - /url: https://unternehmen.thalia.de/
+          - listitem [ref=f126e133]:
+            - link "Karriere bei Thalia" [ref=f126e134] [cursor=pointer]:
+              - /url: https://jobs.thalia.de?utm_source=online+shop&utm_medium=link&utm_campaign=karriere+footer
+          - listitem [ref=f126e135]:
+            - link "Presse" [ref=f126e136] [cursor=pointer]:
+              - /url: https://unternehmen.thalia.de/newsroom/
+          - listitem [ref=f126e137]:
+            - link "Fachinformationen" [ref=f126e138] [cursor=pointer]:
+              - /url: https://www.lehmanns.de/page/fachbuchkompetenz?p=thalia2
+          - listitem [ref=f126e139]:
+            - link "Standorte" [ref=f126e140] [cursor=pointer]:
+              - /url: /buchhandlung/uebersichtsseite
+          - listitem [ref=f126e141]:
+            - link "Verantwortung" [ref=f126e142] [cursor=pointer]:
+              - /url: https://unternehmen.thalia.de/bildung-kultur/
+          - listitem [ref=f126e143]:
+            - link "Barrierefreiheit" [ref=f126e144] [cursor=pointer]:
+              - /url: /hilfe/barrierefreiheit/izb
+          - listitem [ref=f126e145]:
+            - link "Impressum" [ref=f126e146] [cursor=pointer]:
+              - /url: /hilfe/rechtliches/impressum
+          - listitem [ref=f126e147]:
+            - link "AGB" [ref=f126e148] [cursor=pointer]:
+              - /url: /hilfe/rechtliches/agb
+          - listitem [ref=f126e149]:
+            - link "Osiander als Unternehmen" [ref=f126e150] [cursor=pointer]:
+              - /url: /unternehmen/osiander
+          - listitem [ref=f126e151]:
+            - link "Karriere bei Osiander" [ref=f126e152] [cursor=pointer]:
+              - /url: /unternehmen/osiander/karriere
+      - group [ref=f126e153]:
+        - generic "Service" [ref=f126e154]
+        - list [ref=f126e155]:
+          - listitem [ref=f126e156]:
+            - link "Hilfe" [ref=f126e157] [cursor=pointer]:
+              - /url: /hilfe/navigation
+          - listitem [ref=f126e158]:
+            - link "Kontakt" [ref=f126e159] [cursor=pointer]:
+              - /url: /kontakt/uebersicht
+          - listitem [ref=f126e160]:
+            - link "Batterienrücknahme" [ref=f126e161] [cursor=pointer]:
+              - /url: /hilfe/sicherheit-umwelt/umwelt-entsorgung
+          - listitem [ref=f126e162]:
+            - link "Rücksendungen" [ref=f126e163] [cursor=pointer]:
+              - /url: /hilfe/kaufprozess/warenrueckgabe
+          - listitem [ref=f126e164]:
+            - link "Service für Schulen" [ref=f126e165] [cursor=pointer]:
+              - /url: /vorteile/schule-bestellen/ausschreibungen
+          - listitem [ref=f126e166]:
+            - link "Service für Bibliotheken" [ref=f126e167] [cursor=pointer]:
+              - /url: https://lehmannsbib.de
+          - listitem [ref=f126e168]:
+            - link "Service für Bibliotheken Osiander" [ref=f126e169] [cursor=pointer]:
+              - /url: /vorteile/b2b/#bibliotheken
+          - listitem [ref=f126e170]:
+            - link "Service für Unternehmen" [ref=f126e171] [cursor=pointer]:
+              - /url: https://lehmannspro.de/unternehmen/
+          - listitem [ref=f126e172]:
+            - link "Service für Geschäftskunden Osiander" [ref=f126e173] [cursor=pointer]:
+              - /url: /vorteile/b2b
+          - listitem [ref=f126e174]:
+            - link "Service für öffentliche Verwaltung" [ref=f126e175] [cursor=pointer]:
+              - /url: https://lehmannspro.de/oeffentliche-hand/
+          - listitem [ref=f126e176]:
+            - link "Service für Kliniken" [ref=f126e177] [cursor=pointer]:
+              - /url: https://lehmannspro.de/kliniken/
+      - group [ref=f126e178]:
+        - generic "Rund um den Einkauf" [ref=f126e179]
+        - list [ref=f126e180]:
+          - listitem [ref=f126e181]:
+            - link "Fragen zur Bestellung" [ref=f126e182] [cursor=pointer]:
+              - /url: /hilfe/kaufprozess/bestellen-gastbestellung
+          - listitem [ref=f126e183]:
+            - link "Kaufen und Bezahlen" [ref=f126e184] [cursor=pointer]:
+              - /url: /hilfe/kaufprozess/kaufen-bezahlen
+          - listitem [ref=f126e185]:
+            - link "Versand und Lieferung" [ref=f126e186] [cursor=pointer]:
+              - /url: /hilfe/kaufprozess/versand-lieferung
+          - listitem [ref=f126e187]:
+            - link "Online-Gutscheine" [ref=f126e188] [cursor=pointer]:
+              - /url: /hilfe/kaufprozess/geschenkkarte-gutscheine#gutschein
+          - listitem [ref=f126e189]:
+            - link "Download-Code einlösen" [ref=f126e190] [cursor=pointer]:
+              - /url: https://www.thalia.de/downloadcode
+          - listitem [ref=f126e191]:
+            - link "Service" [ref=f126e192] [cursor=pointer]:
+              - /url: /vorteile/services
+          - listitem [ref=f126e193]:
+            - link "Verträge kündigen" [ref=f126e194] [cursor=pointer]:
+              - /url: https://www.thalia.de/aboverwalten/kuendigungs-anfrage
+          - listitem [ref=f126e195]:
+            - link "Datenschutzerklärung" [ref=f126e196] [cursor=pointer]:
+              - /url: /hilfe/rechtliches/datenschutz
+          - listitem [ref=f126e197]:
+            - link "Informationen zum Data Act" [ref=f126e198] [cursor=pointer]:
+              - /url: /hilfe/rechtliches/data-act
+      - group [ref=f126e199]:
+        - generic "Ihre Vorteile" [ref=f126e200]
+        - list [ref=f126e201]:
+          - listitem [ref=f126e202]:
+            - link "Thalia App" [ref=f126e203] [cursor=pointer]:
+              - /url: /vorteile/thalia-app
+          - listitem [ref=f126e204]:
+            - link "Thalia – Lesen & Hören App" [ref=f126e205] [cursor=pointer]:
+              - /url: /vorteile/thalia-lesen-und-hoeren-app
+          - listitem [ref=f126e206]:
+            - link "Lieblingsbuchhändler*innen" [ref=f126e207] [cursor=pointer]:
+              - /url: /vorteile/lieblingsbuchhaendler
+          - listitem [ref=f126e208]:
+            - link "story.one-Autor*in werden" [ref=f126e209] [cursor=pointer]:
+              - /url: /vorteile/story-one
+          - listitem [ref=f126e210]:
+            - link "Geschenkkarte" [ref=f126e211] [cursor=pointer]:
+              - /url: /geschenkkarte/
+          - listitem [ref=f126e212]:
+            - link "Geschenkkarte für Unternehmen" [ref=f126e213] [cursor=pointer]:
+              - /url: /vorteile/b2b-gk
+          - listitem [ref=f126e214]:
+            - link "Partnerprogramm (Affiliate)" [ref=f126e215] [cursor=pointer]:
+              - /url: /vorteile/partnerprogramm
+          - listitem [ref=f126e216]:
+            - link "Digitale Welt" [ref=f126e217] [cursor=pointer]:
+              - /url: /themenwelten/digitale-welt
+          - listitem [ref=f126e218]:
+            - link "Veranstaltungen" [ref=f126e219] [cursor=pointer]:
+              - /url: /veranstaltung/veranstaltungskalender?monat=alle&stadt=alle
+          - listitem [ref=f126e220]:
+            - link "KultClub" [ref=f126e221] [cursor=pointer]:
+              - /url: /vorteile/club/club-aktion
+    - generic [ref=f126e223]:
+      - link "VISA" [ref=f126e224] [cursor=pointer]:
+        - /url: /hilfe/kaufprozess/kaufen-bezahlen#kreditkarte
+      - link "Mastercard" [ref=f126e225] [cursor=pointer]:
+        - /url: /hilfe/kaufprozess/kaufen-bezahlen#kreditkarte
+      - link "SEPA Lastschrift" [ref=f126e226] [cursor=pointer]:
+        - /url: /hilfe/kaufprozess/kaufen-bezahlen#bankeinzug
+      - link "Google Pay" [ref=f126e227] [cursor=pointer]:
+        - /url: /hilfe/kaufprozess/kaufen-bezahlen#google-pay
+      - link "Apple Pay" [ref=f126e228] [cursor=pointer]:
+        - /url: /hilfe/kaufprozess/kaufen-bezahlen#apple-pay
+      - link "PayPal" [ref=f126e229] [cursor=pointer]:
+        - /url: https://www.paypal.com/de/webapps/mpp/paypal-popup
+      - link "Payback" [ref=f126e230] [cursor=pointer]:
+        - /url: /vorteile/payback
+      - link "KutlClub" [ref=f126e231] [cursor=pointer]:
+        - /url: /vorteile/club/club-aktion
+      - link "facebook" [ref=f126e232] [cursor=pointer]:
+        - /url: https://www.facebook.com/thalia.de
+      - link "instagram" [ref=f126e233] [cursor=pointer]:
+        - /url: https://www.instagram.com/thalia_buchhandlungen/
+      - link "Pinterest" [ref=f126e234] [cursor=pointer]:
+        - /url: https://www.pinterest.de/thaliabuecher/
+      - link "TikTok" [ref=f126e235] [cursor=pointer]:
+        - /url: https://www.tiktok.com/@thalia_buchhandlungen
+      - link "YouTube" [ref=f126e236] [cursor=pointer]:
+        - /url: https://www.youtube.com/@thalia_buchhandlungen
+    - generic [ref=f126e237]:
+      - list [ref=f126e239]:
+        - listitem [ref=f126e240]: Kostenlose Retouren
+        - listitem [ref=f126e242]: Gratis-Buchversand innerhalb Deutschlands
+        - listitem [ref=f126e244]: Click & Collect
+      - generic [ref=f126e246]:
+        - img "Osiander" [ref=f126e247]
+        - generic [ref=f126e248]: – online bei Thalia
+      - separator [aria-hidden] [ref=f126e249]
+    - paragraph [ref=f126e251]:
+      - text: "* Gedrucktes Buch: Frühere Preisbindung aufgehoben. eBook: Befristete Preissenkung des Verlages. Gebrauchtbuch: Ggü. gebundenem Ladenpreis bzw. UVP für Neuware. Preisangaben inkl. gesetzl. MwSt. und ggf. zzgl."
+      - link "Versandkosten" [ref=f126e252] [cursor=pointer]:
+        - /url: /hilfe/kaufprozess/versand-lieferung
+      - text: .

@@ -1,0 +1,291 @@
+- generic [ref=f6e1]:
+  - generic [ref=f6e2]:
+    - link "Skip to content" [ref=f6e24] [cursor=pointer]:
+      - /url: "#content"
+    - generic [ref=f6e25]:
+      - generic [ref=f6e30]:
+        - generic [ref=f6e31]:
+          - link "Netconomy GmbH logo Homepage" [ref=f6e32] [cursor=pointer]:
+            - /url: /
+            - img "Netconomy GmbH logo" [ref=f6e33]
+            - generic [ref=f6e34]: Homepage
+          - button "English" [ref=f6e36] [cursor=pointer]
+        - generic:
+          - navigation:
+            - list
+      - main [ref=f6e39]:
+        - generic [ref=f6e49]:
+          - heading "General Application" [level=1] [ref=f6e50]
+          - list [ref=f6e51]:
+            - listitem [ref=f6e52]: On-site, Hybrid
+            - listitem [ref=f6e54]:
+              - list [ref=f6e57]:
+                - listitem [ref=f6e58]:
+                  - text: Graz
+                  - generic [ref=f6e59]: ","
+                  - text: Austria
+        - generic [ref=f6e68]:
+          - tablist [ref=f6e71]:
+            - tab "Job details" [ref=f6e72] [cursor=pointer]
+            - tab "Application" [selected] [ref=f6e73] [cursor=pointer]
+          - text: • • • • • • • • • • • • • • •
+          - tabpanel "Application" [ref=f6e74]:
+            - generic [ref=f6e75]:
+              - group "My information" [ref=f6e77]:
+                - paragraph [ref=f6e79]: Fill out the information below
+                - generic [ref=f6e81]:
+                  - generic [ref=f6e82]:
+                    - text: Full name
+                    - generic [aria-hidden] [ref=f6e83]: "*"
+                  - textbox "Full name" [ref=f6e84]: Kranti Chavan
+                  - alert [ref=f6e85]
+                - generic [ref=f6e87]:
+                  - generic [ref=f6e88]:
+                    - text: Email address
+                    - generic [aria-hidden] [ref=f6e89]: "*"
+                  - textbox "Email address" [ref=f6e90]:
+                    - /placeholder: Your email address
+                    - text: krantichavan198@gmail.com
+                  - alert [ref=f6e91]
+                - generic [ref=f6e92]:
+                  - generic [ref=f6e93]:
+                    - text: Phone number
+                    - generic [aria-hidden] [ref=f6e94]: "*"
+                  - generic [ref=f6e95]:
+                    - generic [ref=f6e96]:
+                      - 'button "Select country calling code: Germany" [ref=f6e436] [cursor=pointer]':
+                        - generic [ref=f6e98]: Germany
+                      - 'listbox "Select country calling code: Germany"'
+                    - textbox "Phone number" [ref=f6e107]:
+                      - /placeholder: Your phone number
+                      - text: +49 1575 0174177
+                  - alert [ref=f6e108]
+                - generic [ref=f6e110]:
+                  - generic [ref=f6e111]: Photo
+                  - generic [ref=f6e112] [cursor=pointer]:
+                    - button "Photo" [ref=f6e113]
+                    - generic [aria-hidden] [ref=f6e114]: Upload a file or drag and drop here
+                    - generic [ref=f6e115]:
+                      - generic [ref=f6e116]: Upload a file or drag and drop here
+                      - text: "Accepted files: PNG, JPG and JPEG up to 20MB."
+                  - alert [ref=f6e117]
+              - generic [ref=f6e118]:
+                - generic [ref=f6e119]:
+                  - text: CV or resume
+                  - generic [aria-hidden] [ref=f6e120]: "*"
+                - paragraph [ref=f6e121]: Upload your CV or resume file
+                - generic [ref=f6e123]:
+                  - generic [ref=f6e124] [cursor=pointer]:
+                    - button "CV or resume" [ref=f6e125]
+                    - generic "Kranti_Chavan_Lebenslauf_Netconomy_Initiativbewerbung-SAP-Commerce-Cloud-Developer.pdf" [ref=f6e443]
+                    - generic [ref=f6e444]:
+                      - button "Change file" [ref=f6e445]
+                      - button "Remove" [ref=f6e446]
+                  - alert [ref=f6e129]
+              - generic [ref=f6e130]:
+                - generic [ref=f6e131]: Cover letter
+                - paragraph [ref=f6e132]: Upload your cover letter
+                - generic [ref=f6e133]:
+                  - generic [ref=f6e134] [cursor=pointer]:
+                    - button "Cover letter" [ref=f6e135]
+                    - generic "Kranti_Chavan_Anschreiben_Netconomy_Initiativbewerbung-SAP-Commerce-Cloud-Developer.pdf" [ref=f6e447]
+                    - generic [ref=f6e448]:
+                      - button "Change file" [ref=f6e449]
+                      - button "Remove" [ref=f6e450]
+                  - alert [ref=f6e139]
+                - button "Write it here instead" [ref=f6e140] [cursor=pointer]
+              - group "Questions" [ref=f6e143]:
+                - paragraph [ref=f6e145]: Please fill in additional questions
+                - generic [ref=f6e146]:
+                  - generic [ref=f6e148]:
+                    - group [ref=f6e149]:
+                      - generic [ref=f6e150]:
+                        - text: What is your preferred work location?
+                        - generic [aria-hidden] [ref=f6e151]: "*"
+                      - generic [ref=f6e152]:
+                        - generic [ref=f6e153]:
+                          - checkbox "Amsterdam" [ref=f6e154]
+                          - generic [ref=f6e155] [cursor=pointer]: Amsterdam
+                        - generic [ref=f6e156]:
+                          - checkbox "Belgrade" [ref=f6e157]
+                          - generic [ref=f6e158] [cursor=pointer]: Belgrade
+                        - generic [ref=f6e159]:
+                          - checkbox "Berlin" [checked] [ref=f6e160]
+                          - generic [ref=f6e161] [cursor=pointer]: Berlin
+                        - generic [ref=f6e162]:
+                          - checkbox "Graz" [ref=f6e163]
+                          - generic [ref=f6e164] [cursor=pointer]: Graz
+                        - generic [ref=f6e165]:
+                          - checkbox "Dortmund" [checked] [ref=f6e166]
+                          - generic [ref=f6e167] [cursor=pointer]: Dortmund
+                        - generic [ref=f6e168]:
+                          - checkbox "Novi Sad" [ref=f6e169]
+                          - generic [ref=f6e170] [cursor=pointer]: Novi Sad
+                        - generic [ref=f6e171]:
+                          - checkbox "Pörtschach" [ref=f6e172]
+                          - generic [ref=f6e173] [cursor=pointer]: Pörtschach
+                        - generic [ref=f6e174]:
+                          - checkbox "Vienna" [ref=f6e175]
+                          - generic [ref=f6e176] [cursor=pointer]: Vienna
+                        - generic [ref=f6e177]:
+                          - checkbox "Zurich" [ref=f6e178]
+                          - generic [ref=f6e179] [cursor=pointer]: Zurich
+                    - alert [ref=f6e180]
+                  - generic [ref=f6e182]:
+                    - generic [ref=f6e183]:
+                      - text: Where are you currently located?
+                      - generic [aria-hidden] [ref=f6e184]: "*"
+                    - textbox "Where are you currently located?" [ref=f6e185]: Karlsruhe, Germany
+                    - alert [ref=f6e186]
+                  - generic [ref=f6e188]:
+                    - group [ref=f6e189]:
+                      - generic [ref=f6e190]:
+                        - text: Our internal guideline (based on our hybrid working model) requires all our colleagues to come to the office at least twice a week. Is it possible for you to comply to this policy?
+                        - generic [aria-hidden] [ref=f6e191]: "*"
+                      - generic [ref=f6e192]:
+                        - generic [ref=f6e193]:
+                          - radio "Yes, as I am living at or within commuting distance to one of your locations." [ref=f6e194]
+                          - generic [ref=f6e195] [cursor=pointer]: Yes, as I am living at or within commuting distance to one of your locations.
+                        - generic [ref=f6e197]:
+                          - radio "Yes, I would relocate to or within commuting distance to one of your locations." [checked] [ref=f6e198]
+                          - generic [ref=f6e199] [cursor=pointer]: Yes, I would relocate to or within commuting distance to one of your locations.
+                        - generic [ref=f6e201]:
+                          - radio "No, I would prefer to work fully remote." [ref=f6e202]
+                          - generic [ref=f6e203] [cursor=pointer]: No, I would prefer to work fully remote.
+                    - alert [ref=f6e205]
+                  - generic [ref=f6e207]:
+                    - group [ref=f6e208]:
+                      - generic [ref=f6e209]:
+                        - text: Do you have a valid work permit or legal authorization to work in your preferred work location?
+                        - generic [aria-hidden] [ref=f6e210]: "*"
+                      - generic [ref=f6e211]:
+                        - generic [ref=f6e212]:
+                          - radio "Yes, I am a citizen or hold permanent residence (unlimited right to work, no sponsorship required)." [ref=f6e213]
+                          - generic [ref=f6e214] [cursor=pointer]: Yes, I am a citizen or hold permanent residence (unlimited right to work, no sponsorship required).
+                        - generic [ref=f6e216]:
+                          - radio "Yes, I currently hold a valid visa/work permit." [checked] [ref=f6e217]
+                          - generic [ref=f6e218] [cursor=pointer]: Yes, I currently hold a valid visa/work permit.
+                        - generic [ref=f6e220]:
+                          - radio "No, I do not currently have authorization to work there." [ref=f6e221]
+                          - generic [ref=f6e222] [cursor=pointer]: No, I do not currently have authorization to work there.
+                    - alert [ref=f6e224]
+                  - generic [ref=f6e226]:
+                    - group [ref=f6e227]:
+                      - generic [ref=f6e228]:
+                        - text: Preferred Language
+                        - generic [aria-hidden] [ref=f6e229]: "*"
+                      - generic [ref=f6e230]:
+                        - generic [ref=f6e231]:
+                          - checkbox "German" [ref=f6e232]
+                          - generic [ref=f6e233] [cursor=pointer]: German
+                        - generic [ref=f6e234]:
+                          - checkbox "English" [checked] [ref=f6e235]
+                          - generic [ref=f6e236] [cursor=pointer]: English
+                    - alert [ref=f6e237]
+                  - generic [ref=f6e239]:
+                    - group [ref=f6e240]:
+                      - generic [ref=f6e241]:
+                        - text: Full-time Employment
+                        - generic [aria-hidden] [ref=f6e242]: "*"
+                      - generic [ref=f6e243]:
+                        - generic [ref=f6e244]:
+                          - checkbox "Yes" [checked] [ref=f6e245]
+                          - generic [ref=f6e246] [cursor=pointer]: "Yes"
+                        - generic [ref=f6e247]:
+                          - checkbox "No" [ref=f6e248]
+                          - generic [ref=f6e249] [cursor=pointer]: "No"
+                    - alert [ref=f6e250]
+                  - generic [ref=f6e251]:
+                    - generic [ref=f6e252]:
+                      - generic [ref=f6e253]:
+                        - text: Availability / earliest starting date
+                        - generic [aria-hidden] [ref=f6e254]: "*"
+                      - generic [ref=f6e255]:
+                        - textbox "Availability / earliest starting date" [ref=f6e256]: 2026-12-16
+                        - button "Clear" [ref=f6e257] [cursor=pointer]
+                    - alert [ref=f6e258]
+                  - generic [ref=f6e260]:
+                    - generic [ref=f6e261]:
+                      - text: What is your expected salary range (EUR gross per year)?
+                      - generic [aria-hidden] [ref=f6e262]: "*"
+                    - textbox "What is your expected salary range (EUR gross per year)?" [ref=f6e263]: "60000"
+                    - alert [ref=f6e264]
+                  - generic [ref=f6e266]:
+                    - group [ref=f6e267]:
+                      - generic [ref=f6e268]:
+                        - text: How did you find out about us?
+                        - generic [aria-hidden] [ref=f6e269]: "*"
+                      - generic [ref=f6e270]:
+                        - generic [ref=f6e271]:
+                          - radio "NETCONOMY employee" [ref=f6e272]
+                          - generic [ref=f6e273] [cursor=pointer]: NETCONOMY employee
+                        - generic [ref=f6e275]:
+                          - radio "Job Fairs (e.g. OpenIT, Lange Nacht der Bewerbung etc.)" [ref=f6e276]
+                          - generic [ref=f6e277] [cursor=pointer]: Job Fairs (e.g. OpenIT, Lange Nacht der Bewerbung etc.)
+                        - generic [ref=f6e279]:
+                          - radio "Job Platform (e.g. Stepstone, Joberty)" [ref=f6e280]
+                          - generic [ref=f6e281] [cursor=pointer]: Job Platform (e.g. Stepstone, Joberty)
+                        - generic [ref=f6e283]:
+                          - radio "Instagram" [ref=f6e284]
+                          - generic [ref=f6e285] [cursor=pointer]: Instagram
+                        - generic [ref=f6e287]:
+                          - radio "Facebook" [ref=f6e288]
+                          - generic [ref=f6e289] [cursor=pointer]: Facebook
+                        - generic [ref=f6e291]:
+                          - radio "LinkedIn" [checked] [ref=f6e292]
+                          - generic [ref=f6e293] [cursor=pointer]: LinkedIn
+                        - generic [ref=f6e295]:
+                          - radio "Other" [ref=f6e296]
+                          - generic [ref=f6e297] [cursor=pointer]: Other
+                    - alert [ref=f6e299]
+                  - generic [ref=f6e301]:
+                    - generic [ref=f6e302]: Additional Document (e.g. Work / Residence Permit)
+                    - generic [ref=f6e303] [cursor=pointer]:
+                      - button "Additional Document (e.g. Work / Residence Permit)" [ref=f6e304]
+                      - generic [aria-hidden] [ref=f6e305]: Upload a file or drag and drop here
+                      - generic: Upload a file or drag and drop here
+                    - alert [ref=f6e307]
+                  - generic [ref=f6e309]:
+                    - generic [ref=f6e310]: Additional Document (e.g. Educational Degree)
+                    - generic [ref=f6e311] [cursor=pointer]:
+                      - button "Additional Document (e.g. Educational Degree)" [ref=f6e312]
+                      - generic [aria-hidden] [ref=f6e313]: Upload a file or drag and drop here
+                      - generic: Upload a file or drag and drop here
+                    - alert [ref=f6e315]
+              - group "Legal Agreements" [ref=f6e317]:
+                - generic [ref=f6e321]:
+                  - checkbox "I agree to the Privacy Policy Statement. *" [checked] [ref=f6e322]
+                  - generic [ref=f6e325] [cursor=pointer]:
+                    - paragraph [ref=f6e326]:
+                      - text: I agree to the
+                      - link "Privacy Policy Statement" [ref=f6e327]:
+                        - /url: https://netconomy.net/privacy-policy/
+                      - text: .
+                    - text: "*"
+                  - alert [ref=f6e328]
+              - alert [ref=f6e329]
+              - paragraph [ref=f6e331]: All fields marked with * are required.
+              - button [active] [ref=f6e333] [cursor=pointer]
+      - generic [ref=f6e341]:
+        - generic [ref=f6e342]:
+          - link "Netconomy GmbH logo Homepage" [ref=f6e345] [cursor=pointer]:
+            - /url: /
+            - img "Netconomy GmbH logo" [ref=f6e346]
+            - generic [ref=f6e347]: Homepage
+          - generic [ref=f6e349]:
+            - link "Privacy Policy" [ref=f6e350] [cursor=pointer]:
+              - /url: https://netconomy.net/privacy-policy/
+            - link "Imprint" [ref=f6e351] [cursor=pointer]:
+              - /url: https://netconomy.net/imprint/
+            - link "Get in Touch" [ref=f6e352] [cursor=pointer]:
+              - /url: https://netconomy.net/contact/
+        - generic [ref=f6e355]:
+          - link "linkedin" [ref=f6e356] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/netconomy-gmbh/mycompany/
+          - link "kununu" [ref=f6e357] [cursor=pointer]:
+            - /url: https://www.kununu.com/at/netconomy-software-consulting
+          - link "instagram" [ref=f6e358] [cursor=pointer]:
+            - /url: https://www.instagram.com/netconomy/?hl=de
+          - link "youtube" [ref=f6e359] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UCMKVIEk6u8oA3BA20sD0V0g
+  - status [ref=f6e435]

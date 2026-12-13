@@ -1,0 +1,11 @@
+- dialog "Cookie Consent" [active] [ref=e13]:
+  - generic [ref=e15]:
+    - text: This website uses cookies to improve user’s experience, personalise ads and analyse traffic. You can accept all cookies, decline all optional cookies, or manage your cookie settings. To learn more, view our
+    - link "cookies policy" [ref=e16] [cursor=pointer]:
+      - /url: https://www.workable.com/cookies
+    - text: .
+  - generic [ref=e17]:
+    - button "Cookies settings" [ref=e18] [cursor=pointer]
+    - generic [ref=e19]:
+      - button "Accept all" [ref=e20] [cursor=pointer]
+      - button "Decline all" [ref=e21] [cursor=pointer]

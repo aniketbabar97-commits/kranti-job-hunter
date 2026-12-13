@@ -1,0 +1,210 @@
+- generic [active] [ref=f3e1]:
+  - region "skip navigation":
+    - link "Skip to main content" [ref=f3e2] [cursor=pointer]:
+      - /url: "#main"
+    - link "Skip to footer" [ref=f3e3] [cursor=pointer]:
+      - /url: "#footer"
+  - generic [ref=f3e4]:
+    - banner [ref=f3e6]:
+      - navigation "global" [ref=f3e12]:
+        - text: 
+        - link "Accenture Home" [ref=f3e14] [cursor=pointer]:
+          - /url: /de-de
+          - img "Accenture" [ref=f3e15]
+        - toolbar [ref=f3e17]:
+          - text: 
+          - list [ref=f3e18]:
+            - listitem [ref=f3e19]:
+              - button "Unsere Kompetenzen" [ref=f3e20] [cursor=pointer]:
+                - generic [ref=f3e22]: 
+            - listitem [ref=f3e23]:
+              - link "Was wir denken" [ref=f3e24] [cursor=pointer]:
+                - /url: /de-de/insights-index
+            - listitem [ref=f3e26]:
+              - button "Über Accenture" [ref=f3e27] [cursor=pointer]:
+                - generic [ref=f3e29]: 
+            - listitem [ref=f3e30]:
+              - button "Karriere" [ref=f3e31] [cursor=pointer]:
+                - generic [ref=f3e33]: 
+          - text:   
+        - generic [ref=f3e34]:
+          - link "Search" [ref=f3e36] [cursor=pointer]:
+            - /url: /de-de/search
+            - generic [aria-hidden] [ref=f3e38]: 
+          - 'button "Country and language selector. Current Country: Germany" [ref=f3e40]':
+            - text: 
+            - generic [ref=f3e41]: Germany
+            - generic [ref=f3e42]: 
+    - main [ref=f3e43]:
+      - generic [ref=f3e44]:
+        - generic [ref=f3e50]:
+          - link "Karriere" [ref=f3e52] [cursor=pointer]:
+            - /url: /de-de/careers
+          - generic [ref=f3e53]:
+            - navigation "Page" [ref=f3e54]:
+              - link "Nach Jobs suchen" [ref=f3e55] [cursor=pointer]:
+                - /url: /de-de/careers/jobsearch
+              - link "Gespeicherte Jobs" [ref=f3e57] [cursor=pointer]:
+                - /url: /de-de/careers/saved-jobs
+              - link "Deine Bewerbung öffnen" [ref=f3e59] [cursor=pointer]:
+                - /url: https://accenture.wd103.myworkdayjobs.com/AccentureCareers/userHome
+            - text: 
+        - generic [ref=f3e62]:
+          - generic:
+            - generic:
+              - heading "Search jobs at Accenture" [level=1]
+        - generic [ref=f3e64]:
+          - generic [ref=f3e68]:
+            - text:  
+            - generic [ref=f3e69]:
+              - text: 
+              - generic [ref=f3e70] [cursor=pointer]: hybris
+              - button "Clear Search." [ref=f3e71] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f3e73]: 
+          - generic [ref=f3e74]:
+            - text:  ()
+            - generic [ref=f3e76]:
+              - generic [ref=f3e77]:
+                - heading "Gefilterte Ergebnisse" [level=3] [ref=f3e78]: Gefilterte Ergebnisse ()
+                - button "Alles löschen" [disabled]:
+                  - generic [aria-hidden]: 
+              - text:  
+              - generic [ref=f3e79]:
+                - button "Standorte" [expanded]: Standorte ()
+                - generic [ref=f3e81]:
+                  - text: 
+                  - generic [ref=f3e82]:
+                    - text:  
+                    - generic [ref=f3e83]:
+                      - generic:
+                        - generic: Standorte suchen
+                        - generic:
+                          - combobox "Standorte suchen"
+                          - generic:
+                            - generic: 
+                            - text: 
+                    - text: ()
+              - generic [ref=f3e84]:
+                - button
+              - generic [ref=f3e85]:
+                - button
+              - generic [ref=f3e86]:
+                - button
+              - generic [ref=f3e87]:
+                - button
+            - generic [ref=f3e88]:
+              - generic [ref=f3e89]:
+                - generic [ref=f3e90]:
+                  - generic: Ergebnisse
+                  - generic [ref=f3e91]:
+                    - 'button "Sortieren nach: Neueste Jobs" [ref=f3e92] [cursor=pointer]':
+                      - generic [aria-hidden] [ref=f3e94]: 
+                    - list:
+                      - listitem [ref=f3e95]
+                      - listitem [ref=f3e96]
+                - generic [ref=f3e97]:
+                  - generic [ref=f3e99] [cursor=pointer]:
+                    - generic: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+                    - generic:
+                      - generic: "|"
+                      - generic: "|"
+                  - generic [ref=f3e101] [cursor=pointer]:
+                    - generic: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+                    - generic:
+                      - generic: "|"
+                      - generic: "|"
+                  - generic [ref=f3e103] [cursor=pointer]:
+                    - generic: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+                    - generic:
+                      - generic: "|"
+                      - generic: "|"
+                  - generic [ref=f3e105] [cursor=pointer]:
+                    - generic: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+                    - generic:
+                      - generic: "|"
+                      - generic: "|"
+                  - generic [ref=f3e107] [cursor=pointer]:
+                    - generic: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+                    - generic:
+                      - generic: "|"
+                      - generic: "|"
+                  - generic [ref=f3e109] [cursor=pointer]:
+                    - generic: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+                    - generic:
+                      - generic: "|"
+                      - generic: "|"
+                  - generic [ref=f3e111] [cursor=pointer]:
+                    - generic: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+                    - generic:
+                      - generic: "|"
+                      - generic: "|"
+                  - generic [ref=f3e113] [cursor=pointer]:
+                    - generic: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+                    - generic:
+                      - generic: "|"
+                      - generic: "|"
+                  - generic [ref=f3e115] [cursor=pointer]:
+                    - generic: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+                    - generic:
+                      - generic: "|"
+                      - generic: "|"
+                  - generic [ref=f3e117] [cursor=pointer]:
+                    - generic: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+                    - generic:
+                      - generic: "|"
+                      - generic: "|"
+                  - generic [ref=f3e119] [cursor=pointer]:
+                    - generic: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+                    - generic:
+                      - generic: "|"
+                      - generic: "|"
+                  - generic [ref=f3e121] [cursor=pointer]:
+                    - generic: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+                    - generic:
+                      - generic: "|"
+                      - generic: "|"
+                - text: 
+              - text:   
+              - generic [ref=f3e122]:
+                - paragraph [ref=f3e123]: Statement zur Chancengleichheit
+                - paragraph [ref=f3e124]: "Wir suchen Menschen mit eigenem Lebensentwurf und ungewöhnlichem Lebenslauf. Individuell statt uniform. Vielfalt statt Norm. Diversität ist unsere Stärke und eine wesentliche Komponente der Unternehmenskultur von Accenture. Wir fördern ein integratives und offenes Arbeitsumfeld, in dem sich alle so zeigen können, wie sie sind. Bei Accenture sind alle Bewerbenden willkommen: unabhängig von Herkunft, Nationalität, Glaube, Behinderung, Alter, Familienstand, Partnerschaftsstatus, sexueller Orientierung, Geschlecht und anderen gesetzlich geschützten Gründen."
+          - text: 
+    - contentinfo [ref=f3e125]:
+      - generic [ref=f3e132]:
+        - list [ref=f3e134]:
+          - listitem [ref=f3e135]:
+            - link [ref=f3e136] [cursor=pointer]:
+              - /url: /de-de/careers
+              - img "Accenture Logo" [ref=f3e138]
+        - list [ref=f3e140]:
+          - listitem [ref=f3e141]:
+            - link "Unternehmen" [ref=f3e142] [cursor=pointer]:
+              - /url: /de-de/about/company-index
+          - listitem [ref=f3e143]:
+            - link "Kontakt" [ref=f3e144] [cursor=pointer]:
+              - /url: /de-de/about/contact-us
+          - listitem [ref=f3e145]:
+            - link "Impressum" [ref=f3e146] [cursor=pointer]:
+              - /url: /de-de/support/company-impressum
+          - listitem [ref=f3e147]:
+            - link "Datenschutz" [ref=f3e148] [cursor=pointer]:
+              - /url: /de-de/support/privacy-policy
+          - listitem [ref=f3e149]:
+            - link "Datenschutz im Recruiting" [ref=f3e150] [cursor=pointer]:
+              - /url: /de-de/careers/support/privacy-statement
+          - listitem [ref=f3e151]:
+            - link "Nutzungsbedingungen" [ref=f3e152] [cursor=pointer]:
+              - /url: /de-de/support/terms-of-use
+          - listitem [ref=f3e153]:
+            - link "Cookie-Richtlinie" [ref=f3e154] [cursor=pointer]:
+              - /url: /de-de/support/company-cookies-similar-technology
+          - listitem [ref=f3e155]:
+            - link "Erklärung zur Barrierefreiheit" [ref=f3e156] [cursor=pointer]:
+              - /url: /de-de/support/accessibility-statement
+          - listitem [ref=f3e157]:
+            - link "Site Map" [ref=f3e158] [cursor=pointer]:
+              - /url: /de-de/support/site-map
+          - listitem [ref=f3e159]:
+            - link "Globale Meritokratie" [ref=f3e160] [cursor=pointer]:
+              - /url: /us-en/support/global-meritocracy
+        - paragraph [ref=f3e161]: © 2026 Accenture. Alle Rechte vorbehalten

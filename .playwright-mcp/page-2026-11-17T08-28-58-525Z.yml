@@ -1,0 +1,30 @@
+- generic [ref=f65e4]:
+  - banner [ref=f65e5]:
+    - generic:
+      - link "Skip to main content":
+        - /url: "#skipContent"
+    - text: 
+    - navigation "Header" [ref=f65e6]:
+      - generic [ref=f65e8]:
+        - link [ref=f65e11] [cursor=pointer]:
+          - /url: https://www.orbis.de/en/
+          - img "ORBIS Logo" [ref=f65e12]
+        - list [ref=f65e18]:
+          - listitem [ref=f65e19]:
+            - link "Company" [ref=f65e20] [cursor=pointer]:
+              - /url: https://www.orbis.de/en/company/
+          - listitem [ref=f65e21]:
+            - link "SAP by ORBIS" [ref=f65e22] [cursor=pointer]:
+              - /url: https://www.orbis.de/en/sap/
+          - listitem [ref=f65e23]:
+            - link "Microsoft by ORBIS" [ref=f65e24] [cursor=pointer]:
+              - /url: https://www.orbis.de/en/microsoft/
+          - listitem [ref=f65e25]:
+            - link "Career" [ref=f65e26] [cursor=pointer]:
+              - /url: https://www.orbis.de/karriere/
+      - generic [ref=f65e36]:
+        - generic:
+          - list:
+            - listitem
+  - generic [ref=f65e37]:
+    - main

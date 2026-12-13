@@ -1,0 +1,93 @@
+- generic [active] [ref=f4e1]:
+  - generic:
+    - alert
+    - alert
+  - generic [ref=f4e2]:
+    - banner [ref=f4e3]:
+      - generic:
+        - link "Zum Hauptinhalt":
+          - /url: "#content"
+      - navigation "Header" [ref=f4e4]:
+        - generic [ref=f4e6]:
+          - link "B. Braun" [ref=f4e11] [cursor=pointer]:
+            - /url: https://jobs.bbraun.com/?locale=de_DE
+          - list [ref=f4e15]:
+            - listitem [ref=f4e16]:
+              - button "Sprache" [ref=f4e17] [cursor=pointer]
+            - listitem [ref=f4e19]:
+              - link "Profil anzeigen" [ref=f4e21] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f4e22]:
+              - link "Mitarbeiter-Anmeldung" [ref=f4e24] [cursor=pointer]:
+                - /url: javascript:;
+    - main [ref=f4e27]:
+      - generic [ref=f4e28]:
+        - search [ref=f4e30]:
+          - generic [ref=f4e31]:
+            - generic [ref=f4e33]:
+              - generic "Nach Stichwort suchen" [ref=f4e34]: 
+              - searchbox "Nach Stichwort suchen" [ref=f4e35]: SAP Hybris
+            - generic [ref=f4e37]:
+              - generic "Nach Standort suchen" [ref=f4e38]: 
+              - searchbox "Nach Standort suchen" [ref=f4e39]
+            - button "Stellen suchen" [ref=f4e41] [cursor=pointer]
+        - generic [ref=f4e43]:
+          - link "Stellenbenachrichtigungen für diese Suche erhalten" [ref=f4e44] [cursor=pointer]
+          - generic [ref=f4e47]:
+            - region "Suche verfeinern" [ref=f4e49]:
+              - generic [ref=f4e51]:
+                - heading "Suche verfeinern" [level=2] [ref=f4e52]
+                - generic [ref=f4e53]:
+                  - button [ref=f4e55] [cursor=pointer]:
+                    - heading "Land" [level=3] [ref=f4e56]
+                  - button [ref=f4e60] [cursor=pointer]:
+                    - heading "Funktionsbereich" [level=3] [ref=f4e61]
+                  - button [ref=f4e65] [cursor=pointer]:
+                    - heading "Karrierestufe" [level=3] [ref=f4e66]
+                  - button [ref=f4e70] [cursor=pointer]:
+                    - heading "Arbeitsmodell" [level=3] [ref=f4e71]
+                  - button [ref=f4e75] [cursor=pointer]:
+                    - heading "Erforderliche Reisen" [level=3] [ref=f4e76]
+                  - button [ref=f4e80] [cursor=pointer]:
+                    - heading "Unternehmen" [level=3] [ref=f4e81]
+            - region [ref=f4e85]:
+              - generic [ref=f4e86]: Keine Stellen gefunden
+              - generic [ref=f4e91]:
+                - generic [ref=f4e92]: Sortieren nach
+                - generic [ref=f4e93] [cursor=pointer]:
+                  - combobox "Sortieren nach" [ref=f4e95]: Relevanteste
+                  - generic: Relevanteste
+                  - generic: Neueste
+    - contentinfo [ref=f4e125]:
+      - generic [ref=f4e128]:
+        - list [ref=f4e129]:
+          - listitem [ref=f4e130]:
+            - link "Impressum" [ref=f4e131] [cursor=pointer]:
+              - /url: https://www.bbraun.com/en/imprint.html
+          - listitem [ref=f4e132]:
+            - link "Nutzungsbedingungen" [ref=f4e133] [cursor=pointer]:
+              - /url: https://www.bbraun.com/en/terms-of-use.html
+          - listitem [ref=f4e134]:
+            - link "Datenschutz" [ref=f4e135] [cursor=pointer]:
+              - /url: https://www.bbraun.com/en/privacy-policy.html
+          - listitem [ref=f4e136]:
+            - button "Cookies" [ref=f4e137] [cursor=pointer]
+        - list [ref=f4e139]:
+          - listitem [ref=f4e140]:
+            - link "Besuchen Sie unsere Facebook-Seite" [ref=f4e141] [cursor=pointer]:
+              - /url: http://www.facebook.com/bbrauninternational
+              - generic [ref=f4e142]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f4e145]:
+            - link "Besuchen Sie unseren YouTube-Kanal" [ref=f4e146] [cursor=pointer]:
+              - /url: http://www.youtube.com/BBraunMelsungenAG
+              - generic [ref=f4e147]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f4e150]:
+            - link "Folgen Sie uns auf Instagram" [ref=f4e151] [cursor=pointer]:
+              - /url: https://www.instagram.com/bbraun_de/
+              - generic [ref=f4e152]: Wird auf einer neuen Registerkarte geöffnet.
+          - listitem [ref=f4e156]:
+            - link "Folgen Sie uns auf LinkedIn" [ref=f4e157] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/6773
+              - generic [ref=f4e158]: Wird auf einer neuen Registerkarte geöffnet.
+      - paragraph [ref=f4e163]: Copyright © B. Braun SE
+  - generic: Ja Nein   Ja Nein

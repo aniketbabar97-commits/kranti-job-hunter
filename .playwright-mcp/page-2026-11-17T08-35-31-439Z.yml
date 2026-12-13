@@ -1,0 +1,294 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - dialog "Datenschutz" [ref=e5]:
+        - generic [ref=e7]:
+          - generic [ref=e10]:
+            - text: Wir verwenden Cookies, um Inhalte und Anzeigen zu personalisieren, den Traffic zu analysieren sowie um unsere Dienstleistungen zu verbessern. Darüber hinaus verwenden wir notwendige Cookies, um Arbeitgeber darüber zu informieren, wie viele Klicks ihre Stellenanzeigen erhalten haben. Sie erkennen an, dass Ihre Nutzung von Indeed unseren
+            - link "Richtlinien zur Verwendung von Cookies" [ref=e11] [cursor=pointer]:
+              - /url: https://hrtechprivacy.com/de/brands/about-indeed
+            - text: unterliegt und empfehlen Ihnen, diese zu lesen.
+          - generic [ref=e13]:
+            - button "Cookie-Einstellungen, Öffnet das Einstellungscenter-Dialogfeld" [ref=e14] [cursor=pointer]: Cookie-Einstellungen
+            - button "Alle ablehnen" [ref=e15] [cursor=pointer]
+            - button "Alle Cookies akzeptieren" [ref=e16] [cursor=pointer]
+      - navigation "Primär" [ref=e17]:
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - generic [ref=e21]:
+              - button "Weiter zur Übersicht" [ref=e22] [cursor=pointer]
+              - link "Indeed-Startseite" [ref=e24] [cursor=pointer]:
+                - /url: /?from=gnav-viewjob
+              - list [ref=e28]:
+                - listitem [ref=e29]:
+                  - link "Startseite" [ref=e31] [cursor=pointer]:
+                    - /url: https://de.indeed.com/
+                - listitem [ref=e32]:
+                  - link "Unternehmensbewertungen" [ref=e34] [cursor=pointer]:
+                    - /url: https://de.indeed.com/companies
+                - listitem [ref=e35]:
+                  - link "Gehälter finden" [ref=e37] [cursor=pointer]:
+                    - /url: https://de.indeed.com/career/salaries
+            - generic [ref=e38]:
+              - list [ref=e39]:
+                - listitem [ref=e40]:
+                  - link "Anmelden" [ref=e43] [cursor=pointer]:
+                    - /url: https://secure.indeed.com/auth?hl=de_DE&co=DE&continue=https%3A%2F%2Fde.indeed.com%2Fviewjob%3Fjk%3Dd150526d458a8d6c&tmpl=desktop&from=gnav-util-viewjob&jsContinue=https%3A%2F%2Fde.indeed.com%2Fonboarding%3Fhl%3Dde_DE%26co%3DDE%26from%3Dgnav-viewjob&empContinue=https%3A%2F%2Faccount.indeed.com%2Fmyaccess
+                - listitem [ref=e44]:
+                  - link "Deutschland (Deutsch)" [ref=e48] [cursor=pointer]:
+                    - /url: https://de.indeed.com/countries
+                    - generic [aria-hidden] [ref=e49]: 🇩🇪
+                    - text: Land und Sprache
+              - link "Arbeitgeber/Jobschaltung" [ref=e54] [cursor=pointer]:
+                - /url: https://de.indeed.com/hire?co=DE&hl=de
+          - generic [ref=e55]: Beginn des Hauptinhalts
+    - generic [ref=e65]:
+      - generic [ref=e69]:
+        - textbox "Was" [ref=e73]:
+          - /placeholder: Jobtitel, Keywords oder Unternehmen
+        - textbox "Wo" [ref=e78]:
+          - /placeholder: Ort, Bundesland, PLZ oder „Homeoffice“
+        - button "Suchen" [ref=e80] [cursor=pointer]
+      - generic [ref=e87]:
+        - heading "Senior Software Engineer - Operations (f/m/d)" [level=5] [ref=e89]
+        - generic [ref=e91]:
+          - generic [ref=e92]:
+            - link "KoRo (Wird in einem neuen Tab geöffnet)" [ref=e93] [cursor=pointer]:
+              - /url: https://de.indeed.com/cmp/Koro?campaignid=mobvjcmp&from=mobviewjob&tk=1k7kab5sphbtm800&fromjk=d150526d458a8d6c
+              - text: KoRo
+            - generic [ref=e97]:
+              - generic [ref=e98]: ·
+              - generic "4.5 von 5 Sternen" [ref=e101]: "4.5"
+          - generic [ref=e105]: Berlin
+          - generic [ref=e106]: Homeoffice
+        - generic [ref=e107]: Vollzeit
+        - generic [ref=e110]:
+          - link "Schnellbewerbung" [ref=e113] [cursor=pointer]:
+            - /url: https://smartapply.indeed.com/beta/indeedapply/applybyapplyablejobid?indeedApplyableJobId=d6f3f558-086b-4716-8d0a-4938c8ce8de3-ZnJhcHJvZDE&iaUid=1k7kab5u2habn800&pingbackUrl=https%3A%2F%2Fgdc.indeed.com%2Fconv%2ForgIndApp%3Fco%3DDE%26vjtk%3D1k7kab5sphbtm800%26jk%3Dd150526d458a8d6c%26mvj%3D0%26asub%3Dmob-norsvp-noapply%26astse%3D69c6feb080a9166f%26assa%3D9001&spn=0
+          - button "Job speichern" [ref=e118] [cursor=pointer]
+          - button "Job teilen" [ref=e121] [cursor=pointer]
+      - generic [ref=e124]:
+        - generic [ref=e125]:
+          - heading "Stellenbeschreibung" [level=4] [ref=e126]
+          - generic [ref=e132]:
+            - generic [ref=e133]: Keine Gehaltsinformationen angegeben
+            - generic [ref=e135]: Jobticket, Firmenevents, Flexible Arbeitszeiten
+          - generic [ref=e137]: Vollzeit
+          - generic [ref=e145]: Homeoffice in Berlin
+        - generic [ref=e155]:
+          - heading "Vollständige Stellenbeschreibung" [level=4] [ref=e156]
+          - generic [ref=e158]:
+            - paragraph [ref=e159]: As a Senior Software Engineer – Operations (f/m/d), you will build and improve the integrations that connect KoRo's internal systems with external partners and platforms. You will take ownership of critical backend services and data flows across ERP, logistics, finance, and e-commerce, ensuring they are reliable, secure, and scalable. Working closely with Engineering and business teams, you will drive technical improvements and contribute to high engineering standards.
+            - paragraph
+            - heading "What you will do:" [level=1] [ref=e160]
+            - list [ref=e161]:
+              - listitem [ref=e162]:
+                - paragraph [ref=e163]: "Backend Development & Integrations: You design, build, and maintain scalable backend services, APIs, and integrations connecting internal systems with external partners and platforms."
+              - listitem [ref=e164]:
+                - paragraph [ref=e165]: "Technical Ownership: You take end-to-end responsibility for selected integration domains, ensuring reliable performance, maintainability, and continuous improvement."
+              - listitem [ref=e166]:
+                - paragraph [ref=e167]: "Architecture & Standards: You improve system architecture, automate critical workflows, and contribute to clean, scalable, and maintainable engineering solutions."
+              - listitem [ref=e168]:
+                - paragraph [ref=e169]: "Code Quality & Best Practices: You conduct code reviews, ensure high coding standards, and identify potential issues related to performance, security, and maintainability."
+              - listitem [ref=e170]:
+                - paragraph [ref=e171]: "System Reliability: You troubleshoot complex production issues, identify root causes, and improve monitoring, alerting, and automated testing to prevent recurring problems."
+              - listitem [ref=e172]:
+                - paragraph [ref=e173]: "Cross-Functional Collaboration: You work closely with engineering and business teams to translate requirements into technical solutions and share knowledge with junior and mid-level engineers."
+            - heading "What you bring:" [level=1] [ref=e174]
+            - list [ref=e175]:
+              - listitem [ref=e176]:
+                - paragraph [ref=e177]: 5+ years of experience in backend software engineering, with strong expertise in PHP, Symfony, REST and GraphQL APIs, system integrations, and asynchronous processing using message queues (e.g. RabbitMQ).
+              - listitem [ref=e178]:
+                - paragraph [ref=e179]: Hands-on experience with Docker, Docker Compose, GitHub Actions, GitHub Container Registry, and automated testing frameworks such as PHPUnit or Pest.
+              - listitem [ref=e180]:
+                - paragraph [ref=e181]: Strong understanding of software architecture, clean code principles, and distributed systems, with experience building reliable, scalable applications.
+              - listitem [ref=e182]:
+                - paragraph [ref=e183]: Strong problem-solving and communication skills, with the ability to take technical ownership, collaborate across teams, and support other engineers.
+              - listitem [ref=e184]:
+                - paragraph [ref=e185]: Experience with high-volume data processing, asynchronous message queues, and building and maintaining data pipelines and event-driven systems.
+              - listitem [ref=e186]:
+                - paragraph [ref=e187]: Excellent written and spoken English skills
+            - paragraph [ref=e188]: "Nice to have:"
+            - list [ref=e189]:
+              - listitem [ref=e190]:
+                - paragraph [ref=e191]: Experience with Temporal, RoadRunner, Testcontainers, or OpenTelemetry.
+              - listitem [ref=e192]:
+                - paragraph [ref=e193]: Familiarity with OAuth 2.0 and e-commerce platforms such as Shopware
+            - heading "What's in it for you:" [level=1] [ref=e195]
+            - list [ref=e197]:
+              - listitem [ref=e198]:
+                - paragraph [ref=e199]: "Smart Working & Flexibility: Flexible working hours, hybrid work, and 20 days of workation. We trust you to take ownership: you deliver on our shared goals and structure your day in the way that works best for you. You’ll also start with 28 days of vacation, increasing by one additional day per year of tenure (capped at 30 days), so you always have time to recharge."
+              - listitem [ref=e200]:
+                - paragraph [ref=e201]: "Growth & Setup: A structured onboarding plan to get you started, plus a dedicated development budget for your personal and professional growth. You’ll also receive your own MacBook and a fully equipped office setup with monitors and height-adjustable desks."
+              - listitem [ref=e202]:
+                - paragraph [ref=e203]: "KoRo Life & Extras: Free snacks and barista coffee in the office, 20% discount in the KoRo Online-Shop, and exclusive perks with partner companies. On top of that, a fully funded BVG ticket (Jobticket), a subsidy for your fitness membership (Urban Sports Club, Hansefit, or FitX), and a company pension scheme (bAV) via Ginkgo."
+              - listitem [ref=e204]:
+                - paragraph [ref=e205]: "Shared Moments: Regular team events and company parties to celebrate milestones and successes together."
+            - heading "We're looking for People who share our Mindset" [level=1] [ref=e207]
+            - paragraph [ref=e208]: "For us, it's not just about the what, but above all about the how. You'll be a perfect fit for us if you have the following mindset:"
+            - list [ref=e209]:
+              - listitem [ref=e210]:
+                - paragraph [ref=e211]: You take initiative and ownership. You don't wait for a perfect brief or a mandate to get started. When you see an opportunity, a risk, or something that can be improved - you act. When things don't go as planned, you look at your own contribution first and step up, without waiting to be asked.
+              - listitem [ref=e212]:
+                - paragraph [ref=e213]: You thrive in change. Shifting priorities and evolving processes don't slow you down. You adapt fast and keep moving.
+              - listitem [ref=e214]:
+                - paragraph [ref=e215]: You build, you don't wait. When something is missing - a tool, a process, a solution - you create it. You prefer a working MVP over a perfect plan and iterate from there.
+              - listitem [ref=e216]:
+                - paragraph [ref=e217]: You think in leverage. You question how things are done, prioritize ruthlessly, and find smarter paths to better outcomes. You don't mistake effort for impact.
+              - listitem [ref=e218]:
+                - paragraph [ref=e219]: You're a team player, humble and genuinely kind. You collaborate in and across teams, care about the people around you, and bring sparkles to the room. You speak up when you disagree, commit fully once a decision is made, and actively make the people around you better.
+            - paragraph [ref=e220]:
+              - generic [ref=e221]: Own it – Move fast – Build it – Create impact – Lift others
+            - heading "Sounds good?" [level=1] [ref=e223]
+            - paragraph [ref=e224]: Then we’d love to hear from you! Send us your CV and tell us a little about yourself in a few introductory sentences – who you are, what drives you, and why you’d like to become part of KoRo. After all, we’re looking for team members, not just co-workers!
+            - paragraph [ref=e225]: The KoRo team is just as diverse as our product range! We want to keep it that way as our nut-loving team grows. That’s why we welcome all applicants regardless of gender, nationality, ethnic or social background, religion or belief, disability, age, sexual orientation, or identity.
+            - paragraph [ref=e226]: Ready to join KoRo? We look forward to hearing from you!
+      - generic [ref=e229]:
+        - generic [ref=e231]:
+          - button [ref=e232] [cursor=pointer]:
+            - heading "Fügen Sie Gehaltsangaben hinzu" [level=3] [ref=e233]
+          - generic [ref=e239]:
+            - link [ref=e241] [cursor=pointer]:
+              - /url: /cmp/Koro/salaries
+              - text: Gehaltslink für KoRo
+            - link [ref=e243] [cursor=pointer]:
+              - /url: /cmp/Koro/salaries?location=DE%2FBE%2FBerlin
+              - text: Salaries for KoRo, Berlin, BE
+            - link [ref=e245] [cursor=pointer]:
+              - /url: /cmp/Koro/salaries/Senior+Software+Engineer
+              - text: Salaries for Senior Software Engineer at KoRo
+            - link [ref=e247] [cursor=pointer]:
+              - /url: /cmp/Koro/salaries/Senior+Software+Engineer/Berlin%2C+BE
+              - text: Salaries for Senior Software Engineer at KoRo, Berlin, BE
+            - link [ref=e249] [cursor=pointer]:
+              - /url: /career/senior-software-engineer/salaries
+              - text: Gehaltslink für Senior Software Engineer
+            - link [ref=e251] [cursor=pointer]:
+              - /url: /career/senior-software-engineer/salaries/Berlin--BE
+              - text: Salaries for Senior Software Engineer, Berlin, BE
+        - generic [ref=e253]:
+          - button [ref=e254] [cursor=pointer]:
+            - heading "Ähnliche Jobkategorien" [level=3] [ref=e255]
+          - generic [ref=e261]:
+            - link [ref=e263] [cursor=pointer]:
+              - /url: /karrierechancen/hohes-gehalt-softwareentwicklung-mannheim,-bw
+              - text: Gut Bezahlte Jobs Im Softwareentwicklung In Mannheim, BW jobs
+            - link [ref=e265] [cursor=pointer]:
+              - /url: /karrierechancen/hohes-gehalt-softwareentwicklung-ulm,-bw
+              - text: Gut Bezahlte Jobs Im Softwareentwicklung In Ulm, BW jobs
+        - generic [ref=e267]:
+          - button [ref=e268] [cursor=pointer]:
+            - heading "Karriere-Guide-Artikel" [level=3] [ref=e269]
+          - generic [ref=e275]:
+            - link [ref=e277] [cursor=pointer]:
+              - /url: /career-advice/karriereplanung/diabetesberaterin-ausbildung?from=viewjob
+              - text: Ausbildung als Diabetesberaterin (m/w/d)
+            - link [ref=e279] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/ausbildung-diaetassistent?from=viewjob
+              - text: Ausbildung als Diätassistent (m/w/d)
+            - link [ref=e281] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/ernaehrungsberater-werden?from=viewjob
+              - text: "Ernährungsberater*in werden: Ausbildung und Tätigkeitsfelder"
+            - link [ref=e283] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/ernaehrungswissenschaften-berufsaussichten?from=viewjob
+              - text: "Ernährungswissenschaften: Berufsaussichten und Chancen"
+            - link [ref=e285] [cursor=pointer]:
+              - /url: /career-advice/gehalt/heilpraktiker-gehalt?from=viewjob
+              - text: "Gehalt als Heilpraktiker (m/w/d): So viel verdienen Sie"
+            - link [ref=e287] [cursor=pointer]:
+              - /url: /career-advice/karriereplanung/umschulung-diaetassistent?from=viewjob
+              - text: Umschulung Diätassistent (m/w/d) – Alles Wissenswerte
+            - link [ref=e289] [cursor=pointer]:
+              - /url: /career-advice/gehalt/wie-viel-verdient-ein-diaetassistent?from=viewjob
+              - text: Was verdienen Diätassistent*innen?
+            - link [ref=e291] [cursor=pointer]:
+              - /url: /career-advice/gehalt/oekotrophologe-gehalt?from=viewjob
+              - text: Wie hoch ist das Gehalt als Ökotrophologe (w/m/d)
+            - link [ref=e293] [cursor=pointer]:
+              - /url: /career-advice/gehalt/wie-viel-verdient-ein-podologe?from=viewjob
+              - text: Wie viel verdient ein/e Podolog*in? Aufgaben und Ausbildung
+            - link [ref=e295] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/medizinische-berufe-ohne-schichtdienst?from=viewjob
+              - text: Wo gibt es medizinische Berufe ohne Schichtdienst?
+        - generic [ref=e297]:
+          - button [ref=e298] [cursor=pointer]:
+            - heading "Ähnliche Jobs in der Nähe" [level=3] [ref=e299]
+          - link [ref=e307] [cursor=pointer]:
+            - /url: /q-senior-software-engineer-l-berlin-jobs.html
+            - text: Senior Software Engineer Jobs in Berlin
+      - button "Diesen Job melden" [ref=e312] [cursor=pointer]
+  - contentinfo [ref=e320]:
+    - generic [ref=e321]:
+      - list [ref=e322]:
+        - listitem [ref=e323]:
+          - link "Hiring Lab" [ref=e325] [cursor=pointer]:
+            - /url: https://www.hiringlab.org/de/
+        - listitem [ref=e326]:
+          - link "Karriere-Guide" [ref=e328] [cursor=pointer]:
+            - /url: https://de.indeed.com/karriere-guide
+        - listitem [ref=e329]:
+          - link "Jobs finden" [ref=e331] [cursor=pointer]:
+            - /url: https://de.indeed.com/browsejobs
+        - listitem [ref=e332]:
+          - link "Unternehmen suchen" [ref=e334] [cursor=pointer]:
+            - /url: https://de.indeed.com/companies/browse-companies
+        - listitem [ref=e335]:
+          - link "Gehalt" [ref=e337] [cursor=pointer]:
+            - /url: https://de.indeed.com/career/salaries
+        - listitem [ref=e338]:
+          - link "Indeed Events" [ref=e340] [cursor=pointer]:
+            - /url: https://www.indeedevents.com/de-de/
+        - listitem [ref=e341]:
+          - link "Karriere bei Indeed" [ref=e343] [cursor=pointer]:
+            - /url: https://de.indeed.com/cmp/Indeed/about
+        - listitem [ref=e344]:
+          - link "Länder" [ref=e346] [cursor=pointer]:
+            - /url: https://de.indeed.com/countries
+        - listitem [ref=e347]:
+          - link "Über uns" [ref=e349] [cursor=pointer]:
+            - /url: https://de.indeed.com/about
+        - listitem [ref=e350]:
+          - link "Hilfe" [ref=e352] [cursor=pointer]:
+            - /url: https://de.indeed.com/help/job-seekers?hl=de&co=de
+      - list [ref=e353]:
+        - listitem [ref=e354]: © 2026 Indeed
+        - listitem [ref=e355]:
+          - link "Impressum" [ref=e357] [cursor=pointer]:
+            - /url: https://de.indeed.com/about/our-company
+        - listitem [ref=e358]:
+          - link "Barrierefreiheit bei Indeed" [ref=e360] [cursor=pointer]:
+            - /url: https://de.indeed.com/esg/accessibility?hl=de
+        - listitem [ref=e361]:
+          - link "Datenschutzzentrum und Ad Choices" [ref=e363] [cursor=pointer]:
+            - /url: https://hrtechprivacy.com/de/brands/about-indeed#privacypolicy
+        - listitem [ref=e364]:
+          - link "Meldung gemäß dem Gesetz über digitale Dienste" [ref=e366] [cursor=pointer]:
+            - /url: https://dsa-reporting-and-appeals.indeed.com/
+        - listitem [ref=e367]:
+          - link "Seite zur Online-Sicherheit" [ref=e369] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal/online-safety-page
+        - listitem [ref=e370]:
+          - link "Cookies" [ref=e372] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal/cookies?hl=de&showOneTrustModal=true
+        - listitem [ref=e373]:
+          - link "Nutzungsbedingungen" [ref=e375] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal?hl=de
+      - list:
+        - listitem
+  - generic [ref=e376]:
+    - generic [ref=e377]:
+      - generic [ref=e383]: Mit Google bei Indeed anmelden
+      - button "Close" [ref=e384] [cursor=pointer]:
+        - img "Close" [ref=e385]
+    - button "Weiter mit Google" [ref=e387] [cursor=pointer]
+    - generic [ref=e398]:
+      - text: Indem Sie auf „Weiter mit Google“ klicken, stimmen Sie den
+      - link "Nutzungsbedingungen" [ref=e399] [cursor=pointer]:
+        - /url: https://de.indeed.com/legal?hl=de_DE#tos
+      - text: sowie den
+      - link "Richtlinien zur Verwendung von Cookies" [ref=e400] [cursor=pointer]:
+        - /url: https://de.indeed.com/legal?hl=de_DE#cookies
+      - text: und der
+      - link "Datenschutzerklärung" [ref=e401] [cursor=pointer]:
+        - /url: https://de.indeed.com/legal?hl=de_DE#privacy
+      - text: von Indeed zu. Mit derselben E-Mail-Adresse, die Sie für Ihr Google-Konto verwenden, wird für Sie ein Indeed-Konto erstellt, wenn unter dieser E-Mail-Adresse noch kein Konto existiert. Indeed sendet Ihnen Marketing-E-Mails, sofern Sie nicht widersprechen. Sie können diese jederzeit abbestellen.

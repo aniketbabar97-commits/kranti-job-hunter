@@ -1,0 +1,42 @@
+- generic [ref=f31e4]:
+  - link "Skip to Main Content":
+    - /url: "#skipContent"
+  - region "Career Navigation" [ref=f31e7]:
+    - generic [ref=f31e8]:
+      - generic:
+        - link "Sign In" [ref=f31e10] [cursor=pointer]:
+          - /url: /career?career_company=STIHLPROD&lang=en_US&company=STIHLPROD&site=&loginFlowRequired=true&career_os=job%5flisting&career_job_req_id=53380&_s.crb=v9UxWbE7SHozkisEmxbInZJTZ99k0ozdi06f5DUrqSI%3d
+        - generic [ref=f31e11]: Language
+        - generic [ref=f31e12]:
+          - combobox "Language" [ref=f31e13] [cursor=pointer]:
+            - text: English US ‎(English US)‎
+            - button ""
+          - generic [ref=f31e14]: Collapsed. To expand press enter
+          - generic [ref=f31e15]: Expanded. To collapse press enter
+  - generic "Region"
+  - generic [ref=f31e17]:
+    - generic [ref=f31e18]:
+      - alert [ref=f31e23]:
+        - img "Alert" [ref=f31e24]: 
+        - strong [ref=f31e26]:
+          - generic [ref=f31e27]:
+            - text: This job requisition is not posted in the locale you requested. Please select an available locale from the dropdown.
+            - generic [ref=f31e28]:
+              - combobox [ref=f31e29]:
+                - option "No Selection" [selected]
+                - option "Deutsch ‎(German)‎"
+              - text: 
+      - 'heading "Career Opportunities: Initiativausschreibung (53380)" [level=1] [ref=f31e33]'
+      - generic [ref=f31e34]:
+        - text: Requisition ID 53380 - Posted 06/26/2024 -
+        - link "Job Function Multi (1)" [ref=f31e35] [cursor=pointer]
+    - link " Job Description Print Preview" [ref=f31e37] [cursor=pointer]:
+      - /url: javascript:void(0)
+    - generic [ref=f31e39]:
+      - button "Apply" [ref=f31e42] [cursor=pointer]
+      - button "Save Job" [ref=f31e45] [cursor=pointer]
+    - note [ref=f31e52]:
+      - heading "Job Duties & Responsibilities" [level=2] [ref=f31e57]
+    - generic [ref=f31e61]:
+      - button "Apply" [ref=f31e64] [cursor=pointer]
+      - button "Save Job" [ref=f31e67] [cursor=pointer]

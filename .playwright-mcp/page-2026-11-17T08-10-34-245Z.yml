@@ -1,0 +1,89 @@
+- generic [active] [ref=f36e1]:
+  - navigation [ref=f36e5]:
+    - generic [ref=f36e6]:
+      - button [ref=f36e7] [cursor=pointer]
+      - link [ref=f36e10] [cursor=pointer]:
+        - /url: /de/index.jsp
+        - img "Logo adesso" [ref=f36e11]
+  - generic [ref=f36e14]:
+    - main [ref=f36e15]:
+      - img "blauer adesso Schriftzug auf einer Wand" [ref=f36e19]
+      - generic [ref=f36e22]:
+        - heading "404 Error – Page not found" [level=4] [ref=f36e25]
+        - paragraph [ref=f36e30]: Fehler 404 – Die von Ihnen angeforderte Seite wurde nicht gefunden.
+      - article [ref=f36e31]:
+        - generic [ref=f36e35]:
+          - link "Zur Startseite" [ref=f36e37] [cursor=pointer]:
+            - /url: /de/index.jsp
+          - link "Zu den Blog-Beiträgen" [ref=f36e40] [cursor=pointer]:
+            - /url: /de/news/blog/index.jsp
+          - link "Jobs und Karriere" [ref=f36e43] [cursor=pointer]:
+            - /url: /de/jobs-karriere/einstiegsmoeglichkeiten/index.jsp
+      - search [ref=f36e47]:
+        - searchbox [ref=f36e50]:
+          - generic [ref=f36e51]:
+            - searchbox "search" [ref=f36e52]
+            - button "submitsearch" [ref=f36e53] [cursor=pointer]
+        - generic [ref=f36e55]:
+          - button "filter_show" [disabled] [ref=f36e56]
+          - generic [ref=f36e60]: result
+        - menu "filterarea"
+        - navigation "pagination" [ref=f36e63]:
+          - button "gotopage" [disabled] [ref=f36e64]: "1"
+          - button "gotopage" [disabled] [ref=f36e65]: "2"
+          - button "gotopage" [disabled] [ref=f36e66]: "3"
+          - button "gotopage" [disabled] [ref=f36e67]: "4"
+          - button "gotopage" [disabled] [ref=f36e68]: "5"
+          - button "gotopage" [disabled] [ref=f36e69]: "6"
+          - button "gotopage" [disabled] [ref=f36e70]: ...
+          - button "gotopage" [disabled] [ref=f36e71]: "10"
+    - paragraph [ref=f36e75]
+  - navigation "breadcrumb" [ref=f36e79]:
+    - link "adesso.de" [ref=f36e80] [cursor=pointer]:
+      - /url: /de/index.jsp
+    - generic [ref=f36e81]: Fehlermeldungen
+  - contentinfo [ref=f36e82]:
+    - generic [ref=f36e83]:
+      - generic [ref=f36e84]:
+        - link [ref=f36e85] [cursor=pointer]:
+          - /url: /de/index.jsp
+          - img "Logo adesso" [ref=f36e86]
+        - generic [ref=f36e88]:
+          - generic [ref=f36e89]: adesso SE Adessoplatz 1 44269 Dortmund
+          - generic [ref=f36e90]:
+            - text: T
+            - link "+49 231 7000-7000" [ref=f36e91] [cursor=pointer]:
+              - /url: tel:+4923170007000
+            - text: F +49 231 7000-1000 E
+            - link "info@adesso.de" [ref=f36e92] [cursor=pointer]:
+              - /url: mailto:info@adesso.de
+      - generic [ref=f36e93]:
+        - generic [ref=f36e94]:
+          - link [ref=f36e95] [cursor=pointer]:
+            - /url: https://www.xing.com/pages/adessose
+          - link [ref=f36e98] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/adesso-se/
+          - link [ref=f36e101] [cursor=pointer]:
+            - /url: https://www.facebook.com/adessoSE/
+          - link [ref=f36e104] [cursor=pointer]:
+            - /url: https://www.youtube.com/@adessoSE
+          - link [ref=f36e107] [cursor=pointer]:
+            - /url: https://www.instagram.com/adesso_se/
+          - link [ref=f36e110] [cursor=pointer]:
+            - /url: https://blog.adesso.de/de/news/blog/index.jsp
+        - generic [ref=f36e113]:
+          - link "Impressum" [ref=f36e114] [cursor=pointer]:
+            - /url: /de/impressum/index.jsp
+          - link "|Datenschutz" [ref=f36e115] [cursor=pointer]:
+            - /url: /de/datenschutz/index-4.jsp
+          - link "|Cookie-Einstellungen" [ref=f36e116] [cursor=pointer]:
+            - /url: /de/datenschutz/index-4.jsp#anchor_piwik_datenschutzeinstellung_widget
+          - link "|Hinweisgeberportal" [ref=f36e117] [cursor=pointer]:
+            - /url: https://adesso.whistleblower-system.de/?lang=de
+          - link "|Kontakt" [ref=f36e118] [cursor=pointer]:
+            - /url: /de/kontakt/index.jsp
+          - link "|AGB" [ref=f36e119] [cursor=pointer]:
+            - /url: /adesso-de/downloads/adesso-se-allgemeine-geschaeftsbedingungen.pdf
+          - link "scroll to top" [ref=f36e120] [cursor=pointer]:
+            - /url: "#page-top"
+  - status [ref=f36e124]

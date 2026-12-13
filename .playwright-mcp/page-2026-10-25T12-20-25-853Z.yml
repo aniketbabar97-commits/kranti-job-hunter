@@ -1,0 +1,304 @@
+- generic [ref=e1]:
+  - dialog "Willkommen bei Hilti Group Einverständnis-Verwaltung" [ref=e4]:
+    - document [active] [ref=e5]:
+      - generic [ref=e6]:
+        - paragraph [ref=e8]:
+          - text: Bitte bestätigen Sie Ihre Cookie-Einstellungen Mit Ihrer Zustimmung verwenden wir und
+          - button "unsere 22 Partner" [ref=e9] [cursor=pointer]
+          - text: Cookies oder ähnliche Techniken, um personenbezogene Daten wie Ihren Besuch auf dieser Website, IP-Adressen und Cookie-Identifikatoren zu speichern, darauf zuzugreifen und zu verarbeiten. Einige Partner bitten Sie nicht um Ihre Zustimmung zur Datenverarbeitung, sondern stützen sich auf ihr berechtigtes geschäftliches Interesse. Sie können jederzeit Ihre Zustimmung widerrufen oder der Datenverarbeitung aufgrund berechtigter Interessen widersprechen, indem Sie auf „Mehr erfahren" klicken oder in unserer Datenschutzrichtlinie auf dieser Website.
+        - paragraph [ref=e11]:
+          - heading "Wir und unsere Partner führen die folgenden Datenverarbeitungsprozesse durch:" [level=2] [ref=e12]
+          - generic [ref=e13]:
+            - generic [ref=e14]: Auswahl personalisierter Werbung und Inhalte, Messung von Werbeleistung und der Performance von Inhalten
+            - generic [ref=e15]: ", Erstellung von Profilen für personalisierte Werbung"
+            - generic [ref=e16]: ", Funktional"
+            - generic [ref=e17]: ", Genaue Standortdaten und Identifikation durch Scannen von Endgeräten"
+            - generic [ref=e18]: ", Leistungsmessung von Inhalten, Personalisierung von Inhalten und Nutzerdaten"
+            - generic [ref=e19]: ", Messung der Performance von Inhalten, Zielgruppenforschung sowie Entwicklung und Verbesserung der Angebote"
+      - generic [ref=e20]:
+        - 'button "Mehr erfahren: Ihre Zustimmungen konfigurieren" [ref=e21] [cursor=pointer]': Mehr erfahren
+        - 'button "Ablehnen: Unsere Datenverarbeitung ablehnen und schließen" [ref=e22] [cursor=pointer]': Ablehnen
+        - 'button "Zustimmen: Unsere Datenverarbeitung akzeptieren und schließen" [ref=e23] [cursor=pointer]': Zustimmen
+  - generic [ref=e24]:
+    - banner [ref=e25]:
+      - generic [ref=e27]:
+        - link "Zum Hauptinhalt" [ref=e28] [cursor=pointer]:
+          - /url: "#main"
+        - navigation "Meta" [ref=e33]:
+          - link "Anmelden oder Registrieren" [ref=e36] [cursor=pointer]:
+            - /url: /client-oauth/login?state=eyJ0YXJnZXRVcmwiOnsiY291bnRyeUNvZGUiOiJERSIsInJlbGF0aXZlVXJsIjoiLyJ9fQ%3D%3D&country=DE&lang=de_DE&consent_analytics=false
+          - link "Bestellungen" [ref=e39] [cursor=pointer]:
+            - /url: /myaccount-financialhub/orders
+          - button "Kontakt‎" [ref=e42] [cursor=pointer]
+          - link "Warenkorb" [ref=e45] [cursor=pointer]:
+            - /url: /cart
+          - generic [ref=e46]:
+            - generic [ref=e49]:
+              - generic [ref=e50]: Suche
+              - generic [ref=e51]:
+                - combobox "Suche" [ref=e53]
+                - button "Suchen" [ref=e55] [cursor=pointer]
+            - dialog "Suchvorschläge":
+              - paragraph [ref=e59]: Suchvorschläge
+        - generic [ref=e63]:
+          - link "Home" [ref=e65] [cursor=pointer]:
+            - /url: /
+            - img "HILTI Logo" [ref=e66]
+          - generic [ref=e67]:
+            - navigation "Main" [ref=e69]:
+              - button "Produkte & Shop" [ref=e71] [cursor=pointer]
+              - button "Lösungen" [ref=e73] [cursor=pointer]
+              - button "Engineering Center" [ref=e75] [cursor=pointer]
+              - button "News & Events" [ref=e77] [cursor=pointer]
+              - button "Info & Services" [ref=e79] [cursor=pointer]
+            - button "Navigationsmenü umschalten" [disabled]
+    - generic [ref=e81]:
+      - generic [ref=e82]: JETZT ERHÄLTLICH
+      - generic [ref=e83]: Heavy-Duty ist jetzt kabellos! Die neue Generation Akku-Geräte ist da.
+      - link "Jetzt entdecken" [ref=e84] [cursor=pointer]:
+        - /url: /content/landing-page/local/powerup-launch
+    - main [ref=e85]:
+      - generic [ref=e86]:
+        - generic [ref=e88]:
+          - region [ref=e91]:
+            - generic [ref=e92]:
+              - tabpanel "1 of 3" [ref=e93]:
+                - generic [ref=e97]:
+                  - generic [ref=e98]: Nuron
+                  - heading "Power up mit Nuron Heavy-Duty" [level=1] [ref=e99]
+                  - generic [ref=e100]: Mehr Geräte. Mehr Akku-Power. Alles auf der Nuron Plattform.
+                  - link "Jetzt entdecken" [ref=e101] [cursor=pointer]:
+                    - /url: /content/landing-page/local/powerup-launch
+              - tabpanel [aria-hidden] [ref=e102]:
+                - generic [ref=e106]:
+                  - generic [ref=e107]: Neue Produkte
+                  - heading [level=1] [ref=e108]: Unsere neuesten Innovationen
+                  - generic [ref=e109]: Entdecken Sie Spitzengeräte für Ihre Baustelle.
+                  - link [ref=e110] [cursor=pointer]:
+                    - /url: /content/shop/new
+                    - generic: Jetzt entdecken
+              - tabpanel [aria-hidden] [ref=e111]:
+                - generic [ref=e115]:
+                  - generic [ref=e116]: Nuron
+                  - heading [level=1] [ref=e117]: Kompakt gebaut. Tief geschnitten.
+                  - generic [ref=e118]: Präzise Arbeiten mit bis zu 90 mm Schnitttiefe - Hilti SCT 60-22.
+                  - link [ref=e119] [cursor=pointer]:
+                    - /url: /c/CLS_POWER_TOOLS_7125/CLS_SAWS_7125/r24156473
+                    - generic: Jetzt entdecken
+            - generic [ref=e121]:
+              - button "Go to last slide" [ref=e122] [cursor=pointer]
+              - tablist "Select a slide to show" [ref=e127]:
+                - tab "Go to slide 1" [selected] [ref=e128]
+                - tab "Go to slide 2" [ref=e129] [cursor=pointer]
+                - tab "Go to slide 3" [ref=e130] [cursor=pointer]
+              - button "Next slide" [ref=e131] [cursor=pointer]
+              - button "Pause autoplay" [ref=e135] [cursor=pointer]
+          - generic [ref=e139]:
+            - generic [ref=e143]:
+              - generic [ref=e144]: Direktbefestigung
+              - heading "Für schnelle Befestigungen ohne Bohren - Hilti BX 4-22." [level=1] [ref=e145]
+              - link "Mehr erfahren" [ref=e146] [cursor=pointer]:
+                - /url: /content/landing-page/bx-4-22
+            - generic [ref=e150]:
+              - generic [ref=e151]: ON!Track
+              - heading "Damit Sie nie den Überblick über Ihre Geräte verlieren." [level=1] [ref=e152]
+              - link "Mehr erfahren" [ref=e153] [cursor=pointer]:
+                - /url: /content/resources/education/local/on-track
+        - generic [ref=e156]:
+          - generic [ref=e157]:
+            - img "Anwendungsbild des VC 2L-22 PK Akku-Baustellensaugers und des ProKit Modulsystems zur Aufbewahrung" [ref=e161]
+            - generic [ref=e162]:
+              - generic [ref=e163]: ProKit
+              - heading "Mehr Möglichkeiten für Ihr ProKit" [level=3] [ref=e164]
+              - paragraph [ref=e166]: Neue Erweiterungen für Organisation, Transport und Produktivität.
+              - link "Jetzt ProKit entdecken" [ref=e169] [cursor=pointer]:
+                - /url: /content/landing-page/local/prokit
+          - generic [ref=e174]:
+            - generic [ref=e175]: Digitalisierung
+            - heading "Bestens versorgt. Ganz automatisch." [level=3] [ref=e176]
+            - paragraph [ref=e178]: Entdecken Sie unseren Connected Locker für eine smarte und zuverlässige Materialversorgung.
+            - link "Mehr erfahren" [ref=e181] [cursor=pointer]:
+              - /url: /content/resources/purchasing-and-logistics/local/consumable-management
+          - generic [ref=e186]:
+            - generic [ref=e187]: Nuron
+            - heading "Eine Plattform. Unzählige Möglichkeiten." [level=3] [ref=e188]
+            - paragraph [ref=e190]: Ein System für über 100 Werkzeuge und nahezu jede Herausforderung auf Ihrer Baustelle.
+            - link "Mehr erfahren" [ref=e193] [cursor=pointer]:
+              - /url: /c/CLS_POWER_TOOLS_7125/CLS_BATT_CHARGERS_POWER_STATIONS_7125/info/batteries-and-chargers
+        - generic [ref=e200]:
+          - heading "Die richtigen Geräte immer griffbereit." [level=2] [ref=e203]
+          - generic [ref=e204]: Die smarte Lösung für einen modernen Gerätepark - Hilti Flottenmanagement.
+          - link "Mehr erfahren" [ref=e207] [cursor=pointer]:
+            - /url: /content/hilti/E3/DE/de/business/business/equipment/fleet-management.html
+        - generic [ref=e210]:
+          - generic [ref=e215]:
+            - generic [ref=e216]: ANGEBOT
+            - heading "Aktuelle Aktionen" [level=3] [ref=e217]
+            - paragraph [ref=e219]: Entdecken Sie unsere aktuellen Angebote und Aktionen auf einen Blick.
+            - link "Jetzt entdecken" [ref=e222] [cursor=pointer]:
+              - /url: /content/shop/promotions
+          - generic [ref=e227]:
+            - generic [ref=e228]: Digitalisierung
+            - heading "Self-Services" [level=3] [ref=e229]
+            - paragraph [ref=e231]: Greifen Sie mit nur wenigen Klicks auf Ihre Bestellungen, Angebote und Rechnungen zu. Verwalten Sie Ihren Gerätepark bequem von unterwegs.
+            - link "Jetzt ausprobieren" [ref=e234] [cursor=pointer]:
+              - /url: /content/resources/faqs/local/tool-park-management
+          - generic [ref=e239]:
+            - generic [ref=e240]: Exklusiv
+            - heading "Newsletter" [level=3] [ref=e241]
+            - paragraph [ref=e243]: Bleiben Sie stets über neue Produkte, Services und aktuelle Angebote von Hilti informiert.
+            - link "Jetzt anmelden" [ref=e246] [cursor=pointer]:
+              - /url: /content/landing-page/local/newsletter-registration
+        - generic [ref=e247]:
+          - generic [ref=e252]:
+            - generic [ref=e253]: Unsere Werte
+            - heading "Wie Hilti Ihr Unternehmen unterstützt" [level=2] [ref=e254]
+          - region [ref=e257]:
+            - generic [ref=e258]:
+              - tabpanel "1 of 4" [ref=e259]:
+                - generic [ref=e263]:
+                  - generic [ref=e267]:
+                    - img "Erfahrung in der Baubranche"
+                  - generic [ref=e268]:
+                    - generic [ref=e269]: Erfahrung in der Baubranche
+                    - heading "80 Jahre Branchenkenntnis" [level=3] [ref=e270]
+                    - link "Mehr erfahren" [ref=e272] [cursor=pointer]:
+                      - /url: /content/hilti/E3/DE/de/company/corporate-information/about-us.html
+              - tabpanel "2 of 4" [ref=e273]:
+                - generic [ref=e277]:
+                  - generic [ref=e281]:
+                    - img "Engagiert für eine umweltfreundlichere Indsutrie"
+                  - generic [ref=e282]:
+                    - generic [ref=e283]: Nachhaltigkeit
+                    - heading "Engagiert für eine umweltfreundlichere Industrie" [level=3] [ref=e284]
+                    - link "Mehr erfahren" [ref=e286] [cursor=pointer]:
+                      - /url: /content/hilti/E3/DE/de/company/corporate-information/sustainability.html
+              - tabpanel "3 of 4" [ref=e287]:
+                - generic [ref=e291]:
+                  - generic [ref=e295]:
+                    - img "Schnellere Projekte durch Innovation"
+                  - generic [ref=e296]:
+                    - generic [ref=e297]: Produktivität
+                    - heading "Schnellere Projekte durch Innovation" [level=3] [ref=e298]
+                    - link "Mehr erfahren" [ref=e300] [cursor=pointer]:
+                      - /url: /content/hilti/E3/DE/de/business/business/productivity.html
+              - tabpanel [aria-hidden] [ref=e301]:
+                - generic [ref=e310]:
+                  - generic [ref=e311]: Sicherheit
+                  - heading [level=3] [ref=e312]: Lösungen für sichere Baustellen und Gebäude
+                  - link [ref=e314] [cursor=pointer]:
+                    - /url: /content/hilti/E3/DE/de/business/business/safety.html
+                    - generic: Mehr erfahren
+            - generic [ref=e316]:
+              - button "Go to last slide" [ref=e317] [cursor=pointer]
+              - tablist "Select a slide to show" [ref=e322]:
+                - tab "Go to page 1" [selected] [ref=e323]
+                - tab "Go to page 2" [ref=e324] [cursor=pointer]
+              - button "Next slide" [ref=e325] [cursor=pointer]
+        - region "Seitenaktionen":
+          - button "Schnellbestellung" [ref=e334] [cursor=pointer]
+    - contentinfo [ref=e336]:
+      - generic [ref=e337]:
+        - generic [ref=e342]:
+          - generic [ref=e343]:
+            - link "Home" [ref=e345] [cursor=pointer]:
+              - /url: /
+              - img "HILTI Logo" [ref=e346]
+            - generic [ref=e347]: "#Making Construction Better"
+          - navigation "Footer" [ref=e349]:
+            - generic [ref=e350]:
+              - paragraph [ref=e351]: Hilfe & Kontakt
+              - generic [ref=e352]:
+                - link "Self-Services entdecken" [ref=e353] [cursor=pointer]:
+                  - /url: "#overlay/contact/selfservice"
+                - link "Hilti Store finden" [ref=e354] [cursor=pointer]:
+                  - /url: /stores
+                - link "Rückruf anfordern" [ref=e355] [cursor=pointer]:
+                  - /url: "#overlay/contact/callback"
+                - link "Nachricht senden" [ref=e356] [cursor=pointer]:
+                  - /url: "#overlay/contact/sendmessage"
+                - link "Live Chat starten" [ref=e357] [cursor=pointer]:
+                  - /url: "#overlay/contact/livechat"
+                - link "WhatsApp aufrufen" [ref=e358] [cursor=pointer]:
+                  - /url: https://wa.me/send/?phone=498191907000&text&type=phone_number&app_absent=0
+            - generic [ref=e359]:
+              - paragraph [ref=e360]: Hilti Online Account
+              - generic [ref=e361]:
+                - link "Persönliche Daten" [ref=e362] [cursor=pointer]:
+                  - /url: /myaccount-profile
+                - link "Bestellungen" [ref=e363] [cursor=pointer]:
+                  - /url: /myaccount-financialhub/orders
+                - link "Geräteverwaltung" [ref=e364] [cursor=pointer]:
+                  - /url: /myaccount-tools/general-tools
+                - link "Einkaufslisten" [ref=e365] [cursor=pointer]:
+                  - /url: /myaccount-favorites/my-favorites
+                - link "Häufig gestellte Fragen" [ref=e366] [cursor=pointer]:
+                  - /url: /content/resources/faqs/local/help-center
+            - generic [ref=e367]:
+              - paragraph [ref=e368]: News & Jobs
+              - generic [ref=e369]:
+                - link "Newsletter" [ref=e370] [cursor=pointer]:
+                  - /url: /content/landing-page/local/newsletter-registration
+                - link "Presse" [ref=e371] [cursor=pointer]:
+                  - /url: /content/company/press-releases
+                - link "Karriere" [ref=e372] [cursor=pointer]:
+                  - /url: https://careers.hilti.group/de-de
+                - link "Stellenangebote" [ref=e373] [cursor=pointer]:
+                  - /url: https://careers.hilti.group/de-de/jobs/
+            - generic [ref=e374]:
+              - paragraph [ref=e375]: Unternehmen
+              - generic [ref=e376]:
+                - link "Über uns" [ref=e377] [cursor=pointer]:
+                  - /url: /content/company/about-hilti
+                - link "Hilti Akademie" [ref=e378] [cursor=pointer]:
+                  - /url: /content/hilti/E3/DE/de/company/hilti-akademie/rund-um-die-akademie.html
+                - link "Hilti Foundation" [ref=e379] [cursor=pointer]:
+                  - /url: https://www.hiltifoundation.org/
+                - link "Produktionsstandorte" [ref=e380] [cursor=pointer]:
+                  - /url: /content/landing-page/local/production-locations
+                - link "Lieferanten" [ref=e381] [cursor=pointer]:
+                  - /url: /content/hilti/E3/DE/de/company/supplier-information/supply-management-strategy.html
+                - link "Nachhaltigkeit" [ref=e382] [cursor=pointer]:
+                  - /url: /content/hilti/E3/DE/de/company/corporate-information/sustainability.html
+        - generic [ref=e384]:
+          - navigation "Legal" [ref=e386]:
+            - list [ref=e387]:
+              - listitem [ref=e388]:
+                - link "Datenschutz" [ref=e389] [cursor=pointer]:
+                  - /url: /content/hilti/E3/DE/de/company/hilti-website/datenschutzerklaerung.html
+              - listitem [ref=e390]:
+                - link "AGB" [ref=e391] [cursor=pointer]:
+                  - /url: /content/hilti/E3/DE/de/company/hilti-website/allgemeine-geschaeftsbedingungen.html
+              - listitem [ref=e392]:
+                - link "Nutzungsbestimmungen" [ref=e393] [cursor=pointer]:
+                  - /url: /content/hilti/E3/DE/de/company/hilti-website/nutzungsbestimmungen.html
+              - listitem [ref=e394]:
+                - link "Nutzungsbasierte Online-Werbung" [ref=e395] [cursor=pointer]:
+                  - /url: /content/hilti/E3/DE/de/company/hilti-website/nutzungsbasierte-online-werbung.html
+              - listitem [ref=e396]:
+                - link "Impressum" [ref=e397] [cursor=pointer]:
+                  - /url: /content/hilti/E3/DE/de/company/hilti-website/impressum.html
+              - listitem [ref=e398]:
+                - link "Wahrnehmung der Rechte der betroffenen Person nach DSGVO" [ref=e399] [cursor=pointer]:
+                  - /url: /data-subject-right-request
+              - listitem [ref=e400]:
+                - link "Cookie-Einstellungen" [ref=e401] [cursor=pointer]:
+                  - /url: "#DidomiPopup"
+              - listitem [ref=e402]:
+                - link "“SpeakUp” für Geschäftspartner & externe Hinweisgeber" [ref=e403] [cursor=pointer]:
+                  - /url: https://hilti.speakup.report/de-DE/external/home
+              - listitem [ref=e404]:
+                - link "Grundsatzerklärung nach LkSG" [ref=e405] [cursor=pointer]:
+                  - /url: https://assets.hilti.com/api/public/content/4999954-original?v=13bbfe69
+          - navigation "Social Media" [ref=e407]:
+            - paragraph [ref=e408]: Hilti folgen
+            - link "Folge Hilti auf Facebook" [ref=e409] [cursor=pointer]:
+              - /url: https://www.facebook.com/hiltideutschland/
+            - link "Folge Hilti auf Instagram" [ref=e410] [cursor=pointer]:
+              - /url: https://www.instagram.com/hiltideutschland/
+            - link "Folge Hilti auf LinkedIn" [ref=e411] [cursor=pointer]:
+              - /url: https://de.linkedin.com/company/hilti-deutschland-ag
+            - link "Folge Hilti auf YouTube" [ref=e412] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCehvSg5owBDiKQafVpQlGwg
+            - link "Folge Hilti auf Xing" [ref=e413] [cursor=pointer]:
+              - /url: https://www.xing.com/pages/hiltideutschlandag

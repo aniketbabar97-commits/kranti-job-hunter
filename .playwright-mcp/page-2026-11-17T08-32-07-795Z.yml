@@ -1,0 +1,194 @@
+- generic [ref=f85e1]:
+  - generic:
+    - status
+    - status
+  - generic [ref=f85e4]:
+    - banner
+    - generic [ref=f85e10]:
+      - generic [ref=f85e11]:
+        - generic [ref=f85e12]:
+          - generic [ref=f85e17]:
+            - heading "Engineering Manager - eCommerce Platform (m/w/d)" [level=1] [ref=f85e19]
+            - generic [ref=f85e20]: Burgstraße 37, 45476 Mülheim an der Ruhr
+          - generic [ref=f85e24]:
+            - form "1. Dein Profil" [ref=f85e29]:
+              - generic [ref=f85e30]:
+                - heading "1. Dein Profil" [level=2] [ref=f85e31]
+                - generic [ref=f85e32]:
+                  - generic [ref=f85e33]: "* weist auf ein erforderliches Feld hin"
+                  - generic [ref=f85e37]:
+                    - generic [ref=f85e38]: Anrede
+                    - generic [aria-hidden] [ref=f85e39]: "*"
+                  - generic [ref=f85e42]:
+                    - combobox "Anrede" [ref=f85e43]: Frau
+                    - button [ref=f85e45] [cursor=pointer]: 
+                  - generic [ref=f85e48]:
+                    - generic [ref=f85e49]: Vorname
+                    - generic [aria-hidden] [ref=f85e50]: "*"
+                  - textbox "Vorname" [ref=f85e54]:
+                    - /placeholder: Max
+                    - text: Kranti
+                  - generic [ref=f85e57]:
+                    - generic [ref=f85e58]: Nachname
+                    - generic [aria-hidden] [ref=f85e59]: "*"
+                  - textbox "Nachname" [ref=f85e63]:
+                    - /placeholder: Mustermann
+                    - text: Chavan
+                  - generic [ref=f85e66]:
+                    - generic [ref=f85e67]: E-Mail
+                    - generic [aria-hidden] [ref=f85e68]: "*"
+                  - textbox "E-Mail" [ref=f85e72]:
+                    - /placeholder: max_mustermann@web.de
+                    - text: krantichavan198@gmail.com
+                  - generic [ref=f85e75]:
+                    - generic [ref=f85e76]: Telefon
+                    - generic [aria-hidden] [ref=f85e77]: "*"
+                  - textbox "Telefon" [ref=f85e81]:
+                    - /placeholder: 015 ...
+                    - text: +49 15750174177
+                  - generic [ref=f85e84]:
+                    - generic [ref=f85e85]: Straße und Nr.
+                    - generic [aria-hidden] [ref=f85e86]: "*"
+                  - textbox "Straße und Nr." [ref=f85e90]:
+                    - /placeholder: Musterstraße 1
+                    - text: Blücherstraße 6
+                  - generic [ref=f85e93]:
+                    - generic [ref=f85e94]: Postleitzahl / Stadt
+                    - generic [aria-hidden] [ref=f85e95]: "*"
+                  - textbox "Postleitzahl / Stadt" [ref=f85e99]:
+                    - /placeholder: PLZ
+                    - text: "76185"
+                  - textbox "Postleitzahl / Stadt" [ref=f85e103]:
+                    - /placeholder: Stadt
+                    - text: Karlsruhe
+                  - generic [ref=f85e106]:
+                    - generic [ref=f85e107]: Land
+                    - generic [aria-hidden] [ref=f85e108]: "*"
+                  - generic [ref=f85e111]:
+                    - combobox "Land" [ref=f85e112]: Deutschland
+                    - button [ref=f85e114] [cursor=pointer]: 
+            - generic [ref=f85e118]:
+              - heading "2. Deine Dokumente" [level=2] [ref=f85e119]
+              - generic [ref=f85e120]:
+                - generic [ref=f85e122]:
+                  - generic [ref=f85e127] [cursor=pointer]:
+                    - button "Gesamt-Bewerbung oder Lebenslauf hochladen *" [ref=f85e130]
+                    - button "Gesamt-Bewerbung oder Lebenslauf hochladen *" [ref=f85e132]:
+                      - generic [ref=f85e133]:
+                        - generic [aria-hidden] [ref=f85e134]: 
+                        - generic [ref=f85e135]: Gesamt-Bewerbung oder Lebenslauf hochladen *
+                  - generic: 
+                - generic [ref=f85e137]:
+                  - generic [ref=f85e142] [cursor=pointer]:
+                    - button "Weitere Dokumente (z. B. Zeugnisse)" [ref=f85e145]
+                    - button "Weitere Dokumente (z. B. Zeugnisse)" [ref=f85e147]:
+                      - generic [ref=f85e148]:
+                        - generic [aria-hidden] [ref=f85e149]: 
+                        - generic [ref=f85e150]: Weitere Dokumente (z. B. Zeugnisse)
+                  - generic: 
+                - generic [ref=f85e151]: "Dateiformate: PDF, JPG, PNG, DOC, DOCX. Maximal 10 MB pro Datei."
+              - generic [ref=f85e157]:
+                - heading "Meine Dokumente" [level=2] [ref=f85e158]
+                - list "Meine Dokumente" [ref=f85e159]:
+                  - listitem [ref=f85e1498]:
+                    - generic [ref=f85e1499]: Kranti_Chavan_CV_ALDI-SÜD_Engineering-Manager-eCommerce-Platform.pdf (Gesamt-Bewerbung oder Lebenslauf hochladen *)
+                    - button "Löschen" [ref=f85e1502] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f85e1504]: 
+                  - listitem [ref=f85e1505]:
+                    - generic [ref=f85e1506]: Kranti_Chavan_Cover_Letter_ALDI-SÜD_Engineering-Manager-eCommerce-Platform.pdf (Weitere Dokumente (z. B. Zeugnisse))
+                    - button "Löschen" [ref=f85e1509] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f85e1511]: 
+              - generic [ref=f85e163]:
+                - generic [ref=f85e165]:
+                  - heading "Lade bitte folgende Dokumente für deine Bewerbung hoch:" [level=3] [ref=f85e166]
+                  - list [ref=f85e167]:
+                    - listitem [ref=f85e168]: Lebenslauf und deine Zeugnisse (höchster Bildungsabschluss und Arbeitszeugnisse, bevorzugt in einem Dokument)
+                    - listitem [ref=f85e169]: Ein Bewerbungsfoto ist freiwillig (optional)
+                    - listitem [ref=f85e170]: Ein Anschreiben ist nicht notwendig (optional)
+                - generic [ref=f85e172]:
+                  - generic [ref=f85e173]: Hier findest du
+                  - link "weitere Informationen zu den Dokumenten." [ref=f85e176] [cursor=pointer]:
+                    - /url: "#"
+            - form "3. Fragen zur Ausgewählten stelle" [ref=f85e182]:
+              - generic [ref=f85e183]:
+                - heading "3. Fragen zur Ausgewählten stelle" [level=2] [ref=f85e184]
+                - generic [ref=f85e185]:
+                  - generic [ref=f85e188]:
+                    - generic [ref=f85e189]: Wie hoch soll Dein Bruttojahresgehalt (in €) sein?
+                    - generic [aria-hidden] [ref=f85e190]: "*"
+                  - textbox "Wie hoch soll Dein Bruttojahresgehalt (in €) sein?" [ref=f85e194]: "60000"
+                  - generic [ref=f85e197]:
+                    - generic [ref=f85e198]: Wann kannst du bei uns beginnen?
+                    - generic [aria-hidden] [ref=f85e199]: "*"
+                  - textbox "Wann kannst du bei uns beginnen?" [ref=f85e203]: 16.12.2026
+            - form "4. Weitere Angaben" [ref=f85e208]:
+              - generic [ref=f85e209]:
+                - heading "4. Weitere Angaben" [level=2] [ref=f85e210]
+                - generic [ref=f85e211]:
+                  - generic [ref=f85e212]: Was möchtest du uns noch mitteilen?
+                  - textbox "Was möchtest du uns noch mitteilen?" [ref=f85e219]:
+                    - /placeholder: Erreichbarkeit, Einsatzort, Startdatum, Motivation, Umzugsbereitschaft ...
+                    - text: I am eager to contribute my 5+ years of SAP Commerce Cloud (Hybris) and Java expertise to ALDI SÜD's e-commerce platform. I am open to relocation within Germany and to hybrid or onsite work. Available from 16.12.2026.
+                  - generic [ref=f85e222]:
+                    - generic [ref=f85e223]: Wie bist du auf ALDI SÜD als Arbeitgeber aufmerksam geworden?
+                    - generic [aria-hidden] [ref=f85e224]: "*"
+                  - generic [ref=f85e227]:
+                    - combobox "Wie bist du auf ALDI SÜD als Arbeitgeber aufmerksam geworden?" [ref=f85e228]: Jobbörsen (Indeed, Stepstone, Monster usw.)
+                    - button [ref=f85e230] [cursor=pointer]: 
+                  - generic [ref=f85e231]: Bewirbst du dich auf Empfehlung eines Mitarbeiters von ALDI SÜD?
+                  - radiogroup "Bewirbst du dich auf Empfehlung eines Mitarbeiters von ALDI SÜD?" [ref=f85e236]:
+                    - radio "Ja" [ref=f85e237]
+                    - radio "Nein" [checked] [ref=f85e244]
+                  - generic [ref=f85e251]: Welche:r ALDI SÜD Mitarbeiter:in hat dich für die Stelle empfohlen?
+                  - textbox "Welche:r ALDI SÜD Mitarbeiter:in hat dich für die Stelle empfohlen?" [ref=f85e258]:
+                    - /placeholder: Vorname Nachname
+                  - generic [ref=f85e259]: Referenzcode (falls vorhanden)
+                  - textbox "Referenzcode (falls vorhanden)" [ref=f85e266]:
+                    - /placeholder: "123456"
+                  - generic [ref=f85e267]: Ergebnis Retaility Check (falls vorhanden)
+                  - textbox "Ergebnis Retaility Check (falls vorhanden)" [ref=f85e274]:
+                    - /placeholder: Dein Ergebnis, z.B. ALDIexperte
+            - form "5. Bewerbung abschliessen" [ref=f85e279]:
+              - generic [ref=f85e280]:
+                - heading "5. Bewerbung abschliessen" [level=2] [ref=f85e281]
+                - generic [ref=f85e282]:
+                  - generic [ref=f85e283]: Wie dürfen deine Daten gespeichert und verarbeitet werden?
+                  - grid "Wie dürfen deine Daten gespeichert und verarbeitet werden?" [ref=f85e289]:
+                    - rowgroup
+                    - rowgroup [ref=f85e290]:
+                      - row [selected] [ref=f85e291]:
+                        - gridcell "Elementauswahl" [selected] [ref=f85e292]:
+                          - radio "Elementauswahl" [checked] [ref=f85e293]
+                        - gridcell "Meine Bewerberdaten dürfen gemäß der Datenschutzerklärung gespeichert und verarbeitet werden von Recruiter:innen und Vorgesetzten aller deutschen ALDI SÜD Gesellschaften, um mir weitere passende Stellen vorzuschlagen. (EMPFOHLEN)" [selected] [ref=f85e297]
+                      - row [ref=f85e299]:
+                        - gridcell "Elementauswahl" [ref=f85e300]:
+                          - radio "Elementauswahl" [ref=f85e301]
+                        - gridcell "Meine Bewerberdaten dürfen gemäß der Datenschutzerklärung gespeichert und verarbeitet werden von Recruiter:innen und Vorgesetzten, die genau die Stellen betreuen, auf die ich mich bewerbe. Mir können keine weiteren Stellen vorgeschlagen werden." [ref=f85e305]
+                  - generic [ref=f85e308]: Wir weisen darauf hin, dass wir deine übermittelten Daten speichern und verarbeiten. Wenn du mehr dazu erfahren möchtest, findest du weitere Informationen in unserer Datenschutzerklärung, z.B. zu den Zwecken und Rechtsgrundlagen. Wenn du uns ein Foto übermittelst, willigst du dadurch ein, dass wir dieses für das Bewerbungsverfahren und ein mögliches künftiges Beschäftigungsverhältnis verarbeiten. Diese Einwilligung kannst du jederzeit widerrufen.
+                  - generic [ref=f85e315]:
+                    - heading "Datenschutzhinweis" [level=3] [ref=f85e318]
+                    - generic [ref=f85e320]:
+                      - checkbox "Wir weisen darauf hin, dass wir deine übermittelten Daten speichern und verarbeiten. Wenn du mehr dazu erfahren möchtest, findest du weitere Informationen in unserer Datenschutzerklärung, z.B. zu den Zwecken und Rechtsgrundlagen. Wenn du uns ein Foto übermittelst, willigst du dadurch ein, dass wir dieses für das Bewerbungsverfahren und ein mögliches künftiges Beschäftigungsverhältnis verarbeiten. Diese Einwilligung kannst du jederzeit widerrufen." [checked] [active] [ref=f85e322] [cursor=pointer]:
+                        - generic [ref=f85e323]: 
+                      - generic [ref=f85e327]: Die
+                      - link "Datenschutzerklärung" [ref=f85e330] [cursor=pointer]:
+                        - /url: https://www.aldi-sued.de/de/informationen/datenschutzhinweis-impressum.html#datenschutzhinweis
+                      - generic [ref=f85e332]: habe ich zur Kenntnis genommen. *
+            - generic [ref=f85e338]:
+              - link "ALDI SÜD Karriere-Website" [ref=f85e340] [cursor=pointer]:
+                - /url: "#"
+              - generic [ref=f85e342]:
+                - link "Cookie-Einstellungen" [ref=f85e344] [cursor=pointer]:
+                  - /url: "#"
+                - link "Cookie-Liste" [ref=f85e347] [cursor=pointer]:
+                  - /url: "#"
+                - link "Security Policy" [ref=f85e350] [cursor=pointer]:
+                  - /url: "#"
+                - link "Impressum" [ref=f85e353] [cursor=pointer]:
+                  - /url: "#"
+                - link "Datenschutzerklärung" [ref=f85e356] [cursor=pointer]:
+                  - /url: "#"
+        - contentinfo:
+          - button "Bewerbung abschicken" [ref=f85e360] [cursor=pointer]
+      - button "Nach oben" [ref=f85e363]:
+        - generic [ref=f85e364] [cursor=pointer]

@@ -1,0 +1,396 @@
+- generic [ref=e1]:
+  - link "Go to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - link "Go to main menu" [ref=e3] [cursor=pointer]:
+    - /url: "#main-nav"
+  - link "Go to main search form" [ref=e4] [cursor=pointer]:
+    - /url: "#main-searchform"
+  - link "Go to footer" [ref=e5] [cursor=pointer]:
+    - /url: "#footer"
+  - document [ref=e6]:
+    - banner [ref=e7]:
+      - text:     
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - link "Open home page" [ref=e11] [cursor=pointer]:
+            - /url: https://www.axians.de/
+          - generic [ref=e12]: Deutschland
+        - navigation "Menu principal":
+          - list [ref=e14]:
+            - listitem [ref=e15]:
+              - link "Open Über uns" [ref=e16] [cursor=pointer]:
+                - /url: https://www.axians.de/uber-uns/
+                - text: Über uns
+                - generic [ref=e17]: 
+              - text:          
+            - listitem [ref=e18]:
+              - link "Open Portfolio" [ref=e19] [cursor=pointer]:
+                - /url: https://www.axians.de/portfolio/
+                - text: Portfolio
+                - generic [ref=e20]: 
+              - text:               
+            - listitem [ref=e21]:
+              - link "Open Produkte" [ref=e22] [cursor=pointer]:
+                - /url: https://www.axians.de/produkte/
+                - text: Produkte 
+            - listitem [ref=e23]:
+              - link "Open Branchen" [ref=e24] [cursor=pointer]:
+                - /url: https://www.axians.de/branchen/
+                - text: Branchen
+                - generic [ref=e25]: 
+              - text:            
+            - listitem [ref=e26]:
+              - link "Open News und Insights" [ref=e27] [cursor=pointer]:
+                - /url: https://www.axians.de/news-und-insights/
+                - text: News und Insights
+                - generic [ref=e28]: 
+              - text:     
+            - listitem [ref=e29]:
+              - link "Open Referenzen" [ref=e30] [cursor=pointer]:
+                - /url: https://www.axians.de/use-case/
+                - text: Referenzen 
+            - listitem [ref=e31]:
+              - link "Open Karriere" [ref=e32] [cursor=pointer]:
+                - /url: https://www.axians.de/karriere/
+                - text: Karriere 
+            - listitem [ref=e33]:
+              - list [ref=e34]:
+                - listitem [ref=e35]:
+                  - link "Open Karriere" [ref=e36] [cursor=pointer]:
+                    - /url: https://www.axians.de/karriere/
+                    - text: Karriere
+                - listitem [ref=e37]:
+                  - link "Open Subunternehmer (external link) (opens in a new tab)" [ref=e38] [cursor=pointer]:
+                    - /url: https://page.axians.de/ti-partnerportal
+                    - text: Subunternehmer
+                - listitem [ref=e39]:
+                  - link "Open Kontakt" [ref=e40] [cursor=pointer]:
+                    - /url: https://www.axians.de/kontakt/
+                    - text: Kontakt
+              - list [ref=e41]:
+                - listitem [ref=e42]:
+                  - link "Open brands page on linkedin (opens in a new tab)" [ref=e43] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/axians-in-germany/mycompany/
+                    - generic [aria-hidden] [ref=e44]: 
+                    - generic [aria-hidden] [ref=e45]: linkedin
+                - listitem [ref=e46]:
+                  - link "Open brands page on xing (opens in a new tab)" [ref=e47] [cursor=pointer]:
+                    - /url: https://www.xing.com/pages/axians-deutschland
+                    - generic [aria-hidden] [ref=e48]: 
+                    - generic [aria-hidden] [ref=e49]: xing
+                - listitem [ref=e50]:
+                  - link "Open brands page on facebook (opens in a new tab)" [ref=e51] [cursor=pointer]:
+                    - /url: https://www.facebook.com/AxiansDE
+                    - generic [aria-hidden] [ref=e52]: 
+                    - generic [aria-hidden] [ref=e53]: facebook
+                - listitem [ref=e54]:
+                  - link "Open brands page on instagram (opens in a new tab)" [ref=e55] [cursor=pointer]:
+                    - /url: https://www.instagram.com/axians_de/?hl=de
+                    - generic [aria-hidden] [ref=e56]: 
+                    - generic [aria-hidden] [ref=e57]: instagram
+                - listitem [ref=e58]:
+                  - link "Open brands page on youtube (opens in a new tab)" [ref=e59] [cursor=pointer]:
+                    - /url: https://www.youtube.com/channel/UCLXeV4P0Od0LBgtEfJXjyCQ
+                    - generic [aria-hidden] [ref=e60]: 
+                    - generic [aria-hidden] [ref=e61]: youtube
+        - text:   
+        - button "Display burger menu" [ref=e63] [cursor=pointer]
+    - generic [ref=e65]:
+      - generic [ref=e68]:
+        - generic [ref=e69]:
+          - img "Karriere Icon" [ref=e71]
+          - generic [ref=e73]:
+            - heading [level=1] [ref=e74]:
+              - text: Karriere bei Axians
+              - img "Karriere Icon" [ref=e75]
+            - link "Open Zu den Stellenangeboten (external link)" [ref=e77] [cursor=pointer]:
+              - /url: https://jobs.axians.de/
+              - text: Zu den Stellenangeboten 
+        - img "Axians Karriere Header Du" [ref=e79]
+        - heading "Vernetzen, digitalisieren, profitieren – Arbeiten bei Axians" [level=2] [ref=e81]
+      - main [ref=e83]:
+        - generic [ref=e86]:
+          - heading "Wer sind wir" [level=2] [ref=e87]
+          - generic [ref=e88]:
+            - paragraph [ref=e89]: Willkommen bei Axians! Wir bieten praxisrelevante ICT-Lösungen (ICT = Information and Communication Technologies) für viele Branchen und unterstützen bei komplexen digitalen Transformationsprozessen – immer mit dem Ziel, das Leben von Menschen und Organisationen zu verbessern.
+            - paragraph [ref=e90]
+            - paragraph [ref=e91]:
+              - generic [ref=e92]:
+                - text: Unser Versprechen
+                - strong [ref=e93]: „The best of ICT with a human touch“
+                - text: halten wir konsequent und unsere Grundwerte
+                - strong [ref=e94]: Eigenständigkeit, Verantwortung, Unternehmergeist, Vertrauen
+                - text: und
+                - strong [ref=e95]: Solidarität
+                - text: sind in unserem Unternehmen und täglichen Handeln fest verwurzelt.
+            - paragraph [ref=e96]
+            - paragraph [ref=e97]:
+              - text: Die Anerkennung und Wertschätzung der vielen individuellen Persönlichkeiten, die jeden Tag mit uns arbeiten und für den Namen Axians stehen, gehören für uns zu den Grundprinzipien unseres Handelns. Unser Team zeigt, wie unterschiedlich Menschen sind und welche Synergien sich durch eine vertrauensvolle Zusammenarbeit ergeben. Daraus entwickelt sich kontinuierlich eine Dynamik, die uns niemals stillstehen lässt und uns zu dem macht, was wir sind. Mehr über uns erfährst du
+              - link "hier" [ref=e98] [cursor=pointer]:
+                - /url: https://www.axians.de/uber-uns/
+              - text: .
+        - link "Open Zu den Axians Stellenangeboten (external link) (opens in a new tab)" [ref=e101] [cursor=pointer]:
+          - /url: https://jobs.axians.de/?utm_source=axians.de&amp;utm_medium=referral
+          - text: Zu den Axians Stellenangeboten 
+        - generic [ref=e107]:
+          - generic [ref=e108]:
+            - heading "ICT Business Line Zahlen" [level=2] [ref=e110]
+            - paragraph [ref=e113]: Axians beschäftigt in Deutschland 3.100 Mitarbeitende und erwirtschaftet mit 65 Business Units an über 60 Standorten einen Umsatz von 790 Millionen Euro.
+          - list [ref=e116]:
+            - listitem [ref=e117]:
+              - generic [ref=e118]:
+                - img "Icon Umsatz Weiss" [ref=e120]
+                - generic [ref=e121]: Milliarden € Umsatz (2025)
+            - listitem [ref=e122]:
+              - generic [ref=e123]:
+                - img "Icon MitarbeiterInnen Weiss" [ref=e125]
+                - generic [ref=e126]: Mitarbeitende weltweit
+            - listitem [ref=e127]:
+              - generic [ref=e128]:
+                - img "Icon Standorte Weiss" [ref=e130]
+                - generic [ref=e131]: Länder
+        - generic [ref=e133]:
+          - heading "Deine Einstiegsmöglichkeiten" [level=2] [ref=e135]
+          - list [ref=e138]:
+            - listitem [ref=e139]:
+              - link "Open Mehr erfahren (external link) (opens in a new tab)" [ref=e140] [cursor=pointer]:
+                - /url: https://ausbildung.axians.de/
+                - img "Karriereseite Schüler" [ref=e142]
+                - heading "Schüler:innen – Ausbildung oder duales Studium" [level=4] [ref=e144]
+                - generic [ref=e145]: Mehr erfahren 
+            - listitem [ref=e146]:
+              - link "Open Jetzt bewerben (external link) (opens in a new tab)" [ref=e147] [cursor=pointer]:
+                - /url: https://jobs.axians.de/#jobs%3AcareerLevel%253D%255B%2522Berufseinsteiger%2522%252C%2522Student%252Fin%2522%255D
+                - img "Karriereseite Studierende" [ref=e149]
+                - heading "Student:innen und Absolvent:innen – Werkstudentenstellen und Berufseinstieg" [level=4] [ref=e151]
+                - generic [ref=e152]: Jetzt bewerben 
+            - listitem [ref=e153]:
+              - link "Open Jetzt bewerben (external link) (opens in a new tab)" [ref=e154] [cursor=pointer]:
+                - /url: https://jobs.axians.de/#jobs%3AcareerLevel%253DBerufserfahrene
+                - img "Karriereseite Fachkräfte" [ref=e156]
+                - heading "Fach- und Führungskräfte – Professionals" [level=4] [ref=e158]
+                - generic [ref=e159]: Jetzt bewerben 
+        - generic [ref=e162]:
+          - heading "Stimmen unserer Mitarbeiter:innen" [level=2] [ref=e164]
+          - generic [ref=e165]:
+            - region "Carrousel de vidéos" [ref=e166]:
+              - list [ref=e167]:
+                - group [aria-hidden] [ref=e168]:
+                  - link [ref=e170] [cursor=pointer]:
+                    - /url: https://youtu.be/NSrH1SU6SJk?si=HP9GC0DJWbq5MSlc
+                    - figure [ref=e171]
+                - group [aria-hidden] [ref=e173]:
+                  - link [ref=e175] [cursor=pointer]:
+                    - /url: https://www.youtube.com/watch?v=zJ9oH9smgPk
+                    - figure [ref=e176]
+                - group "1 / 12" [ref=e179]:
+                  - link "Open (external link)" [ref=e181] [cursor=pointer]:
+                    - /url: https://youtu.be/yuVYlKcfA_0
+                    - figure [ref=e182]:
+                      - img "Axians Karriere BeYou Video" [ref=e183]
+                - group "2 / 12" [ref=e185]:
+                  - link "Open (external link)" [ref=e187] [cursor=pointer]:
+                    - /url: https://youtu.be/hC9-C_dYjbM?si=2V9WdB7DqUCLx0yd
+                    - figure [ref=e188]:
+                      - img "Karriereseite Anshu Chabbra" [ref=e189]
+                - group [aria-hidden] [ref=e191]:
+                  - link [ref=e193] [cursor=pointer]:
+                    - /url: https://youtu.be/2lFc2SxIwWc?si=bjPucsK47LKHnKoj
+                    - figure [ref=e194]
+                - group [aria-hidden] [ref=e197]:
+                  - link [ref=e199] [cursor=pointer]:
+                    - /url: https://youtu.be/2TCmomRIFAM?si=fnE_736HFlhJ_5Kk
+                    - figure [ref=e200]
+                - group [aria-hidden] [ref=e203]:
+                  - link [ref=e205] [cursor=pointer]:
+                    - /url: https://youtu.be/g-H74nfY8-U?si=gaq6rtR6P-MpB7Kq
+                    - figure [ref=e206]
+                - group [aria-hidden] [ref=e209]:
+                  - link [ref=e211] [cursor=pointer]:
+                    - /url: https://www.youtube.com/watch?v=nWHsKUVGiKI
+                    - figure [ref=e212]
+                - group [aria-hidden] [ref=e215]:
+                  - link [ref=e217] [cursor=pointer]:
+                    - /url: https://youtu.be/K255ljViDmE?si=8Yzo66rBpMfglBFm
+                    - figure [ref=e218]
+                - group [aria-hidden] [ref=e221]:
+                  - link [ref=e223] [cursor=pointer]:
+                    - /url: https://youtu.be/R2G9TkwMKFU
+                    - figure [ref=e224]
+                - group [aria-hidden] [ref=e227]:
+                  - link [ref=e229] [cursor=pointer]:
+                    - /url: https://www.youtube.com/watch?v=6MHk4CVvLwU
+                    - figure [ref=e230]
+                - group [aria-hidden] [ref=e233]:
+                  - link [ref=e235] [cursor=pointer]:
+                    - /url: https://youtu.be/Z87nj0BD7tM?si=otjTle6sQcbrHm-5
+                    - figure [ref=e236]
+                - group [aria-hidden] [ref=e239]:
+                  - link [ref=e241] [cursor=pointer]:
+                    - /url: https://youtu.be/NSrH1SU6SJk?si=HP9GC0DJWbq5MSlc
+                    - figure [ref=e242]
+                - group [aria-hidden] [ref=e244]:
+                  - link [ref=e246] [cursor=pointer]:
+                    - /url: https://www.youtube.com/watch?v=zJ9oH9smgPk
+                    - figure [ref=e247]
+                - group [aria-hidden] [ref=e250]:
+                  - link [ref=e252] [cursor=pointer]:
+                    - /url: https://youtu.be/yuVYlKcfA_0
+                    - figure [ref=e253]
+                - group [aria-hidden] [ref=e256]:
+                  - link [ref=e258] [cursor=pointer]:
+                    - /url: https://youtu.be/hC9-C_dYjbM?si=2V9WdB7DqUCLx0yd
+                    - figure [ref=e259]
+              - status [ref=e262]
+            - generic [ref=e264]:
+              - generic [ref=e265] [cursor=pointer]:
+                - generic [ref=e266]: "01"
+                - button "Go to slide 1" [ref=e267]
+                - button "Go to slide 2" [ref=e268]
+                - button "Go to slide 3" [ref=e269]
+                - button "Go to slide 4" [ref=e270]
+                - button "Go to slide 5" [ref=e271]
+                - button "Go to slide 6" [ref=e272]
+                - button "Go to slide 7" [ref=e273]
+                - button "Go to slide 8" [ref=e274]
+                - button "Go to slide 9" [ref=e275]
+                - button "Go to slide 10" [ref=e276]
+                - button "Go to slide 11" [ref=e277]
+                - button "Go to slide 12" [ref=e278]
+                - generic [ref=e279]: "12"
+              - text:  
+        - generic [ref=e286]:
+          - 'heading "Axians Selbsttest: Frauen auf der Baustelle. Wir haben den Selbsttest gemacht!" [level=3] [ref=e287]'
+          - paragraph [ref=e289]: Um die Frage zu beantworten, warum so wenig weiblich identifizierte Personen auf unseren Baustellen arbeiten, waren wir neugierig und haben nachgefragt. Die meisten Vorurteile, auf die wir dabei gestoßen sind, konnten wir mit unserem Selbsttest widerlegen. Dazu haben wir drei unserer Mitarbeiterinnen die Arbeiten im Berufsbild Monteur:in selbst ausprobieren lassen.
+          - link "Open Zum Axians Selbsttest (opens in a new tab)" [ref=e291] [cursor=pointer]:
+            - /url: https://www.axians.de/karriere/selbsttest/
+            - text: Zum Axians Selbsttest 
+        - generic [ref=e297]:
+          - img "Axians Karriere" [ref=e299]
+          - generic [ref=e300]:
+            - heading "Deine Fragen an uns" [level=2] [ref=e302]
+            - generic [ref=e304]:
+              - generic [ref=e306]:
+                - generic [ref=e307]:
+                  - generic [ref=e308]: Facebook
+                  - generic:
+                    - textbox "Facebook"
+                  - generic: Dieses Feld dient zur Validierung und sollte nicht verändert werden.
+                - generic [ref=e310]:
+                  - text: 
+                  - combobox "Anrede *" [ref=e311]:
+                    - option "Bitte wählen Sie ihre Anrede aus *" [selected]
+                    - option "Frau"
+                    - option "Herr"
+                    - option "Divers"
+                - textbox "Vorname *" [ref=e314]
+                - textbox "Nachname *" [ref=e317]
+                - textbox "E-Mail *" [ref=e320]:
+                  - /placeholder: E-Mailadresse *
+                - textbox "Unternehmen *" [ref=e323]
+                - textbox "Ihre Anfrage" [ref=e326]:
+                  - /placeholder: Ihre Anfrage an uns
+                - group "Datenschutz*" [ref=e327]:
+                  - generic [ref=e328]:
+                    - text: Datenschutz
+                    - generic [ref=e329]: "*"
+                  - generic [ref=e330]:
+                    - checkbox "Ich habe die Datenschutzhinweise gelesen und willige in die Nutzung der angegebenen persönlichen Daten ein. "
+                    - generic [ref=e331] [cursor=pointer]:
+                      - generic [ref=e332]:
+                        - text: Ich habe die
+                        - link "Datenschutzhinweise" [ref=e333]:
+                          - /url: https://www.axians.de/datenschutz/
+                        - text: gelesen und willige in die Nutzung der angegebenen persönlichen Daten ein.
+                      - text: 
+                  - generic [ref=e335]:
+                    - text: Ich habe die
+                    - link "Datenschutzhinweise" [ref=e336] [cursor=pointer]:
+                      - /url: https://www.axians.de/datenschutz/
+                    - text: gelesen und willige in die Nutzung der angegebenen persönlichen Daten ein. Diese Einwilligung kann ich jederzeit schriftlich per Brief oder per E-Mail an info@axians.de mit Wirkung für die Zukunft widerrufen.
+                - iframe [ref=e341]:
+                  - generic [ref=f3e2]:
+                    - generic [ref=f3e3]:
+                      - checkbox "I'm not a robot" [ref=f3e7]
+                      - generic [aria-hidden] [ref=f3e11]: I'm not a robot
+                    - generic [ref=f3e12]: reCAPTCHA
+              - button "Absenden " [ref=e343] [cursor=pointer]
+    - contentinfo [ref=e344]:
+      - generic [ref=e345]:
+        - text: 
+        - generic [ref=e346]:
+          - generic [ref=e347]:
+            - img "Axians Logo Weiß" [ref=e348]
+            - generic [ref=e349]:
+              - link "Open brand linkedin page (opens in a new tab)" [ref=e350] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/axians-in-germany/mycompany/
+                - generic [aria-hidden] [ref=e351]: 
+                - generic [aria-hidden] [ref=e352]: linkedin
+              - link "Open brand xing page (opens in a new tab)" [ref=e353] [cursor=pointer]:
+                - /url: https://www.xing.com/pages/axians-deutschland
+                - generic [aria-hidden] [ref=e354]: 
+                - generic [aria-hidden] [ref=e355]: xing
+              - link "Open brand facebook page (opens in a new tab)" [ref=e356] [cursor=pointer]:
+                - /url: https://www.facebook.com/AxiansDE
+                - generic [aria-hidden] [ref=e357]: 
+                - generic [aria-hidden] [ref=e358]: facebook
+              - link "Open brand instagram page (opens in a new tab)" [ref=e359] [cursor=pointer]:
+                - /url: https://www.instagram.com/axians_de/?hl=de
+                - generic [aria-hidden] [ref=e360]: 
+                - generic [aria-hidden] [ref=e361]: instagram
+              - link "Open brand youtube page (opens in a new tab)" [ref=e362] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UCLXeV4P0Od0LBgtEfJXjyCQ
+                - generic [aria-hidden] [ref=e363]: 
+                - generic [aria-hidden] [ref=e364]: youtube
+          - generic [ref=e365]:
+            - navigation "Footer links" [ref=e366]:
+              - link "Open Über Axians (external link)" [ref=e368] [cursor=pointer]:
+                - /url: https://www.axians.de/uber-uns/
+                - text: Über Axians
+              - link "Open Portfolio (external link)" [ref=e370] [cursor=pointer]:
+                - /url: https://www.axians.de/portfolio/
+                - text: Portfolio
+              - link "Open AGB (external link)" [ref=e372] [cursor=pointer]:
+                - /url: https://www.axians.de/agb/
+                - text: AGB
+              - link "Open Karriere bei Axians (external link)" [ref=e374] [cursor=pointer]:
+                - /url: https://www.axians.de/karriere/
+                - text: Karriere bei Axians
+            - navigation "Footer navigation"
+      - generic [ref=e376]:
+        - generic [ref=e377]: © Axians 2026
+        - list [ref=e381]:
+          - listitem [ref=e382]:
+            - link "Open Datenschutz" [ref=e383] [cursor=pointer]:
+              - /url: https://www.axians.de/datenschutz/
+              - text: Datenschutz
+          - listitem [ref=e384]:
+            - link "Open Impressum" [ref=e385] [cursor=pointer]:
+              - /url: https://www.axians.de/impressum/
+              - text: Impressum
+          - listitem [ref=e386]:
+            - link "Open Karriere" [ref=e387] [cursor=pointer]:
+              - /url: https://www.axians.de/karriere/
+              - text: Karriere
+          - listitem [ref=e388]:
+            - link "Open Kontakt" [ref=e389] [cursor=pointer]:
+              - /url: https://www.axians.de/kontakt/
+              - text: Kontakt
+        - link "Open https://www.vinci-energies.de/ (opens in a new tab)" [ref=e392] [cursor=pointer]:
+          - /url: https://www.vinci-energies.de/
+  - dialog "cookieconsent" [ref=e393]:
+    - generic [ref=e394]:
+      - heading "Cookie Einstellungen" [active] [level=5] [ref=e395]
+      - generic [ref=e397]:
+        - generic [ref=e398]:
+          - text: Wir nutzen Cookies auf unserer Website. Einige von ihnen sind essenziell, während andere uns helfen, diese Website und Ihre Erfahrung zu verbessern. Cookies, die nicht aus technischen Gründen notwenidig sind, setzten wir nur mit Ihrer Einwilligung. Informationen zu den einzelnen Cookies finden Sie in den
+          - link "Impressum" [ref=e399] [cursor=pointer]:
+            - /url: https://www.axians.de/impressum
+          - link "Datenschutzbestimmungen" [ref=e400] [cursor=pointer]:
+            - /url: https://www.axians.de/datenschutz/
+          - link "Impressum" [ref=e401] [cursor=pointer]:
+            - /url: https://www.axians.de/impressum
+        - generic [ref=e402]:
+          - button "Anpassen" [ref=e403] [cursor=pointer]
+          - button "Alle verweigern" [ref=e404] [cursor=pointer]
+          - button "Alle annehmen" [ref=e405] [cursor=pointer]

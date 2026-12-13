@@ -1,0 +1,616 @@
+- generic [active] [ref=f25e1]:
+  - banner [ref=f25e2]:
+    - generic [ref=f25e4]:
+      - generic [ref=f25e5]:
+        - link [ref=f25e6] [cursor=pointer]:
+          - /url: https://www.weidmueller.de/de/index.jsp
+          - img "Weidmüller Logo" [ref=f25e7]
+        - navigation [ref=f25e8]:
+          - list [ref=f25e9]:
+            - generic [ref=f25e10]:
+              - generic [ref=f25e11]:
+                - link "Onlineshop" [ref=f25e12] [cursor=pointer]:
+                  - /url: https://eshop.weidmueller.com/
+                - link "Support Center" [ref=f25e15] [cursor=pointer]:
+                  - /url: "https://support.weidmueller.com/ "
+                - link "easyConnect" [ref=f25e18] [cursor=pointer]:
+                  - /url: "https://easyconnect.weidmueller.com "
+              - combobox [ref=f25e23] [cursor=pointer]:
+                - option "Land wählen" [disabled]
+                - option "Deutschland" [selected]
+                - option "Argentina"
+                - option "Australia & New Zealand"
+                - option "Belgium" [disabled]
+                - option "-- België"
+                - option "-- Belgique"
+                - option "Brasil"
+                - option "Bulgaria"
+                - option "Canada" [disabled]
+                - option "-- Canada (English)"
+                - option "-- Canada (français)"
+                - option "Chile"
+                - option "China"
+                - option "Colombia"
+                - option "Czech Republic"
+                - option "Danmark"
+                - option "Deutschland"
+                - option "España"
+                - option "Estonia"
+                - option "France"
+                - option "India"
+                - option "International Website"
+                - option "Italia"
+                - option "Japan"
+                - option "Kazakhstan"
+                - option "Korea"
+                - option "Latvia"
+                - option "Lithuania"
+                - option "Magyarország"
+                - option "Middle East"
+                - option "México"
+                - option "Nederland"
+                - option "Norge"
+                - option "Other websites"
+                - option "Peru"
+                - option "Polska"
+                - option "Portugal"
+                - option "România"
+                - option "Saudi Arabia"
+                - option "Schweiz" [disabled]
+                - option "-- Schweiz (Deutsch)"
+                - option "-- Schweiz (français)"
+                - option "-- Schweiz (Italiano)"
+                - option "Serbia"
+                - option "Singapore"
+                - option "Suomi"
+                - option "Sverige"
+                - option "Türkiye"
+                - option "Ukraine"
+                - option "United Kingdom"
+                - option "United States"
+                - option "Österreich"
+            - link "Industrien" [ref=f25e24] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/index.jsp
+            - link "Lösungen" [ref=f25e25] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/index.jsp
+            - link "Produkte" [ref=f25e26] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/index.jsp
+            - link "Service" [ref=f25e27] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/index.jsp
+            - link "Vertrieb" [ref=f25e28] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/vertrieb/index.jsp
+            - link "Unternehmen" [ref=f25e29] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/unternehmen/index.jsp
+            - link "Karriere" [ref=f25e30] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/karriere/index.jsp
+        - button [ref=f25e31] [cursor=pointer]
+      - generic:
+        - generic:
+          - generic:
+            - searchbox "Suchbegriff eingeben"
+          - generic:
+            - button
+  - generic [ref=f25e36]:
+    - generic [ref=f25e38]:
+      - heading "Aktuelle Stellenangebote" [level=1] [ref=f25e39]
+      - heading [level=1] [ref=f25e40]
+      - generic [ref=f25e41]:
+        - generic [ref=f25e42]:
+          - text: Wir bevorzugen Online-Bewerbungen – das ist ganz einfach und der schnellste Weg zum Erfolg. Ihre Anhänge, wie Lebenslauf und Anschreiben, können Sie ganz einfach in allen gängigen Formaten hochladen. Wir freuen uns auf Ihre Bewerbung!Sie haben keine passende Stelle gefunden? Dann bewerben Sie sich
+          - link "hier" [ref=f25e43] [cursor=pointer]:
+            - /url: https://www.weidmueller.de/de/jobboard/bewerben-sie-sich-initiativ-de-f3213.html
+          - text: .
+        - generic [ref=f25e44]:
+          - text: "* Im Sinne der"
+          - link "Charta der Vielfalt" [ref=f25e45] [cursor=pointer]:
+            - /url: https://www.charta-der-vielfalt.de/
+          - text: sind Geschlecht, Alter, Herkunft, Religion, Behinderung oder sexuelle Orientierung für uns nicht entscheidend bei einer Stellenbesetzung.
+      - generic [ref=f25e49]:
+        - generic [ref=f25e50]:
+          - generic [ref=f25e52]:
+            - button " Land" [ref=f25e56] [cursor=pointer]:
+              - generic [ref=f25e57]: 
+              - generic [ref=f25e58]: Land
+            - button " Standort" [ref=f25e62] [cursor=pointer]:
+              - generic [ref=f25e63]: 
+              - generic [ref=f25e64]: Standort
+            - button " Tätigkeit" [ref=f25e68] [cursor=pointer]:
+              - generic [ref=f25e69]: 
+              - generic [ref=f25e70]: Tätigkeit
+            - button " Aufgabengebiet" [ref=f25e74] [cursor=pointer]:
+              - generic [ref=f25e75]: 
+              - generic [ref=f25e76]: Aufgabengebiet
+          - textbox "Stichwort" [ref=f25e82]
+        - generic [ref=f25e85]:
+          - link "Zurücksetzen" [ref=f25e88] [cursor=pointer]:
+            - /url: https://www.weidmueller.de/de/jobboard/stellenangebote.html?reset_search=1
+          - link "Aktualisieren" [ref=f25e91] [cursor=pointer]:
+            - /url: https://www.weidmueller.de/de/jobboard/stellenangebote.html
+      - table [ref=f25e93]:
+        - rowgroup [ref=f25e94]:
+          - row [ref=f25e95]:
+            - columnheader [ref=f25e96]:
+              - link "Stellenbezeichnung " [ref=f25e97] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/stellenangebote.html?order%5Bdir%5D=asc&order%5Bfield%5D=stellenbezeichnung&sid=cb38df4770cf706a49887b82d02a4ed0
+                - text: Stellenbezeichnung
+                - generic [ref=f25e98]: 
+            - columnheader [ref=f25e99]:
+              - link "Standort " [ref=f25e100] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/stellenangebote.html?order%5Bdir%5D=asc&order%5Bfield%5D=country_str&sid=cb38df4770cf706a49887b82d02a4ed0
+                - text: Standort
+                - generic [ref=f25e101]: 
+            - columnheader [ref=f25e102]:
+              - link "Tätigkeit " [ref=f25e103] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/stellenangebote.html?order%5Bdir%5D=asc&order%5Bfield%5D=taetigkeiten&sid=cb38df4770cf706a49887b82d02a4ed0
+                - text: Tätigkeit
+                - generic [ref=f25e104]: 
+            - columnheader [ref=f25e105]:
+              - link "Aufgabengebiet " [ref=f25e106] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/stellenangebote.html?order%5Bdir%5D=asc&order%5Bfield%5D=aufgabengebiete&sid=cb38df4770cf706a49887b82d02a4ed0
+                - text: Aufgabengebiet
+                - generic [ref=f25e107]: 
+        - rowgroup [ref=f25e108]:
+          - row [ref=f25e109]:
+            - cell [ref=f25e110]:
+              - link [ref=f25e113] [cursor=pointer]:
+                - /url: https://www.rexx-systems.com
+                - img "Rexx Systems - software for success" [ref=f25e114]
+        - rowgroup [ref=f25e115]:
+          - row [ref=f25e116]:
+            - cell [ref=f25e117]:
+              - link "Assistenz * der Geschäftsführung" [ref=f25e118] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Assistenz-der-Geschaeftsfuehrung-de-j5519.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Marktheidenfeld" [ref=f25e119]
+            - cell "Festanstellung" [ref=f25e120]
+            - cell "Sonstiges" [ref=f25e121]
+          - row [ref=f25e122]:
+            - cell [ref=f25e123]:
+              - link "Ausbildung zum Elektroniker * für Geräte & Systeme - Beginn 01.09.2027 (Detmold)" [ref=f25e124] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Ausbildung-zum-Elektroniker-fuer-Geraete-Systeme-Beginn-01-de-j5418.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e125]
+            - cell "Ausbildung" [ref=f25e126]
+            - cell "Ausbildung" [ref=f25e127]
+          - row [ref=f25e128]:
+            - cell [ref=f25e129]:
+              - link "Ausbildung zum Industriekaufmann * - Beginn 01.09.2027" [ref=f25e130] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Ausbildung-zum-Industriekaufmann-Beginn-01092027-de-j5424.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e131]
+            - cell "Ausbildung" [ref=f25e132]
+            - cell "Ausbildung" [ref=f25e133]
+          - row [ref=f25e134]:
+            - cell [ref=f25e135]:
+              - link "Ausbildung zum Industriemechaniker * - Beginn 01.08.2027" [ref=f25e136] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Ausbildung-zum-Industriemechaniker-Beginn-01082027-de-j5454.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Wutha-Farnroda" [ref=f25e137]
+            - cell "Ausbildung" [ref=f25e138]
+            - cell "Ausbildung" [ref=f25e139]
+          - row [ref=f25e140]:
+            - cell [ref=f25e141]:
+              - link "Ausbildung zum Industriemechaniker * - Beginn 01.09.2027" [ref=f25e142] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Ausbildung-zum-Industriemechaniker-Beginn-01092027-de-j5425.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e143]
+            - cell "Ausbildung" [ref=f25e144]
+            - cell "Ausbildung" [ref=f25e145]
+          - row [ref=f25e146]:
+            - cell [ref=f25e147]:
+              - link "Ausbildung zum Kunststoff- und Kautschuktechnologen * - Beginn 01.08.2027" [ref=f25e148] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Ausbildung-zum-Kunststoff-und-Kautschuktechnologen-Beginn--de-j5455.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Wutha-Farnroda" [ref=f25e149]
+            - cell "Ausbildung" [ref=f25e150]
+            - cell "Ausbildung" [ref=f25e151]
+          - row [ref=f25e152]:
+            - cell [ref=f25e153]:
+              - link "Ausbildung zum Kunststoff- und Kautschuktechnologen * - Beginn 01.09.2027" [ref=f25e154] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Ausbildung-zum-Kunststoff-und-Kautschuktechnologen-Beginn--de-j5426.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e155]
+            - cell "Ausbildung" [ref=f25e156]
+            - cell "Ausbildung" [ref=f25e157]
+          - row [ref=f25e158]:
+            - cell [ref=f25e159]:
+              - link "Ausbildung zum Mechatroniker * - Beginn 01.08.2027" [ref=f25e160] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Ausbildung-zum-Mechatroniker-Beginn-01082027-de-j5456.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Wutha-Farnroda" [ref=f25e161]
+            - cell "Ausbildung" [ref=f25e162]
+            - cell "Ausbildung" [ref=f25e163]
+          - row [ref=f25e164]:
+            - cell [ref=f25e165]:
+              - link "Ausbildung zum Mechatroniker * - Beginn 01.09.2027" [ref=f25e166] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Ausbildung-zum-Mechatroniker-Beginn-01092027-de-j5427.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e167]
+            - cell "Ausbildung" [ref=f25e168]
+            - cell "Ausbildung" [ref=f25e169]
+          - row [ref=f25e170]:
+            - cell [ref=f25e171]:
+              - link "Ausbildung zum Oberflächenbeschichter - Beginn 01.09.2027" [ref=f25e172] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Ausbildung-zum-Oberflaechenbeschichter-Beginn-01092027-de-j5446.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e173]
+            - cell "Ausbildung" [ref=f25e174]
+            - cell "Ausbildung" [ref=f25e175]
+          - row [ref=f25e176]:
+            - cell [ref=f25e177]:
+              - link "Ausbildung zum Technischen Produktdesigner * - Beginn 01.09.2027" [ref=f25e178] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Ausbildung-zum-Technischen-Produktdesigner-Beginn-01092027-de-j5428.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e179]
+            - cell "Ausbildung" [ref=f25e180]
+            - cell "Ausbildung" [ref=f25e181]
+          - row [ref=f25e182]:
+            - cell [ref=f25e183]:
+              - link "Ausbildung zum Werkzeugmechaniker * - Beginn 01.08.2027" [ref=f25e184] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Ausbildung-zum-Werkzeugmechaniker-Beginn-01082027-de-j5457.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Wutha-Farnroda" [ref=f25e185]
+            - cell "Ausbildung" [ref=f25e186]
+            - cell "Ausbildung" [ref=f25e187]
+          - row [ref=f25e188]:
+            - cell [ref=f25e189]:
+              - link "Ausbildung zum Werkzeugmechaniker * - Beginn 01.09.2027" [ref=f25e190] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Ausbildung-zum-Werkzeugmechaniker-Beginn-01092027-de-j5429.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e191]
+            - cell "Ausbildung" [ref=f25e192]
+            - cell "Ausbildung" [ref=f25e193]
+          - row [ref=f25e194]:
+            - cell [ref=f25e195]:
+              - link "Ausbildung zum Zerspanungsmechaniker * - Beginn 01.09.2027" [ref=f25e196] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Ausbildung-zum-Zerspanungsmechaniker-Beginn-01092027-de-j5430.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e197]
+            - cell "Ausbildung" [ref=f25e198]
+            - cell "Ausbildung" [ref=f25e199]
+          - row [ref=f25e200]:
+            - cell [ref=f25e201]:
+              - link "Ausbildung zur Fachkraft * für Lagerlogistik - Beginn 01.08.2027" [ref=f25e202] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Ausbildung-zur-Fachkraft-fuer-Lagerlogistik-Beginn-0108202-de-j5458.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Wutha-Farnroda" [ref=f25e203]
+            - cell "Ausbildung" [ref=f25e204]
+            - cell "Ausbildung" [ref=f25e205]
+          - row [ref=f25e206]:
+            - cell [ref=f25e207]:
+              - link "Automation Application Engineer * (AAE) - Vertrieb Deutschland, Region Mitte/Süd" [ref=f25e208] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Automation-Application-Engineer-AAE-Vertrieb-Deutschland-R-de-j5512.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Home office" [ref=f25e209]
+            - cell "Festanstellung" [ref=f25e210]
+            - cell "Vertrieb" [ref=f25e211]
+          - row [ref=f25e212]:
+            - cell [ref=f25e213]:
+              - link "Disponent *" [ref=f25e214] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Disponent--de-j5500.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Hörselberg-Hainich" [ref=f25e215]
+            - cell "Festanstellung" [ref=f25e216]
+            - cell "Produktion / Logistik" [ref=f25e217]
+          - row [ref=f25e218]:
+            - cell [ref=f25e219]:
+              - link "Einrichter * Elektronikfertigung (SMD,THT-Fertigung)" [ref=f25e220] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Einrichter-Elektronikfertigung-SMDTHT-Fertigung-de-j5506.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e221]
+            - cell "Befristete Anstellung" [ref=f25e222]
+            - cell "Produktion / Logistik" [ref=f25e223]
+          - row [ref=f25e224]:
+            - cell [ref=f25e225]:
+              - link "Einrichter * im Bereich automatisierte Montage" [ref=f25e226] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Einrichter-im-Bereich-automatisierte-Montage-de-j5524.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Wutha-Farnroda" [ref=f25e227]
+            - cell "Befristete Anstellung" [ref=f25e228]
+            - cell "Produktion / Logistik" [ref=f25e229]
+          - row [ref=f25e230]:
+            - cell [ref=f25e231]:
+              - link "Einrichter * im Bereich Kunststoffteilefertigung" [ref=f25e232] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Einrichter-im-Bereich-Kunststoffteilefertigung-de-j5407.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Wutha-Farnroda" [ref=f25e233]
+            - cell "Festanstellung" [ref=f25e234]
+            - cell "Produktion / Logistik" [ref=f25e235]
+          - row [ref=f25e236]:
+            - cell [ref=f25e237]:
+              - link "Global Market Manager * Railway" [ref=f25e238] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Global-Market-Manager-Railway-de-j5355.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e239]
+            - cell "Festanstellung" [ref=f25e240]
+            - cell "Vertrieb" [ref=f25e241]
+          - row [ref=f25e242]:
+            - cell [ref=f25e243]:
+              - link "Initiativbewerbung bei Weidmüller Österreich" [ref=f25e244] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Initiativbewerbung-bei-Weidmueller-oesterreich-de-j5274.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Wiener Neudorf" [ref=f25e245]
+            - cell "Festanstellung" [ref=f25e246]
+            - cell "Sonstiges" [ref=f25e247]
+          - row [ref=f25e248]:
+            - cell [ref=f25e249]:
+              - link "Instandhalter Mechanik * im Bereich Produktionstechnik" [ref=f25e250] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Instandhalter-Mechanik-im-Bereich-Produktionstechnik-de-j5527.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Wutha-Farnroda" [ref=f25e251]
+            - cell "Festanstellung" [ref=f25e252]
+            - cell "Produktion / Logistik" [ref=f25e253]
+          - row [ref=f25e254]:
+            - cell [ref=f25e255]:
+              - link "Jahrespraktikum im internationalen Training Center" [ref=f25e256] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Jahrespraktikum-im-internationalen-Training-Center-de-j5523.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e257]
+            - cell "Praktikum" [ref=f25e258]
+            - cell "Sonstiges" [ref=f25e259]
+          - row [ref=f25e260]:
+            - cell [ref=f25e261]:
+              - link "Nachhaltigkeitsmanager * / ESG-Manager *" [ref=f25e262] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Nachhaltigkeitsmanager-ESG-Manager--de-j5508.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e263]
+            - cell "Festanstellung" [ref=f25e264]
+            - cell "Sonstiges" [ref=f25e265]
+          - row [ref=f25e266]:
+            - cell [ref=f25e267]:
+              - link "Oberflächentechniker *" [ref=f25e268] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Oberflaechentechniker--de-j5480.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e269]
+            - cell "Festanstellung" [ref=f25e270]
+            - cell "Produktion / Logistik" [ref=f25e271]
+          - row [ref=f25e272]:
+            - cell [ref=f25e273]:
+              - link "Order Manager *" [ref=f25e274] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Order-Manager--de-j5501.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Hörselberg-Hainich" [ref=f25e275]
+            - cell "Festanstellung" [ref=f25e276]
+            - cell "Produktion / Logistik" [ref=f25e277]
+          - row [ref=f25e278]:
+            - cell [ref=f25e279]:
+              - link "Schülerpraktikum (Oberstufe) im Bereich IT Detmold 2027" [ref=f25e280] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Schuelerpraktikum-Oberstufe-im-Bereich-IT-Detmold-2027-de-j5443.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e281]
+            - cell "Schülerpraktikum" [ref=f25e282]
+            - cell "Ausbildung" [ref=f25e283]
+          - row [ref=f25e284]:
+            - cell [ref=f25e285]:
+              - link "Schülerpraktikum (Oberstufe) im Bereich IT Paderborn 2026" [ref=f25e286] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Schuelerpraktikum-Oberstufe-im-Bereich-IT-Paderborn-2026-de-j5478.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Paderborn" [ref=f25e287]
+            - cell "Schülerpraktikum" [ref=f25e288]
+            - cell "Ausbildung" [ref=f25e289]
+          - row [ref=f25e290]:
+            - cell [ref=f25e291]:
+              - link "Schülerpraktikum (Oberstufe) im Bereich IT Paderborn 2027" [ref=f25e292] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Schuelerpraktikum-Oberstufe-im-Bereich-IT-Paderborn-2027-de-j5439.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Paderborn" [ref=f25e293]
+            - cell "Schülerpraktikum" [ref=f25e294]
+            - cell "Ausbildung" [ref=f25e295]
+          - row [ref=f25e296]:
+            - cell [ref=f25e297]:
+              - link "Schülerpraktikum * in der technischen Ausbildung" [ref=f25e298] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Schuelerpraktikum-in-der-technischen-Ausbildung-de-j5366.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Wutha-Farnroda" [ref=f25e299]
+            - cell "Schülerpraktikum" [ref=f25e300]
+            - cell "Ausbildung" [ref=f25e301]
+          - row [ref=f25e302]:
+            - cell [ref=f25e303]:
+              - link "Schülerpraktikum kaufmännisch Detmold 2027" [ref=f25e304] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Schuelerpraktikum-kaufmaennisch-Detmold-2027-de-j5442.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e305]
+            - cell "Schülerpraktikum" [ref=f25e306]
+            - cell "Ausbildung" [ref=f25e307]
+          - row [ref=f25e308]:
+            - cell [ref=f25e309]:
+              - link "Schülerpraktikum technisch Detmold 2027" [ref=f25e310] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Schuelerpraktikum-technisch-Detmold-2027-de-j5441.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e311]
+            - cell "Schülerpraktikum" [ref=f25e312]
+            - cell "Ausbildung" [ref=f25e313]
+          - row [ref=f25e314]:
+            - cell [ref=f25e315]:
+              - link "Schülerpraktikum technisch Paderborn 2026" [ref=f25e316] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Schuelerpraktikum-technisch-Paderborn-2026-de-j5199.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Paderborn" [ref=f25e317]
+            - cell "Schülerpraktikum" [ref=f25e318]
+            - cell "Ausbildung" [ref=f25e319]
+          - row [ref=f25e320]:
+            - cell [ref=f25e321]:
+              - link "Schülerpraktikum technisch Paderborn 2027" [ref=f25e322] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Schuelerpraktikum-technisch-Paderborn-2027-de-j5471.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Paderborn" [ref=f25e323]
+            - cell "Schülerpraktikum" [ref=f25e324]
+            - cell "Ausbildung" [ref=f25e325]
+          - row [ref=f25e326]:
+            - cell [ref=f25e327]:
+              - link "Senior System Architect * Power Electronics" [ref=f25e328] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Senior-System-Architect-Power-Electronics-de-j5330.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Paderborn" [ref=f25e329]
+            - cell "Festanstellung" [ref=f25e330]
+            - cell "Entwicklung" [ref=f25e331]
+          - row [ref=f25e332]:
+            - cell [ref=f25e333]:
+              - link "Servicetechniker *" [ref=f25e334] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Servicetechniker--de-j5323.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Hörselberg-Hainich" [ref=f25e335]
+            - cell "Festanstellung" [ref=f25e336]
+            - cell "Produktion / Logistik" [ref=f25e337]
+          - row [ref=f25e338]:
+            - cell [ref=f25e339]:
+              - link "Software Sales Engineer * - Technischer Vertrieb im Außendienst für Automatisierungssoftware (Region Süddeutschland)" [ref=f25e340] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Software-Sales-Engineer-Technischer-Vertrieb-im-Aussendien-de-j5528.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Home office, Marktheidenfeld" [ref=f25e341]
+            - cell "Festanstellung" [ref=f25e342]
+            - cell "Vertrieb" [ref=f25e343]
+          - row [ref=f25e344]:
+            - cell [ref=f25e345]:
+              - link "Softwareentwickler * .NET C# / .NET Core" [ref=f25e346] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Softwareentwickler-NET-C-NET-Core-de-j5496.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Marktheidenfeld" [ref=f25e347]
+            - cell "Festanstellung" [ref=f25e348]
+            - cell "Entwicklung" [ref=f25e349]
+          - row [ref=f25e350]:
+            - cell [ref=f25e351]:
+              - link "Tagespraktikum Detmold 2026" [ref=f25e352] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Tagespraktikum-Detmold-2026-de-j5197.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e353]
+            - cell "Schülerpraktikum" [ref=f25e354]
+            - cell "Ausbildung" [ref=f25e355]
+          - row [ref=f25e356]:
+            - cell [ref=f25e357]:
+              - link "Tagespraktikum Detmold 2027" [ref=f25e358] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Tagespraktikum-Detmold-2027-de-j5445.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e359]
+            - cell "Schülerpraktikum" [ref=f25e360]
+            - cell "Ausbildung" [ref=f25e361]
+          - row [ref=f25e362]:
+            - cell [ref=f25e363]:
+              - link "Tagespraktikum Paderborn 2026" [ref=f25e364] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Tagespraktikum-Paderborn-2026-de-j5200.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Paderborn" [ref=f25e365]
+            - cell "Schülerpraktikum" [ref=f25e366]
+            - cell "Ausbildung" [ref=f25e367]
+          - row [ref=f25e368]:
+            - cell [ref=f25e369]:
+              - link "Tagespraktikum Paderborn 2027" [ref=f25e370] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Tagespraktikum-Paderborn-2027-de-j5444.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Paderborn" [ref=f25e371]
+            - cell "Schülerpraktikum" [ref=f25e372]
+            - cell "Ausbildung" [ref=f25e373]
+          - row [ref=f25e374]:
+            - cell [ref=f25e375]:
+              - link "Vertriebsingenieur *– Workplace Solutions & Connectivity Consulting Bayern" [ref=f25e376] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Vertriebsingenieur-Workplace-Solutions-Connectivity-Consul-de-j5526.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Home office" [ref=f25e377]
+            - cell "Festanstellung" [ref=f25e378]
+            - cell "Vertrieb" [ref=f25e379]
+          - row [ref=f25e380]:
+            - cell [ref=f25e381]:
+              - link "Werkstudent * im Bereich Messe / Showroom (Architektur / Design)" [ref=f25e382] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Werkstudent-im-Bereich-Messe-Showroom-Architektur-Design-de-j5520.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e383]
+            - cell "Werkstudententätigkeit" [ref=f25e384]
+            - cell "Marketing" [ref=f25e385]
+          - row [ref=f25e386]:
+            - cell [ref=f25e387]:
+              - link "Werkstudent * im Bereich Patente" [ref=f25e388] [cursor=pointer]:
+                - /url: https://www.weidmueller.de/de/jobboard/Werkstudent-im-Bereich-Patente-de-j5518.html?sid=cb38df4770cf706a49887b82d02a4ed0
+            - cell "Detmold" [ref=f25e389]
+            - cell "Werkstudententätigkeit" [ref=f25e390]
+            - cell "Personal / Recht" [ref=f25e391]
+    - text: 
+  - generic [ref=f25e397]:
+    - navigation [ref=f25e398]:
+      - generic [ref=f25e399]:
+        - heading "Produkte" [level=3] [ref=f25e400]
+        - list [ref=f25e401]:
+          - listitem [ref=f25e402]:
+            - link "IIoT & Automation Software" [ref=f25e403] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/automatisierung_software/automated_machine_learning/index.jsp
+          - listitem [ref=f25e404]:
+            - link "Industriedrucker" [ref=f25e405] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/werkstatt_zubehoer/drucker/index.jsp
+          - listitem [ref=f25e406]:
+            - link "Koppelrelais" [ref=f25e407] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/elektronik/koppelrelais_halbleiterrelais/index.jsp
+          - listitem [ref=f25e408]:
+            - link "Leiterplattensteckverbinder und Leiterplattenklemmen" [ref=f25e409] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/verbindungstechnik/leiterplattenklemmen_und_steckverbinder/index.jsp
+          - listitem [ref=f25e410]:
+            - link "Markierungssysteme" [ref=f25e411] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/werkstatt_zubehoer/markierer/index.jsp
+          - listitem [ref=f25e412]:
+            - link "Reihenklemmen" [ref=f25e413] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/verbindungstechnik/reihenklemmen/index.jsp
+          - listitem [ref=f25e414]:
+            - link "Stromversorgungen" [ref=f25e415] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/produkte/elektronik/stromversorgungen/index.jsp
+      - generic [ref=f25e416]:
+        - heading "Lösungen & Technologien" [level=3] [ref=f25e417]
+        - list [ref=f25e418]:
+          - listitem [ref=f25e419]:
+            - link "Automatisierung" [ref=f25e420] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/systeme_und_loesungen/industrial_automation/index.jsp
+          - listitem [ref=f25e421]:
+            - link "Industrial IoT" [ref=f25e422] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/systeme_und_loesungen/industrial_iot/index.jsp
+          - listitem [ref=f25e423]:
+            - link "Industrial Security" [ref=f25e424] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/systeme_und_loesungen/industrial_security/index.jsp
+          - listitem [ref=f25e425]:
+            - link "Single Pair Ethernet" [ref=f25e426] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/technologien/spe___single_pair_ethernet/index.jsp
+          - listitem [ref=f25e427]:
+            - link "Smart Metering" [ref=f25e428] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/schaltschrank_und_feldebene/smart_metering/index.jsp
+          - listitem [ref=f25e429]:
+            - link "SNAP IN Anschlusstechnologie" [ref=f25e430] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/technologien/snap_in_anschlusstechnologie/index.jsp
+          - listitem [ref=f25e431]:
+            - link "Workplace Solutions" [ref=f25e432] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/loesungen/schaltschrank_und_feldebene/workplace_solutions/index.jsp
+      - generic [ref=f25e433]:
+        - heading "Service" [level=3] [ref=f25e434]
+        - list [ref=f25e435]:
+          - listitem [ref=f25e436]:
+            - link "Connectivity Consulting" [ref=f25e437] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/beratung_und_digitale_planung/connectivity_consulting/index.jsp
+          - listitem [ref=f25e438]:
+            - link "eShop / Digitale Bestellmöglichkeiten" [ref=f25e439] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/digitale_bestellmoeglichkeiten/index.jsp
+          - listitem [ref=f25e440]:
+            - link "Engineering-Daten" [ref=f25e441] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/engineering_daten.jsp
+          - listitem [ref=f25e442]:
+            - link "PCB Connector Services" [ref=f25e443] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/beratung_und_digitale_planung/pcb_connector_services/index.jsp
+          - listitem [ref=f25e444]:
+            - link "Support Center" [ref=f25e445] [cursor=pointer]:
+              - /url: https://support.weidmueller.com/support-center/
+          - listitem [ref=f25e446]:
+            - link "Technische Produktkataloge" [ref=f25e447] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/technische_produktkataloge.jsp
+          - listitem [ref=f25e448]:
+            - link "Weidmüller Configurator" [ref=f25e449] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/service/beratung_und_digitale_planung/weidmueller_configurator/index.jsp
+      - generic [ref=f25e450]:
+        - heading "Industrien" [level=3] [ref=f25e451]
+        - list [ref=f25e452]:
+          - listitem [ref=f25e453]:
+            - link "Datencenter" [ref=f25e454] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/datencenter/index.jsp
+          - listitem [ref=f25e455]:
+            - link "Gerätehersteller" [ref=f25e456] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/geraetehersteller/index.jsp
+          - listitem [ref=f25e457]:
+            - link "Maschinenbau" [ref=f25e458] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/maschinenbau/index.jsp
+          - listitem [ref=f25e459]:
+            - link "Photovoltaik" [ref=f25e460] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/photovoltaik/index.jsp
+          - listitem [ref=f25e461]:
+            - link "Wasserstoff" [ref=f25e462] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/wasserstoff/index.jsp
+          - listitem [ref=f25e463]:
+            - link "Weidmüller Industry Match" [ref=f25e464] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/weidmueller_industrymatch/index.jsp
+          - listitem [ref=f25e465]:
+            - link "Windenergie" [ref=f25e466] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/industrien/windenergie/index.jsp
+    - generic [ref=f25e467]:
+      - navigation [ref=f25e468]:
+        - list [ref=f25e469]:
+          - listitem [ref=f25e470]:
+            - link "AGB" [ref=f25e471] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/sonstiges/agb/index.jsp
+            - text: •
+          - listitem [ref=f25e472]:
+            - link "Impressum" [ref=f25e473] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/sonstiges/impressum.jsp
+            - text: •
+          - listitem [ref=f25e474]:
+            - link "Einkaufs- /Lieferanteninformationen" [ref=f25e475] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/sonstiges/index.jsp
+            - text: •
+          - listitem [ref=f25e476]:
+            - link "Datenschutzerklärung" [ref=f25e477] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/sonstiges/datenschutzerklaerung.jsp
+            - text: •
+          - listitem [ref=f25e478]:
+            - link "Cookie Richtlinie" [ref=f25e479] [cursor=pointer]:
+              - /url: https://www.weidmueller.de/de/sonstiges/cookie_richtlinie.jsp
+            - text: •
+          - listitem [ref=f25e480]:
+            - link "Cookie Einstellungen" [ref=f25e481] [cursor=pointer]:
+              - /url: http://#
+      - generic [ref=f25e484]: "Weidmüller GmbH & Co KG• Klingenbergstraße 26• 32758 Detmold• Tel.: +49 5231 14-280• Fax +49 5231 14-28116"
+    - generic [ref=f25e485]:
+      - link [ref=f25e486] [cursor=pointer]:
+        - /url: https://www.linkedin.com/company/weidmueller-group
+      - link [ref=f25e489] [cursor=pointer]:
+        - /url: https://www.youtube.com/@WeidmuellerGlobal
+      - link [ref=f25e492] [cursor=pointer]:
+        - /url: https://www.instagram.com/weidmuellergroup/
+      - link [ref=f25e495] [cursor=pointer]:
+        - /url: https://de-de.facebook.com/weidmuellergermany/
+  - button

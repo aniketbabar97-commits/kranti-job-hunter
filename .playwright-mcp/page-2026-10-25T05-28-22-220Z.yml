@@ -1,0 +1,76 @@
+- generic [active] [ref=e1]:
+  - list:
+    - listitem:
+      - link "Springe zur Hauptnavigation (Drücke Eingabetaste)" [ref=e2] [cursor=pointer]:
+        - /url: "#mainNavigation"
+    - listitem:
+      - link "Springe zum Inhalt (Drücke Eingabetaste)" [ref=e3] [cursor=pointer]:
+        - /url: "#contentArea"
+    - listitem:
+      - link "Springe zum Footer (Drücke Eingabetaste)" [ref=e4] [cursor=pointer]:
+        - /url: "#footer"
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic:
+          - navigation:
+            - list:
+              - listitem:
+                - link:
+                  - /url: /de/com/err-404.htm
+        - generic [ref=e10]:
+          - heading "Fehler - diese Seite existiert nicht, oder befindet sich in Redaktioneller Bearbeitung." [level=1] [ref=e12]
+          - generic [ref=e14]:
+            - paragraph [ref=e15]: Wir empfehlen die Navigation oder die Suchfunktion zu verwenden, um die gewünschte Seite anzuzeigen. Alternativ gehen Sie zur
+            - paragraph [ref=e16]:
+              - link "Startseite" [ref=e17] [cursor=pointer]:
+                - /url: /de/com/index.htm
+      - list [ref=e23]:
+        - listitem [ref=e24]:
+          - link "Zum Seitenanfang" [ref=e25] [cursor=pointer]:
+            - /url: "#"
+    - banner [ref=e26]:
+      - generic [ref=e28]:
+        - navigation [ref=e29]:
+          - list [ref=e30]:
+            - listitem [ref=e31]:
+              - link "Privatkunden" [ref=e32] [cursor=pointer]:
+                - /url: /de/com/index.htm
+            - listitem [ref=e33]:
+              - link "Professional" [ref=e34] [cursor=pointer]:
+                - /url: https://www.miele.com/de/p/
+        - generic [ref=e35] [cursor=pointer]:
+          - generic [ref=e36]: DE
+          - link "EN" [ref=e38]:
+            - /url: /en/com/err-404.htm
+      - link [ref=e40] [cursor=pointer]:
+        - /url: /de/com/err-404.htm
+  - generic [ref=e45]:
+    - heading "Ihre aktuelle Einstellung hinsichtlich zustimmungspflichtiger Cookies:" [level=3] [ref=e46]
+    - generic [ref=e47]:
+      - paragraph [ref=e48]: Miele & Cie. KG verwendet Cookies (einschließlich Cookies von Drittanbietern), um Informationen über die Nutzung der Website durch die Besucher zu sammeln. Diese Cookies helfen uns, Ihnen das bestmögliche Online-Erlebnis zu bieten, unsere Website ständig zu verbessern und Ihnen Angebote zu unterbreiten, die auf Ihre Interessen zugeschnitten sind. Indem Sie auf die Schaltfläche "Auswahl bestätigen" oder "Alle bestätigen" klicken, stimmen Sie der Verwendung von Cookies zu. Ihre Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen. Für weitere Informationen über die Verwendung von Cookies oder um Ihre Einstellungen zu ändern, klicken Sie bitte auf "Mehr Informationen".
+      - link "Mehr Informationen" [ref=e49] [cursor=pointer]:
+        - /url: https://www.miele.com/de/com/datenschutz-2074.htm#p2634
+    - generic [ref=e50]:
+      - generic [ref=e51]:
+        - checkbox "Essentiell" [checked] [disabled] [ref=e52]
+        - generic [ref=e53]:
+          - text: Essentiell
+          - link:
+            - /url: "#cu_req_info"
+      - generic [ref=e54]:
+        - checkbox "Analyse" [ref=e55]
+        - generic [ref=e56]:
+          - text: Analyse
+          - link:
+            - /url: "#cu_stat_info"
+      - generic [ref=e57]:
+        - checkbox "Marketing" [ref=e58]
+        - generic [ref=e59]:
+          - text: Marketing
+          - link:
+            - /url: "#cu_mkt_info"
+    - generic [ref=e60]: + Details
+    - generic [ref=e62]:
+      - button "Auswahl bestätigen" [ref=e63]
+      - button "Alle bestätigen" [ref=e64]

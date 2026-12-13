@@ -1,0 +1,108 @@
+- generic [active] [ref=e1]:
+  - region [ref=e2]:
+    - list:
+      - listitem:
+        - link [ref=e3] [cursor=pointer]:
+          - /url: "#skip-to-main-heading"
+      - listitem:
+        - button "Login" [ref=e4] [cursor=pointer]
+      - listitem:
+        - link [ref=e5] [cursor=pointer]:
+          - /url: "#skip-to-mainnav-heading"
+  - list [ref=e7]:
+    - listitem [ref=e8]:
+      - button "en - English - Language" [ref=e9] [cursor=pointer]:
+        - generic "English - Language" [ref=e11]:
+          - text: en
+          - generic [ref=e12]: "- English - Language"
+    - listitem [ref=e14]:
+      - link "markant.com" [ref=e15] [cursor=pointer]:
+        - /url: https://www.markant.com/en
+  - banner [ref=e16]:
+    - generic [ref=e18]:
+      - banner [ref=e19]:
+        - link "Markant - Go to homepage" [ref=e20] [cursor=pointer]:
+          - /url: index.php
+      - button "Menu" [ref=e23] [cursor=pointer]
+      - navigation:     
+  - main [ref=e31]:
+    - generic [ref=e32]:
+      - navigation "You are here":
+        - list [ref=e33]:
+          - listitem [ref=e34]:
+            - link "Home" [ref=e35] [cursor=pointer]:
+              - /url: /index.php
+          - listitem [ref=e36]:
+            - text: ›
+            - generic "Job offers" [ref=e37]
+    - heading "Search result" [level=1] [ref=e39]
+    - generic [ref=e41]:
+      - complementary [ref=e42]:
+        - link "Skip to the search results" [ref=e43] [cursor=pointer]:
+          - /url: "#skip-to-search-result-heading"
+        - generic [ref=e44]:
+          - heading "Search criteria" [level=2] [ref=e45]
+          - generic [ref=e51]:
+            - generic [ref=e52]:
+              - generic [ref=e53]: Keywords
+              - textbox "Keywords" [ref=e55]:
+                - /placeholder: Keyword, activity, job ad no.
+            - generic [ref=e56]:
+              - generic [ref=e57]: Country
+              - listbox "Country" [ref=e59]
+            - generic [ref=e60]:
+              - generic [ref=e61]: Division
+              - listbox "Division" [ref=e63]
+            - generic [ref=e64]:
+              - generic [ref=e65]: Entry level
+              - listbox "Entry level" [ref=e67]
+            - generic [ref=e68]:
+              - generic [ref=e69]: Function
+              - listbox "Function" [ref=e71]
+            - generic [ref=e72]:
+              - generic [ref=e73]: Working hour
+              - listbox "Working hour" [ref=e75]
+            - button "Search for jobs" [ref=e78] [cursor=pointer]
+            - button "Reset" [ref=e81] [cursor=pointer]
+      - generic [ref=e82]:
+        - heading "Search results" [level=2] [ref=e83]
+        - generic [ref=e85]:
+          - generic [aria-hidden] [ref=e86]: 
+          - generic [ref=e87]: Please wait...
+    - button "Create job subscription" [ref=e89] [cursor=pointer]
+    - text:    
+  - contentinfo [ref=e90]:
+    - generic [ref=e94]:
+      - navigation:
+        - list
+    - separator [ref=e95]
+    - generic [ref=e98]:
+      - navigation [ref=e100]:
+        - list [ref=e101]:
+          - listitem [ref=e102]:
+            - link "Imprint" [ref=e103] [cursor=pointer]:
+              - /url: index.php?ac=imprint
+            - text: "|"
+          - listitem [ref=e104]:
+            - link "Data privacy statement" [ref=e105] [cursor=pointer]:
+              - /url: index.php?ac=privacy_policy
+            - text: "|"
+          - listitem [ref=e106]:
+            - link "Contact" [ref=e107] [cursor=pointer]:
+              - /url: index.php?ac=contact
+            - text: "|"
+          - listitem [ref=e108]:
+            - link "Cookie Settings" [ref=e109] [cursor=pointer]:
+              - /url: "#"
+      - banner [ref=e110]
+    - region [ref=e112]:
+      - list:
+        - listitem:
+          - link [ref=e113] [cursor=pointer]:
+            - /url: "#skip-to-main-heading"
+        - listitem:
+          - button "Login" [ref=e114] [cursor=pointer]
+          - button "Login" [ref=e115] [cursor=pointer]
+        - listitem:
+          - link [ref=e116] [cursor=pointer]:
+            - /url: "#skip-to-mainnav-heading"

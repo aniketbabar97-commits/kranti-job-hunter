@@ -1,0 +1,55 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - generic [ref=f2e3]:
+      - banner [ref=f2e4]:
+        - link [ref=f2e11] [cursor=pointer]:
+          - /url: /de
+          - img "Weltweit führender Anbieter von Messgeräten, Dienstleistungen und Lösungen für die industrielle Verfahrenstechnik." [ref=f2e12]
+      - text:  
+      - generic [ref=f2e15]:
+        - generic:  
+        - main [ref=f2e19]:
+          - navigation [ref=f2e22]:
+            - list [ref=f2e23]:
+              - listitem [ref=f2e24]:
+                - text: 
+                - link "Page not found" [ref=f2e25] [cursor=pointer]:
+                  - /url: /de/_error/notfound
+                - text:  
+          - generic [ref=f2e28]:
+            - heading "Suchen Sie etwas?" [level=1] [ref=f2e29]
+            - heading "Es tut uns leid. Die gesuchte Seite kann nicht gefunden werden oder wurde entfernt." [level=2] [ref=f2e30]
+      - contentinfo [ref=f2e32]:
+        - generic [ref=f2e36]:
+          - generic [ref=f2e37]:
+            - generic [ref=f2e38]: Copyright © Endress+Hauser Group Services AG
+            - generic [ref=f2e39]:
+              - link "Impressum" [ref=f2e40] [cursor=pointer]:
+                - /url: /de/impressum-webseite
+              - link "Nutzungsbedingungen" [ref=f2e41] [cursor=pointer]:
+                - /url: /de/internet-disclaimer-und-erklaerung
+              - link "Datenschutz" [ref=f2e42] [cursor=pointer]:
+                - /url: /de/datenschutz
+              - link "Rechtliches – AGB" [ref=f2e43] [cursor=pointer]:
+                - /url: /de/rechtliches-AGBs
+          - generic [ref=f2e44]:
+            - button [ref=f2e45] [cursor=pointer]
+            - button [ref=f2e48] [cursor=pointer]
+            - button [ref=f2e51] [cursor=pointer]
+            - button [ref=f2e54] [cursor=pointer]
+            - button [ref=f2e57] [cursor=pointer]
+            - button [ref=f2e60] [cursor=pointer]
+    - generic [ref=f2e63]:
+      - heading "Wir respektieren Ihre Privatsphäre" [level=2] [ref=f2e64]
+      - paragraph [ref=f2e65]: Wir verwenden Cookies, um Ihr Erlebnis auf unserer Website zu verbessern, die Funktionalität durch Statistiken zu optimieren und Ihnen individuell angepasste Werbung oder Inhalte anzubieten.
+      - paragraph [ref=f2e66]:
+        - text: Mit „Alle akzeptieren“ gestatten Sie uns den Einsatz von Cookies. Weitere Informationen finden Sie in unserer
+        - link "Cookie-Richtlinie" [ref=f2e67] [cursor=pointer]:
+          - /url: /de/datenschutz
+        - text: .
+      - generic [ref=f2e68]:
+        - button "Anpassen" [ref=f2e69] [cursor=pointer]
+        - button "Nur notwendige akzeptieren" [ref=f2e72] [cursor=pointer]
+        - button "Alle akzeptieren" [ref=f2e75] [cursor=pointer]
+    - text:  
+  - iframe

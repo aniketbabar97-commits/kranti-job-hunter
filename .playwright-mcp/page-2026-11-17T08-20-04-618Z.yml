@@ -1,0 +1,32 @@
+- generic [ref=f26e5]:
+  - banner:
+    - generic [ref=f26e8]:
+      - generic [ref=f26e10]:
+        - generic [aria-hidden]:
+          - button [disabled]
+        - button "Facebook" [ref=f26e12] [cursor=pointer]:
+          - img "Facebook" [ref=f26e13]
+      - generic [ref=f26e18]:
+        - textbox "Email or phone" [ref=f26e21]
+        - textbox "Password" [ref=f26e24]
+        - button "Log in" [ref=f26e27] [cursor=pointer]
+        - link "Forgotten account?" [ref=f26e34] [cursor=pointer]:
+          - /url: https://www.facebook.com/recover/initiate?ars=royal_blue_bar
+  - article [ref=f26e44]:
+    - status [ref=f26e45]
+  - dialog [ref=f26e65]:
+    - button "Close" [ref=f26e67] [cursor=pointer]
+    - generic [ref=f26e74]:
+      - generic [ref=f26e75]: See more on Facebook
+      - generic [ref=f26e82]:
+        - generic: Email address or phone number
+        - textbox "Email address or phone number" [active] [ref=f26e83]
+      - generic [ref=f26e88]:
+        - generic: Password
+        - textbox "Password" [ref=f26e89]
+      - button "Log in to Facebook" [ref=f26e91] [cursor=pointer]:
+        - generic [ref=f26e92]: Log in
+      - link "Forgotten password?" [ref=f26e96] [cursor=pointer]:
+        - /url: https://www.facebook.com/recover/initiate?ars=royal_blue_bar
+      - generic [ref=f26e98]: or
+      - button "Create new account" [ref=f26e107] [cursor=pointer]

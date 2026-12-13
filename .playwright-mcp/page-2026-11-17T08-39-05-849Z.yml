@@ -1,0 +1,247 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - dialog "Datenschutz" [ref=e5]:
+        - generic [ref=e7]:
+          - generic [ref=e10]:
+            - text: Wir verwenden Cookies, um Inhalte und Anzeigen zu personalisieren, den Traffic zu analysieren sowie um unsere Dienstleistungen zu verbessern. Darüber hinaus verwenden wir notwendige Cookies, um Arbeitgeber darüber zu informieren, wie viele Klicks ihre Stellenanzeigen erhalten haben. Sie erkennen an, dass Ihre Nutzung von Indeed unseren
+            - link "Richtlinien zur Verwendung von Cookies" [ref=e11] [cursor=pointer]:
+              - /url: https://hrtechprivacy.com/de/brands/about-indeed
+            - text: unterliegt und empfehlen Ihnen, diese zu lesen.
+          - generic [ref=e13]:
+            - button "Cookie-Einstellungen, Öffnet das Einstellungscenter-Dialogfeld" [ref=e14] [cursor=pointer]: Cookie-Einstellungen
+            - button "Alle ablehnen" [ref=e15] [cursor=pointer]
+            - button "Alle Cookies akzeptieren" [ref=e16] [cursor=pointer]
+      - navigation "Primär" [ref=e17]:
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - generic [ref=e21]:
+              - button "Weiter zur Übersicht" [ref=e22] [cursor=pointer]
+              - link "Indeed-Startseite" [ref=e24] [cursor=pointer]:
+                - /url: /?from=gnav-viewjob
+              - list [ref=e28]:
+                - listitem [ref=e29]:
+                  - link "Startseite" [ref=e31] [cursor=pointer]:
+                    - /url: https://de.indeed.com/
+                - listitem [ref=e32]:
+                  - link "Unternehmensbewertungen" [ref=e34] [cursor=pointer]:
+                    - /url: https://de.indeed.com/companies
+                - listitem [ref=e35]:
+                  - link "Gehälter finden" [ref=e37] [cursor=pointer]:
+                    - /url: https://de.indeed.com/career/salaries
+            - generic [ref=e38]:
+              - list [ref=e39]:
+                - listitem [ref=e40]:
+                  - link "Anmelden" [ref=e43] [cursor=pointer]:
+                    - /url: https://secure.indeed.com/auth?hl=de_DE&co=DE&continue=https%3A%2F%2Fde.indeed.com%2Fviewjob%3Fjk%3D67f085d669793e29&tmpl=desktop&from=gnav-util-viewjob&jsContinue=https%3A%2F%2Fde.indeed.com%2Fonboarding%3Fhl%3Dde_DE%26co%3DDE%26from%3Dgnav-viewjob&empContinue=https%3A%2F%2Faccount.indeed.com%2Fmyaccess
+                - listitem [ref=e44]:
+                  - link "Deutschland (Deutsch)" [ref=e48] [cursor=pointer]:
+                    - /url: https://de.indeed.com/countries
+                    - generic [aria-hidden] [ref=e49]: 🇩🇪
+                    - text: Land und Sprache
+              - link "Arbeitgeber/Jobschaltung" [ref=e54] [cursor=pointer]:
+                - /url: https://de.indeed.com/hire?co=DE&hl=de
+          - generic [ref=e55]: Beginn des Hauptinhalts
+    - generic [ref=e65]:
+      - generic [ref=e69]:
+        - textbox "Was" [ref=e73]:
+          - /placeholder: Jobtitel, Keywords oder Unternehmen
+        - textbox "Wo" [ref=e78]:
+          - /placeholder: Ort, Bundesland, PLZ oder „Homeoffice“
+        - button "Suchen" [ref=e80] [cursor=pointer]
+      - generic [ref=e87]:
+        - heading "Product Owner (m/f/x)" [level=5] [ref=e89]
+        - generic [ref=e91]:
+          - link "Carhartt Work in Progress (Wird in einem neuen Tab geöffnet)" [ref=e93] [cursor=pointer]:
+            - /url: https://de.indeed.com/cmp/Carhartt-Work-in-Progress-1?campaignid=mobvjcmp&from=mobviewjob&tk=1k7kahnrehbst800&fromjk=67f085d669793e29
+            - text: Carhartt Work in Progress
+          - generic [ref=e97]: Berlin
+        - generic [ref=e98]: Vollzeit
+        - generic [ref=e101]:
+          - button "Weiter zur Bewerbung" [ref=e105] [cursor=pointer]
+          - button "Job speichern" [ref=e110] [cursor=pointer]
+          - button "Job teilen" [ref=e113] [cursor=pointer]
+      - generic [ref=e116]:
+        - generic [ref=e117]:
+          - heading "Stellenbeschreibung" [level=4] [ref=e118]
+          - generic [ref=e119]: Keine Gehaltsinformationen angegeben
+          - generic [ref=e127]: Vollzeit
+          - generic [ref=e135]: Berlin
+        - generic [ref=e145]:
+          - heading "Vollständige Stellenbeschreibung" [level=4] [ref=e146]
+          - generic [ref=e148]:
+            - paragraph [ref=e149]: For our office in Berlin, we are looking for a Product Owner (m/f/x) to join our team on a full-time basis as soon as possible.
+            - paragraph [ref=e150]: As Product Owner Web, you will shape the ongoing development of the Carhartt WIP European webshop, taking ownership of the entire customer journey. You will translate business objectives, customer insights and stakeholder needs into meaningful improvements, working closely with our Scrum team to bring them to life.
+            - paragraph [ref=e151]: Your Responsibilities
+            - list [ref=e152]:
+              - listitem [ref=e153]: Own and prioritise the product backlog, balancing customer value, business impact, development effort and technical dependencies across features, enhancements and bugs.
+              - listitem [ref=e154]: Lead features from discovery through to delivery, defining requirements, user stories and acceptance criteria, supporting implementation and evaluating results after launch.
+              - listitem [ref=e155]: Work closely with our Scrum team to ensure requirements are clearly defined, questions are addressed and decisions support effective delivery.
+              - listitem [ref=e156]: Continuously improve the entire shopping journey, from product discovery and browsing through to checkout.
+              - listitem [ref=e157]: Align requirements and priorities across teams, including App, Brand, CRM, Performance Marketing and SEO, ensuring transparency around priorities, trade-offs and progress.
+              - listitem [ref=e158]: Make data-driven decisions using GA4, customer feedback and other relevant sources to understand user behaviour, identify opportunities and measure the impact of improvements.
+              - listitem [ref=e159]: Validate ideas through experimentation, using A/B testing to assess hypotheses and inform further development.
+              - listitem [ref=e160]: Coordinate webshop integrations and related enhancements, including payment methods, consent management and selected customer-facing post-purchase communications.
+              - listitem [ref=e161]: Assess and prioritise issues based on their impact on customers and the business, coordinating resolution with the relevant internal teams and external service providers.
+              - text: Evaluate release performance using relevant KPIs, such as conversion rates, revenue, feature adoption and customer feedback, to identify opportunities and define next steps.
+            - paragraph [ref=e162]: Your Profile
+            - list [ref=e163]:
+              - listitem [ref=e164]: Practical experience as a Product Owner or in a comparable digital product management role, ideally within E-Commerce.
+              - listitem [ref=e165]: Experience managing a product backlog independently and delivering features in collaboration with an agile development team.
+              - listitem [ref=e166]: The ability to translate business objectives and customer needs into clear requirements, user stories and acceptance criteria.
+              - listitem [ref=e167]: A solid understanding of E-Commerce customer journeys and the relationship between usability, conversion and commercial performance.
+              - listitem [ref=e168]: Confidence in interpreting data and using insights to inform product decisions.
+              - listitem [ref=e169]: Strong communication skills, with the ability to balance competing stakeholder needs, explain trade-offs and align on priorities.
+              - listitem [ref=e170]: A good technical understanding of web platforms and integrations, with the ability to explore unfamiliar topics in collaboration with technical specialists.
+              - listitem [ref=e171]: A structured and collaborative approach, combined with a strong sense of ownership and the confidence to take responsibility.
+              - listitem [ref=e172]: Experience with GA4 or comparable analytics tools, A/B testing, user research, payment solutions and consent management would be an advantage.
+              - listitem [ref=e173]: Fluent in German and English
+      - generic [ref=e176]:
+        - generic [ref=e178]:
+          - button [ref=e179] [cursor=pointer]:
+            - heading "Fügen Sie Gehaltsangaben hinzu" [level=3] [ref=e180]
+          - generic [ref=e186]:
+            - link [ref=e188] [cursor=pointer]:
+              - /url: /cmp/Carhartt-Work-in-Progress-1/salaries
+              - text: Gehaltslink für Carhartt Work in Progress
+            - link [ref=e190] [cursor=pointer]:
+              - /url: /cmp/Carhartt-Work-in-Progress-1/salaries?location=DE%2FBE%2FBerlin
+              - text: Salaries for Carhartt Work in Progress, Berlin, BE
+            - link [ref=e192] [cursor=pointer]:
+              - /url: /cmp/Carhartt-Work-in-Progress-1/salaries/Product+Owner
+              - text: Salaries for Product Owner at Carhartt Work in Progress
+            - link [ref=e194] [cursor=pointer]:
+              - /url: /cmp/Carhartt-Work-in-Progress-1/salaries/Product+Owner/Berlin%2C+BE
+              - text: Salaries for Product Owner at Carhartt Work in Progress, Berlin, BE
+            - link [ref=e196] [cursor=pointer]:
+              - /url: /career/product-owner/salaries
+              - text: Gehaltslink für Product Owner
+            - link [ref=e198] [cursor=pointer]:
+              - /url: /career/product-owner/salaries/Berlin--BE
+              - text: Salaries for Product Owner, Berlin, BE
+        - generic [ref=e200]:
+          - button [ref=e201] [cursor=pointer]:
+            - heading "Ähnliche Jobkategorien" [level=3] [ref=e202]
+          - generic [ref=e208]:
+            - link [ref=e210] [cursor=pointer]:
+              - /url: /karrierechancen/hohes-gehalt-architektur-berlin,-be
+              - text: Gut Bezahlte Jobs Im Architektur In Berlin, BE jobs
+            - link [ref=e212] [cursor=pointer]:
+              - /url: /karrierechancen/hohes-gehalt-wirtschaftsingenieurwesen-berlin,-be
+              - text: Gut Bezahlte Jobs Im Wirtschaftsingenieurwesen In Berlin, BE jobs
+        - generic [ref=e214]:
+          - button [ref=e215] [cursor=pointer]:
+            - heading "Karriere-Guide-Artikel" [level=3] [ref=e216]
+          - generic [ref=e222]:
+            - link [ref=e224] [cursor=pointer]:
+              - /url: /career-advice/neu-im-job/arbeitsvorbereitung-aufgaben?from=viewjob
+              - text: "Arbeitsvorbereitung: Aufgaben, Berufe und Branchen"
+            - link [ref=e226] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/produktionsplaner-voraussetzungen?from=viewjob
+              - text: Aufgaben als Produktionsplaner (m/w/d)
+            - link [ref=e228] [cursor=pointer]:
+              - /url: /career-advice/bewerbung/bewerbungsschreiben-sachbearbeiter-arbeitsvorbereitung?from=viewjob
+              - text: Bewerbungsschreiben als Sachbearbeiter (m/w/d) für Arbeitsvorbereitung
+            - link [ref=e230] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/ohne-bewerbung-zu-neuen-karrierechancen?from=viewjob
+              - text: "Gefunden werden, statt zu suchen: Ohne Bewerbung zu neuen Karrierechancen"
+            - link [ref=e232] [cursor=pointer]:
+              - /url: /career-advice/gehalt/gehalt-als-fertigungsleiter?from=viewjob
+              - text: Gehalt als Fertigungsleiter (m/w/d)
+            - link [ref=e234] [cursor=pointer]:
+              - /url: /career-advice/gehalt/fertigungsplaner-gehalt?from=viewjob
+              - text: Ihr Gehalt als Fertigungsplaner (m/w/d)
+            - link [ref=e236] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/was-ist-eine-produktionsleitung?from=viewjob
+              - text: Was ist eine Produktionsleitung? Aufgaben & Fähigkeiten
+            - link [ref=e238] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/was-macht-ein-arbeitsvorbereiter?from=viewjob
+              - text: Was macht ein Arbeitsvorbereiter (m/w/d)?
+            - link [ref=e240] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/was-macht-ein-fertigungssteuerer?from=viewjob
+              - text: Was macht ein Fertigungssteuerer? Aufgaben und Skills
+            - link [ref=e242] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/was-macht-ein-produktionsplaner?from=viewjob
+              - text: Was macht ein Produktionsplaner (m/w/d)? Berufsbild und Gehalt
+        - generic [ref=e244]:
+          - button [ref=e245] [cursor=pointer]:
+            - heading "Ähnliche Jobs in der Nähe" [level=3] [ref=e246]
+          - link [ref=e254] [cursor=pointer]:
+            - /url: /q-product-owner-l-berlin-jobs.html
+            - text: Product Owner Jobs in Berlin
+      - button "Diesen Job melden" [ref=e259] [cursor=pointer]
+  - contentinfo [ref=e267]:
+    - generic [ref=e268]:
+      - list [ref=e269]:
+        - listitem [ref=e270]:
+          - link "Hiring Lab" [ref=e272] [cursor=pointer]:
+            - /url: https://www.hiringlab.org/de/
+        - listitem [ref=e273]:
+          - link "Karriere-Guide" [ref=e275] [cursor=pointer]:
+            - /url: https://de.indeed.com/karriere-guide
+        - listitem [ref=e276]:
+          - link "Jobs finden" [ref=e278] [cursor=pointer]:
+            - /url: https://de.indeed.com/browsejobs
+        - listitem [ref=e279]:
+          - link "Unternehmen suchen" [ref=e281] [cursor=pointer]:
+            - /url: https://de.indeed.com/companies/browse-companies
+        - listitem [ref=e282]:
+          - link "Gehalt" [ref=e284] [cursor=pointer]:
+            - /url: https://de.indeed.com/career/salaries
+        - listitem [ref=e285]:
+          - link "Indeed Events" [ref=e287] [cursor=pointer]:
+            - /url: https://www.indeedevents.com/de-de/
+        - listitem [ref=e288]:
+          - link "Karriere bei Indeed" [ref=e290] [cursor=pointer]:
+            - /url: https://de.indeed.com/cmp/Indeed/about
+        - listitem [ref=e291]:
+          - link "Länder" [ref=e293] [cursor=pointer]:
+            - /url: https://de.indeed.com/countries
+        - listitem [ref=e294]:
+          - link "Über uns" [ref=e296] [cursor=pointer]:
+            - /url: https://de.indeed.com/about
+        - listitem [ref=e297]:
+          - link "Hilfe" [ref=e299] [cursor=pointer]:
+            - /url: https://de.indeed.com/help/job-seekers?hl=de&co=de
+      - list [ref=e300]:
+        - listitem [ref=e301]: © 2026 Indeed
+        - listitem [ref=e302]:
+          - link "Impressum" [ref=e304] [cursor=pointer]:
+            - /url: https://de.indeed.com/about/our-company
+        - listitem [ref=e305]:
+          - link "Barrierefreiheit bei Indeed" [ref=e307] [cursor=pointer]:
+            - /url: https://de.indeed.com/esg/accessibility?hl=de
+        - listitem [ref=e308]:
+          - link "Datenschutzzentrum und Ad Choices" [ref=e310] [cursor=pointer]:
+            - /url: https://hrtechprivacy.com/de/brands/about-indeed#privacypolicy
+        - listitem [ref=e311]:
+          - link "Meldung gemäß dem Gesetz über digitale Dienste" [ref=e313] [cursor=pointer]:
+            - /url: https://dsa-reporting-and-appeals.indeed.com/
+        - listitem [ref=e314]:
+          - link "Seite zur Online-Sicherheit" [ref=e316] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal/online-safety-page
+        - listitem [ref=e317]:
+          - link "Cookies" [ref=e319] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal/cookies?hl=de&showOneTrustModal=true
+        - listitem [ref=e320]:
+          - link "Nutzungsbedingungen" [ref=e322] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal?hl=de
+      - list:
+        - listitem
+  - generic [ref=e323]:
+    - generic [ref=e324]:
+      - generic [ref=e330]: Mit Google bei Indeed anmelden
+      - button "Close" [ref=e331] [cursor=pointer]:
+        - img "Close" [ref=e332]
+    - button "Weiter mit Google" [ref=e334] [cursor=pointer]
+    - generic [ref=e345]:
+      - text: Indem Sie auf „Weiter mit Google“ klicken, stimmen Sie den
+      - link "Nutzungsbedingungen" [ref=e346] [cursor=pointer]:
+        - /url: https://de.indeed.com/legal?hl=de_DE#tos
+      - text: sowie den
+      - link "Richtlinien zur Verwendung von Cookies" [ref=e347] [cursor=pointer]:
+        - /url: https://de.indeed.com/legal?hl=de_DE#cookies
+      - text: und der
+      - link "Datenschutzerklärung" [ref=e348] [cursor=pointer]:
+        - /url: https://de.indeed.com/legal?hl=de_DE#privacy
+      - text: von Indeed zu. Mit derselben E-Mail-Adresse, die Sie für Ihr Google-Konto verwenden, wird für Sie ein Indeed-Konto erstellt, wenn unter dieser E-Mail-Adresse noch kein Konto existiert. Indeed sendet Ihnen Marketing-E-Mails, sofern Sie nicht widersprechen. Sie können diese jederzeit abbestellen.

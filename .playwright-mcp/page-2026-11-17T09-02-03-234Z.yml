@@ -1,0 +1,555 @@
+- generic [ref=f23e1]:
+  - generic [ref=f23e4]:
+    - banner [ref=f23e5]:
+      - generic:
+        - link "Skip to main content":
+          - /url: "#skipContent"
+      - text: 
+      - navigation "Header" [ref=f23e6]:
+        - generic [ref=f23e12]:
+          - generic:
+            - list:
+              - listitem
+        - img "C & A" [ref=f23e21]
+        - list [ref=f23e30]:
+          - listitem [ref=f23e31]:
+            - link "ABOUT C&A" [ref=f23e32] [cursor=pointer]:
+              - /url: https://www.c-and-a.com/uk/en/corporate/company/about-ca/
+          - listitem [ref=f23e33]:
+            - link "SUSTAINABILITY" [ref=f23e34] [cursor=pointer]:
+              - /url: https://www.c-and-a.com/uk/en/corporate/company/sustainability/
+          - listitem [ref=f23e35]:
+            - link "NEWSROOM" [ref=f23e36] [cursor=pointer]:
+              - /url: https://www.c-and-a.com/uk/en/corporate/company/newsroom/
+          - listitem [ref=f23e37]:
+            - link "CAREERS" [ref=f23e38] [cursor=pointer]:
+              - /url: https://www.c-and-a.com/uk/en/corporate/company/careers/start/
+          - listitem [ref=f23e39]:
+            - link "CONTACT" [ref=f23e40] [cursor=pointer]:
+              - /url: https://www.c-and-a.com/uk/en/corporate/company/contact/
+    - main [ref=f23e42]:
+      - generic [ref=f23e43]:
+        - region "Skip to Main Content"
+        - generic [ref=f23e45]:
+          - list [ref=f23e47]:
+            - listitem [ref=f23e48] [cursor=pointer]:
+              - combobox "English US ‎(English US)‎" [ref=f23e49]:
+                - text: English US ‎(English US)‎
+                - button ""
+          - generic [ref=f23e54]:
+            - 'heading "Career Opportunities: SAP Source-to-Pay & Operations Practice Lead - w/m/d (61591)" [level=1] [ref=f23e56]'
+            - generic [ref=f23e57]:
+              - text: Already a registered user?
+              - link "Please sign in" [ref=f23e58] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - separator [ref=f23e60]
+            - alert [ref=f23e62]
+            - generic [ref=f23e63]: "Accepted file types: DOCX, PDF, Image and Text (MSG, PPT and XLS file types are not accepted for resume or cover letters)"
+            - group [ref=f23e67]:
+              - generic [ref=f23e74]:
+                - generic [ref=f23e75]:
+                  - generic [aria-hidden] [ref=f23e76]: "*"
+                  - text: Resume/CV
+                - generic [ref=f23e80] [cursor=pointer]:
+                  - text: 
+                  - tooltip [aria-hidden] [ref=f23e221]: "Download document Kranti_Chavan_CV_C-A_SAP-Source-to-Pay-Operations-Practice-Lead-w-m-d.pdf. Last Modified: 11/17/2026 Required"
+                  - button [aria-hidden]:
+                    - text: Kranti_Chavan_CV_C-A_SAP-Source-to-Pay-Operations-Practice-Lead-w-m-d.pdf
+                    - generic: (11/17/2026)
+                  - generic [ref=f23e83]:
+                    - button "Resume/CV Edit document Kranti_Chavan_CV_C-A_SAP-Source-to-Pay-Operations-Practice-Lead-w-m-d.pdf" [ref=f23e223]: ✏
+                    - tooltip "Edit document Kranti_Chavan_CV_C-A_SAP-Source-to-Pay-Operations-Practice-Lead-w-m-d.pdf" [ref=f23e222]
+            - separator [ref=f23e90]
+            - generic "Required" [ref=f23e91]: "Email Address: *"
+            - 'textbox "Email Address: *" [ref=f23e92]': krantichavan198@gmail.com
+            - generic "Required" [ref=f23e93]: "Retype Email Address: *"
+            - 'textbox "Retype Email Address: *" [ref=f23e94]': krantichavan198@gmail.com
+            - generic "Required" [ref=f23e95]: "Choose Password: *"
+            - generic [ref=f23e96]:
+              - 'textbox "Choose Password: *" [ref=f23e97]': Kranti97h@
+              - button "Show" [ref=f23e98] [cursor=pointer]
+            - generic [ref=f23e224]:
+              - text: 
+              - generic [ref=f23e225]: Password accepted
+            - list [ref=f23e184]:
+              - listitem [ref=f23e185]: Password must be at least 8 characters long.
+              - listitem [ref=f23e186]: Password must not be longer than 18 characters.
+              - listitem [ref=f23e187]: Password must contain at least one upper case and one lower case letter.
+              - listitem [ref=f23e188]: Password must contain at least one number or punctuation character.
+              - listitem [ref=f23e189]: Password must not contain space or unicode characters.
+            - generic "Required" [ref=f23e100]: "Retype Password: *"
+            - generic [ref=f23e101]:
+              - 'textbox "Retype Password: *" [ref=f23e102]': Kranti97h@
+              - button "Show" [ref=f23e103] [cursor=pointer]
+            - generic [ref=f23e226]:
+              - generic [ref=f23e227]: 
+              - generic [ref=f23e228]: Password matches
+            - generic "Required" [ref=f23e104]: "First Name: *"
+            - 'textbox "First Name: *" [ref=f23e105]': Kranti
+            - generic "Required" [ref=f23e106]: "Last Name: *"
+            - 'textbox "Last Name: *" [ref=f23e107]': Chavan
+            - text: LinkedIn Profile Link
+            - textbox "LinkedIn Profile Link" [ref=f23e108]: https://www.linkedin.com/in/kranti-chavan-84a155191
+            - generic "Required" [ref=f23e109]: Country:*
+            - generic [ref=f23e112]:
+              - status [ref=f23e114]: One or more results available. Press Up or Down Arrow Keys to navigate the selection list. Press Alt + Arrow keys to resize the selection list.
+              - combobox "Country:" [expanded] [active] [ref=f23e115]
+              - button "Country:" [ref=f23e116] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f23e117]: 
+            - generic "Required" [ref=f23e118]: Have you previously worked for C&A?*
+            - generic [ref=f23e121]:
+              - status [ref=f23e123]
+              - combobox "Have you previously worked for C&A?" [ref=f23e124]
+              - button "Have you previously worked for C&A?" [ref=f23e125] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f23e126]: 
+            - text: How did you find out about this position?
+            - generic [ref=f23e129]:
+              - status [ref=f23e131]
+              - combobox "How did you find out about this position?" [ref=f23e132]
+              - button "How did you find out about this position?" [ref=f23e133] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f23e134]: 
+            - heading "Questions" [level=3] [ref=f23e135]
+            - generic [ref=f23e136]:
+              - text: What is your annual gross salary expectation
+              - generic [ref=f23e137]:
+                - text: Answer size should be 200 characters or less.
+                - textbox "What is your annual gross salary expectation" [ref=f23e138]: "60000"
+            - generic [ref=f23e139]:
+              - text: What is your notice period?
+              - radiogroup "What is your notice period?" [ref=f23e141]:
+                - generic [ref=f23e143]:
+                  - radio "immediate" [ref=f23e144]
+                  - generic [ref=f23e145]: immediate
+                - generic [ref=f23e146]:
+                  - radio "2 week" [ref=f23e147]
+                  - generic [ref=f23e148]: 2 week
+                - generic [ref=f23e149]:
+                  - radio "1 month" [ref=f23e150]
+                  - generic [ref=f23e151]: 1 month
+                - generic [ref=f23e152]:
+                  - radio "3 months" [ref=f23e153]
+                  - generic [ref=f23e154]: 3 months
+                - generic [ref=f23e155]:
+                  - radio "6 moths" [ref=f23e156]
+                  - generic [ref=f23e157]: 6 moths
+                - generic [ref=f23e158]:
+                  - radio "other" [ref=f23e159]
+                  - generic [ref=f23e160]: other
+            - text: "Notification:"
+            - generic [ref=f23e162]:
+              - checkbox "Notification:" [checked] [ref=f23e163]
+              - generic [ref=f23e164]: Receive new job posting notifications
+            - generic [ref=f23e165]: Terms of Use:*
+            - button "Terms of Use Read and accept the data privacy statement. Required" [ref=f23e167] [cursor=pointer]: Read and accept the data privacy statement.
+            - button "Apply" [ref=f23e172] [cursor=pointer]
+    - contentinfo [ref=f23e173]:
+      - list [ref=f23e177]:
+        - listitem [ref=f23e178]:
+          - link "Imprint" [ref=f23e179] [cursor=pointer]:
+            - /url: https://www.c-and-a.com/uk/en/corporate/imprint/
+        - listitem [ref=f23e180]:
+          - link "Data Protection" [ref=f23e181] [cursor=pointer]:
+            - /url: https://www.c-and-a.com/uk/en/corporate/data-protection/
+  - generic [ref=f23e235]:
+    - listbox [expanded] [ref=f23e237]:
+      - option [ref=f23e238] [cursor=pointer]:
+        - menuitem "No Selection" [ref=f23e239]
+      - option [ref=f23e240] [cursor=pointer]:
+        - menuitem "Aaland Islands" [ref=f23e241]
+      - option [ref=f23e242] [cursor=pointer]:
+        - menuitem "Afghanistan" [ref=f23e243]
+      - option [ref=f23e244] [cursor=pointer]:
+        - menuitem "Albania" [ref=f23e245]
+      - option [ref=f23e246] [cursor=pointer]:
+        - menuitem "Algeria" [ref=f23e247]
+      - option [ref=f23e248] [cursor=pointer]:
+        - menuitem "American Samoa" [ref=f23e249]
+      - option [ref=f23e250] [cursor=pointer]:
+        - menuitem "Andorra" [ref=f23e251]
+      - option [ref=f23e252] [cursor=pointer]:
+        - menuitem "Angola" [ref=f23e253]
+      - option [ref=f23e254] [cursor=pointer]:
+        - menuitem "Anguilla" [ref=f23e255]
+      - option [ref=f23e256] [cursor=pointer]:
+        - menuitem "Antarctica" [ref=f23e257]
+      - option [ref=f23e258] [cursor=pointer]:
+        - menuitem "Antigua and Barbuda" [ref=f23e259]
+      - option [ref=f23e260] [cursor=pointer]:
+        - menuitem "Argentina" [ref=f23e261]
+      - option [ref=f23e262] [cursor=pointer]:
+        - menuitem "Armenia" [ref=f23e263]
+      - option [ref=f23e264] [cursor=pointer]:
+        - menuitem "Aruba" [ref=f23e265]
+      - option [ref=f23e266] [cursor=pointer]:
+        - menuitem "Australia" [ref=f23e267]
+      - option [ref=f23e268] [cursor=pointer]:
+        - menuitem "Austria" [ref=f23e269]
+      - option [ref=f23e270] [cursor=pointer]:
+        - menuitem "Azerbaijan" [ref=f23e271]
+      - option [ref=f23e272] [cursor=pointer]:
+        - menuitem "Bahamas" [ref=f23e273]
+      - option [ref=f23e274] [cursor=pointer]:
+        - menuitem "Bahrain" [ref=f23e275]
+      - option [ref=f23e276] [cursor=pointer]:
+        - menuitem "Bangladesh" [ref=f23e277]
+      - option [ref=f23e278] [cursor=pointer]:
+        - menuitem "Barbados" [ref=f23e279]
+      - option [ref=f23e280] [cursor=pointer]:
+        - menuitem "Belarus" [ref=f23e281]
+      - option [ref=f23e282] [cursor=pointer]:
+        - menuitem "Belgium" [ref=f23e283]
+      - option [ref=f23e284] [cursor=pointer]:
+        - menuitem "Belize" [ref=f23e285]
+      - option [ref=f23e286] [cursor=pointer]:
+        - menuitem "Benin" [ref=f23e287]
+      - option [ref=f23e288] [cursor=pointer]:
+        - menuitem "Bermuda" [ref=f23e289]
+      - option [ref=f23e290] [cursor=pointer]:
+        - menuitem "Bhutan" [ref=f23e291]
+      - option [ref=f23e292] [cursor=pointer]:
+        - menuitem "Bolivia (Plurinational State of)" [ref=f23e293]
+      - option [ref=f23e294] [cursor=pointer]:
+        - menuitem "Bonaire, Sint Eustatius And Saba" [ref=f23e295]
+      - option [ref=f23e296] [cursor=pointer]:
+        - menuitem "Bosnia and Herzegovina" [ref=f23e297]
+      - option [ref=f23e298] [cursor=pointer]:
+        - menuitem "Botswana" [ref=f23e299]
+      - option [ref=f23e300] [cursor=pointer]:
+        - menuitem "Bouvet Island" [ref=f23e301]
+      - option [ref=f23e302] [cursor=pointer]:
+        - menuitem "Brazil" [ref=f23e303]
+      - option [ref=f23e304] [cursor=pointer]:
+        - menuitem "British Indian Ocean Territory" [ref=f23e305]
+      - option [ref=f23e306] [cursor=pointer]:
+        - menuitem "Brunei Darussalam" [ref=f23e307]
+      - option [ref=f23e308] [cursor=pointer]:
+        - menuitem "Bulgaria" [ref=f23e309]
+      - option [ref=f23e310] [cursor=pointer]:
+        - menuitem "Burkina Faso" [ref=f23e311]
+      - option [ref=f23e312] [cursor=pointer]:
+        - menuitem "Burundi" [ref=f23e313]
+      - option [ref=f23e314] [cursor=pointer]:
+        - menuitem "Cabo Verde" [ref=f23e315]
+      - option [ref=f23e316] [cursor=pointer]:
+        - menuitem "Cambodia" [ref=f23e317]
+      - option [ref=f23e318] [cursor=pointer]:
+        - menuitem "Cameroon" [ref=f23e319]
+      - option [ref=f23e320] [cursor=pointer]:
+        - menuitem "Canada" [ref=f23e321]
+      - option [ref=f23e322] [cursor=pointer]:
+        - menuitem "Cayman Islands" [ref=f23e323]
+      - option [ref=f23e324] [cursor=pointer]:
+        - menuitem "Central African Republic" [ref=f23e325]
+      - option [ref=f23e326] [cursor=pointer]:
+        - menuitem "Chad" [ref=f23e327]
+      - option [ref=f23e328] [cursor=pointer]:
+        - menuitem "Chile" [ref=f23e329]
+      - option [ref=f23e330] [cursor=pointer]:
+        - menuitem "China" [ref=f23e331]
+      - option [ref=f23e332] [cursor=pointer]:
+        - menuitem "Christmas Island" [ref=f23e333]
+      - option [ref=f23e334] [cursor=pointer]:
+        - menuitem "Cocos (Keeling) Islands" [ref=f23e335]
+      - option [ref=f23e336] [cursor=pointer]:
+        - menuitem "Colombia" [ref=f23e337]
+      - option [ref=f23e338] [cursor=pointer]:
+        - menuitem "Comoros" [ref=f23e339]
+      - option [ref=f23e340] [cursor=pointer]:
+        - menuitem "Congo" [ref=f23e341]
+      - option [ref=f23e342] [cursor=pointer]:
+        - menuitem "Congo, the Democratic Republic of the" [ref=f23e343]
+      - option [ref=f23e344] [cursor=pointer]:
+        - menuitem "Cook Islands" [ref=f23e345]
+      - option [ref=f23e346] [cursor=pointer]:
+        - menuitem "Costa Rica" [ref=f23e347]
+      - option [ref=f23e348] [cursor=pointer]:
+        - menuitem "Croatia" [ref=f23e349]
+      - option [ref=f23e350] [cursor=pointer]:
+        - menuitem "Cuba" [ref=f23e351]
+      - option [ref=f23e352] [cursor=pointer]:
+        - menuitem "Curaçao" [ref=f23e353]
+      - option [ref=f23e354] [cursor=pointer]:
+        - menuitem "Cyprus" [ref=f23e355]
+      - option [ref=f23e356] [cursor=pointer]:
+        - menuitem "Czech Republic" [ref=f23e357]
+      - option [ref=f23e358] [cursor=pointer]:
+        - menuitem "Côte d'Ivoire" [ref=f23e359]
+      - option [ref=f23e360] [cursor=pointer]:
+        - menuitem "Denmark" [ref=f23e361]
+      - option [ref=f23e362] [cursor=pointer]:
+        - menuitem "Djibouti" [ref=f23e363]
+      - option [ref=f23e364] [cursor=pointer]:
+        - menuitem "Dominica" [ref=f23e365]
+      - option [ref=f23e366] [cursor=pointer]:
+        - menuitem "Dominican Republic" [ref=f23e367]
+      - option [ref=f23e368] [cursor=pointer]:
+        - menuitem "Ecuador" [ref=f23e369]
+      - option [ref=f23e370] [cursor=pointer]:
+        - menuitem "Egypt" [ref=f23e371]
+      - option [ref=f23e372] [cursor=pointer]:
+        - menuitem "El Salvador" [ref=f23e373]
+      - option [ref=f23e374] [cursor=pointer]:
+        - menuitem "Equatorial Guinea" [ref=f23e375]
+      - option [ref=f23e376] [cursor=pointer]:
+        - menuitem "Eritrea" [ref=f23e377]
+      - option [ref=f23e378] [cursor=pointer]:
+        - menuitem "Estonia" [ref=f23e379]
+      - option [ref=f23e380] [cursor=pointer]:
+        - menuitem "Eswatini" [ref=f23e381]
+      - option [ref=f23e382] [cursor=pointer]:
+        - menuitem "Ethiopia" [ref=f23e383]
+      - option [ref=f23e384] [cursor=pointer]:
+        - menuitem "Falkland Islands (Malvinas)" [ref=f23e385]
+      - option [ref=f23e386] [cursor=pointer]:
+        - menuitem "Faroe Islands" [ref=f23e387]
+      - option [ref=f23e388] [cursor=pointer]:
+        - menuitem "Fiji" [ref=f23e389]
+      - option [ref=f23e390] [cursor=pointer]:
+        - menuitem "Finland" [ref=f23e391]
+      - option [ref=f23e392] [cursor=pointer]:
+        - menuitem "France" [ref=f23e393]
+      - option [ref=f23e394] [cursor=pointer]:
+        - menuitem "French Guiana" [ref=f23e395]
+      - option [ref=f23e396] [cursor=pointer]:
+        - menuitem "French Polynesia" [ref=f23e397]
+      - option [ref=f23e398] [cursor=pointer]:
+        - menuitem "French Southern Territories" [ref=f23e399]
+      - option [ref=f23e400] [cursor=pointer]:
+        - menuitem "Gabon" [ref=f23e401]
+      - option [ref=f23e402] [cursor=pointer]:
+        - menuitem "Gambia" [ref=f23e403]
+      - option [ref=f23e404] [cursor=pointer]:
+        - menuitem "Georgia" [ref=f23e405]
+      - option [ref=f23e406] [cursor=pointer]:
+        - menuitem "Germany" [ref=f23e407]
+      - option [ref=f23e408] [cursor=pointer]:
+        - menuitem "Ghana" [ref=f23e409]
+      - option [ref=f23e410] [cursor=pointer]:
+        - menuitem "Gibraltar" [ref=f23e411]
+      - option [ref=f23e412] [cursor=pointer]:
+        - menuitem "Greece" [ref=f23e413]
+      - option [ref=f23e414] [cursor=pointer]:
+        - menuitem "Greenland" [ref=f23e415]
+      - option [ref=f23e416] [cursor=pointer]:
+        - menuitem "Grenada" [ref=f23e417]
+      - option [ref=f23e418] [cursor=pointer]:
+        - menuitem "Guadeloupe" [ref=f23e419]
+      - option [ref=f23e420] [cursor=pointer]:
+        - menuitem "Guam" [ref=f23e421]
+      - option [ref=f23e422] [cursor=pointer]:
+        - menuitem "Guatemala" [ref=f23e423]
+      - option [ref=f23e424] [cursor=pointer]:
+        - menuitem "Guernsey" [ref=f23e425]
+      - option [ref=f23e426] [cursor=pointer]:
+        - menuitem "Guinea" [ref=f23e427]
+      - option [ref=f23e428] [cursor=pointer]:
+        - menuitem "Guinea-Bissau" [ref=f23e429]
+      - option [ref=f23e430] [cursor=pointer]:
+        - menuitem "Guyana" [ref=f23e431]
+      - option [ref=f23e432] [cursor=pointer]:
+        - menuitem "Haiti" [ref=f23e433]
+      - option [ref=f23e434] [cursor=pointer]:
+        - menuitem "Heard Island and McDonald Islands" [ref=f23e435]
+      - option [ref=f23e436] [cursor=pointer]:
+        - menuitem "Holy See (Vatican City State)" [ref=f23e437]
+    - listbox [expanded] [ref=f23e439]:
+      - option [ref=f23e440] [cursor=pointer]:
+        - menuitem "Honduras" [ref=f23e441]
+      - option [ref=f23e442] [cursor=pointer]:
+        - menuitem "Hong Kong" [ref=f23e443]
+      - option [ref=f23e444] [cursor=pointer]:
+        - menuitem "Hungary" [ref=f23e445]
+      - option [ref=f23e446] [cursor=pointer]:
+        - menuitem "Iceland" [ref=f23e447]
+      - option [ref=f23e448] [cursor=pointer]:
+        - menuitem "India" [ref=f23e449]
+      - option [ref=f23e450] [cursor=pointer]:
+        - menuitem "Indonesia" [ref=f23e451]
+      - option [ref=f23e452] [cursor=pointer]:
+        - menuitem "Iran, Islamic Republic of" [ref=f23e453]
+      - option [ref=f23e454] [cursor=pointer]:
+        - menuitem "Iraq" [ref=f23e455]
+      - option [ref=f23e456] [cursor=pointer]:
+        - menuitem "Ireland" [ref=f23e457]
+      - option [ref=f23e458] [cursor=pointer]:
+        - menuitem "Isle of Man" [ref=f23e459]
+      - option [ref=f23e460] [cursor=pointer]:
+        - menuitem "Israel" [ref=f23e461]
+      - option [ref=f23e462] [cursor=pointer]:
+        - menuitem "Italy" [ref=f23e463]
+      - option [ref=f23e464] [cursor=pointer]:
+        - menuitem "Jamaica" [ref=f23e465]
+      - option [ref=f23e466] [cursor=pointer]:
+        - menuitem "Japan" [ref=f23e467]
+      - option [ref=f23e468] [cursor=pointer]:
+        - menuitem "Jersey" [ref=f23e469]
+      - option [ref=f23e470] [cursor=pointer]:
+        - menuitem "Jordan" [ref=f23e471]
+      - option [ref=f23e472] [cursor=pointer]:
+        - menuitem "Kazakhstan" [ref=f23e473]
+      - option [ref=f23e474] [cursor=pointer]:
+        - menuitem "Kenya" [ref=f23e475]
+      - option [ref=f23e476] [cursor=pointer]:
+        - menuitem "Kiribati" [ref=f23e477]
+      - option [ref=f23e478] [cursor=pointer]:
+        - menuitem "Korea, Democratic People's Republic of" [ref=f23e479]
+      - option [ref=f23e480] [cursor=pointer]:
+        - menuitem "Korea, Republic of" [ref=f23e481]
+      - option [ref=f23e482] [cursor=pointer]:
+        - menuitem "Kosovo" [ref=f23e483]
+      - option [ref=f23e484] [cursor=pointer]:
+        - menuitem "Kuwait" [ref=f23e485]
+      - option [ref=f23e486] [cursor=pointer]:
+        - menuitem "Kyrgyzstan" [ref=f23e487]
+      - option [ref=f23e488] [cursor=pointer]:
+        - menuitem "Lao People's Democratic Republic" [ref=f23e489]
+      - option [ref=f23e490] [cursor=pointer]:
+        - menuitem "Latvia" [ref=f23e491]
+      - option [ref=f23e492] [cursor=pointer]:
+        - menuitem "Lebanon" [ref=f23e493]
+      - option [ref=f23e494] [cursor=pointer]:
+        - menuitem "Lesotho" [ref=f23e495]
+      - option [ref=f23e496] [cursor=pointer]:
+        - menuitem "Liberia" [ref=f23e497]
+      - option [ref=f23e498] [cursor=pointer]:
+        - menuitem "Libya" [ref=f23e499]
+      - option [ref=f23e500] [cursor=pointer]:
+        - menuitem "Liechtenstein" [ref=f23e501]
+      - option [ref=f23e502] [cursor=pointer]:
+        - menuitem "Lithuania" [ref=f23e503]
+      - option [ref=f23e504] [cursor=pointer]:
+        - menuitem "Luxembourg" [ref=f23e505]
+      - option [ref=f23e506] [cursor=pointer]:
+        - menuitem "Macao" [ref=f23e507]
+      - option [ref=f23e508] [cursor=pointer]:
+        - menuitem "Madagascar" [ref=f23e509]
+      - option [ref=f23e510] [cursor=pointer]:
+        - menuitem "Malawi" [ref=f23e511]
+      - option [ref=f23e512] [cursor=pointer]:
+        - menuitem "Malaysia" [ref=f23e513]
+      - option [ref=f23e514] [cursor=pointer]:
+        - menuitem "Maldives" [ref=f23e515]
+      - option [ref=f23e516] [cursor=pointer]:
+        - menuitem "Mali" [ref=f23e517]
+      - option [ref=f23e518] [cursor=pointer]:
+        - menuitem "Malta" [ref=f23e519]
+      - option [ref=f23e520] [cursor=pointer]:
+        - menuitem "Marshall Islands" [ref=f23e521]
+      - option [ref=f23e522] [cursor=pointer]:
+        - menuitem "Martinique" [ref=f23e523]
+      - option [ref=f23e524] [cursor=pointer]:
+        - menuitem "Mauritania" [ref=f23e525]
+      - option [ref=f23e526] [cursor=pointer]:
+        - menuitem "Mauritius" [ref=f23e527]
+      - option [ref=f23e528] [cursor=pointer]:
+        - menuitem "Mayotte" [ref=f23e529]
+      - option [ref=f23e530] [cursor=pointer]:
+        - menuitem "Mexico" [ref=f23e531]
+      - option [ref=f23e532] [cursor=pointer]:
+        - menuitem "Micronesia, Federated States of" [ref=f23e533]
+      - option [ref=f23e534] [cursor=pointer]:
+        - menuitem "Moldova, Republic of" [ref=f23e535]
+      - option [ref=f23e536] [cursor=pointer]:
+        - menuitem "Monaco" [ref=f23e537]
+      - option [ref=f23e538] [cursor=pointer]:
+        - menuitem "Mongolia" [ref=f23e539]
+      - option [ref=f23e540] [cursor=pointer]:
+        - menuitem "Montenegro" [ref=f23e541]
+      - option [ref=f23e542] [cursor=pointer]:
+        - menuitem "Montserrat" [ref=f23e543]
+      - option [ref=f23e544] [cursor=pointer]:
+        - menuitem "Morocco" [ref=f23e545]
+      - option [ref=f23e546] [cursor=pointer]:
+        - menuitem "Mozambique" [ref=f23e547]
+      - option [ref=f23e548] [cursor=pointer]:
+        - menuitem "Myanmar" [ref=f23e549]
+      - option [ref=f23e550] [cursor=pointer]:
+        - menuitem "Namibia" [ref=f23e551]
+      - option [ref=f23e552] [cursor=pointer]:
+        - menuitem "Nauru" [ref=f23e553]
+      - option [ref=f23e554] [cursor=pointer]:
+        - menuitem "Nepal" [ref=f23e555]
+      - option [ref=f23e556] [cursor=pointer]:
+        - menuitem "Netherlands" [ref=f23e557]
+      - option [ref=f23e558] [cursor=pointer]:
+        - menuitem "Netherlands Antilles" [ref=f23e559]
+      - option [ref=f23e560] [cursor=pointer]:
+        - menuitem "New Caledonia" [ref=f23e561]
+      - option [ref=f23e562] [cursor=pointer]:
+        - menuitem "New Zealand" [ref=f23e563]
+      - option [ref=f23e564] [cursor=pointer]:
+        - menuitem "Nicaragua" [ref=f23e565]
+      - option [ref=f23e566] [cursor=pointer]:
+        - menuitem "Niger" [ref=f23e567]
+      - option [ref=f23e568] [cursor=pointer]:
+        - menuitem "Nigeria" [ref=f23e569]
+      - option [ref=f23e570] [cursor=pointer]:
+        - menuitem "Niue" [ref=f23e571]
+      - option [ref=f23e572] [cursor=pointer]:
+        - menuitem "Norfolk Island" [ref=f23e573]
+      - option [ref=f23e574] [cursor=pointer]:
+        - menuitem "Northern Mariana Islands" [ref=f23e575]
+      - option [ref=f23e576] [cursor=pointer]:
+        - menuitem "Norway" [ref=f23e577]
+      - option [ref=f23e578] [cursor=pointer]:
+        - menuitem "Oman" [ref=f23e579]
+      - option [ref=f23e580] [cursor=pointer]:
+        - menuitem "Pakistan" [ref=f23e581]
+      - option [ref=f23e582] [cursor=pointer]:
+        - menuitem "Palau" [ref=f23e583]
+      - option [ref=f23e584] [cursor=pointer]:
+        - menuitem "Palestine, State of" [ref=f23e585]
+      - option [ref=f23e586] [cursor=pointer]:
+        - menuitem "Panama" [ref=f23e587]
+      - option [ref=f23e588] [cursor=pointer]:
+        - menuitem "Papua New Guinea" [ref=f23e589]
+      - option [ref=f23e590] [cursor=pointer]:
+        - menuitem "Paraguay" [ref=f23e591]
+      - option [ref=f23e592] [cursor=pointer]:
+        - menuitem "Peru" [ref=f23e593]
+      - option [ref=f23e594] [cursor=pointer]:
+        - menuitem "Philippines" [ref=f23e595]
+      - option [ref=f23e596] [cursor=pointer]:
+        - menuitem "Pitcairn" [ref=f23e597]
+      - option [ref=f23e598] [cursor=pointer]:
+        - menuitem "Poland" [ref=f23e599]
+      - option [ref=f23e600] [cursor=pointer]:
+        - menuitem "Portugal" [ref=f23e601]
+      - option [ref=f23e602] [cursor=pointer]:
+        - menuitem "Puerto Rico" [ref=f23e603]
+      - option [ref=f23e604] [cursor=pointer]:
+        - menuitem "Qatar" [ref=f23e605]
+      - option [ref=f23e606] [cursor=pointer]:
+        - menuitem "Republic of North Macedonia" [ref=f23e607]
+      - option [ref=f23e608] [cursor=pointer]:
+        - menuitem "Romania" [ref=f23e609]
+      - option [ref=f23e610] [cursor=pointer]:
+        - menuitem "Russian Federation" [ref=f23e611]
+      - option [ref=f23e612] [cursor=pointer]:
+        - menuitem "Rwanda" [ref=f23e613]
+      - option [ref=f23e614] [cursor=pointer]:
+        - menuitem "Réunion" [ref=f23e615]
+      - option [ref=f23e616] [cursor=pointer]:
+        - menuitem "Saint Barthélemy" [ref=f23e617]
+      - option [ref=f23e618] [cursor=pointer]:
+        - menuitem "Saint Helena" [ref=f23e619]
+      - option [ref=f23e620] [cursor=pointer]:
+        - menuitem "Saint Kitts and Nevis" [ref=f23e621]
+      - option [ref=f23e622] [cursor=pointer]:
+        - menuitem "Saint Lucia" [ref=f23e623]
+      - option [ref=f23e624] [cursor=pointer]:
+        - menuitem "Saint Martin" [ref=f23e625]
+      - option [ref=f23e626] [cursor=pointer]:
+        - menuitem "Saint Pierre and Miquelon" [ref=f23e627]
+      - option [ref=f23e628] [cursor=pointer]:
+        - menuitem "Saint Vincent and the Grenadines" [ref=f23e629]
+      - option [ref=f23e630] [cursor=pointer]:
+        - menuitem "Samoa" [ref=f23e631]
+      - option [ref=f23e632] [cursor=pointer]:
+        - menuitem "San Marino" [ref=f23e633]
+      - option [ref=f23e634] [cursor=pointer]:
+        - menuitem "Sao Tome and Principe" [ref=f23e635]
+      - option [ref=f23e636] [cursor=pointer]:
+        - menuitem "Saudi Arabia" [ref=f23e637]
+      - option [ref=f23e638] [cursor=pointer]:
+        - menuitem "Senegal" [ref=f23e639]

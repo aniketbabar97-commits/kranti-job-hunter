@@ -1,0 +1,46 @@
+- generic [active] [ref=f65e1]:
+  - generic:
+    - alert
+    - alert
+  - generic [ref=f65e3]:
+    - generic [ref=f65e4]:
+      - banner [ref=f65e5]:
+        - generic:
+          - link "Skip to main content":
+            - /url: "#skipContent"
+        - text: 
+        - navigation "Header" [ref=f65e232]:
+          - generic [ref=f65e8]:
+            - link [ref=f65e233] [cursor=pointer]:
+              - /url: https://www.orbis.de/en/
+              - img "ORBIS Logo" [ref=f65e234]
+            - list [ref=f65e18]:
+              - listitem [ref=f65e19]:
+                - link "Company" [ref=f65e235] [cursor=pointer]:
+                  - /url: https://www.orbis.de/en/company/
+              - listitem [ref=f65e21]:
+                - link "SAP by ORBIS" [ref=f65e236] [cursor=pointer]:
+                  - /url: https://www.orbis.de/en/sap/
+              - listitem [ref=f65e23]:
+                - link "Microsoft by ORBIS" [ref=f65e237] [cursor=pointer]:
+                  - /url: https://www.orbis.de/en/microsoft/
+              - listitem [ref=f65e25]:
+                - link "Career" [ref=f65e238] [cursor=pointer]:
+                  - /url: https://www.orbis.de/karriere/
+          - generic [ref=f65e36]:
+            - generic:
+              - list:
+                - listitem
+      - main [ref=f65e38]:
+        - generic [ref=f65e39]:
+          - region "Skip to Main Content"
+          - region "Job Application Form" [ref=f65e239]:
+            - generic [ref=f65e425]: Your application has been sent. Thank you!
+            - generic [ref=f65e426]:
+              - button "Back to Job Listings" [ref=f65e427] [cursor=pointer]
+              - button "View Profile" [ref=f65e428] [cursor=pointer]
+    - contentinfo [ref=f65e128]:
+      - generic [ref=f65e129]:
+        - generic:
+          - generic:
+            - list

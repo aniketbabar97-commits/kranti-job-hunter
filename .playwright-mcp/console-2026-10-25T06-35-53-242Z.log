@@ -1,0 +1,9 @@
+[     610ms] Error: Invalid data when retrieving referrer information.
+    at getMSId (https://jobs.axians.de/application/?jobId=40181417:8:171)
+    at https://jobs.axians.de/application/?jobId=40181417:8:333
+[    1151ms] [LOG] {REACT_APP_ADD_PIPE_CSS_URL: undefined, STORYBOOK_ADD_PIPE_CSS_URL: undefined, NEXT_PUBLIC_ADD_PIPE_CSS_URL: https://static.softgarden.de/thirdparty/pcw/addpipe/2.3/pipe.css} @ https://jobs.axians.de/application/_next/static/chunks/2719.a16551356ead738b.js:0
+[    1151ms] [LOG] {REACT_APP_ADD_PIPE_JS_URL: undefined, STORYBOOK_ADD_PIPE_JS_URL: undefined, NEXT_PUBLIC_ADD_PIPE_JS_URL: https://static.softgarden.de/thirdparty/pcw/addpipe/2.3/pipe.js} @ https://jobs.axians.de/application/_next/static/chunks/2719.a16551356ead738b.js:0
+[    3384ms] Uncaught (in promise) InvalidStateError: Failed to execute 'getInstalledRelatedApps' on 'Navigator': getInstalledRelatedApps() is only supported in top-level browsing contexts.
+    at getInstalledApps (https://static.licdn.com/aero-v1/sc/h/dtrv9swzghlxpyzfyk2gsgbur:0:291899)
+    at <anonymous> (https://static.licdn.com/aero-v1/sc/h/dtrv9swzghlxpyzfyk2gsgbur:0:322166)
+[    3784ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://www.linkedin.com/li/track:0

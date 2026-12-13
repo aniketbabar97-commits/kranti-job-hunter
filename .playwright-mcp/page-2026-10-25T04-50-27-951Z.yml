@@ -1,0 +1,327 @@
+- generic [active] [ref=f4e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=f4e2] [cursor=pointer]
+      - link "Accessibility help" [ref=f4e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+  - generic [ref=f4e8]:
+    - search [ref=f4e9]:
+      - generic [ref=f4e11]:
+        - link "Go to Google Home" [ref=f4e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQPHoECAYQBA
+        - generic [ref=f4e22]:
+          - combobox "Search" [ref=f4e24]: WMF Karriere Initiativbewerbung Stellenangebote WMF Karriere Initiativbewerbung Stellenangebote
+          - generic [ref=f4e25]:
+            - button "Clear" [ref=f4e29] [cursor=pointer]
+            - generic [ref=f4e34]:
+              - button "Search by voice" [ref=f4e37] [cursor=pointer]
+              - button "Search by image" [ref=f4e42] [cursor=pointer]
+    - generic [ref=f4e45]:
+      - button "Settings" [ref=f4e47] [cursor=pointer]
+      - button "Share" [ref=f4e52] [cursor=pointer]
+      - generic [ref=f4e58]:
+        - button "Google apps" [ref=f4e60] [cursor=pointer]
+        - link "Sign in" [ref=f4e65] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3DWMF%2BKarriere%2BInitiativbewerbung%2BStellenangebote&ec=futura_srp_og_si_72236_p
+  - generic [ref=f4e67]:
+    - navigation [ref=f4e73]:
+      - generic [ref=f4e79]:
+        - list [ref=f4e80]:
+          - listitem [ref=f4e81]:
+            - link "AI Mode" [ref=f4e84] [cursor=pointer]:
+              - /url: /search?q=WMF+Karriere+Initiativbewerbung+Stellenangebote&sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&udm=50&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cY2oODYyTyZk24Xz37_7FQ1_MbUAvZwbEkIRnKqxQQCL8NIMsP_R3Y5WcmyNWy8CsJiSb5FwZJM0vNJHoLp5ZaZqUOj-tEqlQmJXk401iwOKlA_n1TZEs2axyhsH9-6W-DyxrullIlq5aFLYcbdvlcVPXJbZk1-_gC6Zel2WZT9lgHViV9dzS51Q0o6oudjP8WctXeA&vsint=&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ2J8OegQIERAD
+          - listitem [ref=f4e88]:
+            - link "All" [disabled] [ref=f4e89]
+          - listitem [ref=f4e92]:
+            - link "News" [ref=f4e93] [cursor=pointer]:
+              - /url: /search?sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&q=WMF+Karriere+Initiativbewerbung+Stellenangebote&tbm=nws&source=lnms&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cY2oODYyTyZk24Xz37_7FQ1_MbUAvZwbEkIRnKqxQQCL8NIMsP_R3Y5WcmyNWy8CsJiSb5FwZJM0vNJHoLp5ZaZqUOj-tEqlQmJXk401iwOKlA_n1TZEs2axyhsH9-6W-DyxrullIlq5aFLYcbdvlcVPXJbZk1-_gC6Zel2WZT9lgHViV9dzS51Q0o6oudjP8WctXeA&sa=X&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ0pQJegQIFBAB
+          - listitem [ref=f4e96]:
+            - link "Images" [ref=f4e97] [cursor=pointer]:
+              - /url: /search?sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cY2oODYyTyZk24Xz37_7FQ1_MbUAvZwbEkIRnKqxQQCL8NIMsP_R3Y5WcmyNWy8CsJiSb5FwZJM0vNJHoLp5ZaZqUOj-tEqlQmJXk401iwOKlA_n1TZEs2axyhsH9-6W-DyxrullIlq5aFLYcbdvlcVPXJbZk1-_gC6Zel2WZT9lgHViV9dzS51Q0o6oudjP8WctXeA&q=WMF+Karriere+Initiativbewerbung+Stellenangebote&sa=X&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQtKgLegQIFRAB
+          - listitem [ref=f4e100]:
+            - link "Shopping" [ref=f4e101] [cursor=pointer]:
+              - /url: /search?sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&udm=28&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cY2oODYyTyZk24Xz37_7FQ1_MbUAvZwbEkIRnKqxQQCL8NIMsP_R3Y5WcmyNWy8CsJiSb5FwZJM0vNJHoLp5ZaZqUOj-tEqlQmJXk401iwOKlA_n1TZEs2axyhsH9-6W-DyxrullIlq5aFLYcbdvlcVPXJbZk1-_gC6Zel2WZT9lgHViV9dzS51Q0o6oudjP8WctXeA&q=WMF+Karriere+Initiativbewerbung+Stellenangebote&ved=1t:220175&ictx=111
+          - listitem [ref=f4e104]:
+            - link "Videos" [ref=f4e105] [cursor=pointer]:
+              - /url: /search?sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&udm=vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cY2oODYyTyZk24Xz37_7FQ1_MbUAvZwbEkIRnKqxQQCL8NIMsP_R3Y5WcmyNWy8CsJiSb5FwZJM0vNJHoLp5ZaZqUOj-tEqlQmJXk401iwOKlA_n1TZEs2axyhsH9-6W-DyxrullIlq5aFLYcbdvlcVPXJbZk1-_gC6Zel2WZT9lgHViV9dzS51Q0o6oudjP8WctXeA&q=WMF+Karriere+Initiativbewerbung+Stellenangebote&sa=X&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQtKgLegQIFhAB
+          - listitem [ref=f4e108]:
+            - link "Short videos" [ref=f4e109] [cursor=pointer]:
+              - /url: /search?sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&udm=short_vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cY2oODYyTyZk24Xz37_7FQ1_MbUAvZwbEkIRnKqxQQCL8NIMsP_R3Y5WcmyNWy8CsJiSb5FwZJM0vNJHoLp5ZaZqUOj-tEqlQmJXk401iwOKlA_n1TZEs2axyhsH9-6W-DyxrullIlq5aFLYcbdvlcVPXJbZk1-_gC6Zel2WZT9lgHViV9dzS51Q0o6oudjP8WctXeA&q=WMF+Karriere+Initiativbewerbung+Stellenangebote&sa=X&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQs6gLegQIGBAB
+          - listitem [ref=f4e112]:
+            - button [ref=f4e113] [cursor=pointer]:
+              - generic "More filters" [ref=f4e114]: More
+        - button "Tools" [ref=f4e121] [cursor=pointer]
+    - heading "Search Results" [level=1] [ref=f4e128]
+    - generic [ref=f4e133]:
+      - generic [ref=f4e152]:
+        - heading "Thinking" [level=2] [ref=f4e156]
+        - progressbar "Generating" [ref=f4e159]
+      - main [ref=f4e161]:
+        - generic [ref=f4e165]:
+          - generic [ref=f4e168]:
+            - heading "Webergebnisse" [level=2] [ref=f4e169]
+            - generic [ref=f4e170]:
+              - generic [ref=f4e173]:
+                - link "WMF Karriere - Stellenangebote & Berufsmöglichkeiten aboutwmf.com https://aboutwmf.com › karriere" [ref=f4e175] [cursor=pointer]:
+                  - /url: /goto?url=CAESbQHrOzAVS61XSKBZHOY7OwYXhhixuPa-1bAaQT7wdOlKvpwscxbyUy6novFMbVmXIO4JA1LitAz_HyxHsBeSF0mTTctg7k11EijRLK2ltRg_KNUp6fesyVSJkLYZV5Ri2nMm1oQb2NgPpm1qxPk
+                  - heading "WMF Karriere - Stellenangebote & Berufsmöglichkeiten" [level=3] [ref=f4e176]
+                  - generic [ref=f4e182]:
+                    - generic [ref=f4e183]: aboutwmf.com
+                    - generic [ref=f4e185]: https://aboutwmf.com › karriere
+                - generic [ref=f4e187]:
+                  - generic [ref=f4e188]: ·
+                  - link "Translate this page" [ref=f4e189] [cursor=pointer]:
+                    - /url: /goto?url=CAEStgEB6zswFeUOvFkgjAfSX9WwQBq63j4DcqlPqsLn6FCed2iiNyOvnVlvO3x71xfo31zgpe8K8vcJScx1Bc0sAT0ZPQAsa4FdI9m6PMoule20vkFkOqvngyAFamG28fiEIEQrf3ffgrOnv9p9ykQSF3gy_AeZ8cQ8jDMKhuhtab29qzchNTOtfWQDtvja1VQy-tMkVXWaRKXAaaDgC3kRumHlyBS1p-oPtpT-ejt2BYqSieMzwpRbeQ
+                - button "About this result" [ref=f4e194] [cursor=pointer]
+              - generic [ref=f4e201]:
+                - emphasis [ref=f4e202]: Karriere
+                - text: bei
+                - emphasis [ref=f4e203]: WMF
+                - text: ": Erfahre was"
+                - emphasis [ref=f4e204]: WMF
+                - text: als Arbeitgeber auszeichnet und welche offenen
+                - emphasis [ref=f4e205]: Stellenangebote
+                - text: und Berufsmöglichkeiten es aktuell gibt.
+          - generic [ref=f4e209]:
+            - generic [ref=f4e212]:
+              - link "Professionals bei WMF - Karrieremöglichkeiten & Chancen aboutwmf.com https://aboutwmf.com › karriere" [ref=f4e214] [cursor=pointer]:
+                - /url: /goto?url=CAESagHrOzAVgyJ-i2IKDbY4psKE5hNKlw6XRNkTo1TkGpC07fMSikaQSoATS_PFGorCGM2o46Iv2m01oZhGIy5nLDBZn6m9VvRSBV5Q3sDWWy7QF5AIBgFX3Svdfkz_OO92EG6Ej5pHlqUgoyY
+                - heading "Professionals bei WMF - Karrieremöglichkeiten & Chancen" [level=3] [ref=f4e215]
+                - generic [ref=f4e221]:
+                  - generic [ref=f4e222]: aboutwmf.com
+                  - generic [ref=f4e224]: https://aboutwmf.com › karriere
+              - generic [ref=f4e226]:
+                - generic [ref=f4e227]: ·
+                - link "Translate this page" [ref=f4e228] [cursor=pointer]:
+                  - /url: /goto?url=CAESswEB6zswFQcZKSHFtyzTt4W_b27pJXpe5VIoqRoMsXc3o7gXDrFTBdu0HxX1JosgECl64qnuKNHkSblktgk9w6zb3hZhrOiet8eqNO5UumIJkRL9GB2MtiKGzbqNAiVuq95i88PedRrb7dHxbCv0uf8u_Xt1GhS0VEiORs2ePX3gXq5BVvZMdXNty3eIkpZc1UUwfN1DgDi9A19Llxt6B93tGC8qTAPC-QGZ3OOXJfE6SpaGAw
+              - button "About this result" [ref=f4e233] [cursor=pointer]
+            - generic [ref=f4e240]:
+              - text: Fachkräften mit hohem Qualitätsbewusstsein und Expertenwissen gesucht. Alle Infos über Einstiegsmöglichkeiten und Karrierechancen bei
+              - emphasis [ref=f4e241]: WMF
+              - text: .
+          - generic [ref=f4e245]:
+            - generic [ref=f4e248]:
+              - link "186 Wmf jobs in Worldwide LinkedIn https://www.linkedin.com › jobs › wmf-jobs-worldwide" [ref=f4e250] [cursor=pointer]:
+                - /url: /goto?url=CAESawHrOzAVIM2Y-LfI_Xv93PtuUVZAzFffyNRiIkbmASiJPX3KwXw_81XccOeo-TJry6hsrS7xkf9z2UQFUc6qXSr0g063TZ4gvAfZO_8uosg_p0kwy1InEiXSi5VEZzDRafFQVrJie5aKSo6p
+                - heading "186 Wmf jobs in Worldwide" [level=3] [ref=f4e251]
+                - generic [ref=f4e257]:
+                  - generic [ref=f4e258]: LinkedIn
+                  - generic [ref=f4e260]: https://www.linkedin.com › jobs › wmf-jobs-worldwide
+              - button "About this result" [ref=f4e266] [cursor=pointer]
+            - generic [ref=f4e272]:
+              - generic [ref=f4e273]:
+                - emphasis [ref=f4e274]: 186 Wmf Jobs in Worldwide
+                - text: · Koch / Köchin (m/w/d) · Ausbildung als Kauffrau/Kaufmann für Marketingkommunikation (w/m/x) · Haus- und Küchenhilfskraft (m/w/d) · Koch ...
+              - link "Read more" [ref=f4e275] [cursor=pointer]:
+                - /url: /goto?url=CAESgwMB6zswFTFao1vYH7orpZpF6jQ-VqXoQDXoyzk6lrM06S0GqiLRcgf-zqudDFbm1s4qa4x2Zhr2AYvezYhMYK7VsogdPgrwvwizhBspTIo7j0XycyRmeCqZf28nX_a1wudoquGhoH_nsZwmFKPAs_r-8g04NHpr85aMz0FuIb1aNWE5ovNvtsVQVYISyw2_s_qk59iY6TLRXWQPLFArdSQ2rvU0-9P5aHAszJ0irU1DwwSaqf7KMkUbcvvKskMLKRyIkczCM1goVwDAbTt30AzsxiALUPg7jwzi3TgoM3RebAG0IHqHvDNrBHkk_nyB27ajqpTZ-PoWCobQpjDmPuYY0o3GFqfxhrv_aNPbSNhyTvhFW5jTLsgu8iok-yK0sjBQwqj8ZGzozdJE7Er6t13jEUYRKYdbD-8lDxfokOHUdFMq_htQwlRyu24SEVVzNo6HYC56RWBqK21_5bq1TArbcGP_H4NrUji414rB3zPwNzs9KPDWSy1CuAFb9xggDUh7dw0
+            - generic [ref=f4e277]:
+              - text: "Missing: Initiativbewerbung ‎| Show results with:"
+              - link "Initiativbewerbung" [ref=f4e278] [cursor=pointer]:
+                - /url: /search?sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&q=WMF+Karriere+%22Initiativbewerbung%22+Stellenangebote&sa=X&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ5t4CegQINBAB
+          - generic [ref=f4e282]:
+            - generic [ref=f4e285]:
+              - link "Stellensuche Oracle https://groupeseb.taleo.net › jobsear..." [ref=f4e287] [cursor=pointer]:
+                - /url: /goto?url=CAESfQHrOzAVqYsmBHsD7L7PtQo9jRVflSIJNdF5jbwMgL6GgEnbvfAJHL2UdYvcfzjIWiH2l-BRMKgs93pbjtFsPc5WJAhL7km6zUY_AtSzRbc4eit69eatEtqvFS0qPaSLdmfjVzGlFe_nhlEzZARdWmqANHq1zuBouwJXSwc_
+                - heading "Stellensuche" [level=3] [ref=f4e288]
+                - generic [ref=f4e297]:
+                  - generic [ref=f4e298]: Oracle
+                  - generic [ref=f4e300]: https://groupeseb.taleo.net › jobsear...
+              - generic [ref=f4e302]:
+                - generic [ref=f4e303]: ·
+                - link "Translate this page" [ref=f4e304] [cursor=pointer]:
+                  - /url: /goto?url=CAESyQEB6zswFaxNB3WIT_-JsVJTpGvGZmITva8P2Q1NNho7tWU_h16IqgyfpsuFusmRu-cdzjzLS89fqSlpwsmgiJSqWcJ5aDVr5BF8D5UZ7A4omTsfLjHc_SxDO4fIZx2TeW0rjTd3zoDGXOYKTnvSLFPejraztVTHuoND-sg8QcKa58Tn0ON0MvVR1vSN8jnatqwcSo5EvU0DSkzhuwiKUrySG5UmggaxwhI3-z1z_C3WF8fipMu5XviVD9TRFXHOaQbcFsihh1lZoDI
+              - button "About this result" [ref=f4e309] [cursor=pointer]
+            - generic [ref=f4e315]:
+              - generic [ref=f4e316]:
+                - text: Freie
+                - emphasis [ref=f4e317]: Stellen
+                - text: · Aushilfe im Verkauf (m/w/d) Minijob
+                - emphasis [ref=f4e318]: WMF
+                - text: Mülheim-Kärlich - Teilzeit · Verkäufer / Sales Assistant (m/w/d)
+                - emphasis [ref=f4e319]: WMF
+                - text: Mülheim-Kärlich - Teilzeit · Store ...
+              - link "Read more" [ref=f4e320] [cursor=pointer]:
+                - /url: /goto?url=CAESyAMB6zswFda59BnX-WwAdUJMgAZxDoLpRsJIyFkV0tdOSHFEqZQmTSI51r-9UPdcX4_S1nmyMtVI5NVFTB3XOXc7fw85ujfJqr4EBSdRsat0vngM9kspzkO2X8jQPTs4cNTgIYXFwEVN4iAOv4RyyV2dSzZhwCwOcgPtgpPiC7jJSJ1UaI5P-vbgg6yKEet_yBe3toA0uJkA5cUxTPssconu920hqWCiPlMuo2QzZcVaiH5PxSoAfj3zCmR5bAl4Frg64U83GT0hMoedlC2q-YcUEItFPyudnoZ5UmCuZAsdc6CZoI4cw-wM9T7TV9BLD7YmXzV-ZPDMTx8QT0cVJ_zdUYRKAWBSlKyTkkQ8WjzYSN2TEalox3NOUnjXhJuCpMvvrwSKObd-qHWzKN8m6CpouN5plry8pFtcETRRZxXxfD72Hm3gQHdg0ffK0VIRF8bWdxr61SVhmd6_5Y8RVR-djIZb2t0Nhw8T9h5zFeRmFJGQn-N4axnf1bhs1zwHKqNvjDO2InMyiL1P-f4MtWPU5fb6GcDLbQJGIccilWbkoJsAeCfFkovXndtKvtCg3uML98EynkTbwkwGnK2rEOrYg6fafSeLNxA
+          - generic [ref=f4e324]:
+            - generic [ref=f4e327]:
+              - link "Wmf Group Jobs | Jetzt 100 offene Stellen finden Indeed Deutschland https://de.indeed.com › q-wmf-gr..." [ref=f4e329] [cursor=pointer]:
+                - /url: /goto?url=CAESZgHrOzAVhVQYrqVxPfo4DpWNQQGbzlc4R7pATqVis8okAb4HXoMqVTc6gMFfvJK8-qXL_W2cqPoeN8rP92-8F4r_Txiw6BlBkw0g_1ZcVyJliuW--z4uJF7AmI0FH9R3J6JlaQ5QJQ
+                - heading "Wmf Group Jobs | Jetzt 100 offene Stellen finden" [level=3] [ref=f4e330]
+                - generic [ref=f4e336]:
+                  - generic [ref=f4e337]: Indeed Deutschland
+                  - generic [ref=f4e339]: https://de.indeed.com › q-wmf-gr...
+              - generic [ref=f4e341]:
+                - generic [ref=f4e342]: ·
+                - link "Translate this page" [ref=f4e343] [cursor=pointer]:
+                  - /url: /goto?url=CAESrwEB6zswFUZD16ijjlMwUMSFaeDDOQo_m9o7FvTepAp4XzvBAuf5Yj_vRhWquEV1dYmt4ZLIR4n-14hDULuYDDxdNqp9mGZ-A7SfFXUJUVxADwRICxewlhBNZOIsaCFHCNMwj2iNxnKA0H1NIX91ETlozzXLJs6YUOZLegQM2_eXXyItf0iYqyB_kbcqvFQQmPjcGwO5ThsSzv91LvGLk9ghXfFlgjJp5e8zMpXd7FyQ
+              - button "About this result" [ref=f4e348] [cursor=pointer]
+            - generic [ref=f4e354]:
+              - generic [ref=f4e355]:
+                - emphasis [ref=f4e356]: Wmf group Jobs
+                - text: · Kundendienst Techniker (m/w/d) im Außendienst Raum Husum & Niebüll · Verkäufer / Sales Assistant (m/w/d) WMF Oberhausen · Verkäufer / Sales ...
+              - link "Read more" [ref=f4e357] [cursor=pointer]:
+                - /url: /goto?url=CAESqwMB6zswFaRQhDs18mxVPdw-aXZygxglL1F3Vays6DG5bFRMmzbv-5T1LuBJuNFqn0440DBIp7_D4yUMHkjnGyOQDPCWDyF-OpsJuOt99IKEab1wwpRarJ3tV0GLK2cOacdIgoy4rp2Esfn0ZvRxhAzOlyV6FCOv0tUlIhCBI7E6rNWSIHt_g2O0Mqq-1yVioAKiprjyn_RRRAs_3SCMRmlNENsEsvZETHqQEcJ2qCmdrig4SeXVePcCjvkqYj0-Ddn9SMxgpblF3MW75RYAZ2dctfPf_7EHOBe2Bow5j2BAJIwMLiZaMdxgvA6kRlN0MD9UVAapO90wLr8WIvKrZbIr_etpe4Oqg8rh15FZgoC72qkchtATudz8sM4Qz_YP2vmA0deP9kF62sXkMt9y8LGr8yL19Err7SDV4q-w4-dp8HouQaOK-mghGUPGmkwIClDXmWCE_r1HmFb7JHtZgxPiKzeD2kLhLFvmbrk-h8S8vhUu14FISnl5d1DtskJpTL3gRfBM7GBPLaYCZDNgQE22pCftIPCI4JT6WBF2_jx8G6pJZY5lWXNQYsg7
+            - generic [ref=f4e359]:
+              - text: "Missing: Initiativbewerbung ‎| Show results with:"
+              - link "Initiativbewerbung" [ref=f4e360] [cursor=pointer]:
+                - /url: /search?sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&q=WMF+Karriere+%22Initiativbewerbung%22+Stellenangebote&sa=X&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ5t4CegQINRAB
+          - generic [ref=f4e364]:
+            - generic [ref=f4e367]:
+              - link "710 WMF Jobs - Oktober 2026 Stellenangebote HeyJobs https://www.heyjobs.co › de-de › j..." [ref=f4e369] [cursor=pointer]:
+                - /url: /goto?url=CAESZAHrOzAVZ1sBJcrgqGmay5fJw3MCVc24jw07p1QSPlxV2wXvRc9mR_QP9aX2haw8eLmDq7rWbGr1hkvOVpWvsVqetGoy4jGMgsk5GMB8dHCM7q3WoGh9yhjHGWxItfoXy13dkW0
+                - heading "710 WMF Jobs - Oktober 2026 Stellenangebote" [level=3] [ref=f4e370]
+                - generic [ref=f4e376]:
+                  - generic [ref=f4e377]: HeyJobs
+                  - generic [ref=f4e379]: https://www.heyjobs.co › de-de › j...
+              - generic [ref=f4e381]:
+                - generic [ref=f4e382]: ·
+                - link "Translate this page" [ref=f4e383] [cursor=pointer]:
+                  - /url: /goto?url=CAESrQEB6zswFfkDXdkn0VZuBn3n34h48N5cNDFBL1VonI4M6E-dlJagLvOoL4Knm-cw1Qhwe5kSShC0ofBHYSPcSY62ECTB7TV9Dq3pb6MeFDSE4C8-hqIr8XkxBjCwhjMmTm_Z6d2S6l40RNr_IZpMzqZYoUae4pXLPwMduBDbWZFRhbqzvgjlTjfyBGbBOQBFaD-6Gzioi58d5pI5FI2649mKQa3d4Nc6zWve8chjlQ
+              - button "About this result" [ref=f4e388] [cursor=pointer]
+            - generic [ref=f4e394]:
+              - generic [ref=f4e395]:
+                - emphasis [ref=f4e396]: WMF Jobs
+                - text: in Deutschland. Vollzeit. Teilzeit. Nur
+                - emphasis [ref=f4e397]: Jobs
+                - text: mit Gehaltsangabe.
+                - emphasis [ref=f4e398]: Bewerbung
+                - text: ohne Lebenslauf. Offen für Quereinsteiger. Homeoffice. 710 passende
+                - emphasis [ref=f4e399]: Jobs
+                - text: .
+              - link "Read more" [ref=f4e400] [cursor=pointer]:
+                - /url: /goto?url=CAESoAEB6zswFZnvn9KzVD7PNfchFZFBI2wefGMst-etHKYJFIQi2W23bqq89bQY_DPk8RrK_vb0LORM9KRf0UPjp3_pqaBenrxmmHwNGMrDnG7UARK2nfQnIJ-PLo--lABuybs38ZXNmvAk7Q2gZw8a57CzFCgC6Hi6-_ZlzY09gJVjEt2FysvFYqG8OhLGV884q5Y9hZvqX_A7d7XvEElyII-7
+          - generic [ref=f4e404]:
+            - generic [ref=f4e407]:
+              - link "Gebietsverkaufsleiter / Area Sales Manager (m/w/d) salzburgerjobs.at https://www.salzburgerjobs.at › jobs" [ref=f4e409] [cursor=pointer]:
+                - /url: /goto?url=CAESkgEB6zswFes8zQNsMKPrLJ6YVBzb55cSBaWPn7LWY7sVCvZpDSVc_WddfV7m2ylr3ERHs530ES3F5R0WFYN3MDg6l3jwVOE4oeuc7It3tPgGNsA2Olxw3cnbR5_mvJIJNQcuXg9eLYggF0lQvHAr-RKhR2_w-Jn3NS-pUEis_10XLTdEOBinGPkiEGXFMQ7yg-uk3g
+                - heading "Gebietsverkaufsleiter / Area Sales Manager (m/w/d)" [level=3] [ref=f4e410]
+                - generic [ref=f4e416]:
+                  - generic [ref=f4e417]: salzburgerjobs.at
+                  - generic [ref=f4e419]: https://www.salzburgerjobs.at › jobs
+              - generic [ref=f4e421]:
+                - generic [ref=f4e422]: ·
+                - link "Translate this page" [ref=f4e423] [cursor=pointer]:
+                  - /url: /goto?url=CAES3AEB6zswFUV-WutIFbaE0fGm7f0U5cWy7e4ki1nI1khF1MI2x3Pd1uN-Tdc2ykjbGsBC5moD3a6Bxlr0PzYlPk8zeP2mIBaHSWaJ0Kt2NmkbQcafp4bQZG8wz9vLpa6oDzmJJR7Y0_ipeaP1ggST1bYputZDZNbvrkZHJCAsDTwrrXSuTY_2E_ixfG_2YiuMgQHmTIkvWfwqtAkhn_pLdBxEJ-wyb7qCnuCfJ8lajfCmXONkMl9Do3kghB72NuvOeX1FCG1ZAZhbbglHos8h1d0rwJmphFje2MFIRqTC
+              - button "About this result" [ref=f4e428] [cursor=pointer]
+            - generic [ref=f4e434]:
+              - generic [ref=f4e435]: 8 days ago —
+              - generic [ref=f4e436]:
+                - text: Job bei WMF in Österreich GmbH in Salzburg ☆
+                - emphasis [ref=f4e437]: Gebietsverkaufsleiter / Area Sales Manager (m/w/d
+                - text: ) ☆ Bewirb dich jetzt, finde deine neue ...
+          - generic [ref=f4e441]:
+            - generic [ref=f4e444]:
+              - link "Wmf Group Jobs & Stellen - Aug 2026 XING https://www.xing.com › jobs › t-w..." [ref=f4e446] [cursor=pointer]:
+                - /url: /goto?url=CAESYAHrOzAVm2G482QNLA-z1LSLlXf15lFKuq7p0TZ0Lw9L-RqOlwBQhmTWv0iVjx1cIJc1h89gj8FbqFuJG8nblQCfQNKYTJ0yEEWhAy9HmDVDuLNiNXtUrJUG6NH1_MzwtA
+                - heading "Wmf Group Jobs & Stellen - Aug 2026" [level=3] [ref=f4e447]
+                - generic [ref=f4e453]:
+                  - generic [ref=f4e454]: XING
+                  - generic [ref=f4e456]: https://www.xing.com › jobs › t-w...
+              - generic [ref=f4e458]:
+                - generic [ref=f4e459]: ·
+                - link "Translate this page" [ref=f4e460] [cursor=pointer]:
+                  - /url: /goto?url=CAESqQEB6zswFTA6LngBtbPXXTKEuWwPJteF96ZtywTJYvHnj20AAMXhoE5dt2XyvNT48FeVlFG1rTk5XugwQjpOuX4rKR5_Wyu7OXRpflfNxXcPZdOwx0TiSizL9o-mIDI5cC6ajtsD1L_en0l9-oJ8V0J0_T6C1edveOpZVvh3pJu6qeBdCQrpXX-wwl4csvSkgEROcOrWVuBN8Nt4CXg7Zmi5WgTvHFqV9KfM
+              - button "About this result" [ref=f4e465] [cursor=pointer]
+            - generic [ref=f4e471]:
+              - generic [ref=f4e472]:
+                - emphasis [ref=f4e473]: 532 Wmf Group Jobs
+                - text: · Logistikplaner - Layoutplanung / SAP WM (m/w/d) · Verkäufer / Sales Assistant (m/w/d) WMF Berlin Wustermark · Store Manager / Filialleiter (m/ ...
+              - link "Read more" [ref=f4e474] [cursor=pointer]:
+                - /url: /goto?url=CAESgwMB6zswFetJaRwLvOOaBSX21zdyUI116wr1DjN4r-x4YcqVI6JmM96MRAwATLQt3zU9EBzGDm8bE2LmrnTq93W-DTVfJi83N3J_eJ8nykTgYX5VwcbdL1a6qY-CeIYCWOUzHAC8-buM581eGwRtRf56sqbAdTKG4gxJDc62Z_fnHmMNC0IGFcSoTv9LhGSgDJbJqLVnqHhcwQsnBVU9Oi4jtD5YXmrsLcXiN4vdo4YaU5XxT0YebFC1Zba-iJxozfbamCkVfJ4K_Lg6_d_V55GKOq35QrkHxGkVlhfkWOc0J4TFMqhAQcJGmTeC1dNOCIClTMNXW-4nccVnnmDp-LSdr-oP-6eRXOF0SXQed6cQbPmN-p-azZk0DmuM6Hlqzi0ij1fOE3XwVr9yZfUliVf14ZpXBabJ-CE4O2ENBYNVzS9_OGgoxorlSTww_A9_clfm0rw8dVLjMiqZ3lDg75_-oQSYUKd9Fu0kU_iCtM8O1FPRTW2tLIYx-drWQgJo3wm2X8Y
+          - generic [ref=f4e478]:
+            - generic [ref=f4e481]:
+              - link "WMF Jobs & Careers - 71 Open Positions Glassdoor https://www.glassdoor.com › Jobs" [ref=f4e483] [cursor=pointer]:
+                - /url: /goto?url=CAESbgHrOzAVvfhKjkSFV-JX5I1JlpwtIL1yGKckJ2Lr3s6qPclLIx7Le_TwZ9trZS_nGYtJLbu2K3u_uPu7Ix93T4SSmws0lSPUrWBIC7AqiaEgse_8ZMBrNDnrs_NkmBGSysoab7xaXazTlNLUGdp0
+                - heading "WMF Jobs & Careers - 71 Open Positions" [level=3] [ref=f4e484]
+                - generic [ref=f4e490]:
+                  - generic [ref=f4e491]: Glassdoor
+                  - generic [ref=f4e493]: https://www.glassdoor.com › Jobs
+              - generic [ref=f4e495]:
+                - generic [ref=f4e496]: ·
+                - link "Translate this page" [ref=f4e497] [cursor=pointer]:
+                  - /url: /goto?url=CAEStwEB6zswFXyt6yGI_N0-UjkjljMp3KqXnhVadgcVDeCer4I0MdSEFg5WShPHuWOJl5aLr6N0gKS8AsVyWjw1Kp3NnfVqM3cXpiHCHN1Ur7pcc45v_fMdv45RMUFKY3v50Oar9n8t8Xco96prZ5Qg-brlhaCG_lefET3fhua088bN6R3SE6jTNHCGHsdinIe0aD5pWz5IPpjf1FlAASudtCsH-zWU0Zu-jmibpJ5tiFYcpf4w5dCCrl4
+              - button "About this result" [ref=f4e502] [cursor=pointer]
+            - generic [ref=f4e508]:
+              - generic [ref=f4e509]:
+                - emphasis [ref=f4e510]: WMF Jobs
+                - text: · FERIENARBEITER/STUDENTENJOB IN DORNSTADT (M/W/D) · Verkäufer / Sales Assistant (m/w/d) TEFAL Store Neumünster · Testengineer (m/w/d) fixed-termin, 2 ...
+              - link "Read more" [ref=f4e511] [cursor=pointer]:
+                - /url: /goto?url=CAES4AIB6zswFalNtDUlcq0xHigmWmgo1ITWqpb4V2zMyBWHswfep8Oz7Wt-D4nuvTOFzsDIUL2xxGESs99BeoX5n56aLGqloUySf8cLwaxrLAc1hUI0S7v6IH7Ac10dv6o9GmYk0l3DiFR7llxNFs9eUpLDvUGa4Gd33W4hNt1GtU5R2pzeWw0ZnisLsgeEsCWTEOQsk5QNwN6veC_rvsrkT12IoFVcPfNgCt2wbPCOwrdAYOpEkz6pGKJZwn0nnLS1Y-42dohQX1bCxXmM6dySKjnJ_kb8huwraACMcdOYm_TzqgdQv_eNheaIf-gMdipjTX-ZgjcJLOlJgBuPO8i-ZO7lZlJP0X4ntlrzWoNPYUbMiRW7TCpt3JS28Cx-2TOIgEI697xdXcDC91t1yLQI8MT2o-GzEp-1KGMzxn53QT_yu18kypXrrsj5qewrC3K3eCqVEhEeq4t5ZQotFDrd72gc
+        - generic [ref=f4e513]:
+          - generic [ref=f4e518]:
+            - heading "People also search for" [level=2] [ref=f4e520]
+            - generic [ref=f4e522]:
+              - generic [ref=f4e523]:
+                - link "Wmf karriere initiativbewerbung stellenangebote login" [ref=f4e527] [cursor=pointer]:
+                  - /url: /search?sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&q=Wmf+karriere+initiativbewerbung+stellenangebote+login&sa=X&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ1QJ6BAg8EAE
+                - link "WMF Geislingen Stellenangebote" [ref=f4e541] [cursor=pointer]:
+                  - /url: /search?sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&q=WMF+Geislingen+Stellenangebote&sa=X&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ1QJ6BAhDEAE
+                - link "WMF Stellenangebote" [ref=f4e555] [cursor=pointer]:
+                  - /url: /search?sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&q=WMF+Stellenangebote&sa=X&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ1QJ6BAhCEAE
+                - link "WMF Servicetechniker Job" [ref=f4e569] [cursor=pointer]:
+                  - /url: /search?sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&q=WMF+Servicetechniker+Job&sa=X&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ1QJ6BAg_EAE
+              - generic [ref=f4e580]:
+                - link "WMF Karriere login" [ref=f4e584] [cursor=pointer]:
+                  - /url: /search?sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&q=WMF+Karriere+login&sa=X&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ1QJ6BAg-EAE
+                - link "WMF kununu" [ref=f4e598] [cursor=pointer]:
+                  - /url: /search?sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&q=WMF+kununu&sa=X&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ1QJ6BAhAEAE
+                - link "WMF Mitarbeiter" [ref=f4e612] [cursor=pointer]:
+                  - /url: /search?sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&q=WMF+Mitarbeiter&sa=X&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ1QJ6BAhBEAE
+                - link "WMF Servicetechniker Gehalt" [ref=f4e626] [cursor=pointer]:
+                  - /url: /search?sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&q=WMF+Servicetechniker+Gehalt&sa=X&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ1QJ6BAg9EAE
+          - navigation [ref=f4e637]:
+            - heading "Page navigation" [level=1] [ref=f4e638]
+            - text: "1"
+            - link "Page 2" [ref=f4e641] [cursor=pointer]:
+              - /url: /search?q=WMF+Karriere+Initiativbewerbung+Stellenangebote&sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&ei=kordatu4MPGfhvcPvYulqAc&start=10&sa=N&sstk=AS6-VmJewsDf3z8uwYEOYvdoqj7-j5BJu4QoTLhGUjUVPsTibwRPbZnUuFcq7ZXc8p5mqcS78tNQAHSnhRHhCjJqBEbv-7uNttCctA&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ8tMDegQINhAE
+              - text: "2"
+            - link "Page 3" [ref=f4e643] [cursor=pointer]:
+              - /url: /search?q=WMF+Karriere+Initiativbewerbung+Stellenangebote&sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&ei=kordatu4MPGfhvcPvYulqAc&start=20&sa=N&sstk=AS6-VmJewsDf3z8uwYEOYvdoqj7-j5BJu4QoTLhGUjUVPsTibwRPbZnUuFcq7ZXc8p5mqcS78tNQAHSnhRHhCjJqBEbv-7uNttCctA&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ8tMDegQINhAG
+              - text: "3"
+            - link "Page 4" [ref=f4e645] [cursor=pointer]:
+              - /url: /search?q=WMF+Karriere+Initiativbewerbung+Stellenangebote&sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&ei=kordatu4MPGfhvcPvYulqAc&start=30&sa=N&sstk=AS6-VmJewsDf3z8uwYEOYvdoqj7-j5BJu4QoTLhGUjUVPsTibwRPbZnUuFcq7ZXc8p5mqcS78tNQAHSnhRHhCjJqBEbv-7uNttCctA&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ8tMDegQINhAI
+              - text: "4"
+            - link "Page 5" [ref=f4e647] [cursor=pointer]:
+              - /url: /search?q=WMF+Karriere+Initiativbewerbung+Stellenangebote&sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&ei=kordatu4MPGfhvcPvYulqAc&start=40&sa=N&sstk=AS6-VmJewsDf3z8uwYEOYvdoqj7-j5BJu4QoTLhGUjUVPsTibwRPbZnUuFcq7ZXc8p5mqcS78tNQAHSnhRHhCjJqBEbv-7uNttCctA&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ8tMDegQINhAK
+              - text: "5"
+            - link "Page 6" [ref=f4e649] [cursor=pointer]:
+              - /url: /search?q=WMF+Karriere+Initiativbewerbung+Stellenangebote&sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&ei=kordatu4MPGfhvcPvYulqAc&start=50&sa=N&sstk=AS6-VmJewsDf3z8uwYEOYvdoqj7-j5BJu4QoTLhGUjUVPsTibwRPbZnUuFcq7ZXc8p5mqcS78tNQAHSnhRHhCjJqBEbv-7uNttCctA&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ8tMDegQINhAM
+              - text: "6"
+            - link "Page 7" [ref=f4e651] [cursor=pointer]:
+              - /url: /search?q=WMF+Karriere+Initiativbewerbung+Stellenangebote&sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&ei=kordatu4MPGfhvcPvYulqAc&start=60&sa=N&sstk=AS6-VmJewsDf3z8uwYEOYvdoqj7-j5BJu4QoTLhGUjUVPsTibwRPbZnUuFcq7ZXc8p5mqcS78tNQAHSnhRHhCjJqBEbv-7uNttCctA&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ8tMDegQINhAO
+              - text: "7"
+            - link "Page 8" [ref=f4e653] [cursor=pointer]:
+              - /url: /search?q=WMF+Karriere+Initiativbewerbung+Stellenangebote&sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&ei=kordatu4MPGfhvcPvYulqAc&start=70&sa=N&sstk=AS6-VmJewsDf3z8uwYEOYvdoqj7-j5BJu4QoTLhGUjUVPsTibwRPbZnUuFcq7ZXc8p5mqcS78tNQAHSnhRHhCjJqBEbv-7uNttCctA&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ8tMDegQINhAQ
+              - text: "8"
+            - link "Page 9" [ref=f4e655] [cursor=pointer]:
+              - /url: /search?q=WMF+Karriere+Initiativbewerbung+Stellenangebote&sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&ei=kordatu4MPGfhvcPvYulqAc&start=80&sa=N&sstk=AS6-VmJewsDf3z8uwYEOYvdoqj7-j5BJu4QoTLhGUjUVPsTibwRPbZnUuFcq7ZXc8p5mqcS78tNQAHSnhRHhCjJqBEbv-7uNttCctA&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ8tMDegQINhAS
+              - text: "9"
+            - link "Page 10" [ref=f4e657] [cursor=pointer]:
+              - /url: /search?q=WMF+Karriere+Initiativbewerbung+Stellenangebote&sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&ei=kordatu4MPGfhvcPvYulqAc&start=90&sa=N&sstk=AS6-VmJewsDf3z8uwYEOYvdoqj7-j5BJu4QoTLhGUjUVPsTibwRPbZnUuFcq7ZXc8p5mqcS78tNQAHSnhRHhCjJqBEbv-7uNttCctA&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ8tMDegQINhAU
+              - text: "10"
+            - heading [level=2] [ref=f4e659]:
+              - link "Next" [ref=f4e660] [cursor=pointer]:
+                - /url: /search?q=WMF+Karriere+Initiativbewerbung+Stellenangebote&sca_esv=bd2560e8b463ea81&sxsrf=APpeQntASej5o7-pdnmaly9CG77OmTwmig:1792903826799&ei=kordatu4MPGfhvcPvYulqAc&start=10&sa=N&sstk=AS6-VmJewsDf3z8uwYEOYvdoqj7-j5BJu4QoTLhGUjUVPsTibwRPbZnUuFcq7ZXc8p5mqcS78tNQAHSnhRHhCjJqBEbv-7uNttCctA&ved=2ahUKEwjbydmdr9SXAxXxj-EIHb1FCXUQ8NMDegQINhAW
+        - navigation
+    - contentinfo [ref=f4e663]:
+      - heading "Footer links" [level=1] [ref=f4e664]
+      - generic [ref=f4e668]:
+        - generic [ref=f4e670]:
+          - text: India
+          - generic [ref=f4e672]:
+            - button "Konappana Agrahara, Karnataka - From your IP address" [ref=f4e674] [cursor=pointer]:
+              - generic [ref=f4e675]: Konappana Agrahara, Karnataka
+              - generic [ref=f4e677]:
+                - text: "-"
+                - generic [ref=f4e678]: From your IP address
+            - text: "-"
+            - button "Update location" [ref=f4e680] [cursor=pointer]
+        - generic [ref=f4e683]:
+          - link "Help" [ref=f4e684] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1
+          - link "Send feedback" [ref=f4e685] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy" [ref=f4e686] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+          - link "Terms" [ref=f4e687] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en-IN&fg=1

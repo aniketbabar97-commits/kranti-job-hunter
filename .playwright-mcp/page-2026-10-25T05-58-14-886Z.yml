@@ -1,0 +1,43 @@
+- generic [ref=f7e2]:
+  - banner [ref=f7e3]:
+    - generic:
+      - link "Skip to main content":
+        - /url: "#content"
+    - navigation "Header Menu" [ref=f7e7]:
+      - link [ref=f7e8] [cursor=pointer]:
+        - /url: /search/?q=&locationsearch=&locale=en_US&searchResultView=LIST&sortBy=date&pageNumber=0
+      - list
+    - generic [ref=f7e11]:
+      - button "Language" [ref=f7e13] [cursor=pointer]
+      - link "My Profile" [ref=f7e17] [cursor=pointer]:
+        - /url: "#"
+  - main [ref=f7e19]
+  - contentinfo [ref=f7e20]:
+    - generic [ref=f7e23]:
+      - list [ref=f7e24]:
+        - listitem [ref=f7e25]:
+          - link "Geberit Careers" [ref=f7e26] [cursor=pointer]:
+            - /url: https://www.geberit.com/career/
+        - listitem [ref=f7e27]:
+          - link "Career Insights" [ref=f7e28] [cursor=pointer]:
+            - /url: https://www.geberit.com/insights/?topic=Employees
+        - listitem [ref=f7e29]:
+          - link "Privacy Policy" [ref=f7e30] [cursor=pointer]:
+            - /url: /content/Privacy-Policy/?locale=en_US
+      - list [ref=f7e32]:
+        - listitem [ref=f7e33]:
+          - link "Follow us on LinkedIn" [ref=f7e34] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/geberit/
+            - generic [ref=f7e35]: Opens in a new tab.
+        - listitem [ref=f7e38]:
+          - link "Visit our YouTube channel" [ref=f7e39] [cursor=pointer]:
+            - /url: https://www.youtube.com/user/GeberitGroup
+            - generic [ref=f7e40]: Opens in a new tab.
+        - listitem [ref=f7e43]:
+          - link "Follow us on Instagram" [ref=f7e44] [cursor=pointer]:
+            - /url: https://www.instagram.com/geberit_group/
+            - generic [ref=f7e45]: Opens in a new tab.
+        - listitem [ref=f7e49]:
+          - link "Visit our Facebook page" [ref=f7e50] [cursor=pointer]:
+            - /url: https://www.facebook.com/geberit
+            - generic [ref=f7e51]: Opens in a new tab.

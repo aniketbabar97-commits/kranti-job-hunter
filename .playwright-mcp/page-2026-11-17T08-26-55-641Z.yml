@@ -1,0 +1,175 @@
+- generic [active] [ref=f37e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=f37e2] [cursor=pointer]
+      - link "Accessibility help" [ref=f37e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+  - generic [ref=f37e8]:
+    - search [ref=f37e9]:
+      - generic [ref=f37e11]:
+        - link "Go to Google Home" [ref=f37e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwih6KvByo6YAxXSWOsIHS7KA2gQPHoECAYQBA
+        - generic [ref=f37e22]:
+          - combobox "Search" [ref=f37e24]: site:solviads.com CX Consultant site:solviads.com CX Consultant
+          - generic [ref=f37e25]:
+            - button "Clear" [ref=f37e29] [cursor=pointer]
+            - generic [ref=f37e34]:
+              - button "Search by voice" [ref=f37e37] [cursor=pointer]
+              - button "Search by image" [ref=f37e42] [cursor=pointer]
+    - generic [ref=f37e45]:
+      - button "Settings" [ref=f37e47] [cursor=pointer]
+      - button "Share" [ref=f37e52] [cursor=pointer]
+      - generic [ref=f37e58]:
+        - button "Google apps" [ref=f37e60] [cursor=pointer]
+        - link "Sign in" [ref=f37e65] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3Dsite%253Asolviads.com%2BCX%2BConsultant&ec=futura_srp_og_si_72236_p
+  - generic [ref=f37e67]:
+    - navigation [ref=f37e73]:
+      - generic [ref=f37e79]:
+        - list [ref=f37e80]:
+          - listitem [ref=f37e81]:
+            - link "AI Mode" [ref=f37e84] [cursor=pointer]:
+              - /url: /search?q=site:solviads.com+CX+Consultant&sca_esv=d787a1adcb000f38&sxsrf=AKL5yDipof6kAQX6d6HB8gvxcvUei3K3yg:1794904014130&udm=50&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVSZ0SclCv1C3Nkltzojnu-NBip-0TY-yWfpcNuNDqsWDSNMlK9CVBs8XLUKo8PZrAsLK9Cyi7A_TqIHw36pUVmwO9vEYoHZy6tX1Iqo-u9krp_tZH-wnu9ybHnvgfevlnsVRJA9swGdheVhrgHYSu8bn2_Kp97_3P24zQOd_RmvSWkO7ng&vsint=&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwih6KvByo6YAxXSWOsIHS7KA2gQ2J8OegQIERAD
+          - listitem [ref=f37e88]:
+            - link "All" [disabled] [ref=f37e89]
+          - listitem [ref=f37e92]:
+            - link "Images" [ref=f37e93] [cursor=pointer]:
+              - /url: /search?sca_esv=d787a1adcb000f38&sxsrf=AKL5yDipof6kAQX6d6HB8gvxcvUei3K3yg:1794904014130&udm=2&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVSZ0SclCv1C3Nkltzojnu-NBip-0TY-yWfpcNuNDqsWDSNMlK9CVBs8XLUKo8PZrAsLK9Cyi7A_TqIHw36pUVmwO9vEYoHZy6tX1Iqo-u9krp_tZH-wnu9ybHnvgfevlnsVRJA9swGdheVhrgHYSu8bn2_Kp97_3P24zQOd_RmvSWkO7ng&q=site:solviads.com+CX+Consultant&sa=X&ved=2ahUKEwih6KvByo6YAxXSWOsIHS7KA2gQtKgLegQIExAB
+          - listitem [ref=f37e96]:
+            - link "Videos" [ref=f37e97] [cursor=pointer]:
+              - /url: /search?sca_esv=d787a1adcb000f38&sxsrf=AKL5yDipof6kAQX6d6HB8gvxcvUei3K3yg:1794904014130&udm=vids&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVSZ0SclCv1C3Nkltzojnu-NBip-0TY-yWfpcNuNDqsWDSNMlK9CVBs8XLUKo8PZrAsLK9Cyi7A_TqIHw36pUVmwO9vEYoHZy6tX1Iqo-u9krp_tZH-wnu9ybHnvgfevlnsVRJA9swGdheVhrgHYSu8bn2_Kp97_3P24zQOd_RmvSWkO7ng&q=site:solviads.com+CX+Consultant&sa=X&ved=2ahUKEwih6KvByo6YAxXSWOsIHS7KA2gQtKgLegQIFxAB
+          - listitem [ref=f37e100]:
+            - link "Forums" [ref=f37e101] [cursor=pointer]:
+              - /url: /search?sca_esv=d787a1adcb000f38&sxsrf=AKL5yDipof6kAQX6d6HB8gvxcvUei3K3yg:1794904014130&udm=forums&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVSZ0SclCv1C3Nkltzojnu-NBip-0TY-yWfpcNuNDqsWDSNMlK9CVBs8XLUKo8PZrAsLK9Cyi7A_TqIHw36pUVmwO9vEYoHZy6tX1Iqo-u9krp_tZH-wnu9ybHnvgfevlnsVRJA9swGdheVhrgHYSu8bn2_Kp97_3P24zQOd_RmvSWkO7ng&q=site:solviads.com+CX+Consultant&sa=X&ved=2ahUKEwih6KvByo6YAxXSWOsIHS7KA2gQs6gLegQIFhAB
+          - listitem [ref=f37e104]:
+            - link "News" [ref=f37e105] [cursor=pointer]:
+              - /url: /search?sca_esv=d787a1adcb000f38&sxsrf=AKL5yDipof6kAQX6d6HB8gvxcvUei3K3yg:1794904014130&q=site:solviads.com+CX+Consultant&tbm=nws&source=lnms&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVSZ0SclCv1C3Nkltzojnu-NBip-0TY-yWfpcNuNDqsWDSNMlK9CVBs8XLUKo8PZrAsLK9Cyi7A_TqIHw36pUVmwO9vEYoHZy6tX1Iqo-u9krp_tZH-wnu9ybHnvgfevlnsVRJA9swGdheVhrgHYSu8bn2_Kp97_3P24zQOd_RmvSWkO7ng&sa=X&ved=2ahUKEwih6KvByo6YAxXSWOsIHS7KA2gQ0pQJegQIFRAB
+          - listitem [ref=f37e108]:
+            - link "Shopping" [ref=f37e109] [cursor=pointer]:
+              - /url: /search?sca_esv=d787a1adcb000f38&sxsrf=AKL5yDipof6kAQX6d6HB8gvxcvUei3K3yg:1794904014130&udm=28&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVSZ0SclCv1C3Nkltzojnu-NBip-0TY-yWfpcNuNDqsWDSNMlK9CVBs8XLUKo8PZrAsLK9Cyi7A_TqIHw36pUVmwO9vEYoHZy6tX1Iqo-u9krp_tZH-wnu9ybHnvgfevlnsVRJA9swGdheVhrgHYSu8bn2_Kp97_3P24zQOd_RmvSWkO7ng&q=site:solviads.com+CX+Consultant&ved=1t:220175&ictx=111
+          - listitem [ref=f37e112]:
+            - button [ref=f37e113] [cursor=pointer]:
+              - generic "More filters" [ref=f37e114]: More
+        - button "Tools" [ref=f37e121] [cursor=pointer]
+    - heading "Search Results" [level=1] [ref=f37e128]
+    - main [ref=f37e134]:
+      - generic [ref=f37e135]:
+        - generic [ref=f37e139]:
+          - generic [ref=f37e143]:
+            - heading "Images" [level=2] [ref=f37e147]
+            - generic [ref=f37e151]:
+              - generic [ref=f37e155] [cursor=pointer]:
+                - link "Solvia – SAP Silver Partner | Solvia – SAP Silver Partner Solvia" [ref=f37e156]:
+                  - /url: /goto?url=CAESWAHEIkXXoteuhtC5dXLwmsazU5hR1hAkbV2HZL1pOb0KkMwyg-5-M698XvxKGm4c0Q9mgghf1mAPuPK7GTj7ZwPl1ndCJTeyvPB94GhCeWFo6yASPN6v28Q&gsessionid=xGSQZuLTgHAPfy0rmu_qqG0ZmaChbYvhM5VxRbJmc92ryedFkoso9Q
+                - button [ref=f37e158]:
+                  - img "Solvia – SAP Silver Partner | Solvia – SAP Silver Partner" [ref=f37e160]
+                - generic [ref=f37e162]:
+                  - generic [ref=f37e164]: Solvia – SAP Silver Partner | Solvia – SAP Silver Partner
+                  - generic [ref=f37e165]:
+                    - generic [ref=f37e167]: Solvia
+                    - button "About this result" [ref=f37e177]
+              - generic [ref=f37e185] [cursor=pointer]:
+                - link "About Us • Solvia Solvia" [ref=f37e186]:
+                  - /url: /goto?url=CAESXwHEIkXXAFklXfczNqicYeWFGqOYMOScrDOnkSjumFqXy6OeDrD0ad_mT5yrqKls_SPx5frr_yhRYt-1WE9wMPilbl6Irt5eapgrNCW5FRSPjv6RwlbU3GMJunSgmd9S&gsessionid=xGSQZuLTgHAPfy0rmu_qqG0ZmaChbYvhM5VxRbJmc92ryedFkoso9Q
+                - button [ref=f37e188]:
+                  - img "About Us • Solvia" [ref=f37e190]
+                - generic [ref=f37e192]:
+                  - generic [ref=f37e194]: About Us • Solvia
+                  - generic [ref=f37e195]:
+                    - generic [ref=f37e197]: Solvia
+                    - button "About this result" [ref=f37e207]
+              - generic [ref=f37e215] [cursor=pointer]:
+                - link "About Us • Solvia Solvia" [ref=f37e216]:
+                  - /url: /goto?url=CAESXwHEIkXXAFklXfczNqicYeWFGqOYMOScrDOnkSjumFqXy6OeDrD0ad_mT5yrqKls_SPx5frr_yhRYt-1WE9wMPilbl6Irt5eapgrNCW5FRSPjv6RwlbU3GMJunSgmd9S&gsessionid=xGSQZuLTgHAPfy0rmu_qqG0ZmaChbYvhM5VxRbJmc92ryedFkoso9Q
+                - button [ref=f37e218]:
+                  - img "About Us • Solvia" [ref=f37e220]
+                - generic [ref=f37e222]:
+                  - generic [ref=f37e224]: About Us • Solvia
+                  - generic [ref=f37e225]:
+                    - generic [ref=f37e227]: Solvia
+                    - button "About this result" [ref=f37e237]
+            - button "Show more images" [ref=f37e243]:
+              - separator [aria-hidden] [ref=f37e244]
+          - generic [ref=f37e253]:
+            - heading "Web results" [level=2] [ref=f37e254]
+            - generic [ref=f37e255]:
+              - generic [ref=f37e258]:
+                - link "Raising the bar for your SAP CX transformation. - Solvia solviads.com https://cx.solviads.com › ..." [ref=f37e260] [cursor=pointer]:
+                  - /url: /goto?url=CAESWAHEIkXXycOeJmTJEOa5nR3RIWhBLcXPczcyhEeFLzSgC1ln4DHwvR1WG3Dzlx7hDxRr13UOsRAX7akVzGcJLSUmhvLP8EcMG2e0DqrV-pQxxgPfNV9JIq8&gsessionid=xGSQZuLTgHAPfy0rmu_qqG0ZmaChbYvhM5VxRbJmc92ryedFkoso9Q
+                  - heading "Raising the bar for your SAP CX transformation. - Solvia" [level=3] [ref=f37e261]
+                  - generic [ref=f37e267]:
+                    - generic [ref=f37e268]: solviads.com
+                    - generic [ref=f37e270]: https://cx.solviads.com › ...
+                - button "About this result" [ref=f37e276] [cursor=pointer]
+              - generic [ref=f37e283]:
+                - text: With
+                - emphasis [ref=f37e284]: SAP CX
+                - text: ", you connect marketing, sales, e-commerce, and service along the customer journey in unprecedented ways – Experience That Works."
+          - generic [ref=f37e288]:
+            - generic [ref=f37e291]:
+              - link "About us | Solvia – SAP Silver Partner solviads.com https://cx.solviads.com › about-us" [ref=f37e293] [cursor=pointer]:
+                - /url: /goto?url=CAESYQHEIkXXv4NOu3-q3Rly05u755gqBNTgB4Qa30rl2RJtdSL1ZDzoD4WmfvHebrG3XYcfrs_cHu6-B_QgZhJkUP8iZWe_KFc740h27MF82EBxVxIPoDNOG_4M8MnB2pwTXbA&gsessionid=xGSQZuLTgHAPfy0rmu_qqG0ZmaChbYvhM5VxRbJmc92ryedFkoso9Q
+                - heading "About us | Solvia – SAP Silver Partner" [level=3] [ref=f37e294]
+                - generic [ref=f37e300]:
+                  - generic [ref=f37e301]: solviads.com
+                  - generic [ref=f37e303]: https://cx.solviads.com › about-us
+              - button "About this result" [ref=f37e309] [cursor=pointer]
+            - generic [ref=f37e316]:
+              - emphasis [ref=f37e317]: Your partner for digital SAP solutions
+              - text: that drive growth and delight customers. Founded as small SAP consulting firm, today operating internationally. CX Phone ...
+          - generic [ref=f37e321]:
+            - generic [ref=f37e324]:
+              - link "About Us - Solvia solviads.com https://www.solviads.com › about-us" [ref=f37e326] [cursor=pointer]:
+                - /url: /goto?url=CAESXwHEIkXXCz-weBB085hysqlcaTSIzaZZ5CggDa4al_zionDYDKRVlifXNjOq8JpQxkbW4joI_BkApyPCMhy4cVBEzJ0U1Ibex6BBo-fSTnOiHC6vufaBOOJlK2qctWEt&gsessionid=xGSQZuLTgHAPfy0rmu_qqG0ZmaChbYvhM5VxRbJmc92ryedFkoso9Q
+                - heading "About Us - Solvia" [level=3] [ref=f37e327]
+                - generic [ref=f37e333]:
+                  - generic [ref=f37e334]: solviads.com
+                  - generic [ref=f37e336]: https://www.solviads.com › about-us
+              - button "About this result" [ref=f37e342] [cursor=pointer]
+            - generic [ref=f37e349]:
+              - emphasis [ref=f37e350]: CX, Artificial Intelligence
+              - text: . In addition to providing consultancy services for various SAP products, we develop SAP integrated software to solve local customer ...
+          - generic [ref=f37e354]:
+            - generic [ref=f37e357]:
+              - link "DSAG Annual Congress 2026 | Solvia – SAP Silver Partner | Solvia ... solviads.com https://cx.solviads.com › dsag-annual-congress-2026-sol..." [ref=f37e359] [cursor=pointer]:
+                - /url: /goto?url=CAESjAEBxCJF15Szvvwcc4ejmW4ew4h_q9EOwdGg1GOuZ_TUK54r5d_W0ak4sl5IwNCYMhGzPDhtHp6v8NeyucwNkipp9jHamwDkzhd2Lu0zrzgg4GZmXwFgutnxo8-Jso8E8SMch5GnJhBCWYhM06uorPyFSHxeE3HDk0W9qdru_1Rin75l0mnNE7dQ3obFKA&gsessionid=xGSQZuLTgHAPfy0rmu_qqG0ZmaChbYvhM5VxRbJmc92ryedFkoso9Q
+                - heading "DSAG Annual Congress 2026 | Solvia – SAP Silver Partner | Solvia ..." [level=3] [ref=f37e360]
+                - generic [ref=f37e366]:
+                  - generic [ref=f37e367]: solviads.com
+                  - generic [ref=f37e369]: https://cx.solviads.com › dsag-annual-congress-2026-sol...
+              - button "About this result" [ref=f37e375] [cursor=pointer]
+            - generic [ref=f37e382]:
+              - emphasis [ref=f37e383]: SAP has set out its vision for autonomous CX
+              - text: . The real question is what it runs on — because bolting AI features onto years of accumulated legacy won't get you ...
+        - generic [ref=f37e385]:
+          - generic [ref=f37e386]:
+            - heading "Notices about Filtered Results" [level=2] [ref=f37e387]
+            - paragraph [ref=f37e389]:
+              - generic [ref=f37e390]:
+                - text: In order to show you the most relevant results, we have omitted some entries very similar to the 4 already displayed.If you like, you can
+                - link "repeat the search with the omitted results included" [ref=f37e391] [cursor=pointer]:
+                  - /url: /search?q=site:solviads.com+CX+Consultant&sca_esv=d787a1adcb000f38&sxsrf=AKL5yDipof6kAQX6d6HB8gvxcvUei3K3yg:1794904014130&filter=0
+                - text: .
+          - navigation
+        - navigation
+    - contentinfo [ref=f37e392]:
+      - heading "Footer links" [level=1] [ref=f37e393]
+      - generic [ref=f37e397]:
+        - generic [ref=f37e399]:
+          - text: India
+          - generic [ref=f37e401]:
+            - button "Chinchwad, Pimpri-Chinchwad, Maharashtra - From your IP address" [ref=f37e403] [cursor=pointer]:
+              - generic [ref=f37e404]: Chinchwad, Pimpri-Chinchwad, Maharashtra
+              - generic [ref=f37e406]:
+                - text: "-"
+                - generic [ref=f37e407]: From your IP address
+            - text: "-"
+            - button "Update location" [ref=f37e409] [cursor=pointer]
+        - generic [ref=f37e412]:
+          - link "Help" [ref=f37e413] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1
+          - button "Send feedback" [ref=f37e415] [cursor=pointer]
+          - link "Privacy" [ref=f37e417] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+          - link "Terms" [ref=f37e418] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en-IN&fg=1

@@ -1,0 +1,177 @@
+- generic [ref=f7e2]:
+  - banner [ref=f7e3]:
+    - heading "ORBIS SE - Aktuelle Stellenangebote" [level=1]
+    - generic:
+      - link "Zum Hauptinhalt":
+        - /url: "#content"
+    - text: 
+    - navigation "Header" [ref=f7e4]:
+      - generic [ref=f7e6]:
+        - link [ref=f7e9] [cursor=pointer]:
+          - /url: https://www.orbis.de/
+          - img "ORBIS Group" [ref=f7e10]
+        - list [ref=f7e16]:
+          - listitem [ref=f7e17]:
+            - link "Unternehmen" [ref=f7e18] [cursor=pointer]:
+              - /url: https://www.orbis.de/unternehmen/
+          - listitem [ref=f7e19]:
+            - link "SAP by ORBIS" [ref=f7e20] [cursor=pointer]:
+              - /url: https://www.orbis.de/sap/
+          - listitem [ref=f7e21]:
+            - link "Microsoft by ORBIS" [ref=f7e22] [cursor=pointer]:
+              - /url: https://www.orbis.de/microsoft/
+          - listitem [ref=f7e23]:
+            - link "Karriere" [ref=f7e24] [cursor=pointer]:
+              - /url: https://www.orbis.de/karriere/
+      - list [ref=f7e33]:
+        - listitem [ref=f7e34]:
+          - button "Sprache" [ref=f7e35] [cursor=pointer]
+        - listitem [ref=f7e37]:
+          - link "Profil anzeigen" [ref=f7e39] [cursor=pointer]:
+            - /url: "#"
+  - generic [ref=f7e41]:
+    - main [ref=f7e42]:
+      - generic [ref=f7e43]:
+        - generic [ref=f7e49]:
+          - heading "AKTUELLE STELLENANGEBOTE" [level=2] [ref=f7e50]
+          - generic [ref=f7e51]:
+            - paragraph [ref=f7e52]: Du möchtest Teil der ORBIS Familie werden? In unserer Stellenbörse findest Du die Stellenangebote unserer SE sowie unserer nationalen und internationalen Tochtergesellschaften.
+            - paragraph [ref=f7e53]: Die Filterfunktion ermöglicht es Dir, die Ausschreibungen gezielt nach Deinen Präferenzen zu durchsuchen.
+        - search [ref=f7e57]:
+          - generic [ref=f7e59]:
+            - generic [ref=f7e60]:
+              - generic [ref=f7e62]:
+                - generic [aria-hidden] [ref=f7e63]: Nach Stichwort suchen
+                - textbox "Nach Stichwort suchen" [ref=f7e64]
+              - button "Mehr Optionen anzeigen" [ref=f7e67] [cursor=pointer]
+            - button "Stellen suchen" [ref=f7e72] [cursor=pointer]
+        - generic [ref=f7e73]:
+          - generic [ref=f7e74]:
+            - generic [ref=f7e75]:
+              - img "Direkteinstieg ORBIS" [ref=f7e77]:
+                - link "BERUFSERFAHRENE":
+                  - /url: /go/BERUFSERFAHRENE/4234901/
+                  - generic [ref=f7e78] [cursor=pointer]
+              - heading "BERUFSERFAHRENE" [level=2] [ref=f7e80]
+            - paragraph [ref=f7e82]: Schreib Deine eigene Erfolgsgeschichte mit uns!
+          - generic [ref=f7e83]:
+            - generic [ref=f7e84]:
+              - img "Berufseinstieg ORBIS" [ref=f7e86]:
+                - link "BERUFSEINSTEIGER:INNEN":
+                  - /url: /go/BERUFSEINSTEIGERINNEN/4235001/
+                  - generic [ref=f7e87] [cursor=pointer]
+              - heading "BERUFSEINSTEIGER:INNEN" [level=2] [ref=f7e89]
+            - paragraph [ref=f7e91]: Lege mit uns den Grundstein für eine erfolgreiche Karriere!
+          - generic [ref=f7e92]:
+            - generic [ref=f7e93]:
+              - img "Jobs Studierende & Praktikanten" [ref=f7e95]:
+                - link "SCHÜLER:INNEN/STUDIERENDE":
+                  - /url: /go/SCH%C3%9CLERINNENSTUDIERENDE/4235101/
+                  - generic [ref=f7e96] [cursor=pointer]
+              - heading "SCHÜLER:INNEN/STUDIERENDE" [level=2] [ref=f7e98]
+            - paragraph [ref=f7e100]: Sammele Deine erste praktische Erfahrung mit uns!
+        - generic "Jobagent offene Stellen ORBIS" [ref=f7e101]:
+          - generic [ref=f7e104]:
+            - heading "DER ORBIS STELLENAGENT" [level=2] [ref=f7e105]
+            - paragraph [ref=f7e107]: Wir informieren Dich gerne über zukünftige Stellenangebote, die zu Deinen Interessen passen. In unserem Bewerberportal kannst Du Dir jederzeit Deinen persönlichen Stellenagenten anlegen, bearbeiten und löschen.
+            - generic [ref=f7e108]:
+              - textbox "E-Mail-Adresse eingeben" [ref=f7e109]
+              - button "Jetzt registrieren" [ref=f7e110] [cursor=pointer]
+        - generic [ref=f7e113]:
+          - heading "NICHTS PASSENDES GEFUNDEN?" [level=2] [ref=f7e114]
+          - generic [ref=f7e115]:
+            - paragraph [ref=f7e116]: Du bist bei Deiner Suche nicht auf Deinen Traumjob gestoßen? Auf Grund unseres kontinuierlichen Wachstums, haben wir einen stetigen Bedarf an qualifizierten und motivierten Mitarbeiter:innen.
+            - paragraph [ref=f7e117]: Wir freuen uns über Deine aussagekräftigen Bewerbungsunterlagen mit Angabe Deiner Wunschposition.
+          - link "Initiativbewerbung" [ref=f7e120] [cursor=pointer]:
+            - /url: https://jobs.orbis.de/job/Saarbr%C3%BCcken-Initiativbewerbung-%28mwd%29-66115/1026893001/
+        - paragraph [ref=f7e124]: ORBIS verpflichtet sich zu den Grundsätzen der Chancengleichheit bei der Beschäftigung und zur Bereitstellung angemessener Vorkehrungen für Bewerber:innen mit Handicap.
+        - generic:
+          - generic [ref=f7e125]:
+            - link [ref=f7e127] [cursor=pointer]:
+              - /url: https://www.orbis.de/blog/
+              - img "Orbis-Blog" [ref=f7e129]
+            - link "" [ref=f7e131] [cursor=pointer]:
+              - /url: https://www.facebook.com/ORBIS.AG
+            - link "" [ref=f7e134] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/orbis-ag/
+            - link "" [ref=f7e137] [cursor=pointer]:
+              - /url: https://www.instagram.com/orbis_career/?hl=de
+            - generic [ref=f7e139]:
+              - link "" [ref=f7e140]:
+                - /url: javascript:void(0)
+              - generic [ref=f7e142]:
+                - generic [ref=f7e143]: RUF UNS AN
+                - generic [ref=f7e148]: "Tel.: +49 681 9924-0"
+            - generic [ref=f7e153]:
+              - link "" [ref=f7e154]:
+                - /url: javascript:void(0)
+              - generic [ref=f7e160]:
+                - generic [ref=f7e161]: SCHREIBE UNS
+                - paragraph [ref=f7e163]:
+                  - strong [ref=f7e164]:
+                    - text: "E-Mail:"
+                    - link "infohr(at)orbis.de" [ref=f7e165] [cursor=pointer]:
+                      - /url: javascript:linkTo_UnCryptMailto(%27iwehpk6ejbkdnWknxeo%3Aza%27);
+            - generic [ref=f7e166]:
+              - link "" [ref=f7e167]:
+                - /url: javascript:void(0)
+              - generic [ref=f7e173]:
+                - generic [ref=f7e174]: Jetzt bewerben
+                - paragraph [ref=f7e176]:
+                  - link "https://jobs.orbis.de/" [ref=f7e177] [cursor=pointer]:
+                    - /url: https://jobs.orbis.de/?utm_campaign=jobsIn
+          - generic [ref=f7e178]:
+            - generic [ref=f7e181]:
+              - generic [ref=f7e182]:
+                - generic [ref=f7e183]: Orbis SE
+                - generic [ref=f7e184]:
+                  - link "Unternehmen" [ref=f7e186] [cursor=pointer]:
+                    - /url: https://www.orbis.de/unternehmen/
+                  - link "SAP by ORBIS" [ref=f7e188] [cursor=pointer]:
+                    - /url: https://www.orbis.de/sap/
+                  - link "Microsoft by ORBIS" [ref=f7e190] [cursor=pointer]:
+                    - /url: https://www.orbis.de/microsoft/
+              - generic [ref=f7e191]:
+                - generic [ref=f7e192]: Social Media
+                - generic [ref=f7e193]:
+                  - generic [ref=f7e194]:
+                    - link " Instagram" [ref=f7e196] [cursor=pointer]:
+                      - /url: https://www.instagram.com/orbis_career/
+                    - link " LinkedIn" [ref=f7e198] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/orbis-se
+                  - generic [ref=f7e199]:
+                    - link " Facebook" [ref=f7e201] [cursor=pointer]:
+                      - /url: https://www.facebook.com/ORBIS.SE
+                    - link " YouTube" [ref=f7e203] [cursor=pointer]:
+                      - /url: https://www.youtube.com/channel/UC3O-5XqEEvMbvSPCNSSNnBQ
+                  - link "Blog" [ref=f7e206] [cursor=pointer]:
+                    - /url: https://www.orbis.de/blog/
+              - generic [ref=f7e207]:
+                - generic [ref=f7e208]: Standorte
+                - link [ref=f7e210] [cursor=pointer]:
+                  - /url: https://www.orbis.de/ueber-uns/standorte.html
+                  - img "Locations Map" [ref=f7e211]
+              - generic [ref=f7e212]:
+                - generic [ref=f7e213]: Kontakt
+                - generic [ref=f7e214]:
+                  - generic [ref=f7e215]:  ORBIS SENell-Breuning-Allee 3-5D-66115 Saarbrücken
+                  - generic [ref=f7e217]:  +49 681 9924-0
+                  - generic [ref=f7e220]:
+                    - text: 
+                    - link "info(at)orbis.de" [ref=f7e221] [cursor=pointer]:
+                      - /url: mailto:info@orbis.de
+            - generic [ref=f7e223]:
+              - generic [ref=f7e224]: © 2023 ORBIS SE
+              - generic [ref=f7e225]:
+                - img "SAP Gold Partner Logo" [ref=f7e226]
+                - img "Microsoft Solution Partner Logo" [ref=f7e227]
+              - generic [ref=f7e228]:
+                - link "Nutzungsbedingungen" [ref=f7e229] [cursor=pointer]:
+                  - /url: https://www.orbis.de/nutzungsbedingungen.html
+                - link "Impressum" [ref=f7e230] [cursor=pointer]:
+                  - /url: https://www.orbis.de/impressum.html
+                - link "Datenschutz" [ref=f7e231] [cursor=pointer]:
+                  - /url: https://www.orbis.de/datenschutz.html
+    - contentinfo:
+      - generic [ref=f7e234]:
+        - list

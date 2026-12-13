@@ -1,0 +1,934 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e3]:
+    - banner [ref=f1e5]:
+      - generic [ref=f1e6]:
+        - generic [ref=f1e7]:
+          - navigation:
+            - menu:
+              - menuitem "Zum Inhalt springen":
+                - button "Zum Inhalt springen":
+                  - generic [aria-hidden] [ref=f1e8] [cursor=pointer]
+          - link "Miele-Homepage" [ref=f1e12] [cursor=pointer]:
+            - /url: /
+          - generic [ref=f1e21]:
+            - generic:
+              - link "Suche":
+                - /url: /search
+            - generic:
+              - button "Warenkorb"
+        - navigation "Main menu":
+          - generic:
+            - button "Menü anzeigen"
+    - main [ref=f1e24]:
+      - generic [ref=f1e25]:
+        - region "What's new" [ref=f1e30]:
+          - group "Slider Kontrolle" [ref=f1e35]:
+            - button "Vorhergehendes Slide" [disabled]
+            - button "Nächstes Slide" [disabled]
+          - list "What's new" [ref=f1e38]:
+            - listitem [ref=f1e39]:
+              - group "Kein Anbrennen. Kein Überkochen. 0" [ref=f1e40]:
+                - generic [ref=f1e41]:
+                  - generic [ref=f1e44]:
+                    - generic [ref=f1e45]:
+                      - generic [ref=f1e46]: Überkochen? Ausgeschlossen.
+                      - link "Kein Anbrennen. Kein Überkochen. Kein Problem." [ref=f1e49] [cursor=pointer]:
+                        - /url: https://www.miele.de/cs/kueche/kochen-backen/m-sense-kochgeschirr-7844
+                        - generic [ref=f1e50]: Kein Anbrennen. Kein Überkochen.
+                        - generic [ref=f1e51]: Kein Problem.
+                      - paragraph [ref=f1e55]: Die neuen Miele Kochfelder und M Sense Kochgeschirr.
+                    - link "Jetzt entdecken" [ref=f1e57] [cursor=pointer]:
+                      - /url: https://www.miele.de/cs/kueche/kochen-backen/m-sense-kochgeschirr-7844
+                  - figure [ref=f1e60]:
+                    - img "Edelstahlkochtopf dampft auf einem glänzenden Induktionskochfeld, blaue Lichtakzente, die modernes smartes Kochen veranschaulichen." [ref=f1e62]
+            - listitem [ref=f1e64]:
+              - group "Eine neue Art. 1" [ref=f1e65]:
+                - generic [ref=f1e66]:
+                  - generic [ref=f1e69]:
+                    - generic [ref=f1e70]:
+                      - generic [ref=f1e71]: Die Evolution des draußen Kochens
+                      - heading [level=2] [ref=f1e73]:
+                        - link "Eine neue Art." [ref=f1e74] [cursor=pointer]:
+                          - /url: https://www.miele.de/cs/outdoor-kueche/entdecken-sie-die-outdoor-kueche-5041
+                      - paragraph [ref=f1e79]: Die neue Miele Outdoor-Küche.
+                    - link "Mehr über die Miele Outdoor-Küche erfahren." [ref=f1e81] [cursor=pointer]:
+                      - /url: https://www.miele.de/cs/outdoor-kueche/entdecken-sie-die-outdoor-kueche-5041
+                      - generic [ref=f1e82]: Mehr erfahren
+                  - figure [ref=f1e84]:
+                    - img "Miele Outdoor Küche" [ref=f1e86]
+            - listitem [ref=f1e88]:
+              - group "Der neue 2" [ref=f1e89]:
+                - generic [ref=f1e90]:
+                  - generic [ref=f1e93]:
+                    - generic [ref=f1e94]:
+                      - link "Der neue Triflex HX3 Aqua" [ref=f1e97] [cursor=pointer]:
+                        - /url: https://www.miele.de/cs/staubsaugen/triflex-hx3-6530
+                        - generic [ref=f1e98]: Der neue
+                        - generic [ref=f1e99]: Triflex HX3 Aqua
+                      - paragraph [ref=f1e103]: Zwei Arten der Reinigung. Ein Miele Standard.
+                    - link "Jetzt entdecken" [ref=f1e105] [cursor=pointer]:
+                      - /url: https://www.miele.de/cs/staubsaugen/triflex-hx3-6530
+                  - figure [ref=f1e108]:
+                    - img "Miele Triflex HX3 - Nass- und Trockenreiniger in einem Gerät." [ref=f1e110]
+        - generic [ref=f1e113]:
+          - heading "Entdecken Sie unsere Haushaltsgeräte" [level=1] [ref=f1e117]
+          - region "Entdecken Sie unsere Haushaltsgeräte" [ref=f1e119]:
+            - group "Slider Kontrolle" [ref=f1e124]:
+              - button "Vorhergehendes Slide" [disabled]
+              - button "Nächstes Slide" [disabled]
+            - generic [ref=f1e125]:
+              - group "Slider Navigation":
+                - generic [ref=f1e126]:
+                  - button "Vorhergehendes Slide" [disabled]
+                - generic [ref=f1e127]:
+                  - button "Nächstes Slide" [disabled]
+              - list "Entdecken Sie unsere Haushaltsgeräte" [ref=f1e129]:
+                - listitem [ref=f1e130]:
+                  - group "Miele Waschmaschinen 0" [ref=f1e131]:
+                    - generic [ref=f1e132]:
+                      - link "Waschmaschinen" [ref=f1e136] [cursor=pointer]:
+                        - /url: https://www.miele.de/category/1015696/waschmaschinen
+                        - figure [ref=f1e137]:
+                          - img "Miele Waschmaschinen" [ref=f1e139]
+                      - link [ref=f1e145] [cursor=pointer]:
+                        - /url: https://www.miele.de/category/1015696/waschmaschinen
+                        - heading "Waschmaschinen" [level=2] [ref=f1e146]
+                - listitem [ref=f1e147]:
+                  - group "Miele Trockner 1" [ref=f1e148]:
+                    - generic [ref=f1e149]:
+                      - link "Trockner" [ref=f1e153] [cursor=pointer]:
+                        - /url: https://www.miele.de/category/1015698/trockner
+                        - figure [ref=f1e154]:
+                          - img "Miele Trockner" [ref=f1e156]
+                      - link [ref=f1e162] [cursor=pointer]:
+                        - /url: https://www.miele.de/category/1015698/trockner
+                        - heading "Trockner" [level=2] [ref=f1e163]
+                - listitem [ref=f1e164]:
+                  - group "Miele Akku Staubsauger 2" [ref=f1e165]:
+                    - generic [ref=f1e166]:
+                      - link "Staubsauger" [ref=f1e170] [cursor=pointer]:
+                        - /url: https://www.miele.de/category/1016466/staubsauger
+                        - figure [ref=f1e171]:
+                          - img "Miele Akku Staubsauger" [ref=f1e173]
+                      - link [ref=f1e179] [cursor=pointer]:
+                        - /url: https://www.miele.de/category/1016466/staubsauger
+                        - heading "Staubsauger" [level=2] [ref=f1e180]
+                - listitem [ref=f1e181]:
+                  - group "UltraPhase 1 und 2 - Miele Wäschepflege und Waschmittel 3" [ref=f1e182]:
+                    - generic [ref=f1e183]:
+                      - link "Waschmittel" [ref=f1e187] [cursor=pointer]:
+                        - /url: https://www.miele.de/category/1022154/waschmittel
+                        - figure [ref=f1e188]:
+                          - img "UltraPhase 1 und 2 - Miele Wäschepflege und Waschmittel" [ref=f1e190]
+                      - link [ref=f1e196] [cursor=pointer]:
+                        - /url: https://www.miele.de/category/1022154/waschmittel
+                        - heading "Waschmittel" [level=2] [ref=f1e197]
+                - listitem [ref=f1e198]:
+                  - group "Miele Kältegeräte 4" [ref=f1e199]:
+                    - generic [ref=f1e200]:
+                      - link "Kältegeräte" [ref=f1e204] [cursor=pointer]:
+                        - /url: https://www.miele.de/category/1022129/kuehl-und-gefriergerate
+                        - figure [ref=f1e205]:
+                          - img "Miele Kältegeräte" [ref=f1e207]
+                      - link [ref=f1e213] [cursor=pointer]:
+                        - /url: https://www.miele.de/category/1022129/kuehl-und-gefriergerate
+                        - heading "Kältegeräte" [level=2] [ref=f1e214]
+                - listitem [ref=f1e215]:
+                  - group "Miele Geschirrspüler 5" [ref=f1e216]:
+                    - generic [ref=f1e217]:
+                      - link "Geschirrspüler" [ref=f1e221] [cursor=pointer]:
+                        - /url: https://www.miele.de/category/1015063/geschirrspueler
+                        - figure [ref=f1e222]:
+                          - img "Miele Geschirrspüler" [ref=f1e224]
+                      - link [ref=f1e230] [cursor=pointer]:
+                        - /url: https://www.miele.de/category/1015063/geschirrspueler
+                        - heading "Geschirrspüler" [level=2] [ref=f1e231]
+                - listitem [ref=f1e232]:
+                  - group "Miele Kaffeevollautomat 6" [ref=f1e233]:
+                    - generic [ref=f1e234]:
+                      - link "Kaffeevollautomaten" [ref=f1e238] [cursor=pointer]:
+                        - /url: https://www.miele.de/category/1014553/kaffeevollautomaten
+                        - figure [ref=f1e239]:
+                          - img "Miele Kaffeevollautomat" [ref=f1e241]
+                      - link [ref=f1e247] [cursor=pointer]:
+                        - /url: https://www.miele.de/category/1014553/kaffeevollautomaten
+                        - heading "Kaffeevollautomaten" [level=2] [ref=f1e248]
+                - listitem [ref=f1e249]:
+                  - group "Miele Backofen 7" [ref=f1e250]:
+                    - generic [ref=f1e251]:
+                      - link "Backöfen" [ref=f1e255] [cursor=pointer]:
+                        - /url: https://www.miele.de/category/1022125/backofen
+                        - figure [ref=f1e256]:
+                          - img "Miele Backofen" [ref=f1e258]
+                      - link [ref=f1e264] [cursor=pointer]:
+                        - /url: https://www.miele.de/category/1022125/backofen
+                        - heading "Backöfen" [level=2] [ref=f1e265]
+                - listitem [ref=f1e266]:
+                  - group "Miele Kochfeld 8" [ref=f1e267]:
+                    - generic [ref=f1e268]:
+                      - link "Kochfelder" [ref=f1e272] [cursor=pointer]:
+                        - /url: https://www.miele.de/category/1013778/kochfelder
+                        - figure [ref=f1e273]:
+                          - img "Miele Kochfeld" [ref=f1e275]
+                      - link [ref=f1e281] [cursor=pointer]:
+                        - /url: https://www.miele.de/category/1013778/kochfelder
+                        - heading "Kochfelder" [level=2] [ref=f1e282]
+                - listitem [ref=f1e283]:
+                  - group "grilling and cooking miele products 9" [ref=f1e284]:
+                    - generic [ref=f1e285]:
+                      - link "Grillen und Kochen" [ref=f1e289] [cursor=pointer]:
+                        - /url: https://www.miele.de/category/17052776/grillen-und-kochen
+                        - figure [ref=f1e290]:
+                          - img "grilling and cooking miele products" [ref=f1e292]
+                      - link [ref=f1e298] [cursor=pointer]:
+                        - /url: https://www.miele.de/category/17052776/grillen-und-kochen
+                        - heading "Grillen und Kochen" [level=2] [ref=f1e299]
+        - generic [ref=f1e301]:
+          - generic [ref=f1e303]:
+            - heading "Meistgekaufte Produkte" [level=2] [ref=f1e304]
+            - paragraph [ref=f1e309]: Die Reihenfolge, in der die Produkte in dem Karussell angezeigt werden, richtet sich nach den Verkaufszahlen von Miele Deutschland in den letzten zwei Jahren.
+          - region "Karusell 2" [ref=f1e310]:
+            - group "Slider Kontrolle" [ref=f1e315]:
+              - button "Vorhergehendes Slide" [disabled]
+              - button "Nächstes Slide" [disabled]
+            - list "Karusell 2" [ref=f1e318]:
+              - listitem [ref=f1e319]:
+                - group "Set 6 UltraPhase 0" [ref=f1e320]:
+                  - group [ref=f1e322] [cursor=pointer]:
+                    - link "Set 6 UltraPhase" [ref=f1e326]:
+                      - /url: https://www.miele.de/product/11912480/miele-ultraphase-1-und-2-set-6-ultraphase
+                      - figure [ref=f1e327]:
+                        - img "Set 6 UltraPhase" [ref=f1e329]
+                    - generic [ref=f1e331]:
+                      - generic [ref=f1e332]: Miele UltraPhase 1 und 2
+                      - link [ref=f1e337]:
+                        - /url: https://www.miele.de/product/11912480/miele-ultraphase-1-und-2-set-6-ultraphase
+                        - heading "Set 6 UltraPhase" [level=3] [ref=f1e338]
+                      - generic [ref=f1e339]:
+                        - generic [ref=f1e340]: Halbjahresvorrat Miele Waschmittel.
+                        - status [ref=f1e342]:
+                          - generic [ref=f1e343]:
+                            - generic [ref=f1e344]:
+                              - generic [ref=f1e345]: sale price
+                              - text: 91,90 €
+                            - generic [ref=f1e346]:
+                              - generic [ref=f1e347]:
+                                - superscript [ref=f1e348]:
+                                  - link "Fußnote 1" [ref=f1e350]:
+                                    - /url: "#hls-footnote-section"
+                                    - generic [ref=f1e351]: Fußnote
+                                    - text: "1"
+                                - superscript [aria-hidden] [ref=f1e352]: /
+                                - superscript [ref=f1e353]:
+                                  - link "Fußnote 2" [ref=f1e355]:
+                                    - /url: "#hls-footnote-section"
+                                    - generic [ref=f1e356]: Fußnote
+                                    - text: "2"
+                              - superscript [ref=f1e359]: 1 l = 10,94 €
+              - listitem [ref=f1e360]:
+                - group "GS SETD6 1" [ref=f1e361]:
+                  - group [ref=f1e363] [cursor=pointer]:
+                    - link "GS SETD6" [ref=f1e367]:
+                      - /url: https://www.miele.de/product/11841220/powerdisk-all-in-1-vorratsset-6-stueck-gs-setd6
+                      - figure [ref=f1e368]:
+                        - img "GS SETD6" [ref=f1e370]
+                    - generic [ref=f1e372]:
+                      - generic [ref=f1e373]: PowerDisk All in 1, Vorratsset 6 Stück
+                      - link [ref=f1e378]:
+                        - /url: https://www.miele.de/product/11841220/powerdisk-all-in-1-vorratsset-6-stueck-gs-setd6
+                        - heading "GS SETD6" [level=3] [ref=f1e379]
+                      - generic [ref=f1e380]:
+                        - generic [ref=f1e381]: Geschirrspülmittel für Geschirrspüler mit AutoDos. Vorratsset zum Vorteilpreis.
+                        - status [ref=f1e383]:
+                          - generic [ref=f1e384]:
+                            - generic [ref=f1e385]:
+                              - generic [ref=f1e386]: sale price
+                              - text: 59,90 €
+                            - generic [ref=f1e387]:
+                              - generic [ref=f1e388]:
+                                - superscript [ref=f1e389]:
+                                  - link "Fußnote 1" [ref=f1e391]:
+                                    - /url: "#hls-footnote-section"
+                                    - generic [ref=f1e392]: Fußnote
+                                    - text: "1"
+                                - superscript [aria-hidden] [ref=f1e393]: /
+                                - superscript [ref=f1e394]:
+                                  - link "Fußnote 2" [ref=f1e396]:
+                                    - /url: "#hls-footnote-section"
+                                    - generic [ref=f1e397]: Fußnote
+                                    - text: "2"
+                              - superscript [ref=f1e400]: 1 kg = 24,96 €
+              - listitem [ref=f1e401]:
+                - group "GP DC CX 0061 T 2" [ref=f1e402]:
+                  - group [ref=f1e404] [cursor=pointer]:
+                    - link "GP DC CX 0061 T" [ref=f1e408]:
+                      - /url: https://www.miele.de/product/10178330/entkalkungstabletten-6-stueck-gp-dc-cx-0061-t
+                      - figure [ref=f1e409]:
+                        - img "GP DC CX 0061 T" [ref=f1e411]
+                    - generic [ref=f1e413]:
+                      - generic [ref=f1e414]: Entkalkungstabletten, 6 Stück
+                      - link [ref=f1e419]:
+                        - /url: https://www.miele.de/product/10178330/entkalkungstabletten-6-stueck-gp-dc-cx-0061-t
+                        - heading "GP DC CX 0061 T" [level=3] [ref=f1e420]
+                      - generic [ref=f1e421]:
+                        - generic [ref=f1e422]: für Kaffeevollautomat, Dampfgarer, FashionMaster, Backofen/Herd mit Klimagaren.
+                        - status [ref=f1e424]:
+                          - generic [ref=f1e425]:
+                            - generic [ref=f1e426]:
+                              - generic [ref=f1e427]: sale price
+                              - text: 20,90 €
+                            - generic [ref=f1e428]:
+                              - generic [ref=f1e429]:
+                                - superscript [ref=f1e430]:
+                                  - link "Fußnote 1" [ref=f1e432]:
+                                    - /url: "#hls-footnote-section"
+                                    - generic [ref=f1e433]: Fußnote
+                                    - text: "1"
+                                - superscript [aria-hidden] [ref=f1e434]: /
+                                - superscript [ref=f1e435]:
+                                  - link "Fußnote 2" [ref=f1e437]:
+                                    - /url: "#hls-footnote-section"
+                                    - generic [ref=f1e438]: Fußnote
+                                    - text: "2"
+                              - superscript [ref=f1e441]: 1 Stück = 3,48 €
+              - listitem [ref=f1e442]:
+                - group "GN HyClean Pure 3" [ref=f1e443]:
+                  - group [ref=f1e445] [cursor=pointer]:
+                    - link "GN HyClean Pure" [ref=f1e449]:
+                      - /url: https://www.miele.de/product/12421170/4-staubsaugerbeutel-gn-hyclean-pure
+                      - figure [ref=f1e450]:
+                        - img "GN HyClean Pure" [ref=f1e452]
+                    - generic [ref=f1e454]:
+                      - generic [ref=f1e455]: 4 Staubsaugerbeutel
+                      - link [ref=f1e460]:
+                        - /url: https://www.miele.de/product/12421170/4-staubsaugerbeutel-gn-hyclean-pure
+                        - heading "GN HyClean Pure" [level=3] [ref=f1e461]
+                      - generic [ref=f1e462]:
+                        - generic [ref=f1e463]: für Complete C2, Complete C3, Classic C1, S8, S5, S2.
+                        - status [ref=f1e465]:
+                          - generic [ref=f1e466]:
+                            - generic [ref=f1e467]:
+                              - generic [ref=f1e468]: sale price
+                              - text: 15,95 €
+                            - generic [ref=f1e469]:
+                              - generic [ref=f1e470]:
+                                - superscript [ref=f1e471]:
+                                  - link "Fußnote 1" [ref=f1e473]:
+                                    - /url: "#hls-footnote-section"
+                                    - generic [ref=f1e474]: Fußnote
+                                    - text: "1"
+                                - superscript [aria-hidden] [ref=f1e475]: /
+                                - superscript [ref=f1e476]:
+                                  - link "Fußnote 2" [ref=f1e478]:
+                                    - /url: "#hls-footnote-section"
+                                    - generic [ref=f1e479]: Fußnote
+                                    - text: "2"
+                              - superscript [ref=f1e482]: 1 Stück = 3,99 €
+              - listitem [ref=f1e483]:
+                - group "Set 6 UltraPhase Refresh Elixir 4" [ref=f1e484]:
+                  - group [ref=f1e486] [cursor=pointer]:
+                    - link "Set 6 UltraPhase Refresh Elixir" [ref=f1e490]:
+                      - /url: https://www.miele.de/product/12275880/miele-ultraphase-1-und-2-refresh-elixir-set-6-ultraphase-refresh-elixir
+                      - figure [ref=f1e491]:
+                        - img "Set 6 UltraPhase Refresh Elixir" [ref=f1e493]
+                    - generic [ref=f1e495]:
+                      - generic [ref=f1e496]: Miele UltraPhase 1 und 2 Refresh Elixir
+                      - link [ref=f1e501]:
+                        - /url: https://www.miele.de/product/12275880/miele-ultraphase-1-und-2-refresh-elixir-set-6-ultraphase-refresh-elixir
+                        - heading "Set 6 UltraPhase Refresh Elixir" [level=3] [ref=f1e502]
+                      - generic [ref=f1e503]:
+                        - generic [ref=f1e504]: Vorratspaket der Limited Edition gegen schlechte Gerüche.
+                        - status [ref=f1e506]:
+                          - generic [ref=f1e507]:
+                            - generic [ref=f1e508]:
+                              - generic [ref=f1e509]: sale price
+                              - text: 91,90 €
+                            - generic [ref=f1e510]:
+                              - generic [ref=f1e511]:
+                                - superscript [ref=f1e512]:
+                                  - link "Fußnote 1" [ref=f1e514]:
+                                    - /url: "#hls-footnote-section"
+                                    - generic [ref=f1e515]: Fußnote
+                                    - text: "1"
+                                - superscript [aria-hidden] [ref=f1e516]: /
+                                - superscript [ref=f1e517]:
+                                  - link "Fußnote 2" [ref=f1e519]:
+                                    - /url: "#hls-footnote-section"
+                                    - generic [ref=f1e520]: Fußnote
+                                    - text: "2"
+                              - superscript [ref=f1e523]: 1 l = 10,94 €
+              - listitem [ref=f1e524]:
+                - group "GP TDC 141 L 5" [ref=f1e525]:
+                  - group [ref=f1e527] [cursor=pointer]:
+                    - link "GP TDC 141 L" [ref=f1e531]:
+                      - /url: https://www.miele.de/product/11171420/twindos-care-gp-tdc-141-l
+                      - figure [ref=f1e532]:
+                        - img "GP TDC 141 L" [ref=f1e534]
+                    - generic [ref=f1e536]:
+                      - generic [ref=f1e537]: TwinDos Care
+                      - link [ref=f1e542]:
+                        - /url: https://www.miele.de/product/11171420/twindos-care-gp-tdc-141-l
+                        - heading "GP TDC 141 L" [level=3] [ref=f1e543]
+                      - generic [ref=f1e544]:
+                        - generic [ref=f1e545]: Reinigungsmittel für das TwinDos-Dosiersystem.
+                        - status [ref=f1e547]:
+                          - generic [ref=f1e548]:
+                            - generic [ref=f1e549]:
+                              - generic [ref=f1e550]: sale price
+                              - text: 12,95 €
+                            - generic [ref=f1e551]:
+                              - generic [ref=f1e552]:
+                                - superscript [ref=f1e553]:
+                                  - link "Fußnote 1" [ref=f1e555]:
+                                    - /url: "#hls-footnote-section"
+                                    - generic [ref=f1e556]: Fußnote
+                                    - text: "1"
+                                - superscript [aria-hidden] [ref=f1e557]: /
+                                - superscript [ref=f1e558]:
+                                  - link "Fußnote 2" [ref=f1e560]:
+                                    - /url: "#hls-footnote-section"
+                                    - generic [ref=f1e561]: Fußnote
+                                    - text: "2"
+                              - superscript [ref=f1e564]: 1 l = 8,99 €
+              - listitem [ref=f1e565]:
+                - group "GP CL CX 0102 T 6" [ref=f1e566]:
+                  - group [ref=f1e568] [cursor=pointer]:
+                    - link "GP CL CX 0102 T" [ref=f1e572]:
+                      - /url: https://www.miele.de/product/11201200/reinigungstabletten-10-stueck-gp-cl-cx-0102-t
+                      - figure [ref=f1e573]:
+                        - img "GP CL CX 0102 T" [ref=f1e575]
+                    - generic [ref=f1e577]:
+                      - generic [ref=f1e578]: Reinigungstabletten, 10 Stück
+                      - link [ref=f1e583]:
+                        - /url: https://www.miele.de/product/11201200/reinigungstabletten-10-stueck-gp-cl-cx-0102-t
+                        - heading "GP CL CX 0102 T" [level=3] [ref=f1e584]
+                      - generic [ref=f1e585]:
+                        - generic [ref=f1e586]: für Kaffeevollautomaten, garantiert Kaffeegenuss auf höchstem Niveau.
+                        - status [ref=f1e588]:
+                          - generic [ref=f1e589]:
+                            - generic [ref=f1e590]:
+                              - generic [ref=f1e591]: sale price
+                              - text: 20,90 €
+                            - generic [ref=f1e592]:
+                              - generic [ref=f1e593]:
+                                - superscript [ref=f1e594]:
+                                  - link "Fußnote 1" [ref=f1e596]:
+                                    - /url: "#hls-footnote-section"
+                                    - generic [ref=f1e597]: Fußnote
+                                    - text: "1"
+                                - superscript [aria-hidden] [ref=f1e598]: /
+                                - superscript [ref=f1e599]:
+                                  - link "Fußnote 2" [ref=f1e601]:
+                                    - /url: "#hls-footnote-section"
+                                    - generic [ref=f1e602]: Fußnote
+                                    - text: "2"
+                              - superscript [ref=f1e605]: 1 Stück = 2,09 €
+              - listitem [ref=f1e606]:
+                - group "Set 6 UltraPhase FloralBoost 7" [ref=f1e607]:
+                  - group [ref=f1e609] [cursor=pointer]:
+                    - link "Set 6 UltraPhase FloralBoost" [ref=f1e613]:
+                      - /url: https://www.miele.de/product/12282430/miele-ultraphase-1-und-2-floralboost-set-6-ultraphase-floralboost
+                      - figure [ref=f1e614]:
+                        - img "Set 6 UltraPhase FloralBoost" [ref=f1e616]
+                    - generic [ref=f1e618]:
+                      - generic [ref=f1e619]: Miele UltraPhase 1 und 2 FloralBoost
+                      - link [ref=f1e624]:
+                        - /url: https://www.miele.de/product/12282430/miele-ultraphase-1-und-2-floralboost-set-6-ultraphase-floralboost
+                        - heading "Set 6 UltraPhase FloralBoost" [level=3] [ref=f1e625]
+                      - generic [ref=f1e626]:
+                        - generic [ref=f1e627]: Vorratspaket der Limited Edition.
+                        - status [ref=f1e629]:
+                          - generic [ref=f1e630]:
+                            - generic [ref=f1e631]:
+                              - generic [ref=f1e632]: sale price
+                              - text: 91,90 €
+                            - generic [ref=f1e633]:
+                              - generic [ref=f1e634]:
+                                - superscript [ref=f1e635]:
+                                  - link "Fußnote 1" [ref=f1e637]:
+                                    - /url: "#hls-footnote-section"
+                                    - generic [ref=f1e638]: Fußnote
+                                    - text: "1"
+                                - superscript [aria-hidden] [ref=f1e639]: /
+                                - superscript [ref=f1e640]:
+                                  - link "Fußnote 2" [ref=f1e642]:
+                                    - /url: "#hls-footnote-section"
+                                    - generic [ref=f1e643]: Fußnote
+                                    - text: "2"
+                              - superscript [ref=f1e646]: 1 l = 10,94 €
+        - generic [ref=f1e649]:
+          - generic [ref=f1e651]:
+            - generic [ref=f1e652]: Miele Kaufberater
+            - heading "Finden Sie Ihr Produkt." [level=2] [ref=f1e653]
+          - region "Karusell 3" [ref=f1e656]:
+            - group "Slider Kontrolle" [ref=f1e661]:
+              - button "Vorhergehendes Slide" [disabled]
+              - button "Nächstes Slide" [disabled]
+            - generic [ref=f1e662]:
+              - group "Slider Navigation":
+                - generic [ref=f1e663]:
+                  - button "Vorhergehendes Slide" [disabled]
+                - generic [ref=f1e664]:
+                  - button "Nächstes Slide" [disabled]
+              - list "Karusell 3" [ref=f1e666]:
+                - listitem [ref=f1e667]:
+                  - group "Frau mit Kleidungsstück vor einer Miele Waschmaschine und einem Miele Trockner 0" [ref=f1e668]:
+                    - generic [ref=f1e669]:
+                      - link "Waschmaschinen und Trockner" [ref=f1e673] [cursor=pointer]:
+                        - /url: https://www.miele.de/c/miele-kaufberater-waschmaschinen-trockner-5503.htm
+                        - figure [ref=f1e674]:
+                          - img "Frau mit Kleidungsstück vor einer Miele Waschmaschine und einem Miele Trockner" [ref=f1e676]
+                      - generic [ref=f1e678]:
+                        - link [ref=f1e682] [cursor=pointer]:
+                          - /url: https://www.miele.de/c/miele-kaufberater-waschmaschinen-trockner-5503.htm
+                          - heading "Waschmaschinen und Trockner" [level=3] [ref=f1e683]
+                        - paragraph [ref=f1e685]: Kaufberater
+                - listitem [ref=f1e686]:
+                  - group "Miele Staubsauger 1" [ref=f1e687]:
+                    - generic [ref=f1e688]:
+                      - link "Staubsauger" [ref=f1e692] [cursor=pointer]:
+                        - /url: https://www.miele.de/c/miele-kaufberater-staubsauger-5502.htm
+                        - figure [ref=f1e693]:
+                          - img "Miele Staubsauger" [ref=f1e695]
+                      - generic [ref=f1e697]:
+                        - link [ref=f1e701] [cursor=pointer]:
+                          - /url: https://www.miele.de/c/miele-kaufberater-staubsauger-5502.htm
+                          - heading "Staubsauger" [level=3] [ref=f1e702]
+                        - paragraph [ref=f1e704]: Kaufberater
+                - listitem [ref=f1e705]:
+                  - group "Mensch vor einem Miele Geschirrspüler 2" [ref=f1e706]:
+                    - generic [ref=f1e707]:
+                      - link "Geschirrspüler" [ref=f1e711] [cursor=pointer]:
+                        - /url: https://www.miele.de/c/miele-kaufberater-geschirrspueler-5493.htm
+                        - figure [ref=f1e712]:
+                          - img "Mensch vor einem Miele Geschirrspüler" [ref=f1e714]
+                      - generic [ref=f1e716]:
+                        - link [ref=f1e720] [cursor=pointer]:
+                          - /url: https://www.miele.de/c/miele-kaufberater-geschirrspueler-5493.htm
+                          - heading "Geschirrspüler" [level=3] [ref=f1e721]
+                        - paragraph [ref=f1e723]: Kaufberater
+                - listitem [ref=f1e724]:
+                  - group "Miele Backofen 3" [ref=f1e725]:
+                    - generic [ref=f1e726]:
+                      - link "Backöfen" [ref=f1e730] [cursor=pointer]:
+                        - /url: https://www.miele.de/c/miele-kaufberater-backoefen-5500.htm
+                        - figure [ref=f1e731]:
+                          - img "Miele Backofen" [ref=f1e733]
+                      - generic [ref=f1e735]:
+                        - link [ref=f1e739] [cursor=pointer]:
+                          - /url: https://www.miele.de/c/miele-kaufberater-backoefen-5500.htm
+                          - heading "Backöfen" [level=3] [ref=f1e740]
+                        - paragraph [ref=f1e742]: Kaufberater
+                - listitem [ref=f1e743]:
+                  - group "Miele Kaffeevollautomat 4" [ref=f1e744]:
+                    - generic [ref=f1e745]:
+                      - link "Kaffeevollautomaten" [ref=f1e749] [cursor=pointer]:
+                        - /url: https://www.miele.de/c/miele-kaufberater-kaffeemaschinen-5492.htm
+                        - figure [ref=f1e750]:
+                          - img "Miele Kaffeevollautomat" [ref=f1e752]
+                      - generic [ref=f1e754]:
+                        - link [ref=f1e758] [cursor=pointer]:
+                          - /url: https://www.miele.de/c/miele-kaufberater-kaffeemaschinen-5492.htm
+                          - heading "Kaffeevollautomaten" [level=3] [ref=f1e759]
+                        - paragraph [ref=f1e761]: Kaufberater
+        - generic [ref=f1e764]:
+          - generic [ref=f1e765]:
+            - generic [ref=f1e766]:
+              - generic [ref=f1e767]: Einmal Miele, immer Miele.
+              - heading "Ein Staubsauger, der sogar die Raumluft reinigt!" [level=2] [ref=f1e768]
+              - paragraph [ref=f1e773]: Entdecken Sie die neuen Bodenstaubsauger mit Beutel von Miele.
+            - generic [ref=f1e774]:
+              - link "Jetzt kaufen" [ref=f1e775] [cursor=pointer]:
+                - /url: https://www.miele.de/category/1016468/bodenstaubsauger-mit-beutel
+              - link "Mehr erfahren" [ref=f1e782] [cursor=pointer]:
+                - /url: https://www.miele.de/c/immer-miele-guard-l1-staubsauger-10386.htm
+          - figure [ref=f1e790]:
+            - img "Miele Guard Staubsauger" [ref=f1e792]
+        - region "Guard Staubsauger" [ref=f1e796]:
+          - group "Slider Kontrolle" [ref=f1e801]:
+            - button "Vorhergehendes Slide" [disabled]
+            - button "Nächstes Slide" [disabled]
+          - list "Guard Staubsauger" [ref=f1e804]:
+            - listitem [ref=f1e805]:
+              - group "Guard S1 Parquet Flex 0" [ref=f1e806]:
+                - group [ref=f1e808] [cursor=pointer]:
+                  - generic [ref=f1e809]:
+                    - link "Guard S1 Parquet Flex" [ref=f1e812]:
+                      - /url: https://www.miele.de/product/12558450/bodenstaubsauger-mit-beutel-guard-s1-parquet-flex-brillantweiss
+                      - figure [ref=f1e813]:
+                        - img "Guard S1 Parquet Flex" [ref=f1e815]
+                    - button "+ Gutschein" [ref=f1e819]
+                  - generic [ref=f1e822]:
+                    - heading "Bodenstaubsauger mit Beutel" [level=2] [ref=f1e825]
+                    - link [ref=f1e828]:
+                      - /url: https://www.miele.de/product/12558450/bodenstaubsauger-mit-beutel-guard-s1-parquet-flex-brillantweiss
+                      - heading "Guard S1 Parquet Flex" [level=3] [ref=f1e829]
+                    - generic [ref=f1e830]:
+                      - generic [ref=f1e831]: hohe Saugkraft | leicht & kompakt | moderne Trendfarbe | ideal für Hartböden
+                      - status [ref=f1e833]:
+                        - generic [ref=f1e834]:
+                          - generic [ref=f1e835]:
+                            - generic [ref=f1e836]: sale price
+                            - text: 249,00 €
+                          - generic [ref=f1e838]:
+                            - superscript [ref=f1e839]:
+                              - link "Fußnote 2" [ref=f1e841]:
+                                - /url: "#hls-footnote-section"
+                                - generic [ref=f1e842]: Fußnote
+                                - text: "2"
+                            - superscript [aria-hidden] [ref=f1e843]: /
+                            - superscript [ref=f1e844]:
+                              - link "Fußnote 3" [ref=f1e846]:
+                                - /url: "#hls-footnote-section"
+                                - generic [ref=f1e847]: Fußnote
+                                - text: "3"
+            - listitem [ref=f1e848]:
+              - group "Guard M1 Cat & Dog 1" [ref=f1e849]:
+                - group [ref=f1e851] [cursor=pointer]:
+                  - generic [ref=f1e852]:
+                    - link "Guard M1 Cat & Dog" [ref=f1e855]:
+                      - /url: https://www.miele.de/product/12560300/bodenstaubsauger-mit-beutel-guard-m1-cat-und-dog-obsidianschwarz
+                      - figure [ref=f1e856]:
+                        - img "Guard M1 Cat & Dog" [ref=f1e858]
+                    - button "+ Gutschein" [ref=f1e862]
+                  - generic [ref=f1e865]:
+                    - heading "Bodenstaubsauger mit Beutel" [level=2] [ref=f1e868]
+                    - link [ref=f1e871]:
+                      - /url: https://www.miele.de/product/12560300/bodenstaubsauger-mit-beutel-guard-m1-cat-und-dog-obsidianschwarz
+                      - heading "Guard M1 Cat & Dog" [level=3] [ref=f1e872]
+                    - generic [ref=f1e873]:
+                      - generic [ref=f1e874]: Starke Saugleistung | Aufsatz zur Tierhaarentfernung | ideal für Haustierbesitzer
+                      - status [ref=f1e876]:
+                        - generic [ref=f1e877]:
+                          - generic [ref=f1e878]:
+                            - generic [ref=f1e879]: sale price
+                            - text: 349,00 €
+                          - generic [ref=f1e881]:
+                            - superscript [ref=f1e882]:
+                              - link "Fußnote 2" [ref=f1e884]:
+                                - /url: "#hls-footnote-section"
+                                - generic [ref=f1e885]: Fußnote
+                                - text: "2"
+                            - superscript [aria-hidden] [ref=f1e886]: /
+                            - superscript [ref=f1e887]:
+                              - link "Fußnote 3" [ref=f1e889]:
+                                - /url: "#hls-footnote-section"
+                                - generic [ref=f1e890]: Fußnote
+                                - text: "3"
+            - listitem [ref=f1e891]:
+              - group "Guard L1 AllFloor 2" [ref=f1e892]:
+                - group [ref=f1e894] [cursor=pointer]:
+                  - generic [ref=f1e895]:
+                    - link "Guard L1 AllFloor" [ref=f1e898]:
+                      - /url: https://www.miele.de/product/12558970/bodenstaubsauger-mit-beutel-guard-l1-allfloor-obsidianschwarz
+                      - figure [ref=f1e899]:
+                        - img "Guard L1 AllFloor" [ref=f1e901]
+                    - button "+ Gutschein" [ref=f1e905]
+                  - generic [ref=f1e908]:
+                    - heading "Bodenstaubsauger mit Beutel" [level=2] [ref=f1e911]
+                    - link [ref=f1e914]:
+                      - /url: https://www.miele.de/product/12558970/bodenstaubsauger-mit-beutel-guard-l1-allfloor-obsidianschwarz
+                      - heading "Guard L1 AllFloor" [level=3] [ref=f1e915]
+                    - generic [ref=f1e916]:
+                      - generic [ref=f1e917]: Leistungsstark | DynamicDrive | eine Bürste für alle Bodenbeläge
+                      - status [ref=f1e919]:
+                        - generic [ref=f1e920]:
+                          - generic [ref=f1e921]:
+                            - generic [ref=f1e922]: sale price
+                            - text: 369,00 €
+                          - generic [ref=f1e924]:
+                            - superscript [ref=f1e925]:
+                              - link "Fußnote 2" [ref=f1e927]:
+                                - /url: "#hls-footnote-section"
+                                - generic [ref=f1e928]: Fußnote
+                                - text: "2"
+                            - superscript [aria-hidden] [ref=f1e929]: /
+                            - superscript [ref=f1e930]:
+                              - link "Fußnote 3" [ref=f1e932]:
+                                - /url: "#hls-footnote-section"
+                                - generic [ref=f1e933]: Fußnote
+                                - text: "3"
+            - listitem [ref=f1e934]:
+              - group "Guard L1 Comfort 3" [ref=f1e935]:
+                - group [ref=f1e937] [cursor=pointer]:
+                  - generic [ref=f1e938]:
+                    - link "Guard L1 Comfort" [ref=f1e941]:
+                      - /url: https://www.miele.de/product/12559020/bodenstaubsauger-mit-beutel-guard-l1-comfort-titanium-pf
+                      - figure [ref=f1e942]:
+                        - img "Guard L1 Comfort" [ref=f1e944]
+                    - button "+ Gutschein" [ref=f1e948]
+                  - generic [ref=f1e951]:
+                    - heading "Bodenstaubsauger mit Beutel" [level=2] [ref=f1e954]
+                    - link [ref=f1e957]:
+                      - /url: https://www.miele.de/product/12559020/bodenstaubsauger-mit-beutel-guard-l1-comfort-titanium-pf
+                      - heading "Guard L1 Comfort" [level=3] [ref=f1e958]
+                    - generic [ref=f1e959]:
+                      - generic [ref=f1e960]: Leistungsstark | aktiv vernetzbar | LCD-Display | Premium-Ausstattung
+                      - status [ref=f1e962]:
+                        - generic [ref=f1e963]:
+                          - generic [ref=f1e964]:
+                            - generic [ref=f1e965]: sale price
+                            - text: 479,00 €
+                          - generic [ref=f1e967]:
+                            - superscript [ref=f1e968]:
+                              - link "Fußnote 2" [ref=f1e970]:
+                                - /url: "#hls-footnote-section"
+                                - generic [ref=f1e971]: Fußnote
+                                - text: "2"
+                            - superscript [aria-hidden] [ref=f1e972]: /
+                            - superscript [ref=f1e973]:
+                              - link "Fußnote 3" [ref=f1e975]:
+                                - /url: "#hls-footnote-section"
+                                - generic [ref=f1e976]: Fußnote
+                                - text: "3"
+            - listitem [ref=f1e977]:
+              - group "Blizzard CX1 Cat & Dog 4" [ref=f1e978]:
+                - group [ref=f1e980] [cursor=pointer]:
+                  - link "Blizzard CX1 Cat & Dog" [ref=f1e984]:
+                    - /url: https://www.miele.de/product/12033940/bodenstaubsauger-ohne-beutel-blizzard-cx1-cat-und-dog-mangorot
+                    - figure [ref=f1e985]:
+                      - img "Blizzard CX1 Cat & Dog" [ref=f1e987]
+                  - generic [ref=f1e989]:
+                    - heading "Bodenstaubsauger ohne Beutel" [level=2] [ref=f1e992]
+                    - link [ref=f1e995]:
+                      - /url: https://www.miele.de/product/12033940/bodenstaubsauger-ohne-beutel-blizzard-cx1-cat-und-dog-mangorot
+                      - heading "Blizzard CX1 Cat & Dog" [level=3] [ref=f1e996]
+                    - generic [ref=f1e997]:
+                      - generic [ref=f1e998]: mit umfangreichem Zubehör für nahezu jedes Reinigungsproblem.
+                      - status [ref=f1e1000]:
+                        - generic [ref=f1e1001]:
+                          - generic [ref=f1e1002]:
+                            - generic [ref=f1e1003]: sale price
+                            - text: 449,00 €
+                          - generic [ref=f1e1005]:
+                            - superscript [ref=f1e1006]:
+                              - link "Fußnote 2" [ref=f1e1008]:
+                                - /url: "#hls-footnote-section"
+                                - generic [ref=f1e1009]: Fußnote
+                                - text: "2"
+                            - superscript [aria-hidden] [ref=f1e1010]: /
+                            - superscript [ref=f1e1011]:
+                              - link "Fußnote 3" [ref=f1e1013]:
+                                - /url: "#hls-footnote-section"
+                                - generic [ref=f1e1014]: Fußnote
+                                - text: "3"
+            - listitem [ref=f1e1015]:
+              - group "Boost CX1 Cat & Dog PowerLine 5" [ref=f1e1016]:
+                - group [ref=f1e1018] [cursor=pointer]:
+                  - generic [ref=f1e1019]:
+                    - link "Boost CX1 Cat & Dog PowerLine" [ref=f1e1022]:
+                      - /url: https://www.miele.de/product/11602420/bodenstaubsauger-ohne-beutel-boost-cx1-cat-und-dog-powerline-obsidianschwarz
+                      - figure [ref=f1e1023]:
+                        - img "Boost CX1 Cat & Dog PowerLine" [ref=f1e1025]
+                    - generic [ref=f1e1027]:
+                      - button [ref=f1e1029]:
+                        - generic [ref=f1e1030]:
+                          - figure [ref=f1e1032]:
+                            - img "Auszeichnungssymbol für Boost CX1 Cat & Dog PowerLine" [ref=f1e1034]
+                          - tooltip:
+                            - generic:
+                              - figure:
+                                - generic:
+                                  - generic:
+                                    - img "Auszeichnungssymbol für Boost CX1 Cat & Dog PowerLine"
+                      - button [ref=f1e1037]:
+                        - generic [ref=f1e1038]:
+                          - figure [ref=f1e1040]:
+                            - img "Auszeichnungssymbol für Boost CX1 Cat & Dog PowerLine" [ref=f1e1042]
+                          - tooltip:
+                            - generic:
+                              - figure:
+                                - generic:
+                                  - generic:
+                                    - img "Auszeichnungssymbol für Boost CX1 Cat & Dog PowerLine"
+                  - generic [ref=f1e1044]:
+                    - heading "Bodenstaubsauger ohne Beutel" [level=2] [ref=f1e1047]
+                    - link [ref=f1e1050]:
+                      - /url: https://www.miele.de/product/11602420/bodenstaubsauger-ohne-beutel-boost-cx1-cat-und-dog-powerline-obsidianschwarz
+                      - heading "Boost CX1 Cat & Dog PowerLine" [level=3] [ref=f1e1051]
+                    - generic [ref=f1e1052]:
+                      - generic [ref=f1e1053]: für höchste Hygiene-Ansprüche in kompaktem Design.
+                      - status [ref=f1e1055]:
+                        - generic [ref=f1e1056]:
+                          - generic [ref=f1e1057]:
+                            - generic [ref=f1e1058]: sale price
+                            - text: 379,00 €
+                          - generic [ref=f1e1060]:
+                            - superscript [ref=f1e1061]:
+                              - link "Fußnote 2" [ref=f1e1063]:
+                                - /url: "#hls-footnote-section"
+                                - generic [ref=f1e1064]: Fußnote
+                                - text: "2"
+                            - superscript [aria-hidden] [ref=f1e1065]: /
+                            - superscript [ref=f1e1066]:
+                              - link "Fußnote 3" [ref=f1e1068]:
+                                - /url: "#hls-footnote-section"
+                                - generic [ref=f1e1069]: Fußnote
+                                - text: "3"
+        - generic [ref=f1e1072]:
+          - generic [ref=f1e1073]:
+            - generic [ref=f1e1074]:
+              - generic [ref=f1e1075]: Perfekt für Ihren persönlichen Geschmack.
+              - heading "Miele Kaffeevollautomaten" [level=2] [ref=f1e1076]
+              - paragraph [ref=f1e1081]: Unsere Kaffeevollautomaten werden mit meisterhafter Präzision gefertigt, damit Sie Ihr Lieblingsgetränk mit allen Sinnen genießen können.
+            - link "Jetzt kaufen" [ref=f1e1083] [cursor=pointer]:
+              - /url: https://www.miele.de/category/1014553/kaffeevollautomaten
+          - figure [ref=f1e1091]:
+            - img "Frau mit Kaffeetasse neben einem Miele Kaffeevollautomat" [ref=f1e1093]
+        - generic [ref=f1e1096]:
+          - heading "Miele Service" [level=2] [ref=f1e1099]
+          - region "Miele Service" [ref=f1e1101]:
+            - group "Slider Kontrolle" [ref=f1e1106]:
+              - button "Vorhergehendes Slide" [disabled]
+              - button "Nächstes Slide" [disabled]
+            - list "Miele Service" [ref=f1e1109]:
+              - listitem [ref=f1e1110]:
+                - group "Self-Help-Videos 0" [ref=f1e1111]:
+                  - generic [ref=f1e1117]:
+                    - link [ref=f1e1121] [cursor=pointer]:
+                      - /url: https://www.youtube.com/@mielecustomerservice
+                      - heading "Self-Help-Videos" [level=3] [ref=f1e1122]
+                    - link "Mehr erfahren" [ref=f1e1124] [cursor=pointer]:
+                      - /url: https://www.youtube.com/@mielecustomerservice
+              - listitem [ref=f1e1131]:
+                - group "Service-Assistent 1" [ref=f1e1132]:
+                  - generic [ref=f1e1138]:
+                    - link [ref=f1e1142] [cursor=pointer]:
+                      - /url: https://www.miele.de/support/customer-assistance
+                      - heading "Service-Assistent" [level=3] [ref=f1e1143]
+                    - link "Mehr erfahren" [ref=f1e1145] [cursor=pointer]:
+                      - /url: https://www.miele.de/support/customer-assistance
+              - listitem [ref=f1e1152]:
+                - group "Reparatur buchen 2" [ref=f1e1153]:
+                  - generic [ref=f1e1159]:
+                    - link [ref=f1e1163] [cursor=pointer]:
+                      - /url: https://www.miele.de/c/reparatur-26.htm
+                      - heading "Reparatur buchen" [level=3] [ref=f1e1164]
+                    - link "Jetzt buchen" [ref=f1e1166] [cursor=pointer]:
+                      - /url: https://www.miele.de/c/reparatur-26.htm
+              - listitem [ref=f1e1173]:
+                - group "Zum Service-Bereich 3" [ref=f1e1174]:
+                  - generic [ref=f1e1180]:
+                    - link [ref=f1e1184] [cursor=pointer]:
+                      - /url: https://www.miele.de/c/service-10.htm
+                      - heading "Zum Service-Bereich" [level=3] [ref=f1e1185]
+                    - link "Mehr erfahren" [ref=f1e1187] [cursor=pointer]:
+                      - /url: https://www.miele.de/c/service-10.htm
+        - generic [ref=f1e1196]:
+          - generic [ref=f1e1197]:
+            - generic [ref=f1e1198]:
+              - heading "Aktionen" [level=2] [ref=f1e1199]
+              - paragraph [ref=f1e1204]: Entdecken Sie alle aktuellen Aktionen. Ausgezeichnete Miele Qualität zum attraktiven Aktionspreis.
+            - generic [ref=f1e1205]:
+              - link "Zu den Aktionen" [ref=f1e1206] [cursor=pointer]:
+                - /url: https://www.miele.de/cs/aktionen-158
+              - link "Zum Newsletter anmelden und keine Aktion verpassen" [ref=f1e1213] [cursor=pointer]:
+                - /url: https://www.miele.de/c/newsletter-anmeldung.htm
+                - generic [ref=f1e1214]: Newsletter abonnieren
+          - figure [ref=f1e1221]:
+            - img "Verschiedene Miele Wasch- und Geschirrspülmittel sowie Reinigungsprodukte auf einer Küchenarbeitsplatte angeordnet." [ref=f1e1223]
+        - generic [ref=f1e1228]:
+          - figure [ref=f1e1230]:
+            - img "Person, die in einem Restaurant ihr Essen mit dem Handy fotografiert" [ref=f1e1232]
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - heading "Miele Events" [level=2]
+                    - generic:
+                      - generic:
+                        - generic:
+                          - paragraph: Planen Sie mit uns Ihr neues Miele Haushaltsgerät oder lassen Sie sich kulinarisch inspirieren und besuchen Sie unsere Events online oder vor Ort. Wir freuen uns auf Sie!
+                  - link "Zu den Events" [ref=f1e1234] [cursor=pointer]:
+                    - /url: https://www.miele.de/c/events-3353.htm
+        - generic [ref=f1e1240]:
+          - paragraph [ref=f1e1245]: "*Während der Entwicklung der Guard-Staubsaugerserie hat Miele die Modelle und Kernkomponenten auf eine Nutzungsdauer von 750 Stunden (simulierte Nutzung von 37,5 Stunden pro Jahr) in verschiedenen Programmen getestet, um eine Lebensdauer entsprechend einer 20-jährigen Nutzung sicherzustellen. Weitere Informationen dazu finden Sie unter miele.com/20years."
+          - list [ref=f1e1248]:
+            - listitem [ref=f1e1249]: Zuzüglich Versand (6,50 EUR, kostenlos ab 49,00 EUR)
+            - listitem [ref=f1e1250]: Preise inkl. MwSt
+            - listitem [ref=f1e1251]: Inklusive Versand.
+            - listitem [ref=f1e1252]: Die Miele Motorgarantie gilt für den Kauf von Neugeräten, die ab dem 1. Oktober 2025 erworben werden. Gültig in den Ländern des Europäischen Wirtschaftsraums und der Schweiz. Gilt ausschließlich für Geräte aus dem Haushaltssortiment. Professionalgeräte und 'Kleine Riesen' sind von der Motorgarantie ausgeschlossen.
+    - contentinfo [ref=f1e1253]:
+      - generic [ref=f1e1254]:
+        - generic [ref=f1e1255]:
+          - generic [ref=f1e1256]:
+            - generic [ref=f1e1258]:
+              - generic "Händlersuche" [ref=f1e1259]
+              - generic [ref=f1e1260]:
+                - textbox "Händlersuche" [ref=f1e1261]:
+                  - /placeholder: Adresse, Stadt oder PLZ
+                - button "Submit location"
+            - generic [ref=f1e1262]:
+              - paragraph [ref=f1e1263]: Miele Experience Center
+              - list [ref=f1e1264]:
+                - listitem [ref=f1e1265]:
+                  - link "Miele Experience Center Düsseldorf" [ref=f1e1266] [cursor=pointer]:
+                    - /url: /cs/miele-experience-center/duesseldorf-702
+                - listitem [ref=f1e1267]:
+                  - link "Miele Experience Center Gütersloh" [ref=f1e1268] [cursor=pointer]:
+                    - /url: /cs/miele-experience-center/guetersloh-701
+            - generic [ref=f1e1270]:
+              - generic "Newsletter" [ref=f1e1271]
+              - generic [ref=f1e1272]:
+                - textbox "Newsletter" [ref=f1e1273]:
+                  - /placeholder: E-Mail-Adresse
+                - button "Submit Mailadresse"
+          - generic [ref=f1e1274]:
+            - heading [level=3] [ref=f1e1277]:
+              - button "Miele in Deutschland" [ref=f1e1278] [cursor=pointer]
+            - heading [level=3] [ref=f1e1283]:
+              - button "Vorteile" [ref=f1e1284] [cursor=pointer]
+            - heading [level=3] [ref=f1e1289]:
+              - button "Smart Home" [ref=f1e1290] [cursor=pointer]
+            - heading [level=3] [ref=f1e1295]:
+              - button "Geschäftspartner" [ref=f1e1296] [cursor=pointer]
+        - generic [ref=f1e1299]:
+          - list [ref=f1e1301]:
+            - listitem [ref=f1e1302]:
+              - link "Impressum" [ref=f1e1303] [cursor=pointer]:
+                - /url: /cs/rechtliches/impressum-12
+            - listitem [ref=f1e1304]:
+              - link "AGB" [ref=f1e1305] [cursor=pointer]:
+                - /url: /cs/rechtliches/agb-13
+            - listitem [ref=f1e1306]:
+              - link "Datenschutz" [ref=f1e1307] [cursor=pointer]:
+                - /url: /cs/rechtliches/datenschutz-14
+            - listitem [ref=f1e1308]:
+              - link "Nutzungsbedingungen" [ref=f1e1309] [cursor=pointer]:
+                - /url: /cs/rechtliches/nutzungsbedingungen-miele-downloads-304
+            - listitem [ref=f1e1310]:
+              - link "Barrierefreiheitserklärung" [ref=f1e1311] [cursor=pointer]:
+                - /url: /cs/barrierefreiheitserklarung-17
+            - listitem [ref=f1e1312]:
+              - link "EU-Gesetzen über digitale Dienste" [ref=f1e1313] [cursor=pointer]:
+                - /url: /cs/rechtliches/digital-services-gesetz-18
+            - listitem [ref=f1e1314]:
+              - link "Widerrufsantrag" [ref=f1e1315] [cursor=pointer]:
+                - /url: /cs/ihr-widerrufsantrag-21
+            - listitem [ref=f1e1316]:
+              - link "Gesetzliche Gewährleistung" [ref=f1e1317] [cursor=pointer]:
+                - /url: https://www.miele.de/cs/rechtliches/agb-13#gtc-lgn
+          - generic:
+            - link "Miele auf Instagram":
+              - /url: https://www.instagram.com/miele.deutschland
+            - link "Miele auf Facebook":
+              - /url: https://www.facebook.com/Miele.DE/
+            - link "Miele auf Youtube":
+              - /url: https://www.youtube.com/user/MieleDeutschland
+          - list [ref=f1e1321]:
+            - listitem:
+              - img "PayPal"
+            - listitem:
+              - img "Visa"
+            - listitem:
+              - img "MasterCard"
+            - listitem:
+              - img "Apple Pay"
+            - listitem:
+              - img "Google Pay"
+            - listitem:
+              - img "Klarna"
+            - listitem:
+              - img "Wero"
+  - button "Edit" [ref=f1e1324] [cursor=pointer]

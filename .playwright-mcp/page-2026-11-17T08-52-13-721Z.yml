@@ -1,0 +1,173 @@
+- generic [active] [ref=f3e1]:
+  - region "This website uses cookies" [ref=f3e2]:
+    - generic [ref=f3e3]:
+      - generic [ref=f3e5]:
+        - img "logo" [ref=f3e7]
+        - link "Cookiebot by Usercentrics - opens in a new window" [ref=f3e8] [cursor=pointer]:
+          - /url: https://www.cookiebot.com/en/what-is-behind-powered-by-cookiebot/?utm_source=banner_cb&utm_medium=referral&utm_content=v2
+      - tablist [ref=f3e36]:
+        - tab "Consent" [selected] [ref=f3e37] [cursor=pointer]
+        - tab "Details" [ref=f3e38] [cursor=pointer]
+        - tab "About" [ref=f3e39] [cursor=pointer]
+      - tabpanel "Consent" [ref=f3e41]:
+        - generic [ref=f3e43]:
+          - heading "This website uses cookies" [level=2] [ref=f3e44]
+          - generic [ref=f3e45]: We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services.
+        - group "Consent Selection" [ref=f3e52]:
+          - generic [ref=f3e54]:
+            - generic [ref=f3e55]:
+              - strong [ref=f3e57]: Necessary
+              - generic [ref=f3e58]:
+                - checkbox "Necessary" [checked] [disabled]
+            - generic [ref=f3e59]:
+              - strong [ref=f3e61] [cursor=pointer]: Preferences
+              - switch "Preferences" [ref=f3e63] [cursor=pointer]
+            - generic [ref=f3e64]:
+              - strong [ref=f3e66] [cursor=pointer]: Statistics
+              - switch "Statistics" [ref=f3e68] [cursor=pointer]
+            - generic [ref=f3e69]:
+              - strong [ref=f3e71] [cursor=pointer]: Marketing
+              - switch "Marketing" [ref=f3e73] [cursor=pointer]
+      - generic [ref=f3e77]:
+        - button "Use necessary cookies only" [ref=f3e78] [cursor=pointer]
+        - button "Allow all" [ref=f3e79] [cursor=pointer]
+  - generic [ref=f3e80]:
+    - banner [ref=f3e81]:
+      - link "Skip the header" [ref=f3e82] [cursor=pointer]:
+        - /url: "#main-content"
+      - generic [ref=f3e93]:
+        - link "Diconium logo link to homepage" [ref=f3e96] [cursor=pointer]:
+          - /url: https://diconium.com/en
+        - generic [ref=f3e108]:
+          - navigation "Desktop navigation" [ref=f3e110]:
+            - list [ref=f3e111]:
+              - listitem [ref=f3e112]:
+                - link "Offering" [ref=f3e113] [cursor=pointer]:
+                  - /url: https://diconium.com/en/#offering
+              - listitem [ref=f3e114]:
+                - link "Success stories" [ref=f3e115] [cursor=pointer]:
+                  - /url: https://diconium.com/en/success-stories
+              - listitem [ref=f3e116]:
+                - link "About us" [ref=f3e117] [cursor=pointer]:
+                  - /url: https://diconium.com/en/about-us
+              - listitem [ref=f3e118]:
+                - link "Career" [ref=f3e119] [cursor=pointer]:
+                  - /url: https://diconium.com/en/career
+              - listitem [ref=f3e120]:
+                - link "Insights" [ref=f3e121] [cursor=pointer]:
+                  - /url: https://diconium.com/en/insights
+          - link "Contact us" [ref=f3e123] [cursor=pointer]:
+            - /url: https://diconium.com/en/contact-us
+        - link "Search icon link to search page" [ref=f3e126] [cursor=pointer]:
+          - /url: /search
+    - main [ref=f3e130]:
+      - generic [ref=f3e132]:
+        - generic [ref=f3e133]:
+          - heading "404" [level=1] [ref=f3e134]
+          - heading "Oops... we couldn't find the page your are looking for." [level=4] [ref=f3e135]
+        - generic [ref=f3e138]:
+          - generic:
+            - heading [level=2]
+          - generic [ref=f3e139]:
+            - generic [ref=f3e140]:
+              - generic [ref=f3e142]:
+                - generic [ref=f3e143]:
+                  - img "Contact+Us" [ref=f3e144]
+                  - heading "Contact Us" [level=4] [ref=f3e145]
+                  - paragraph [ref=f3e146]: Let's discuss how we can help you with your project.
+                - link "Read insight" [ref=f3e148] [cursor=pointer]:
+                  - /url: https://diconium.com/en/contact-us
+              - generic [ref=f3e150]:
+                - generic [ref=f3e151]:
+                  - img "About+us" [ref=f3e152]
+                  - heading "About us" [level=4] [ref=f3e153]
+                  - paragraph [ref=f3e154]: Find out more about our locations, management & values.
+                - link "Read insight" [ref=f3e156] [cursor=pointer]:
+                  - /url: https://diconium.com/en/about-us
+              - generic [ref=f3e158]:
+                - generic [ref=f3e159]:
+                  - img "Blog" [ref=f3e160]
+                  - heading "Blog" [level=4] [ref=f3e161]
+                  - paragraph [ref=f3e162]: Explore the future of the digital world with our articles.
+                - link "Read insight" [ref=f3e164] [cursor=pointer]:
+                  - /url: https://diconium.com/en/blog
+              - generic [ref=f3e166]:
+                - generic [ref=f3e167]:
+                  - img "Homepage" [ref=f3e168]
+                  - heading "Homepage" [level=4] [ref=f3e169]
+                  - paragraph [ref=f3e170]: Maybe you want to start from the beginning.
+                - link "Read insight" [ref=f3e172] [cursor=pointer]:
+                  - /url: https://diconium.com/en/
+            - generic [ref=f3e173]:
+              - generic [ref=f3e174] [cursor=pointer]
+              - generic [ref=f3e177] [cursor=pointer]
+    - contentinfo [ref=f3e181]:
+      - generic [ref=f3e189]:
+        - img "Layer 1" [ref=f3e192]
+        - navigation "Navigation Menu" [ref=f3e195]:
+          - menu [ref=f3e196]:
+            - menuitem "Offering" [ref=f3e197] [cursor=pointer]
+            - menu [ref=f3e198]:
+              - menuitem "Software engineering" [ref=f3e199] [cursor=pointer]
+              - menuitem "Digital advisory" [ref=f3e200] [cursor=pointer]
+              - menuitem "Cybersecurity" [ref=f3e201] [cursor=pointer]
+              - menuitem "Data & AI" [ref=f3e202] [cursor=pointer]
+            - menuitem "Success stories" [ref=f3e203] [cursor=pointer]
+            - menu [ref=f3e204]:
+              - menuitem "Industrials" [ref=f3e205] [cursor=pointer]
+              - menuitem "Retail & FMCG" [ref=f3e206] [cursor=pointer]
+              - menuitem "Mobility" [ref=f3e207] [cursor=pointer]
+              - menuitem "Finance & Insurance" [ref=f3e208] [cursor=pointer]
+            - menuitem "About us" [ref=f3e209] [cursor=pointer]
+            - menu [ref=f3e210]:
+              - menuitem "Partner" [ref=f3e211] [cursor=pointer]
+              - menuitem "Our values" [ref=f3e212] [cursor=pointer]
+              - menuitem "Corporate responsibility" [ref=f3e213] [cursor=pointer]
+              - menuitem "Locations" [ref=f3e214] [cursor=pointer]
+            - menuitem "Career" [ref=f3e215] [cursor=pointer]
+            - menu [ref=f3e216]:
+              - menuitem "Jobs" [ref=f3e217] [cursor=pointer]
+              - menuitem "Hybrid workplace" [ref=f3e218] [cursor=pointer]
+              - menuitem "Benefits" [ref=f3e219] [cursor=pointer]
+            - menuitem "Insights" [ref=f3e220] [cursor=pointer]
+            - menu [ref=f3e221]:
+              - menuitem "Events" [ref=f3e222] [cursor=pointer]
+              - menuitem "Webinars" [ref=f3e223] [cursor=pointer]
+              - menuitem "Knowledge" [ref=f3e224] [cursor=pointer]
+              - menuitem "Blog" [ref=f3e225] [cursor=pointer]
+              - menuitem "Newsletter" [ref=f3e226] [cursor=pointer]
+        - generic [ref=f3e227]:
+          - generic [ref=f3e228]:
+            - img "Group" [ref=f3e229]
+            - generic [ref=f3e230]:
+              - link "+49 711 2992 0" [ref=f3e232] [cursor=pointer]:
+                - /url: tel:+49%20711%202992%200
+              - link "contact@diconium.com" [ref=f3e237] [cursor=pointer]:
+                - /url: mailto:contact@diconium.com
+          - generic [ref=f3e241]:
+            - link "LinkedIn" [ref=f3e242] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/diconium/
+            - link "Instagram" [ref=f3e245] [cursor=pointer]:
+              - /url: https://www.instagram.com/diconium/
+            - link "Youtube" [ref=f3e248] [cursor=pointer]:
+              - /url: https://www.youtube.com/c/diconium
+            - link "Medium" [ref=f3e251] [cursor=pointer]:
+              - /url: https://medium.com/rewrite-tech
+            - link [ref=f3e255] [cursor=pointer]:
+              - /url: https://example.com/
+        - generic [ref=f3e258]:
+          - generic [ref=f3e259]:
+            - link "Information obligations" [ref=f3e260] [cursor=pointer]:
+              - /url: https://diconium.com/en/more/information-obligations
+            - link "Data protection" [ref=f3e261] [cursor=pointer]:
+              - /url: https://diconium.com/en/more/data-protection
+            - link "Imprint" [ref=f3e262] [cursor=pointer]:
+              - /url: https://diconium.com/en/more/imprint
+            - link "Code of conduct" [ref=f3e263] [cursor=pointer]:
+              - /url: https://diconium.com/en/more/compliance-code-of-conduct
+            - link "Whistleblower System" [ref=f3e264] [cursor=pointer]:
+              - /url: https://diconium.com/en/more/compliance-whistleblower-system
+            - link "Vulnerability disclosure rules" [ref=f3e265] [cursor=pointer]:
+              - /url: https://diconium.com/en/more/vulnerability-disclosure-rules
+          - generic [ref=f3e266]: Diconium Group GmbH | Rommelstraße 11 | 70376 Stuttgart
+  - iframe [aria-hidden] [ref=f3e267]

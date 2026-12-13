@@ -1,0 +1,12 @@
+[    5887ms] [LOG] JQMIGRATE: Migrate is installed, version 3.3.0 @ https://performancemanager5.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js:5
+[    5890ms] [LOG] JQMIGRATE: Migrate plugin loaded multiple times @ https://performancemanager5.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery-migrate.js:2
+[    5891ms] [LOG] JQMIGRATE: Migrate is installed, version 3.3.0 @ https://performancemanager5.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery-migrate.js:2
+[    5894ms] [LOG] JQMIGRATE: Migrate is installed, version 1.4.1 @ https://jobs.orbis.de/platform/js/jquery/jquery-migrate-1.4.1.js:23
+[    6367ms] TypeError: Cannot set properties of undefined (setting 'status')
+    at Object.error (https://jobs.orbis.de/jobs?q=CPQ:1703:62)
+    at a (https://www.orbis.de/typo3conf/ext/mm_orbis_site/Resources/Public/Build/Fe/Js/jquery.js?bust=117:25:25008)
+    at Object.fireWith [as rejectWith] (https://www.orbis.de/typo3conf/ext/mm_orbis_site/Resources/Public/Build/Fe/Js/jquery.js?bust=117:25:25839)
+    at f (https://www.orbis.de/typo3conf/ext/mm_orbis_site/Resources/Public/Build/Fe/Js/jquery.js?bust=117:25:77708)
+    at XMLHttpRequest.<anonymous> (https://www.orbis.de/typo3conf/ext/mm_orbis_site/Resources/Public/Build/Fe/Js/jquery.js?bust=117:25:80063)
+[    6546ms] [ERROR] Access to font at 'https://www.orbis.de/fileadmin/sites/orbis_v1/templates/fonts/orbis.ttf?ede0df' from origin 'https://jobs.orbis.de' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://jobs.orbis.de/jobs?q=CPQ:1
+[    6546ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://www.orbis.de/fileadmin/sites/orbis_v1/templates/fonts/orbis.ttf?ede0df:1

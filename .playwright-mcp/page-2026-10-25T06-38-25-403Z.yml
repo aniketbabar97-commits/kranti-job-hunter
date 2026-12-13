@@ -1,0 +1,483 @@
+- generic [active] [ref=f6e1]:
+  - banner [ref=f6e2]:
+    - navigation "Newsfeed" [ref=f6e3]:
+      - list [ref=f6e4]:
+        - listitem [ref=f6e5]:
+          - generic [ref=f6e6]: 
+          - link "News" [ref=f6e7] [cursor=pointer]:
+            - /url: https://arineo.com/en/news-en/
+        - listitem [ref=f6e8]: Language
+    - navigation "Main" [ref=f6e9]:
+      - link [ref=f6e11] [cursor=pointer]:
+        - /url: https://arineo.com/en/
+        - img "Arineo GmbH" [ref=f6e12]
+      - generic [ref=f6e13] [cursor=pointer]: 
+  - heading "Initiative Application" [level=1] [ref=f6e15]
+  - main [ref=f6e16]:
+    - generic [ref=f6e17]:
+      - group "My Information" [ref=f6e18]:
+        - generic [ref=f6e20]:
+          - generic [ref=f6e21]:
+            - heading "Title *" [level=3] [ref=f6e22]
+            - generic [ref=f6e23]:
+              - generic [ref=f6e24]:
+                - radio "Mrs" [ref=f6e25]
+                - generic [ref=f6e26]: Mrs
+              - generic [ref=f6e27]:
+                - radio "Mr" [ref=f6e28]
+                - generic [ref=f6e29]: Mr
+              - generic [ref=f6e30]:
+                - radio "Diverse" [ref=f6e31]
+                - generic [ref=f6e32]: Diverse
+          - generic [ref=f6e33]:
+            - generic [ref=f6e34]:
+              - generic [ref=f6e35]: First Name*
+              - textbox "First Name*" [ref=f6e36]
+            - generic [ref=f6e37]:
+              - generic [ref=f6e38]: Last Name*
+              - textbox "Last Name*" [ref=f6e39]
+            - generic [ref=f6e40]:
+              - generic [ref=f6e41]: Email*
+              - textbox "Email*" [ref=f6e42]
+            - generic [ref=f6e43]:
+              - generic [ref=f6e44]: Phone*
+              - textbox "Phone*" [ref=f6e45]
+            - generic [ref=f6e46]:
+              - generic [ref=f6e47]: Street/House number
+              - textbox "Street/House number" [ref=f6e48]
+            - generic [ref=f6e49]:
+              - generic [ref=f6e50]: City
+              - textbox "City" [ref=f6e51]
+            - generic [ref=f6e52]:
+              - generic [ref=f6e53]: Postal Code
+              - textbox "Postal Code" [ref=f6e54]
+            - generic [ref=f6e55]:
+              - generic [ref=f6e56]: Country*
+              - combobox "Country*" [ref=f6e57]:
+                - option [selected]
+                - option "Germany"
+                - option "Denmark"
+                - option "Bulgaria"
+                - option "Austria"
+                - option "Afghanistan"
+                - option "Albania"
+                - option "Algeria"
+                - option "American Samoa"
+                - option "Andorra"
+                - option "Angola"
+                - option "Anguilla"
+                - option "Antarctica"
+                - option "Antigua & Barbuda"
+                - option "Argentina"
+                - option "Armenia"
+                - option "Aruba"
+                - option "Australia"
+                - option "Azerbaijan"
+                - option "Bahamas"
+                - option "Bahrain"
+                - option "Bangladesh"
+                - option "Barbados"
+                - option "Belarus"
+                - option "Belgium"
+                - option "Belize"
+                - option "Benin"
+                - option "Bermuda"
+                - option "Bhutan"
+                - option "Bolivia"
+                - option "Bosnia & Herzegovina"
+                - option "Botswana"
+                - option "Bouvet Island"
+                - option "Brazil"
+                - option "British Indian Ocean Territory"
+                - option "British Virgin Islands"
+                - option "Brunei"
+                - option "Burkina Faso"
+                - option "Burundi"
+                - option "Cambodia"
+                - option "Cameroon"
+                - option "Canada"
+                - option "Cape Verde"
+                - option "Caribbean Netherlands"
+                - option "Cayman Islands"
+                - option "Central African Republic"
+                - option "Chad"
+                - option "Chile"
+                - option "China"
+                - option "Christmas Island"
+                - option "Cocos (Keeling) Islands"
+                - option "Colombia"
+                - option "Comoros"
+                - option "Congo - Brazzaville"
+                - option "Congo - Kinshasa"
+                - option "Cook Islands"
+                - option "Costa Rica"
+                - option "Croatia"
+                - option "Cuba"
+                - option "Curaçao"
+                - option "Cyprus"
+                - option "Czechia"
+                - option "Côte d’Ivoire"
+                - option "Djibouti"
+                - option "Dominica"
+                - option "Dominican Republic"
+                - option "Ecuador"
+                - option "Egypt"
+                - option "El Salvador"
+                - option "Equatorial Guinea"
+                - option "Eritrea"
+                - option "Estonia"
+                - option "Eswatini"
+                - option "Ethiopia"
+                - option "Falkland Islands"
+                - option "Faroe Islands"
+                - option "Fiji"
+                - option "Finland"
+                - option "France"
+                - option "French Guiana"
+                - option "French Polynesia"
+                - option "French Southern Territories"
+                - option "Gabon"
+                - option "Gambia"
+                - option "Georgia"
+                - option "Ghana"
+                - option "Gibraltar"
+                - option "Greece"
+                - option "Greenland"
+                - option "Grenada"
+                - option "Guadeloupe"
+                - option "Guam"
+                - option "Guatemala"
+                - option "Guernsey"
+                - option "Guinea"
+                - option "Guinea-Bissau"
+                - option "Guyana"
+                - option "Haiti"
+                - option "Heard & McDonald Islands"
+                - option "Honduras"
+                - option "Hong Kong SAR China"
+                - option "Hungary"
+                - option "Iceland"
+                - option "India"
+                - option "Indonesia"
+                - option "Iran"
+                - option "Iraq"
+                - option "Ireland"
+                - option "Isle of Man"
+                - option "Israel"
+                - option "Italy"
+                - option "Jamaica"
+                - option "Japan"
+                - option "Jersey"
+                - option "Jordan"
+                - option "Kazakhstan"
+                - option "Kenya"
+                - option "Kiribati"
+                - option "Kuwait"
+                - option "Kyrgyzstan"
+                - option "Laos"
+                - option "Latvia"
+                - option "Lebanon"
+                - option "Lesotho"
+                - option "Liberia"
+                - option "Libya"
+                - option "Liechtenstein"
+                - option "Lithuania"
+                - option "Luxembourg"
+                - option "Macao SAR China"
+                - option "Madagascar"
+                - option "Malawi"
+                - option "Malaysia"
+                - option "Maldives"
+                - option "Mali"
+                - option "Malta"
+                - option "Marshall Islands"
+                - option "Martinique"
+                - option "Mauritania"
+                - option "Mauritius"
+                - option "Mayotte"
+                - option "Mexico"
+                - option "Micronesia"
+                - option "Moldova"
+                - option "Monaco"
+                - option "Mongolia"
+                - option "Montenegro"
+                - option "Montserrat"
+                - option "Morocco"
+                - option "Mozambique"
+                - option "Myanmar (Burma)"
+                - option "Namibia"
+                - option "Nauru"
+                - option "Nepal"
+                - option "Netherlands"
+                - option "New Caledonia"
+                - option "New Zealand"
+                - option "Nicaragua"
+                - option "Niger"
+                - option "Nigeria"
+                - option "Niue"
+                - option "Norfolk Island"
+                - option "North Korea"
+                - option "North Macedonia"
+                - option "Northern Mariana Islands"
+                - option "Norway"
+                - option "Oman"
+                - option "Pakistan"
+                - option "Palau"
+                - option "Palestinian Territories"
+                - option "Panama"
+                - option "Papua New Guinea"
+                - option "Paraguay"
+                - option "Peru"
+                - option "Philippines"
+                - option "Pitcairn Islands"
+                - option "Poland"
+                - option "Portugal"
+                - option "Puerto Rico"
+                - option "Qatar"
+                - option "Romania"
+                - option "Russia"
+                - option "Rwanda"
+                - option "Réunion"
+                - option "Samoa"
+                - option "San Marino"
+                - option "Saudi Arabia"
+                - option "Senegal"
+                - option "Serbia"
+                - option "Seychelles"
+                - option "Sierra Leone"
+                - option "Singapore"
+                - option "Sint Maarten"
+                - option "Slovakia"
+                - option "Slovenia"
+                - option "Solomon Islands"
+                - option "Somalia"
+                - option "South Africa"
+                - option "South Georgia & South Sandwich Islands"
+                - option "South Korea"
+                - option "South Sudan"
+                - option "Spain"
+                - option "Sri Lanka"
+                - option "St. Barthélemy"
+                - option "St. Helena"
+                - option "St. Kitts & Nevis"
+                - option "St. Lucia"
+                - option "St. Martin"
+                - option "St. Pierre & Miquelon"
+                - option "St. Vincent & Grenadines"
+                - option "Sudan"
+                - option "Suriname"
+                - option "Svalbard & Jan Mayen"
+                - option "Sweden"
+                - option "Switzerland"
+                - option "Syria"
+                - option "São Tomé & Príncipe"
+                - option "Taiwan"
+                - option "Tajikistan"
+                - option "Tanzania"
+                - option "Thailand"
+                - option "Timor-Leste"
+                - option "Togo"
+                - option "Tokelau"
+                - option "Tonga"
+                - option "Trinidad & Tobago"
+                - option "Tunisia"
+                - option "Turkey"
+                - option "Turkmenistan"
+                - option "Turks & Caicos Islands"
+                - option "Tuvalu"
+                - option "U.S. Outlying Islands"
+                - option "U.S. Virgin Islands"
+                - option "Uganda"
+                - option "Ukraine"
+                - option "United Arab Emirates"
+                - option "United Kingdom"
+                - option "United States"
+                - option "Uruguay"
+                - option "Uzbekistan"
+                - option "Vanuatu"
+                - option "Vatican City"
+                - option "Venezuela"
+                - option "Vietnam"
+                - option "Wallis & Futuna"
+                - option "Western Sahara"
+                - option "Yemen"
+                - option "Zambia"
+                - option "Zimbabwe"
+                - option "Åland Islands"
+            - generic [ref=f6e58]:
+              - generic [ref=f6e59]: "Language skill: German*"
+              - 'combobox "Language skill: German*" [ref=f6e60]':
+                - option [selected]
+                - option "None"
+                - option "A1"
+                - option "A2"
+                - option "B1"
+                - option "B2"
+                - option "C1"
+                - option "C2"
+                - option "Native"
+            - generic [ref=f6e61]:
+              - generic [ref=f6e62]: "Language skill: English*"
+              - 'combobox "Language skill: English*" [ref=f6e63]':
+                - option [selected]
+                - option "None"
+                - option "A1"
+                - option "A2"
+                - option "B1"
+                - option "B2"
+                - option "C1"
+                - option "C2"
+                - option "Native"
+            - generic [ref=f6e64]:
+              - generic [ref=f6e65]: LinkedIn
+              - textbox "LinkedIn" [ref=f6e66]:
+                - /placeholder: https://linkedin.com/in/linkedinyourname.
+            - generic [ref=f6e67]:
+              - generic [ref=f6e68]: Xing
+              - textbox "Xing" [ref=f6e69]:
+                - /placeholder: https://www.xing.com/profile/John_Doe
+            - generic [ref=f6e70]:
+              - paragraph [ref=f6e71]: Fields marked with
+              - generic [ref=f6e72]: "*"
+              - paragraph [ref=f6e73]: are mandatory
+          - generic [ref=f6e74]:
+            - text: I am applying as...
+            - combobox "I am applying as..." [ref=f6e76] [cursor=pointer]:
+              - option "Select position" [selected]
+              - option "Trainee"
+              - option "Employee"
+              - option "Intern"
+              - option "Student"
+      - group "My Documents" [ref=f6e77]:
+        - generic [ref=f6e79]:
+          - generic [ref=f6e82] [cursor=pointer]:
+            - heading "Cover Letter" [level=3] [ref=f6e85]
+            - paragraph [ref=f6e86]: Your cover letter or letter of motivation gives you the opportunity to show us why you are the perfect match for us.
+            - paragraph [ref=f6e87]: "Maximum file size: 20 MB"
+            - paragraph [ref=f6e88]: Acceptable file formats:.pdf, .docx, .pptx, .jpeg, .png.
+          - generic [ref=f6e91] [cursor=pointer]:
+            - generic [ref=f6e94]:
+              - heading "Resume" [level=3] [ref=f6e95]
+              - generic [ref=f6e96]: "*"
+            - paragraph [ref=f6e97]: "Maximum file size: 20 MB"
+            - paragraph [ref=f6e98]: Acceptable file formats:.pdf, .docx, .pptx, .jpeg, .png.
+          - generic [ref=f6e101] [cursor=pointer]:
+            - heading "Other" [level=3] [ref=f6e104]
+            - paragraph [ref=f6e105]: Only one file can be uploaded here
+            - paragraph [ref=f6e106]: "Maximum file size: 20 MB"
+            - paragraph [ref=f6e107]: Acceptable file formats:.pdf, .docx, .pptx, .jpeg, .png.
+      - group "Additional Information" [ref=f6e108]:
+        - generic [ref=f6e110]:
+          - generic [ref=f6e111]:
+            - generic [ref=f6e112]: Salary Expectation (Gross Annual/Full-time)*
+            - textbox "Salary Expectation (Gross Annual/Full-time)*" [ref=f6e113]
+          - generic [ref=f6e114]:
+            - generic [ref=f6e115]:
+              - paragraph [ref=f6e118]: How did you hear about us?
+              - generic [ref=f6e119]: "*"
+            - combobox "How did you hear about us? *" [ref=f6e120]:
+              - option [selected]
+              - option "Online Job Markets"
+              - option "Social Media"
+              - option "Friends, Acquaintances"
+              - option "Trade Fair"
+              - option "Employment Agency"
+              - option "Karriere Südniedersachsen"
+              - option "Newspaper, Other Print Media"
+              - option "Search engines like Google, Bing etc."
+              - option "AI chatbot like ChatGPT, Perplexity etc."
+              - option "Other"
+        - textbox "Your message to us" [ref=f6e121]
+        - generic [ref=f6e122]:
+          - radio "I agree that my data may be stored beyond the specific position filling and that I will be notified of interesting job offers." [ref=f6e123]
+          - generic [ref=f6e124]: I agree that my data may be stored beyond the specific position filling and that I will be notified of interesting job offers.
+          - radio "I want my data to be deleted after the current application process." [checked] [ref=f6e125]
+          - generic [ref=f6e126]: I want my data to be deleted after the current application process.
+          - paragraph [ref=f6e127]: Privacy Policy*
+          - checkbox "I agree with the Privacy Policy ." [ref=f6e128] [cursor=pointer]
+          - generic [ref=f6e129]:
+            - paragraph [ref=f6e130]: I agree with the
+            - link "Privacy Policy" [ref=f6e131] [cursor=pointer]:
+              - /url: /jobs/jobdetails/1253816/application/legal-notice
+            - paragraph [ref=f6e132]: .
+        - generic [ref=f6e133]:
+          - button "Submit application" [ref=f6e134] [cursor=pointer]
+          - link "Return to Overview" [ref=f6e135] [cursor=pointer]:
+            - /url: /jobs
+    - generic [ref=f6e136]:
+      - generic [ref=f6e137]:
+        - heading "Your Contact Person for Questions" [level=3] [ref=f6e138]
+        - generic [ref=f6e139]:
+          - img "Contact Person" [ref=f6e140]
+          - generic [ref=f6e141]:
+            - heading "Jennifer Emrich" [level=4] [ref=f6e142]
+            - paragraph [ref=f6e143]: HR Management und Recruiting Specialist
+            - generic [ref=f6e144]:
+              - generic [aria-hidden] [ref=f6e145]: 
+              - link "+49 551 521381154" [ref=f6e146] [cursor=pointer]:
+                - /url: tel:+49 551 521381154
+            - generic [ref=f6e147]: Please apply exclusively via the Arineo job portal (jobs.arineo.com).
+            - generic [ref=f6e148]:
+              - generic [aria-hidden] [ref=f6e149]: 
+              - link "jennifer.emrich@arineo.com" [ref=f6e150] [cursor=pointer]:
+                - /url: mailto:jennifer.emrich@arineo.com
+            - generic [ref=f6e151]:
+              - link "LinkedIn" [ref=f6e152] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/arineo/
+                - generic [ref=f6e153]: 
+              - link "Xing" [ref=f6e154] [cursor=pointer]:
+                - /url: https://www.xing.com/companies/arineogmbh
+                - generic [ref=f6e155]: 
+        - generic [ref=f6e156]:
+          - img "Kununu Top Company 2026" [ref=f6e157]
+          - link [ref=f6e158] [cursor=pointer]:
+            - /url: https://kununu.com/de/arineo1?utm_medium=affiliate&utm_source=widget&utm_content=widget_score_logo_small&rfr=affiliate_widget%22
+            - img "kununu widget" [ref=f6e159]
+      - generic [ref=f6e161]:
+        - generic [ref=f6e162]:
+          - generic [ref=f6e163]: 
+          - heading "We are" [level=3] [ref=f6e164]
+          - generic [ref=f6e165]: awarded.
+        - generic [ref=f6e166]:
+          - img "Microsoft Solutions Partner" [ref=f6e167]
+          - img "SAP Gold Partner" [ref=f6e168]
+          - img "Lünendonk" [ref=f6e169]
+          - img "Charta der Vielfalt" [ref=f6e170]
+          - img "Klischee Frei" [ref=f6e171]
+          - img "Zertifikat Beruf und Familie" [ref=f6e172]
+  - complementary:
+    - group "Consent Management Platform Interface":
+      - generic "Privacy settings" [ref=f6e233]:
+        - button "Privacy" [ref=f6e234] [cursor=pointer]
+  - contentinfo [ref=f6e203]:
+    - generic [ref=f6e207]:
+      - generic [ref=f6e208]:
+        - link [ref=f6e210] [cursor=pointer]:
+          - /url: https://arineo.com/en/
+          - img "Logo" [ref=f6e211]
+        - navigation "Footer" [ref=f6e212]:
+          - list [ref=f6e213]:
+            - listitem [ref=f6e214]:
+              - link "Privacy Policy" [ref=f6e215] [cursor=pointer]:
+                - /url: /privacy-policy
+            - listitem [ref=f6e216]:
+              - link "Legal Notice" [ref=f6e217] [cursor=pointer]:
+                - /url: https://arineo.com/en/legal-disclosure/
+            - listitem [ref=f6e218]:
+              - link "Blog" [ref=f6e219] [cursor=pointer]:
+                - /url: https://arineo.com/en/blog-en/
+          - list [ref=f6e220]:
+            - listitem [ref=f6e221]:
+              - link "LinkedIn" [ref=f6e222] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/arineo/
+                - generic [aria-hidden] [ref=f6e223]: 
+            - listitem [ref=f6e224]:
+              - link "Xing" [ref=f6e225] [cursor=pointer]:
+                - /url: https://www.xing.com/pages/arineogmbh
+                - generic [aria-hidden] [ref=f6e226]: 
+      - navigation "Settings" [ref=f6e228]:
+        - list [ref=f6e229]:
+          - listitem [ref=f6e230]: © by Arineo GmbH 2026
+          - listitem [ref=f6e231]:
+            - link "Diversity Statement" [ref=f6e232] [cursor=pointer]:
+              - /url: https://arineo.com/en/diversity-statement/

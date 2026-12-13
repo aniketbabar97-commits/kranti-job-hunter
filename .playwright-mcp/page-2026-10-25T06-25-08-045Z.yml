@@ -1,0 +1,247 @@
+- generic [active] [ref=f67e1]:
+  - dialog "cookieconsent" [ref=f67e2]:
+    - generic [ref=f67e3]:
+      - text: Um dir einen bestmöglichen Service zu bieten und die Verwendung mancher Funktionen zu erleichtern, verwenden wir Cookies. Mit der Nutzung dieser Seite erklärst du dich mit der Verwendung von Cookies einverstanden. Mit Zustimmung des Trackings (Ja, ich bin einverstanden) werden die entsprechenden Cookies gesetzt. Mit Ablehnung des Tracking (Ablehnen) werden ausschließlich für den Betrieb der Website essenzielle Cookies gesetzt. Mehr Informationen darüber, welche Daten gespeichert werden, erhältst du
+      - button "hier." [ref=f67e4] [cursor=pointer]
+    - generic [ref=f67e5]:
+      - button "Ja, ich bin einverstanden" [ref=f67e6] [cursor=pointer]
+      - generic [ref=f67e7]:
+        - button "Cookies anpassen" [ref=f67e8] [cursor=pointer]
+        - button "Ablehnen" [ref=f67e9] [cursor=pointer]
+  - generic [ref=f67e10]:
+    - generic [ref=f67e12]:
+      - link [ref=f67e14] [cursor=pointer]:
+        - /url: /de
+        - img "Logo" [ref=f67e15]
+      - generic [ref=f67e16]:
+        - list [ref=f67e18]:
+          - listitem [ref=f67e19]: Deutsch|
+          - listitem [ref=f67e20]:
+            - link "Englisch" [ref=f67e21] [cursor=pointer]:
+              - /url: /initiativbewerbung-mwd-eng-f122.html
+        - list [ref=f67e24]:
+          - listitem [ref=f67e25]:
+            - link "Jobs" [ref=f67e26] [cursor=pointer]:
+              - /url: https://career.conrad.com/stellenangebote.html
+          - listitem [ref=f67e27]:
+            - link "Über uns" [ref=f67e28] [cursor=pointer]:
+              - /url: https://career.conrad.com/ueber-uns.html
+          - listitem [ref=f67e29]:
+            - link "Conrad Spirit" [ref=f67e30] [cursor=pointer]:
+              - /url: https://career.conrad.com/conrad-spirit-de.html
+          - listitem [ref=f67e31]:
+            - link "Karriere" [ref=f67e32] [cursor=pointer]:
+              - /url: https://career.conrad.com/karriere.html
+    - generic [ref=f67e36]:
+      - generic [ref=f67e38]:
+        - heading "Initiativbewerbung für Deutschland (m/w/d)" [level=1] [ref=f67e39]
+        - paragraph [ref=f67e40]: Über den Upload-Button kannst du deine Unterlagen (Lebenslauf, etc.) hochladen oder dich mit deinem LinkedIn-, XING- oder finest jobs-Portal bewerben. Dabei ordnet unsere automatische Erkennung deine Stammdaten automatisch den richtigen Formularfeldern zu, so dass dein Eingabeaufwand reduziert wird. Anschließend kannst du gerne Änderungen und Ergänzungen vornehmen. Bitte beachte, dass die mit * markierten Felder unbedingt auszufüllen sind. Wir freuen uns auf deine Bewerbung!
+        - generic [ref=f67e41]:
+          - generic [ref=f67e42]:
+            - generic [ref=f67e45] [cursor=pointer]:
+              - button "Choose File" [ref=f67e46]
+              - link "Lebenslauf hochladen" [ref=f67e47]:
+                - /url: "javascript: void(0);"
+            - link "Mit finest jobs-Profil bewerben" [ref=f67e50] [cursor=pointer]:
+              - /url: javascript:void(0);
+          - generic [ref=f67e51]:
+            - link "Mit XING-Profil bewerben" [ref=f67e54] [cursor=pointer]:
+              - /url: javascript:void(0);
+            - link "Mit LinkedIn-Profil bewerben" [ref=f67e57] [cursor=pointer]:
+              - /url: javascript:void(0);
+          - text: 
+        - generic [ref=f67e59]:
+          - group "Stammdaten" [ref=f67e61]:
+            - generic [ref=f67e64]:
+              - generic [ref=f67e65]:
+                - generic [ref=f67e66]:
+                  - generic [ref=f67e67]: Geschlecht
+                  - combobox "Geschlecht" [ref=f67e69] [cursor=pointer]:
+                    - generic [ref=f67e70]: 
+                    - generic [ref=f67e71]: "---"
+                - generic [ref=f67e72]:
+                  - generic [ref=f67e73]: Anredetitel
+                  - combobox "Anredetitel" [ref=f67e75] [cursor=pointer]:
+                    - generic [ref=f67e76]: 
+                    - generic [ref=f67e77]: "---"
+              - generic [ref=f67e78]:
+                - generic [ref=f67e79]:
+                  - generic [ref=f67e80]: Vorname *
+                  - textbox "Vorname *" [ref=f67e82]
+                - generic [ref=f67e83]:
+                  - generic [ref=f67e84]: Nachname *
+                  - textbox "Nachname *" [ref=f67e86]
+              - generic [ref=f67e87]:
+                - generic [ref=f67e88]:
+                  - generic [ref=f67e89]: Straße *
+                  - textbox "Straße *" [ref=f67e91]
+                - generic [ref=f67e92]:
+                  - generic [ref=f67e93]: PLZ *
+                  - textbox "PLZ *" [ref=f67e95]
+              - generic [ref=f67e96]:
+                - generic [ref=f67e97]:
+                  - generic [ref=f67e98]: Ort *
+                  - textbox "Ort *" [ref=f67e100]
+                - generic [ref=f67e101]:
+                  - generic [ref=f67e102]: Land *
+                  - combobox "Land" [ref=f67e104] [cursor=pointer]:
+                    - generic [ref=f67e105]: 
+                    - generic [ref=f67e106]: "---"
+              - generic [ref=f67e107]:
+                - generic [ref=f67e108]:
+                  - generic [ref=f67e109]: Geburtsdatum (TT.MM.JJJJ) *
+                  - textbox "Geburtsdatum (TT.MM.JJJJ) *" [ref=f67e111]
+                - generic [ref=f67e112]:
+                  - generic [ref=f67e113]: Telefon *
+                  - textbox "Telefon *" [ref=f67e115]
+              - generic [ref=f67e117]:
+                - generic [ref=f67e118]: E-Mail *
+                - textbox "E-Mail *" [ref=f67e120]
+          - group "Sonstiges" [ref=f67e122]:
+            - generic [ref=f67e125]:
+              - generic [ref=f67e126]:
+                - generic [ref=f67e127]:
+                  - generic [ref=f67e128]: Frühester Eintritt (TT.MM.JJJJ) *
+                  - textbox "Frühester Eintritt (TT.MM.JJJJ) *" [ref=f67e130]
+                - generic [ref=f67e131]:
+                  - generic [ref=f67e132]: Wie hast du uns gefunden? *
+                  - combobox "Wie hast du uns gefunden?" [ref=f67e134] [cursor=pointer]:
+                    - generic [ref=f67e135]: 
+                    - generic [ref=f67e136]: "---"
+              - generic [ref=f67e137]:
+                - generic [ref=f67e138]:
+                  - generic [ref=f67e139]:
+                    - text: Gehaltswunsch pro Jahr (nur Zahl in Brutto) *
+                    - img "Bitte verwende keine Punkte, Währung oder Sonderzeichen." [ref=f67e141]
+                  - textbox "Gehaltswunsch pro Jahr (nur Zahl in Brutto) * Bitte verwende keine Punkte, Währung oder Sonderzeichen." [ref=f67e143]
+                - generic [ref=f67e144]:
+                  - generic [ref=f67e145]: Wenn Mitarbeiterempfehlung, dann bitte Namen angeben
+                  - textbox "Wenn Mitarbeiterempfehlung, dann bitte Namen angeben" [ref=f67e147]
+          - generic [ref=f67e148]:
+            - generic [ref=f67e149]: Anlagen
+            - generic [ref=f67e151]:
+              - paragraph [ref=f67e153]: "Du kannst hier entweder ein gesamtes Bewerbungs-Dokument oder einzelne Dokumente hochladen. Folgende Dateiformate sind möglich: Word (doc, docx), PDF, JPG, PNG, GIF. Ein Einzeldokument darf die Größe von 15 MB nicht überschreiten. Bitte lade keine PDF- und Word-Dokumente hoch, die mit einem Passwort- oder Schreibschutz versehen sind."
+              - generic [ref=f67e154]:
+                - generic [ref=f67e155]:
+                  - generic [ref=f67e156]: Foto
+                  - generic [ref=f67e157]:
+                    - generic "Foto hochladen" [ref=f67e159]:
+                      - generic [ref=f67e160]:
+                        - button "Foto" [ref=f67e161] [cursor=pointer]
+                        - generic [ref=f67e162]:
+                          - generic [ref=f67e163]: 
+                          - generic [ref=f67e165]: Datei hochladen
+                    - text: 
+                - generic [ref=f67e167]:
+                  - generic [ref=f67e168]: Anschreiben
+                  - generic [ref=f67e169]:
+                    - generic "Anschreiben hochladen" [ref=f67e171]:
+                      - generic [ref=f67e172]:
+                        - button "Anschreiben" [ref=f67e173] [cursor=pointer]
+                        - generic [ref=f67e174]:
+                          - generic [ref=f67e175]: 
+                          - generic [ref=f67e177]: Datei hochladen
+                    - text: 
+              - generic [ref=f67e179]:
+                - generic [ref=f67e180]:
+                  - generic [ref=f67e181]: Lebenslauf / Komplette Unterlagen *
+                  - generic [ref=f67e182]:
+                    - generic "Lebenslauf / Komplette Unterlagen hochladen" [ref=f67e184]:
+                      - generic [ref=f67e185]:
+                        - button "Lebenslauf / Komplette Unterlagen *" [ref=f67e186] [cursor=pointer]
+                        - generic [ref=f67e187]:
+                          - generic [ref=f67e188]: 
+                          - generic [ref=f67e190]:
+                            - generic [ref=f67e191]: Datei hochladen
+                            - generic "Du hast deine Unterlagen schon in einem Dokument zusammengefasst? Dann lade hier deine kompletten Bewerbungsunterlagen hoch!" [ref=f67e193]: 
+                    - text: 
+                - generic [ref=f67e194]:
+                  - generic [ref=f67e195]: letztes Arbeitgeberzeugnis
+                  - generic [ref=f67e196]:
+                    - generic "letztes Arbeitgeberzeugnis hochladen" [ref=f67e198]:
+                      - generic [ref=f67e199]:
+                        - button "letztes Arbeitgeberzeugnis" [ref=f67e200] [cursor=pointer]
+                        - generic [ref=f67e201]:
+                          - generic [ref=f67e202]: 
+                          - generic [ref=f67e204]: Datei hochladen
+                    - text: 
+              - generic [ref=f67e206]:
+                - generic [ref=f67e207]:
+                  - generic [ref=f67e208]: letztes Schulzeugnis
+                  - generic [ref=f67e209]:
+                    - generic "letztes Schulzeugnis hochladen" [ref=f67e211]:
+                      - generic [ref=f67e212]:
+                        - button "letztes Schulzeugnis" [ref=f67e213] [cursor=pointer]
+                        - generic [ref=f67e214]:
+                          - generic [ref=f67e215]: 
+                          - generic [ref=f67e217]: Datei hochladen
+                    - text: 
+                - generic [ref=f67e219]:
+                  - generic [ref=f67e220]: Hochschulzeugnis
+                  - generic [ref=f67e221]:
+                    - generic "Hochschulzeugnis hochladen" [ref=f67e223]:
+                      - generic [ref=f67e224]:
+                        - button "Hochschulzeugnis" [ref=f67e225] [cursor=pointer]
+                        - generic [ref=f67e226]:
+                          - generic [ref=f67e227]: 
+                          - generic [ref=f67e229]: Datei hochladen
+                    - text: 
+              - generic [ref=f67e232]:
+                - generic [ref=f67e233]: Video Bewerbung
+                - generic [ref=f67e234]:
+                  - generic "Video Bewerbung hochladen" [ref=f67e236]:
+                    - generic [ref=f67e237]:
+                      - button "Video Bewerbung" [ref=f67e238] [cursor=pointer]
+                      - generic [ref=f67e239]:
+                        - generic [ref=f67e240]: 
+                        - generic [ref=f67e242]:
+                          - generic [ref=f67e243]: Datei hochladen
+                          - generic "Bewerbungsvideo mit max. 500 MB." [ref=f67e245]: 
+                  - text: 
+        - generic [ref=f67e248] [cursor=pointer]:
+          - generic [ref=f67e249]: 
+          - text: Ich bestätige, dass ich die Datenschutzrichtlinien gelesen habe.
+        - generic [ref=f67e252] [cursor=pointer]:
+          - generic [ref=f67e253]: 
+          - text: Ich bin damit einverstanden, dass meine Bewerbung ggf. im internen Bewerberpool gemäß der
+          - link "Datenschutzrichtlinien" [ref=f67e254]:
+            - /url: datenschutz.html
+          - text: gespeichert wird. Wir nutzen deine Daten um etwaige Vakanzen zu überprüfen und dich im Bedarfsfall zu kontaktieren. Spätestens nach 12 Monaten werden wir bei dir nachfragen, ob du weiterhin in unserem Pool bleiben möchtest.
+      - generic [ref=f67e255]:
+        - link "Zurück" [ref=f67e257] [cursor=pointer]:
+          - /url: https://career.conrad.com/stellenangebote.html
+        - link "Bewerbung absenden" [ref=f67e259] [cursor=pointer]:
+          - /url: "#"
+      - generic [aria-hidden] [ref=f67e260]:
+        - text: Website
+        - textbox [ref=f67e261]
+    - generic [ref=f67e264]:
+      - list [ref=f67e266]:
+        - listitem [ref=f67e267]:
+          - link "Impressum" [ref=f67e268] [cursor=pointer]:
+            - /url: https://career.conrad.com/impressum.html
+        - listitem [ref=f67e269]:
+          - link "Datenschutz" [ref=f67e270] [cursor=pointer]:
+            - /url: https://career.conrad.com/datenschutz.html
+      - list [ref=f67e272]:
+        - listitem [ref=f67e273]:
+          - link "" [ref=f67e274] [cursor=pointer]:
+            - /url: https://www.facebook.com/ConradKarriere/
+        - listitem [ref=f67e276]:
+          - link "" [ref=f67e277] [cursor=pointer]:
+            - /url: https://x.com/conradgermany?lang=de
+        - listitem [ref=f67e279]:
+          - link "" [ref=f67e280] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UC_IEWqTYeCIMEejbxJ30PVQ
+        - listitem [ref=f67e282]:
+          - link "" [ref=f67e283] [cursor=pointer]:
+            - /url: https://www.instagram.com/conrad_insights/
+        - listitem [ref=f67e285]:
+          - link "" [ref=f67e286] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/conrad-electronic-se/
+        - listitem [ref=f67e288]:
+          - link "" [ref=f67e289] [cursor=pointer]:
+            - /url: https://www.xing.com/companies/conradelectronicse
+        - listitem [ref=f67e291]:
+          - link "" [ref=f67e292] [cursor=pointer]:
+            - /url: https://www.kununu.com/de/conrad-dach

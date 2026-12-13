@@ -1,0 +1,315 @@
+- generic [ref=f56e4]:
+  - banner [ref=f56e5]:
+    - generic:
+      - link "Skip to main content":
+        - /url: "#skipContent"
+    - navigation "Header" [ref=f56e257]:
+      - generic [ref=f56e13]:
+        - link [ref=f56e16] [cursor=pointer]:
+          - /url: https://careers.kaercher.com/
+        - list [ref=f56e21]:
+          - listitem
+          - listitem [ref=f56e22]:
+            - link "Employee Login" [ref=f56e258] [cursor=pointer]:
+              - /url: "#"
+  - main [ref=f56e27]:
+    - generic [ref=f56e28]:
+      - region "Skip to Main Content"
+      - region "Career Opportunities:Create an Account" [ref=f56e259]:
+        - generic [ref=f56e33]:
+          - 'heading "Career Opportunities: Create an Account" [level=1] [ref=f56e260]'
+          - generic [ref=f56e38]:
+            - paragraph
+            - generic [ref=f56e39]:
+              - text: Already a registered user?
+              - link "Please sign in" [ref=f56e261] [cursor=pointer]:
+                - /url: /career?company=C0001089410P&site=&lang=en_US&requestParams=7YaDzdPkqx2SWMpYQ9bd%2b%2fzPz1R42m1R3UpCQRCeNFNTSgm66xXk%2bHPIQxclgiYUCGI3XZzWcyZd%0d%0a2XaPu2MaQU9UDxE9QV32AtFF79BqQR5sYRZ2vm9nvm%2fm8QtSRkNxzG5ZaUpclE6ZGZ2zKJV%2bf37Z%0d%0av3pNQqIF20KxsMUCUroDWRppNCMlwnl0fAKLk59l7F2wkSPYNJxwqmHv8mxZVTA5LPVIczk8enq7%0d%0a%2bPg8uG8nAOaRpW8QAEEmEBwldcLpBB4g%2bZPPjNXAVGY4ICgGTCNq32Z8jROfx4ipaq1e9QhyRgWc%0d%0aiUYUibsYfs2EQYvb710eoeASV%2fGttlJDYQk7gdIaBSOupB8Xkyu79Zp3WHE917VEbjqSUEsm%2bgb1%0d%0af83SgbqJmPwTkiDINx3HKTt1r1Z2umvP7K9JaVbr7S48M2uJB0tddryLecZaovT7PYKC3cmsIVBT%0d%0aUyMjDNd1zb8BfKSJKg%3d%3d&career_ns=job%5fapplication&career_job_req_id=34839&jobPipeline=Google&clientId=jobs2web&navBarLevel=JOB%5fSEARCH&_s.crb=kaRB7AphIDh53oz3qMjkgaoOtvymkuWWF4PfhLWfAmk%3d
+              - text: Login credentials are case sensitive
+              - generic [ref=f56e41]: "*indicates a required field."
+            - paragraph
+            - generic "Required" [ref=f56e262]: "Email Address: *"
+            - 'textbox "Email Address: *" [ref=f56e263]': krantichavan198@gmail.com
+            - generic "Required" [ref=f56e264]: "Retype Email Address: *"
+            - 'textbox "Retype Email Address: *" [ref=f56e265]': krantichavan198@gmail.com
+            - generic "Required" [ref=f56e266]: "Choose Password: *"
+            - generic [ref=f56e48]:
+              - 'textbox "Choose Password: *" [ref=f56e267]': Kranti97h@
+              - button "Show" [ref=f56e268] [cursor=pointer]
+            - generic [ref=f56e122]:
+              - text: 
+              - generic [ref=f56e123]: Password accepted
+            - list [ref=f56e53]:
+              - listitem [ref=f56e54]: Password must be at least 8 characters long.
+              - listitem [ref=f56e55]: Password must not be longer than 18 characters.
+              - listitem [ref=f56e56]: Password must contain at least one upper case and one lower case letter.
+              - listitem [ref=f56e57]: Password must contain at least one number or punctuation character.
+              - listitem [ref=f56e58]: Password must not contain space or unicode characters.
+            - generic "Required" [ref=f56e269]: "Retype Password: *"
+            - generic [ref=f56e60]:
+              - 'textbox "Retype Password: *" [ref=f56e270]': Kranti97h@
+              - button "Show" [ref=f56e271] [cursor=pointer]
+            - generic [ref=f56e127]:
+              - generic [ref=f56e128]: 
+              - generic [ref=f56e129]: Password matches
+            - generic "Required" [ref=f56e272]: "First Name: *"
+            - 'textbox "First Name: *" [ref=f56e273]': Kranti
+            - generic "Required" [ref=f56e274]: "Last Name: *"
+            - 'textbox "Last Name: *" [ref=f56e275]': Chavan
+            - generic "Required" [ref=f56e276]: Country/Region of Residence:*
+            - combobox "Country/Region of Residence" [ref=f56e277]:
+              - option "- Select -"
+              - option "Afghanistan"
+              - option "Albania"
+              - option "Algeria"
+              - option "American Samoa"
+              - option "Andorra"
+              - option "Angola"
+              - option "Anguilla"
+              - option "Antarctica"
+              - option "Antigua and Barbuda"
+              - option "Argentina"
+              - option "Armenia"
+              - option "Aruba"
+              - option "Australia"
+              - option "Austria"
+              - option "Azerbaijan"
+              - option "Bahamas"
+              - option "Bahrain"
+              - option "Bangladesh"
+              - option "Barbados"
+              - option "Belarus"
+              - option "Belgium"
+              - option "Belize"
+              - option "Benin"
+              - option "Bermuda"
+              - option "Bhutan"
+              - option "Bosnia and Herzegovina"
+              - option "Botswana"
+              - option "Bouvet Island"
+              - option "Brazil"
+              - option "British Indian Ocean Territory"
+              - option "Brunei Darussalam"
+              - option "Bulgaria"
+              - option "Burkina Faso"
+              - option "Burundi"
+              - option "Cambodia"
+              - option "Cameroon"
+              - option "Canada"
+              - option "Cayman Islands"
+              - option "Central African Republic"
+              - option "Chad"
+              - option "Chile"
+              - option "China"
+              - option "Christmas Island"
+              - option "Cocos (Keeling) Islands"
+              - option "Colombia"
+              - option "Comoros"
+              - option "Congo"
+              - option "Cook Islands"
+              - option "Costa Rica"
+              - option "Croatia"
+              - option "Cuba"
+              - option "Cyprus"
+              - option "Czech Republic"
+              - option "Denmark"
+              - option "Djibouti"
+              - option "Dominica"
+              - option "Dominican Republic"
+              - option "Ecuador"
+              - option "Egypt"
+              - option "El Salvador"
+              - option "Equatorial Guinea"
+              - option "Eritrea"
+              - option "Estonia"
+              - option "Eswatini"
+              - option "Ethiopia"
+              - option "Falkland Islands (Malvinas)"
+              - option "Faroe Islands"
+              - option "Fiji"
+              - option "Finland"
+              - option "France"
+              - option "French Guiana"
+              - option "French Polynesia"
+              - option "French Southern Territories"
+              - option "Gabon"
+              - option "Gambia"
+              - option "Georgia"
+              - option "Germany" [selected]
+              - option "Ghana"
+              - option "Gibraltar"
+              - option "Greece"
+              - option "Greenland"
+              - option "Grenada"
+              - option "Guadeloupe"
+              - option "Guam"
+              - option "Guatemala"
+              - option "Guernsey"
+              - option "Guinea"
+              - option "Guinea-Bissau"
+              - option "Guyana"
+              - option "Haiti"
+              - option "Heard Island and McDonald Islands"
+              - option "Holy See (Vatican City State)"
+              - option "Honduras"
+              - option "Hong Kong"
+              - option "Hungary"
+              - option "Iceland"
+              - option "India"
+              - option "Indonesia"
+              - option "Iraq"
+              - option "Ireland"
+              - option "Isle of Man"
+              - option "Israel"
+              - option "Italy"
+              - option "Jamaica"
+              - option "Japan"
+              - option "Jersey"
+              - option "Jordan"
+              - option "Kazakhstan"
+              - option "Kenya"
+              - option "Kiribati"
+              - option "Kuwait"
+              - option "Kyrgyzstan"
+              - option "Latvia"
+              - option "Lebanon"
+              - option "Lesotho"
+              - option "Liberia"
+              - option "Liechtenstein"
+              - option "Lithuania"
+              - option "Luxembourg"
+              - option "Macao"
+              - option "Madagascar"
+              - option "Malawi"
+              - option "Malaysia"
+              - option "Maldives"
+              - option "Mali"
+              - option "Malta"
+              - option "Marshall Islands"
+              - option "Martinique"
+              - option "Mauritania"
+              - option "Mauritius"
+              - option "Mayotte"
+              - option "Mexico"
+              - option "Monaco"
+              - option "Mongolia"
+              - option "Montenegro"
+              - option "Montserrat"
+              - option "Morocco"
+              - option "Mozambique"
+              - option "Myanmar"
+              - option "Namibia"
+              - option "Nauru"
+              - option "Nepal"
+              - option "Netherlands"
+              - option "Netherlands Antilles"
+              - option "New Caledonia"
+              - option "New Zealand"
+              - option "Nicaragua"
+              - option "Niger"
+              - option "Nigeria"
+              - option "Niue"
+              - option "Norfolk Island"
+              - option "Northern Mariana Islands"
+              - option "Norway"
+              - option "Oman"
+              - option "Pakistan"
+              - option "Palau"
+              - option "Panama"
+              - option "Papua New Guinea"
+              - option "Paraguay"
+              - option "Peru"
+              - option "Philippines"
+              - option "Pitcairn"
+              - option "Poland"
+              - option "Portugal"
+              - option "Puerto Rico"
+              - option "Qatar"
+              - option "Réunion"
+              - option "Romania"
+              - option "Russian Federation"
+              - option "Rwanda"
+              - option "Saint Barthélemy"
+              - option "Saint Helena"
+              - option "Saint Kitts and Nevis"
+              - option "Saint Lucia"
+              - option "Saint Pierre and Miquelon"
+              - option "Saint Vincent and the Grenadines"
+              - option "Samoa"
+              - option "San Marino"
+              - option "Sao Tome and Principe"
+              - option "Saudi Arabia"
+              - option "Senegal"
+              - option "Serbia"
+              - option "Seychelles"
+              - option "Sierra Leone"
+              - option "Singapore"
+              - option "Slovakia"
+              - option "Slovenia"
+              - option "Solomon Islands"
+              - option "Somalia"
+              - option "South Africa"
+              - option "South Georgia and the South Sandwich Islands"
+              - option "Spain"
+              - option "Sri Lanka"
+              - option "Sudan"
+              - option "Suriname"
+              - option "Svalbard and Jan Mayen"
+              - option "Sweden"
+              - option "Switzerland"
+              - option "Syrian Arab Republic"
+              - option "Taiwan"
+              - option "Tajikistan"
+              - option "Thailand"
+              - option "Timor-Leste"
+              - option "Togo"
+              - option "Tokelau"
+              - option "Tonga"
+              - option "Trinidad and Tobago"
+              - option "Tunisia"
+              - option "Türkiye"
+              - option "Turkmenistan"
+              - option "Turks and Caicos Islands"
+              - option "Tuvalu"
+              - option "Uganda"
+              - option "Ukraine"
+              - option "United Arab Emirates"
+              - option "United Kingdom"
+              - option "United States"
+              - option "United States Minor Outlying Islands"
+              - option "Uruguay"
+              - option "Uzbekistan"
+              - option "Vanuatu"
+              - option "Viet Nam"
+              - option "Wallis and Futuna"
+              - option "Western Sahara"
+              - option "Yemen"
+              - option "Zambia"
+              - option "Zimbabwe"
+            - generic [ref=f56e72]: Make My Profile Visible to:*
+            - radiogroup "Make My Profile Visible to:*" [ref=f56e278]:
+              - generic [ref=f56e74]:
+                - radio "Any company recruiter worldwide" [checked] [ref=f56e279]
+                - generic [ref=f56e77]: Any company recruiter worldwide
+              - generic [ref=f56e78]:
+                - radio "Any company recruiter in my country/region of residence" [ref=f56e280]
+                - generic [ref=f56e81]: Any company recruiter in my country/region of residence
+              - generic [ref=f56e82]:
+                - radio "Only recruiters managing jobs I apply to" [ref=f56e281]
+                - generic [ref=f56e85]: Only recruiters managing jobs I apply to
+            - text: "Notification:"
+            - generic [ref=f56e87]:
+              - checkbox "Notification:" [checked] [ref=f56e282]
+              - generic [ref=f56e89]: Receive new job posting notifications
+            - generic [ref=f56e90]: Terms of Use:*
+            - button "Terms of Use Read and accept the data privacy statement. Required" [ref=f56e283] [cursor=pointer]: Read and accept the data privacy statement.
+            - status [active] [ref=f56e284]: Data privacy statement has been accepted.
+            - button "Create Account" [ref=f56e285] [cursor=pointer]
+  - contentinfo [ref=f56e98]:
+    - list [ref=f56e102]:
+      - listitem [ref=f56e103]:
+        - link "Data Privacy" [ref=f56e286] [cursor=pointer]:
+          - /url: https://careers.kaercher.com/content/Data-Privacy-EN/?locale=en_US
+      - listitem [ref=f56e105]:
+        - link "Imprint" [ref=f56e287] [cursor=pointer]:
+          - /url: https://careers.kaercher.com/content/Imprint/?locale=de_DE
+    - paragraph [ref=f56e109]: © 2026 Alfred Kärcher SE & Co. KG

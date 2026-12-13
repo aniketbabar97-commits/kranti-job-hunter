@@ -1,0 +1,590 @@
+- generic [active] [ref=e1]:
+  - img:
+    - img "Warenkorb" [ref=e2]
+    - img "Wunschliste" [ref=e6]
+  - generic [ref=e8]:
+    - banner [ref=e9]:
+      - link "Zum Inhalt springen" [ref=e10] [cursor=pointer]:
+        - /url: "#contentarea"
+      - paragraph [ref=e17]:
+        - strong [ref=e19]:
+          - generic [ref=e20]:
+            - text: "HAPPY HALLOWEEN: BIS ZU 15%* RABATT FÜR SIE →"
+            - link "MEHR ERFAHREN" [ref=e21] [cursor=pointer]:
+              - /url: https://www.wmf.com/de/de/angebote/angebote-des-monats.html#aktion
+      - generic [ref=e23]:
+        - generic [ref=e27]:
+          - generic [ref=e28]: 30 TAGE RÜCKGABERECHT
+          - generic [ref=e29]: /
+          - generic [ref=e30]: KOSTENLOSER VERSAND AB 49€
+          - generic [ref=e31]: /
+          - generic [ref=e32]: 170 JAHRE LEIDENSCHAFT FÜR GENUSS
+        - button "close-solid":
+          - img "close-solid" [ref=e33] [cursor=pointer]
+      - generic [ref=e35]:
+        - generic [ref=e36]:
+          - generic [ref=e37]:
+            - img "Menü" [ref=e43]
+            - button "Suche Suche" [ref=e45] [cursor=pointer]:
+              - generic [ref=e46]: Suche
+              - img "Suche" [ref=e47]
+          - link "store logo" [ref=e52] [cursor=pointer]:
+            - /url: https://www.wmf.com/de/de/
+          - generic [ref=e53]:
+            - link "Meine Wunschliste" [ref=e55] [cursor=pointer]:
+              - /url: https://www.wmf.com/de/de/wishlist/
+              - generic [ref=e56]: Wunschliste
+              - img "Wunschliste" [ref=e58]
+            - link "Shopfinder" [ref=e60] [cursor=pointer]:
+              - /url: https://www.wmf.com/de/de/filialen/shopfinder.html
+              - img "Shopfinder" [ref=e61]
+            - link "Mein Konto" [ref=e67] [cursor=pointer]:
+              - /url: https://www.wmf.com/de/de/customer/account/
+              - img "Profil" [ref=e68]
+            - link "Warenkorb Warenkorb" [ref=e70] [cursor=pointer]:
+              - /url: https://www.wmf.com/de/de/checkout/cart/index/
+              - generic [ref=e71]: Warenkorb
+              - img "Warenkorb" [ref=e73]
+        - generic:
+          - dialog "Warenkorb (%0)"
+        - generic:
+          - dialog
+        - generic:
+          - dialog
+    - main [ref=e77]:
+      - generic [ref=e79]:
+        - generic [ref=e81] [cursor=pointer]:
+          - generic [ref=e83]:
+            - link [ref=e85]:
+              - /url: https://www.wmf.com/de/de/angebote/angebote-des-monats.html
+              - generic [ref=e89]:
+                - generic [ref=e90]:
+                  - heading "ANGEBOTE IM OKTOBER" [level=1] [ref=e91]
+                  - heading "Happy Halloween - Sparen Sie bis zu -15%*" [level=3] [ref=e92]
+                - button "Jetzt entdecken" [ref=e93]
+            - link [ref=e95]:
+              - /url: https://www.wmf.com/de/de/inspirationen/asiatische-kueche.html
+              - generic [ref=e99]:
+                - generic [ref=e100]:
+                  - heading "THAI BBQ MIT DEM WMF MOOKATA" [level=1] [ref=e101]
+                  - heading "Die Neuheit, die Hot Pot und Grill vereint - Jetzt im exklusiven Launch online bei WMF*" [level=3] [ref=e102]
+                - button "JETZT ENTDECKEN" [ref=e103]
+            - link [ref=e105]:
+              - /url: https://www.wmf.com/de/de/kampagnen/kuechenhelfer-profi-plus.html
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "30 JAHRE PROFI PLUS KÜCHENHELFER" [level=2]
+                        - heading "3 Für 2 Aktion - 3 Profi Plus Artikel kaufen, nur 2 zahlen." [level=3]
+                      - button "JETZT ENTDECKEN" [ref=e106]
+            - link [ref=e108]:
+              - /url: https://www.wmf-coffeemachines.com/de_de/
+              - generic "Frau trinkt ihren Kaffee aus einer weißen Kaffeetasse" [ref=e110]:
+                - generic [ref=e112]:
+                  - generic [ref=e113]:
+                    - heading "KAFFEEGENUSS FÜR DEN B2B BEREICH" [level=2] [ref=e114]
+                    - heading "Entdecken Sie die professionelle Welt des Kaffees." [level=3] [ref=e115]
+                  - button "JETZT ENTDECKEN" [ref=e116]
+          - tablist [ref=e118]:
+            - button "Page 1" [ref=e119]
+            - button "Page 2" [ref=e120]
+            - button "Page 3" [ref=e121]
+            - button "Page 4" [ref=e122]
+        - generic [ref=e125]:
+          - generic [ref=e126]:
+            - heading "SEIT 1853" [level=4] [ref=e127]
+            - heading "TASTE MATTERS" [level=2] [ref=e128]
+          - generic [ref=e130]:
+            - link [ref=e133] [cursor=pointer]:
+              - /url: https://www.wmf.com/de/de/produkte/bestecke.html
+              - paragraph [ref=e136]: BESTECKE
+            - link [ref=e139] [cursor=pointer]:
+              - /url: https://www.wmf.com/de/de/produkte/toepfe.html
+              - paragraph [ref=e142]: TÖPFE
+            - link [ref=e145] [cursor=pointer]:
+              - /url: https://www.wmf.com/de/de/produkte/pfannen.html
+              - paragraph [ref=e148]: PFANNEN
+            - link [ref=e151] [cursor=pointer]:
+              - /url: https://www.wmf.com/de/de/produkte/kaffeemaschinen.html
+              - paragraph [ref=e154]: KAFFEEMASCHINEN
+            - link [ref=e157] [cursor=pointer]:
+              - /url: https://www.wmf.com/de/de/produkte/kuechenmesser.html
+              - paragraph [ref=e160]: KÜCHENMESSER
+            - link [ref=e163] [cursor=pointer]:
+              - /url: https://www.wmf.com/de/de/produkte/kuechengeraete.html
+              - paragraph [ref=e166]: KÜCHENGERÄTE
+            - link [ref=e169] [cursor=pointer]:
+              - /url: https://www.wmf.com/de/de/produkte/kuechenhelfer.html
+              - paragraph [ref=e172]: KÜCHENHELFER
+        - generic [ref=e175]:
+          - generic [ref=e176]:
+            - heading "ANGEBOTE IM OKTOBER" [level=2] [ref=e177]
+            - heading "Happy Halloween - Sparen Sie bis zu -15%*" [level=4] [ref=e178]
+            - link "JETZT ENTDECKEN" [ref=e181] [cursor=pointer]:
+              - /url: https://www.wmf.com/de/de/angebote/angebote-des-monats.html#aktion
+            - link [ref=e182] [cursor=pointer]:
+              - /url: https://www.wmf.com/de/de/angebote/angebote-des-monats.html#aktion
+          - generic [ref=e183]:
+            - heading "EIN GESCHENK FÜR SIE" [level=2] [ref=e184]
+            - heading "Registrieren Sie jetzt Ihre WMF Perfection" [level=4] [ref=e185]
+            - link "JETZT REGISTRIEREN" [ref=e188] [cursor=pointer]:
+              - /url: https://perfection.wmf.com/de/magazin/product-registration
+            - link [ref=e189] [cursor=pointer]:
+              - /url: https://perfection.wmf.com/de/magazin/product-registration
+          - generic [ref=e190]:
+            - heading "3 FÜR 2 PROFI PLUS AKTION" [level=2] [ref=e191]
+            - heading "3 Profi Plus Artikel kaufen - nur 2 zahlen" [level=4] [ref=e192]
+            - link "JETZT ENTDECKEN" [ref=e195] [cursor=pointer]:
+              - /url: https://www.wmf.com/de/de/kampagnen/kuechenhelfer-profi-plus.html#Aktion
+            - link [ref=e196] [cursor=pointer]:
+              - /url: https://www.wmf.com/de/de/kampagnen/kuechenhelfer-profi-plus.html#Aktion
+        - generic [ref=e199]:
+          - generic [ref=e200]:
+            - generic [ref=e201]:
+              - 'heading "NEUHEIT: FINE DINING FÜR ZUHAUSE" [level=2] [ref=e202]'
+              - paragraph [ref=e203]: Entdecken Sie die neue WMF Premium Besteck-Kollektion Grace
+            - link "Zur Kollektion" [ref=e206] [cursor=pointer]:
+              - /url: https://www.wmf.com/de/de/kollektionen/grace.html
+          - link [ref=e212] [cursor=pointer]:
+            - /url: https://www.wmf.com/de/de/unsere-meisterwerke/element-one-soda-maker.html
+        - generic [ref=e220]:
+          - heading "NEUHEITEN" [level=2] [ref=e221]
+          - generic [ref=e224]:
+            - button "button-left":
+              - img "button-left"
+            - generic [ref=e225]:
+              - generic [ref=e228]:
+                - generic [ref=e229]:
+                  - generic [ref=e231]:
+                    - generic [ref=e232]: NEUHEIT
+                    - generic [ref=e234]:
+                      - button [ref=e236] [cursor=pointer]
+                      - button "Zur Wunschliste hinzufügen" [ref=e240] [cursor=pointer]
+                  - link [ref=e243] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/wmf-perfection-690xt-kaffeevollautomat-8010001533.html
+                    - img "WMF Perfection 690XT Kaffeevollautomat" [ref=e244]
+                - generic [ref=e245]:
+                  - link "WMF Perfection 690XT Kaffeevollautomat" [ref=e246] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/wmf-perfection-690xt-kaffeevollautomat-8010001533.html
+                  - generic [ref=e247]:
+                    - generic [ref=e248]: 1.049,00 €
+                    - generic [ref=e253]:
+                      - text: Inkl. 19% MwSt. |
+                      - generic [ref=e254]:
+                        - text: inkl.
+                        - link "Versandkosten" [ref=e255] [cursor=pointer]:
+                          - /url: https://www.wmf.com/de/de/rechtliches/versand-und-lieferung.html
+              - generic [ref=e258]:
+                - generic [ref=e259]:
+                  - generic [ref=e261]:
+                    - generic [ref=e262]: NEUHEIT
+                    - generic [ref=e264]:
+                      - button [ref=e266] [cursor=pointer]
+                      - button "Zur Wunschliste hinzufügen" [ref=e270] [cursor=pointer]
+                  - link [ref=e273] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/signature-gewuerzmuehlen-2tlg-set-lava-3201115744.html
+                    - img "Signature Gewürzmühlen 2tlg. Set, Lava" [ref=e274]
+                - generic [ref=e275]:
+                  - link "Signature Gewürzmühlen 2tlg. Set, Lava" [ref=e276] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/signature-gewuerzmuehlen-2tlg-set-lava-3201115744.html
+                  - generic [ref=e277]:
+                    - generic [ref=e278]: 69,99 €
+                    - generic [ref=e283]:
+                      - text: Inkl. 19% MwSt. |
+                      - generic [ref=e284]:
+                        - text: inkl.
+                        - link "Versandkosten" [ref=e285] [cursor=pointer]:
+                          - /url: https://www.wmf.com/de/de/rechtliches/versand-und-lieferung.html
+              - generic [ref=e288]:
+                - generic [ref=e289]:
+                  - generic [ref=e291]:
+                    - generic [ref=e292]: NEUHEIT
+                    - generic [ref=e294]:
+                      - button [ref=e296] [cursor=pointer]
+                      - button "Zur Wunschliste hinzufügen" [ref=e300] [cursor=pointer]
+                  - link [ref=e303] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/wmf-mookata-hot-pot-bbq-3201114641.html
+                    - img "WMF Mookata (Hot Pot & BBQ)" [ref=e304]
+                - generic [ref=e305]:
+                  - link "WMF Mookata (Hot Pot & BBQ)" [ref=e306] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/wmf-mookata-hot-pot-bbq-3201114641.html
+                  - generic [ref=e307]:
+                    - generic [ref=e308]: 199,99 €
+                    - generic [ref=e313]:
+                      - text: Inkl. 19% MwSt. |
+                      - generic [ref=e314]:
+                        - text: inkl.
+                        - link "Versandkosten" [ref=e315] [cursor=pointer]:
+                          - /url: https://www.wmf.com/de/de/rechtliches/versand-und-lieferung.html
+              - generic [ref=e318]:
+                - generic [ref=e319]:
+                  - generic [ref=e321]:
+                    - generic [ref=e322]: NEUHEIT
+                    - generic [ref=e324]:
+                      - button [ref=e326] [cursor=pointer]
+                      - button "Zur Wunschliste hinzufügen" [ref=e330] [cursor=pointer]
+                  - link [ref=e333] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/besteck-set-grace-cromargan-protect-30-teilig-6-serviettenringe-3201115667.html
+                    - img "Besteck-Set Grace, Cromargan protect®, 30-teilig + 6 Serviettenringe" [ref=e334]
+                - generic [ref=e335]:
+                  - link "Besteck-Set Grace, Cromargan protect®, 30-teilig + 6 Serviettenringe" [ref=e336] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/besteck-set-grace-cromargan-protect-30-teilig-6-serviettenringe-3201115667.html
+                  - generic [ref=e337]:
+                    - generic [ref=e338]: 309,00 €
+                    - generic [ref=e343]:
+                      - text: Inkl. 19% MwSt. |
+                      - generic [ref=e344]:
+                        - text: inkl.
+                        - link "Versandkosten" [ref=e345] [cursor=pointer]:
+                          - /url: https://www.wmf.com/de/de/rechtliches/versand-und-lieferung.html
+              - generic [ref=e348]:
+                - generic [ref=e349]:
+                  - generic [ref=e351]:
+                    - generic [ref=e352]: NEUHEIT
+                    - generic [ref=e354]:
+                      - button [ref=e356] [cursor=pointer]
+                      - button "Zur Wunschliste hinzufügen" [ref=e360] [cursor=pointer]
+                  - link [ref=e363] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/lono-long-raclette-fuer-6-3201114796.html
+                    - img "Lono Long Raclette für 6" [ref=e364]
+                - generic [ref=e365]:
+                  - link "Lono Long Raclette für 6" [ref=e366] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/lono-long-raclette-fuer-6-3201114796.html
+                  - generic [ref=e367]:
+                    - generic [ref=e368]: 159,99 €
+                    - generic [ref=e373]:
+                      - text: Inkl. 19% MwSt. |
+                      - generic [ref=e374]:
+                        - text: inkl.
+                        - link "Versandkosten" [ref=e375] [cursor=pointer]:
+                          - /url: https://www.wmf.com/de/de/rechtliches/versand-und-lieferung.html
+              - generic [ref=e378]:
+                - generic [ref=e379]:
+                  - generic [ref=e381]:
+                    - generic [ref=e382]: NEUHEIT
+                    - generic [ref=e384]:
+                      - button [ref=e386] [cursor=pointer]
+                      - button "Zur Wunschliste hinzufügen" [ref=e390] [cursor=pointer]
+                  - link [ref=e393] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/signature-gewuerzmuehle-2tlg-set-edelstahl-3201115742.html
+                    - img "Signature Gewürzmühle 2tlg. Set, Edelstahl" [ref=e394]
+                - generic [ref=e395]:
+                  - link "Signature Gewürzmühle 2tlg. Set, Edelstahl" [ref=e396] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/signature-gewuerzmuehle-2tlg-set-edelstahl-3201115742.html
+                  - generic [ref=e397]:
+                    - generic [ref=e398]: 69,99 €
+                    - generic [ref=e403]:
+                      - text: Inkl. 19% MwSt. |
+                      - generic [ref=e404]:
+                        - text: inkl.
+                        - link "Versandkosten" [ref=e405] [cursor=pointer]:
+                          - /url: https://www.wmf.com/de/de/rechtliches/versand-und-lieferung.html
+              - generic [ref=e408]:
+                - generic [ref=e409]:
+                  - generic [ref=e411]:
+                    - generic [ref=e412]: NEUHEIT
+                    - generic [ref=e414]:
+                      - button [ref=e416] [cursor=pointer]
+                      - button "Zur Wunschliste hinzufügen" [ref=e420] [cursor=pointer]
+                  - link [ref=e423] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/besteck-set-grace-cromargan-protect-90-teilig-12-serviettenringe-3201115669.html
+                    - img "Besteck-Set Grace, Cromargan protect®, 90-teilig + 12 Serviettenringe" [ref=e424]
+                - generic [ref=e425]:
+                  - link "Besteck-Set Grace, Cromargan protect®, 90-teilig + 12 Serviettenringe" [ref=e426] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/besteck-set-grace-cromargan-protect-90-teilig-12-serviettenringe-3201115669.html
+                  - generic [ref=e427]:
+                    - generic [ref=e428]: 799,00 €
+                    - generic [ref=e433]:
+                      - text: Inkl. 19% MwSt. |
+                      - generic [ref=e434]:
+                        - text: inkl.
+                        - link "Versandkosten" [ref=e435] [cursor=pointer]:
+                          - /url: https://www.wmf.com/de/de/rechtliches/versand-und-lieferung.html
+              - generic [ref=e438]:
+                - generic [ref=e439]:
+                  - generic [ref=e441]:
+                    - generic [ref=e442]: NEUHEIT
+                    - generic [ref=e444]:
+                      - button [ref=e446] [cursor=pointer]
+                      - button "Zur Wunschliste hinzufügen" [ref=e450] [cursor=pointer]
+                  - link [ref=e453] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/emotion-besteck-set-cromargan-hochwertiger-edelstahl-lava-30-teilig-3201115567.html
+                    - img "Emotion Besteck-Set, Cromargan® hochwertiger Edelstahl, Lava, 30-teilig" [ref=e454]
+                - generic [ref=e455]:
+                  - link "Emotion Besteck-Set, Cromargan® hochwertiger Edelstahl, Lava, 30-teilig" [ref=e456] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/emotion-besteck-set-cromargan-hochwertiger-edelstahl-lava-30-teilig-3201115567.html
+                  - generic [ref=e457]:
+                    - generic [ref=e458]: 109,99 €
+                    - generic [ref=e463]:
+                      - text: Inkl. 19% MwSt. |
+                      - generic [ref=e464]:
+                        - text: inkl.
+                        - link "Versandkosten" [ref=e465] [cursor=pointer]:
+                          - /url: https://www.wmf.com/de/de/rechtliches/versand-und-lieferung.html
+              - generic [ref=e468]:
+                - generic [ref=e469]:
+                  - generic [ref=e471]:
+                    - generic [ref=e472]: NEUHEIT
+                    - generic [ref=e474]:
+                      - button [ref=e476] [cursor=pointer]
+                      - button "Zur Wunschliste hinzufügen" [ref=e480] [cursor=pointer]
+                  - link [ref=e483] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/emotion-besteck-set-cromargan-hochwertiger-edelstahl-smoky-wood-30-teilig-3201115566.html
+                    - img "Emotion Besteck-Set, Cromargan® hochwertiger Edelstahl*, Smoky Wood, 30-teilig" [ref=e484]
+                - generic [ref=e485]:
+                  - link "Emotion Besteck-Set, Cromargan® hochwertiger Edelstahl*, Smoky Wood, 30-teilig" [ref=e486] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/emotion-besteck-set-cromargan-hochwertiger-edelstahl-smoky-wood-30-teilig-3201115566.html
+                  - generic [ref=e487]:
+                    - generic [ref=e488]: 109,99 €
+                    - generic [ref=e493]:
+                      - text: Inkl. 19% MwSt. |
+                      - generic [ref=e494]:
+                        - text: inkl.
+                        - link "Versandkosten" [ref=e495] [cursor=pointer]:
+                          - /url: https://www.wmf.com/de/de/rechtliches/versand-und-lieferung.html
+              - generic [ref=e498]:
+                - generic [ref=e499]:
+                  - generic [ref=e501]:
+                    - generic [ref=e502]: NEUHEIT
+                    - generic [ref=e504]:
+                      - button [ref=e506] [cursor=pointer]
+                      - button "Zur Wunschliste hinzufügen" [ref=e510] [cursor=pointer]
+                  - link [ref=e513] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/emotion-besteck-set-cromargan-hochwertiger-edelstahl-frosty-green-30-teilig-3201115565.html
+                    - img "Emotion Besteck-Set, Cromargan® hochwertiger Edelstahl, Frosty Green, 30-teilig" [ref=e514]
+                - generic [ref=e515]:
+                  - link "Emotion Besteck-Set, Cromargan® hochwertiger Edelstahl, Frosty Green, 30-teilig" [ref=e516] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/emotion-besteck-set-cromargan-hochwertiger-edelstahl-frosty-green-30-teilig-3201115565.html
+                  - generic [ref=e517]:
+                    - generic [ref=e518]: 109,99 €
+                    - generic [ref=e523]:
+                      - text: Inkl. 19% MwSt. |
+                      - generic [ref=e524]:
+                        - text: inkl.
+                        - link "Versandkosten" [ref=e525] [cursor=pointer]:
+                          - /url: https://www.wmf.com/de/de/rechtliches/versand-und-lieferung.html
+              - generic [ref=e528]:
+                - generic [ref=e529]:
+                  - generic [ref=e531]:
+                    - generic [ref=e532]: NEUHEIT
+                    - generic [ref=e534]:
+                      - button [ref=e536] [cursor=pointer]
+                      - button "Zur Wunschliste hinzufügen" [ref=e540] [cursor=pointer]
+                  - link [ref=e543] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/wmf-selectit-stielpfanne-24-28-cm-3201115594.html
+                    - img "WMF SELECTit! Stielpfanne, 24 + 28 cm" [ref=e544]
+                - generic [ref=e545]:
+                  - link "WMF SELECTit! Stielpfanne, 24 + 28 cm" [ref=e546] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/wmf-selectit-stielpfanne-24-28-cm-3201115594.html
+                  - generic [ref=e547]:
+                    - generic [ref=e548]: 129,99 €
+                    - generic [ref=e553]:
+                      - text: Inkl. 19% MwSt. |
+                      - generic [ref=e554]:
+                        - text: inkl.
+                        - link "Versandkosten" [ref=e555] [cursor=pointer]:
+                          - /url: https://www.wmf.com/de/de/rechtliches/versand-und-lieferung.html
+              - generic [ref=e558]:
+                - generic [ref=e559]:
+                  - generic [ref=e561]:
+                    - generic [ref=e562]: NEUHEIT
+                    - generic [ref=e564]:
+                      - button [ref=e566] [cursor=pointer]
+                      - button "Zur Wunschliste hinzufügen" [ref=e570] [cursor=pointer]
+                  - link [ref=e573] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/wmf-selectit-stielpfanne-20-cm-3201115593.html
+                    - img "WMF SELECTit! Stielpfanne, 20 cm" [ref=e574]
+                - generic [ref=e575]:
+                  - link "WMF SELECTit! Stielpfanne, 20 cm" [ref=e576] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/wmf-selectit-stielpfanne-20-cm-3201115593.html
+                  - generic [ref=e577]:
+                    - generic [ref=e578]: 39,99 €
+                    - generic [ref=e583]:
+                      - text: Inkl. 19% MwSt. |
+                      - generic [ref=e584]:
+                        - text: zzgl.
+                        - link "Versandkosten" [ref=e585] [cursor=pointer]:
+                          - /url: https://www.wmf.com/de/de/rechtliches/versand-und-lieferung.html
+              - generic [ref=e588]:
+                - generic [ref=e589]:
+                  - generic [ref=e591]:
+                    - generic [ref=e592]: NEUHEIT
+                    - generic [ref=e594]:
+                      - button [ref=e596] [cursor=pointer]
+                      - button "Zur Wunschliste hinzufügen" [ref=e600] [cursor=pointer]
+                  - link [ref=e603] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/wmf-profi-stielpfannen-set-24-28-cm-3201115592.html
+                    - img "WMF Profi Stielpfannen-Set, 24+28 cm" [ref=e604]
+                - generic [ref=e605]:
+                  - link "WMF Profi Stielpfannen-Set, 24+28 cm" [ref=e606] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/wmf-profi-stielpfannen-set-24-28-cm-3201115592.html
+                  - generic [ref=e607]:
+                    - generic [ref=e608]: 79,99 €
+                    - generic [ref=e613]:
+                      - text: Inkl. 19% MwSt. |
+                      - generic [ref=e614]:
+                        - text: inkl.
+                        - link "Versandkosten" [ref=e615] [cursor=pointer]:
+                          - /url: https://www.wmf.com/de/de/rechtliches/versand-und-lieferung.html
+              - generic [ref=e618]:
+                - generic [ref=e619]:
+                  - generic [ref=e621]:
+                    - generic [ref=e622]: NEUHEIT
+                    - generic [ref=e624]:
+                      - button [ref=e626] [cursor=pointer]
+                      - button "Zur Wunschliste hinzufügen" [ref=e630] [cursor=pointer]
+                  - link [ref=e633] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/profi-resist-stielpfannen-set-24-und-28-cm-3201114896.html
+                    - img "Profi Resist Stielpfannen-Set, 24 und 28 cm" [ref=e634]
+                - generic [ref=e635]:
+                  - link "Profi Resist Stielpfannen-Set, 24 und 28 cm" [ref=e636] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/profi-resist-stielpfannen-set-24-und-28-cm-3201114896.html
+                  - generic [ref=e637]:
+                    - generic [ref=e638]: 149,99 €
+                    - generic [ref=e643]:
+                      - text: Inkl. 19% MwSt. |
+                      - generic [ref=e644]:
+                        - text: inkl.
+                        - link "Versandkosten" [ref=e645] [cursor=pointer]:
+                          - /url: https://www.wmf.com/de/de/rechtliches/versand-und-lieferung.html
+              - generic [ref=e648]:
+                - generic [ref=e649]:
+                  - generic [ref=e651]:
+                    - generic [ref=e652]: NEUHEIT
+                    - generic [ref=e654]:
+                      - button [ref=e656] [cursor=pointer]
+                      - button "Zur Wunschliste hinzufügen" [ref=e660] [cursor=pointer]
+                  - link [ref=e663] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/profi-resist-stielpfanne-20-cm-3201114895.html
+                    - img "Profi Resist Stielpfanne, 20 cm" [ref=e664]
+                - generic [ref=e665]:
+                  - link "Profi Resist Stielpfanne, 20 cm" [ref=e666] [cursor=pointer]:
+                    - /url: https://www.wmf.com/de/de/profi-resist-stielpfanne-20-cm-3201114895.html
+                  - generic [ref=e667]:
+                    - generic [ref=e668]: 64,99 €
+                    - generic [ref=e673]:
+                      - text: Inkl. 19% MwSt. |
+                      - generic [ref=e674]:
+                        - text: inkl.
+                        - link "Versandkosten" [ref=e675] [cursor=pointer]:
+                          - /url: https://www.wmf.com/de/de/rechtliches/versand-und-lieferung.html
+            - button "button-right" [ref=e676] [cursor=pointer]:
+              - img "button-right" [ref=e677]
+          - link "ALLE NEUEN PRODUKTE" [ref=e682] [cursor=pointer]:
+            - /url: https://www.wmf.com/de/de/inspirationen/neuheiten.html
+        - generic [ref=e685]:
+          - link [ref=e691] [cursor=pointer]:
+            - /url: https://www.wmf.com/de/de/produkte/wmf-exklusiv.html
+          - generic [ref=e698]:
+            - generic [ref=e699]:
+              - heading "WMF EXKLUSIV - EINZIGARTIGE HIGHLIGHTS" [level=2] [ref=e700]
+              - paragraph [ref=e701]: Innovationen und Designs, die Sie exklusiv bei WMF Online und in den WMF Filialen finden.
+            - link "JETZT KOLLEKTION ENTDECKEN" [ref=e704] [cursor=pointer]:
+              - /url: https://www.wmf.com/de/de/produkte/wmf-exklusiv.html
+        - heading "ENTDECKEN SIE UNSERE DIGITALEN PRODUKTBERATER" [level=2] [ref=e707]
+        - generic [ref=e716]:
+          - generic [ref=e717]:
+            - link "PRODUKTBERATER TÖPFE JETZT ENTDECKEN":
+              - /url: https://www.wmf.com/de/de/produkte/toepfe/topfberater.html
+              - generic:
+                - generic:
+                  - generic:
+                    - heading "PRODUKTBERATER TÖPFE" [level=2]
+                  - button "JETZT ENTDECKEN" [ref=e718] [cursor=pointer]
+          - generic [ref=e719]:
+            - link "PRODUKTBERATER BESTECK-SETS JETZT ENTDECKEN":
+              - /url: https://www.wmf.com/de/de/produkte/bestecke/besteckberater.html
+              - generic:
+                - generic:
+                  - generic:
+                    - heading "PRODUKTBERATER BESTECK-SETS" [level=2]
+                  - button "JETZT ENTDECKEN" [ref=e720] [cursor=pointer]
+          - link [ref=e722] [cursor=pointer]:
+            - /url: https://www.wmf.com/de/de/produkte/kaffeemaschinen/kaffeeberater.html
+            - generic [ref=e724]:
+              - heading "PRODUKTBERATER KAFFEE" [level=2] [ref=e726]
+              - button "JETZT ENTDECKEN" [ref=e728]
+        - generic [ref=e730]:
+          - generic [ref=e731]:
+            - heading "10 € WILLKOMMENSBONUS*" [level=2] [ref=e732]
+            - paragraph [ref=e733]: Sichern Sie sich exklusive Vorteile im MY WMF Club
+          - link "JETZT ENTDECKEN" [ref=e736] [cursor=pointer]:
+            - /url: https://www.wmf.com/de/de/my-wmf-club/my-wmf-kundenclub.html
+        - generic [ref=e740]:
+          - generic [ref=e741]:
+            - heading "MY WMF STORIES" [level=2] [ref=e742]
+            - paragraph [ref=e743]: Kulinarische Einblicke und praktische Tipps
+          - link "ZUM BLOG" [ref=e746] [cursor=pointer]:
+            - /url: /de/de/stories
+        - paragraph [ref=e763]: "*Für detaillierte Informationen zu Produkten, Angeboten und Kampagnen verweisen wir freundlich auf die jeweils entsprechend verlinkten Seiten, wo Sie alle relevanten Informationen auffinden können."
+    - contentinfo [ref=e764]:
+      - generic [ref=e765]:
+        - generic [ref=e769]:
+          - link [ref=e770] [cursor=pointer]:
+            - /url: https://wa.me/4916096252567/?text=Hey%20WMF%2C%20ich%20m%C3%B6chte%20mich%20zum%20WhatsApp-Newsletter%20anmelden%20und%2010%25%20sparen.
+          - generic [ref=e772]:
+            - text: "*Der Gutschein ist ab Erhalt 6 Wochen im WMF Onlineshop einlösbar. Kunden erhalten 10% Rabatt ohne Mindesteinkaufswert. Der Rabatt wird nach Eingabe des Gutscheincodes sofort abgezogen. Bei Umtausch wird der gezahlte Kaufpreis erstattet. Nicht mit anderen Rabatten und Aktionen (SALE, Black Week o.ä.) kombinierbar. Ausgeschlossen sind alle Plancha und Outdoorküchen, Espresso Pro sowie Set-Angebote/Bundles. Abgabe nur in haushaltsüblichen Mengen. Änderungen und Irrtümer vorbehalten. **Mit Klick auf den Button werden Sie zu WhatsApp weitergeleitet, um Ihre Anmeldung zu dem WMF-WhatsApp-Newsletter zu bestätigen. Eine Abmeldung ist jederzeit mit \"stop\" möglich. Weitere Informationen hierzu finden Sie in unseren"
+            - link "Datenschutzbestimmungen" [ref=e773] [cursor=pointer]:
+              - /url: https://www.wmf.com/de/de/rechtliches/datenschutzerklaerung.html
+        - generic [ref=e776]:
+          - generic [ref=e777]:
+            - heading "UNSERE SERVICES close-solid" [level=4] [ref=e779]:
+              - text: UNSERE SERVICES
+              - img "close-solid" [ref=e780]
+            - heading "HILFE & KONTAKT close-solid" [level=4] [ref=e783]:
+              - text: HILFE & KONTAKT
+              - img "close-solid" [ref=e784]
+            - heading "ÜBER UNS close-solid" [level=4] [ref=e787]:
+              - text: ÜBER UNS
+              - img "close-solid" [ref=e788]
+          - list [ref=e793]:
+            - listitem [ref=e794]:
+              - link "YouTube" [ref=e795] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UCTdKbaeS-xOZNlaaHMN4aOg
+            - listitem [ref=e801]:
+              - link "Instagram" [ref=e802] [cursor=pointer]:
+                - /url: https://www.instagram.com/wmf_dach/
+            - listitem [ref=e808]:
+              - link "Facebook" [ref=e809] [cursor=pointer]:
+                - /url: https://www.facebook.com/WMF/
+            - listitem [ref=e815]:
+              - link "Pinterest" [ref=e816] [cursor=pointer]:
+                - /url: https://www.pinterest.de/wmf_global/wmf-deutschland/
+            - listitem [ref=e822]:
+              - link "WhatsApp" [ref=e823] [cursor=pointer]:
+                - /url: https://wa.me/4916096252567/?text=Hey%20WMF%2C%20ich%20m%C3%B6chte%20mich%20zum%20WhatsApp-Newsletter%20anmelden%20und%2010%25%20sparen
+            - listitem [ref=e829]:
+              - link "TikTok" [ref=e830] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@wmf_dach
+          - generic [ref=e837]:
+            - generic [ref=e838]:
+              - img "wmf-logo" [ref=e840]
+              - list [ref=e842]:
+                - list [ref=e847]:
+                  - listitem [ref=e848]:
+                    - link "Datenschutz" [ref=e849] [cursor=pointer]:
+                      - /url: https://www.wmf.com/de/de/rechtliches/datenschutz.html
+                  - listitem [ref=e850]:
+                    - link "AGB" [ref=e851] [cursor=pointer]:
+                      - /url: https://www.wmf.com/de/de/rechtliches/agb.html
+                  - listitem [ref=e852]:
+                    - link "Impressum" [ref=e853] [cursor=pointer]:
+                      - /url: https://www.wmf.com/de/de/rechtliches/impressum.html
+              - generic [ref=e856]:
+                - generic [ref=e857]: Deutsch
+                - link "English" [ref=e858] [cursor=pointer]:
+                  - /url: https://www.wmf.com/de/de/stores/store/redirect/___store/wmf_de_en/___from_store/wmf_de_de/uenc/aHR0cHM6Ly93d3cud21mLmNvbS9kZS9lbi8_X19fc3RvcmU9d21mX2RlX2Vu/
+            - generic [ref=e859]: © 2026 WMF - All rights reserved
+    - generic [ref=e860] [cursor=pointer]
+    - button [ref=e867] [cursor=pointer]:
+      - img "help" [ref=e869]
+  - dialog "Datenschutz" [ref=e876]:
+    - generic [ref=e877]:
+      - generic [ref=e878]: Wenn Sie auf „Alle Cookies akzeptieren“ klicken, stimmen Sie der Speicherung von Cookies auf Ihrem Gerät zu, um die Website-Navigation zu verbessern, die Websitenutzung zu analysieren und unsere Marketingbemühungen zu unterstützen.
+      - generic [ref=e881]:
+        - button "Cookie-Einstellungen, Öffnet das Einstellungscenter-Dialogfeld" [ref=e882] [cursor=pointer]: Cookie-Einstellungen
+        - generic [ref=e883]:
+          - button "Alle ablehnen" [ref=e884] [cursor=pointer]
+          - button "Alle Cookies akzeptieren" [ref=e885] [cursor=pointer]

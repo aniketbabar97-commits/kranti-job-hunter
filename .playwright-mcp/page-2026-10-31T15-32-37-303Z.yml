@@ -1,0 +1,22 @@
+- generic [active] [ref=f7e1]:
+  - generic [ref=f7e2]:
+    - banner [ref=f7e3]:
+      - generic:
+        - link "Zum Hauptinhalt":
+          - /url: "#content"
+      - navigation "Header" [ref=f7e4]:
+        - generic [ref=f7e6]:
+          - link [ref=f7e9] [cursor=pointer]:
+            - /url: /
+            - img "Bechtle AG" [ref=f7e10]
+          - list [ref=f7e15]:
+            - listitem [ref=f7e16]:
+              - button "SPRACHE" [ref=f7e17] [cursor=pointer]
+            - listitem [ref=f7e19]:
+              - link "ACCOUNT" [ref=f7e21] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f7e22]:
+              - link "Mitarbeiter-Anmeldung" [ref=f7e24] [cursor=pointer]:
+                - /url: javascript:;
+    - main [ref=f7e27]
+  - generic: Ja Nein   Ja Nein Ja Nein   Ja Nein Ja Nein   Ja Nein Ja Nein

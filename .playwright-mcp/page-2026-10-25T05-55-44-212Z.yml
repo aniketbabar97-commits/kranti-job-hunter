@@ -1,0 +1,294 @@
+- generic [active] [ref=f17e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=f17e2] [cursor=pointer]
+      - link "Accessibility help" [ref=f17e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+  - generic [ref=f17e8]:
+    - search [ref=f17e9]:
+      - generic [ref=f17e11]:
+        - link "Go to Google Home" [ref=f17e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQPHoECAYQBA
+        - generic [ref=f17e22]:
+          - combobox "Search" [ref=f17e24]: Hahn+Kolb Karriere Initiativbewerbung Hahn+Kolb Karriere Initiativbewerbung
+          - generic [ref=f17e25]:
+            - button "Clear" [ref=f17e29] [cursor=pointer]
+            - generic [ref=f17e34]:
+              - button "Search by voice" [ref=f17e37] [cursor=pointer]
+              - button "Search by image" [ref=f17e42] [cursor=pointer]
+    - generic [ref=f17e45]:
+      - button "Settings" [ref=f17e47] [cursor=pointer]
+      - button "Share" [ref=f17e52] [cursor=pointer]
+      - generic [ref=f17e58]:
+        - button "Google apps" [ref=f17e60] [cursor=pointer]
+        - link "Sign in" [ref=f17e65] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3DHahn%252BKolb%2BKarriere%2BInitiativbewerbung&ec=futura_srp_og_si_72236_p
+  - generic [ref=f17e67]:
+    - navigation [ref=f17e73]:
+      - generic [ref=f17e79]:
+        - list [ref=f17e80]:
+          - listitem [ref=f17e81]:
+            - link "AI Mode" [ref=f17e84] [cursor=pointer]:
+              - /url: /search?q=Hahn%2BKolb+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&udm=50&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0gupoLklenT4cyr01c0hOeqQ4dCwRMJNYT9DDnFOkc4EOINv_r2AfiJ7Q3mTgaA5t1cZlFXrFcgepOJBC_K7dMggCxAXwRt0Ee6HT2YXTbh_Wmf3lw&vsint=&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQ2J8OegQIERAD
+          - listitem [ref=f17e88]:
+            - link "All" [disabled] [ref=f17e89]
+          - listitem [ref=f17e92]:
+            - link "Images" [ref=f17e93] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0gupoLklenT4cyr01c0hOeqQ4dCwRMJNYT9DDnFOkc4EOINv_r2AfiJ7Q3mTgaA5t1cZlFXrFcgepOJBC_K7dMggCxAXwRt0Ee6HT2YXTbh_Wmf3lw&q=Hahn%2BKolb+Karriere+Initiativbewerbung&sa=X&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQtKgLegQIGBAB
+          - listitem [ref=f17e96]:
+            - link "Shopping" [ref=f17e97] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&udm=28&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0gupoLklenT4cyr01c0hOeqQ4dCwRMJNYT9DDnFOkc4EOINv_r2AfiJ7Q3mTgaA5t1cZlFXrFcgepOJBC_K7dMggCxAXwRt0Ee6HT2YXTbh_Wmf3lw&q=Hahn%2BKolb+Karriere+Initiativbewerbung&ved=1t:220175&ictx=111
+          - listitem [ref=f17e100]:
+            - link "Videos" [ref=f17e101] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&udm=vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0gupoLklenT4cyr01c0hOeqQ4dCwRMJNYT9DDnFOkc4EOINv_r2AfiJ7Q3mTgaA5t1cZlFXrFcgepOJBC_K7dMggCxAXwRt0Ee6HT2YXTbh_Wmf3lw&q=Hahn%2BKolb+Karriere+Initiativbewerbung&sa=X&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQtKgLegQIFhAB
+          - listitem [ref=f17e104]:
+            - link "Short videos" [ref=f17e105] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&udm=short_vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0gupoLklenT4cyr01c0hOeqQ4dCwRMJNYT9DDnFOkc4EOINv_r2AfiJ7Q3mTgaA5t1cZlFXrFcgepOJBC_K7dMggCxAXwRt0Ee6HT2YXTbh_Wmf3lw&q=Hahn%2BKolb+Karriere+Initiativbewerbung&sa=X&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQs6gLegQIFBAB
+          - listitem [ref=f17e108]:
+            - link "News" [ref=f17e109] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&q=Hahn%2BKolb+Karriere+Initiativbewerbung&tbm=nws&source=lnms&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0gupoLklenT4cyr01c0hOeqQ4dCwRMJNYT9DDnFOkc4EOINv_r2AfiJ7Q3mTgaA5t1cZlFXrFcgepOJBC_K7dMggCxAXwRt0Ee6HT2YXTbh_Wmf3lw&sa=X&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQ0pQJegQIExAB
+          - listitem [ref=f17e112]:
+            - button [ref=f17e113] [cursor=pointer]:
+              - generic "More filters" [ref=f17e114]: More
+        - button "Tools" [ref=f17e121] [cursor=pointer]
+    - heading "Search Results" [level=1] [ref=f17e128]
+    - generic [ref=f17e133]:
+      - generic [ref=f17e152]:
+        - heading "Searching Thinking a little longer" [level=2] [ref=f17e156]:
+          - generic [ref=f17e157]:
+            - generic [ref=f17e158]: Searching
+            - generic [ref=f17e168]: Thinking a little longer
+        - progressbar "Generating" [ref=f17e171]
+      - main [ref=f17e222]:
+        - generic [ref=f17e226]:
+          - generic [ref=f17e229]:
+            - heading "Webergebnisse" [level=2] [ref=f17e230]
+            - generic [ref=f17e231]:
+              - generic [ref=f17e234]:
+                - link "Karriere | HAHN+KOLB Werkzeuge GmbH HAHN+KOLB https://www.hahn-kolb.de › karriere" [ref=f17e236] [cursor=pointer]:
+                  - /url: /goto?url=CAESggEB6zswFYsoinBwdDMN2GvN8iw42x2RrQGkxJUIYxlOtA-nLgZgcOWlS4pyhYU_Clhd1L0I6tnAb20tSrVH82w30Gtg0juxLABcfRcMrImpVIeFgBRpAMv3SBJRGDsbyhXeJ2xJC3ZLUX_l7yzZrt-AyI6eYlVJHk5ZszbJ-al9QPsk
+                  - heading "Karriere | HAHN+KOLB Werkzeuge GmbH" [level=3] [ref=f17e237]
+                  - generic [ref=f17e243]:
+                    - generic [ref=f17e244]: HAHN+KOLB
+                    - generic [ref=f17e246]: https://www.hahn-kolb.de › karriere
+                - generic [ref=f17e248]:
+                  - generic [ref=f17e249]: ·
+                  - link "Translate this page" [ref=f17e250] [cursor=pointer]:
+                    - /url: /goto?url=CAESzAEB6zswFVWv3EWBldjrZ60nv9Odd24NBoVOeHL-lu74DfoVo-6fs9ElQ76w3vUMELUOoDPqIdhhikZVaH2ibXoS86BjV4__u6GLT4uuVlLRm9Gg23LKrDhKX3WwM2MChB8vDWSwN9Wzsg2yTj-LKBhEt0WC32EYzFQCBlV6mgg3deRpWBjv55kyRVABkDcaXSfuzUqoJMDolDJ9-jqzfJGumLZozF3uF5BqJomdu3aSItB_HuoolEE_uqlA1dP4FKMk2HBV7hawssOZ2C4
+                - button "About this result" [ref=f17e255] [cursor=pointer]
+              - generic [ref=f17e261]:
+                - generic [ref=f17e262]:
+                  - emphasis [ref=f17e263]: Starten Sie Ihre Karriere bei HAHN+KOLB
+                  - text: . Wir suchen motivierte und kompetente Mitarbeitende die mit Freude unsere Kundschaft betreuen. Denn die ...
+                - link "Read more" [ref=f17e264] [cursor=pointer]:
+                  - /url: /goto?url=CAES3QEB6zswFbvCCBz6IzuyRKARnCRfjYUgldms7ghTCNQYiwygJhf7HthqKxbuYd_529LPzb4Fc_98hI969P77XZJ0X4agTUYBfrj83IhUub6ggiV7CEOz8eLn8LuWo21KlGHsFPY8yQ7j0TZJqDH8WzPKmlpoJ85hrvBDlEUjWuigWzcg2-ifDtB-JxH6DMRUB78egE3OaKB8Fxu1asU55snmmpTvFx83siDIau6INeJ804XtAkiHZbzaQzbksv23whRwWvZ8cZ8u9WDowcOj3OEUslVO1Do5v0hUpXUJFg
+          - generic [ref=f17e268]:
+            - generic [ref=f17e271]:
+              - link "Careers - HAHN+KOLB Werkzeuge GmbH - HAHN+KOLB Werkzeuge https://www.hahn-kolb.fr › Company" [ref=f17e273] [cursor=pointer]:
+                - /url: /goto?url=CAEShAEB6zswFXbO_dL1IzhZ0Pyzic6ygwh1ZNjH7ssKQy1-D-h6W2-iSRsdVtCtVHUDcuQhbroqq7dvKwKqEjoWCwxmlc8GZS973oFxsT8GFabUGlJl_9gd8p4lfMox7Xn_LydHZtBLGB9UMmvZUDkKuDC2Wcic57yWyU0bB7VeyKXLVBhnTfU
+                - heading "Careers - HAHN+KOLB Werkzeuge GmbH -" [level=3] [ref=f17e274]
+                - generic [ref=f17e280]:
+                  - generic [ref=f17e281]: HAHN+KOLB Werkzeuge
+                  - generic [ref=f17e283]: https://www.hahn-kolb.fr › Company
+              - button "About this result" [ref=f17e289] [cursor=pointer]
+            - generic [ref=f17e296]:
+              - text: HAHN+KOLB Werkzeuge GmbH, a system supplier of tools and machinery,
+              - emphasis [ref=f17e297]: is looking for motivated and competent employees
+              - text: to work in a variety of roles.
+            - generic [ref=f17e299]:
+              - text: "Missing: Initiativbewerbung ‎| Show results with:"
+              - link "Initiativbewerbung" [ref=f17e300] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&q=Hahn%2BKolb+Karriere+%22Initiativbewerbung%22&sa=X&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQ5t4CegQIMBAB
+          - generic [ref=f17e304]:
+            - generic [ref=f17e307]:
+              - link "Ausbildung | HAHN+KOLB Werkzeuge GmbH HAHN+KOLB https://www.hahn-kolb.de › karriere" [ref=f17e309] [cursor=pointer]:
+                - /url: /goto?url=CAESjwEB6zswFTYDuNq0DjlSV2471MvWEcq2SGpg3565kmgiOmm1TNYXIgb6iJm__9zqwPNNjjaedBIwHlhYKP00GX6YcJLfCMvct4n7Fw4-Fd5d84ZQ800lcDxNsiFzONuHVOXCHvIafLSL0B3Wr-c0XrUZF0PIHAr4o04HyBwYfxf5NNrn9xriZQduJot1Cwtdcg
+                - heading "Ausbildung | HAHN+KOLB Werkzeuge GmbH" [level=3] [ref=f17e310]
+                - generic [ref=f17e316]:
+                  - generic [ref=f17e317]: HAHN+KOLB
+                  - generic [ref=f17e319]: https://www.hahn-kolb.de › karriere
+              - generic [ref=f17e321]:
+                - generic [ref=f17e322]: ·
+                - link "Translate this page" [ref=f17e323] [cursor=pointer]:
+                  - /url: /goto?url=CAES2QEB6zswFap1aLxKTq4c5jkQiwIDMJq7HEQXiFFYNdSLcVUdZNJU-0X987Dzjx1uoG2Cn_fa-EMjKBbD-rvWJrUW6i7cvEXIP8--BZYfWFTatFpnh2cOk3RG0luy8E36mZeII6V09Ft8M98faHcNnCgjEERjP9mzjMk_SBsi_TX7XFk5rDBkG5VytlmXVi-bTgIIDpZCDIdUb2nwKZM6EQJx5u_e9AfPWgtYa-DbdoOBr6qXTx_d7tDMxly_abO_r-J-LAoFgk7aUvkPtwXxtwV4B3ElQ5M2b4Dx
+              - button "About this result" [ref=f17e328] [cursor=pointer]
+            - generic [ref=f17e334]:
+              - generic [ref=f17e335]:
+                - emphasis [ref=f17e336]: Bewirb dich jetzt für eine Ausbildung
+                - text: . Wir freuen uns über Deine Bewerbung. Aktuelle Ausbildungsplätze stehen in unserem Stellenportal:.
+              - link "Read more" [ref=f17e337] [cursor=pointer]:
+                - /url: /goto?url=CAESgQIB6zswFdvY0wLN7EweOdQNzeUO0sx09RRjFh5BviwPa9IPFHqEs4zpO6MiOzViLrRYdUVKGKY3Aj1Y-GgOeNanhrxd-7_VzJ4siJLIM4FmKCOyhA0LEGzusPmulNRnvV4gjlpD4Zxtourl-Vw_5lRLHV7PckuV7ii7NToWOUD5fcbr7LFP7obu3v_b22mBDyPKHG2WsuPWn2so2xbaoCqQ56djoMFBq9L5FpR-gI6AdX7aq6zQGa18x1JZ-vd0oRdcv7JAB4zxN3qvnNTLKfFVCrCfbIQ8K160gY1LKer_4zLuOZsCkENx73jSUgOcq-x2JvsyC6TUCdgVDnkjR5B_tA
+          - generic [ref=f17e341]:
+            - generic [ref=f17e344]:
+              - link "Studium | HAHN+KOLB Werkzeuge GmbH HAHN+KOLB https://www.hahn-kolb.de › karriere" [ref=f17e346] [cursor=pointer]:
+                - /url: /goto?url=CAESiQEB6zswFTtuDiKZlpOJ1a7Hm12_bNzTqR_kgDjNEs2GeMpTPWsNaJVcLWejo6WG_3uUvhC5X6W2gc9zYTM-1xQIKjI3VLpZVUoCfY8ksYKyOEwGX35j37Uqsx8o8fc-SYH8fTyRG4dJXCDRjgj9eM11UD5hJDwTNCJCtOhssc4TT25EZTtacClGKw
+                - heading "Studium | HAHN+KOLB Werkzeuge GmbH" [level=3] [ref=f17e347]
+                - generic [ref=f17e353]:
+                  - generic [ref=f17e354]: HAHN+KOLB
+                  - generic [ref=f17e356]: https://www.hahn-kolb.de › karriere
+              - generic [ref=f17e358]:
+                - generic [ref=f17e359]: ·
+                - link "Translate this page" [ref=f17e360] [cursor=pointer]:
+                  - /url: /goto?url=CAES0wEB6zswFQnEhupTWR_9W_4WJLNgau547AfxOFQxx-v2Kip6e6X6CugDCdpdX4tnMOFVqxZjW3gw4PKuGKT1uVfzh3EySn9RItE9Nw1B4CrYraQMJ0sdk-x22LVrUj_VX7fTAlmkUWWCRrPbTMZ2LvAvd2zsM3iit7LopOrCCk9dchWqYs07ilN-BLJg3CqQdZAmb3J_N3AjQ5z_wEy0mHQkpmtgmje2f1oTDAU6ThqzyMftot9_0lpC_WtIGD3viKedze7zFbqE2bc_wJtGs9bk-zB-
+              - button "About this result" [ref=f17e365] [cursor=pointer]
+            - generic [ref=f17e370]: Wir bieten aktuelle Studienplätze an und ermöglichen Ihnen damit beste Zukunftschancen. Bewerben Sie sich jetzt über unser Stellenportal.
+          - generic [ref=f17e375]:
+            - generic [ref=f17e378]:
+              - link "Außendienstmitarbeiter Werkzeuge (m/w/d) Stellendetails Würth IT GmbH https://career.witglobal.net › job" [ref=f17e380] [cursor=pointer]:
+                - /url: /goto?url=CAESoQEB6zswFfSedowa7AubKIAsUKGmDQZM5BhLG5w-H_g6NTRj42e7p_pZubph-PH3iGhGREYaiA_tzCEgOHD9MpAB69ZvA-eygE-RZLRGqBL7pGtgospC4D4IkBNmULzic0GHchM4qbilwjwb-6GSusRMUB7E1rKBg72PcO8TY1XcsJyUXeXTzW1pJbbhssJPi07QtC_Trl4NxWijW9j_hJnKsQ
+                - heading "Außendienstmitarbeiter Werkzeuge (m/w/d) Stellendetails" [level=3] [ref=f17e381]
+                - generic [ref=f17e387]:
+                  - generic [ref=f17e388]: Würth IT GmbH
+                  - generic [ref=f17e390]: https://career.witglobal.net › job
+              - generic [ref=f17e392]:
+                - generic [ref=f17e393]: ·
+                - link "Translate this page" [ref=f17e394] [cursor=pointer]:
+                  - /url: /goto?url=CAES8wEB6zswFaui_kkYG37CdxRRr-QG4p1jKQFadDEEhyvIBHdqciYnXvkTsmXelWgG78Hg7nhwkc-f-ow4VnkfcpOrYa2h3a5d5Q6k4uelHOGJv9I4OyfTCH5dYitosIqnTG_5Wwfv-XeNFsaRUfNDl6Yupd7QWKr_UJn-f_pDtg78bE2InNrBQqzZ2xa2tuTtrznGY7Z2EAbhsPsDoGVZg93xXhbIehbm42h2cagEcbS0f-JzUDSppj1eB9UomxDcstJwqCBSY1TUkRc7_Gb4ct2-Jk6zwj5d8sBZ7fRFlmFuC1pXClgPEQlal3YmSbHJedWc5Vc
+              - button "About this result" [ref=f17e399] [cursor=pointer]
+            - generic [ref=f17e405]:
+              - generic [ref=f17e406]:
+                - text: Wenn Ihr Wohnort idealerweise bei Sankt Blasien oder Titisee-Neustadt liegt, freuen wir uns auf Ihre
+                - emphasis [ref=f17e407]: Bewerbung
+                - text: . Jetzt bewerben.
+              - link "Read more" [ref=f17e408] [cursor=pointer]:
+                - /url: /goto?url=CAES-AEB6zswFVHaxL2RzfrWHLbs5KdZAkIU4vAYjAWx3fwbZzw-Iv21sD8ro8A6CDuK2T91AvscDbspIaWLkNFNLIMKIQhCutl8KmOCObA1VkuDTvhWSPQ8LMpCBmmxuqskPJUyh3V6bEeIldhtSe7FfYhSpuy2CKEt_BON-TEi6_QdgtHvN84qtOFQrpjeIq_4IZtImqDAHGqTWBC7V-hnsICf5PDKjXqV8YhHbZt71xfxFCHM01DQx5mxGuo8NaCrM1DHXyfpNriMsaL4JINs8fmyg4emr0WMCwB_Wetj13rkwpghYZ2lJ0R2WYPqawRctTLJz7fhT16prA
+          - generic [ref=f17e412]:
+            - generic [ref=f17e415]:
+              - link "Außendienstmitarbeiter Werkzeuge (m/w/d) www.stepstone.de https://www.stepstone.de › stellenan..." [ref=f17e417] [cursor=pointer]:
+                - /url: /goto?url=CAESyAEB6zswFUK_0xIc7IpJVn12ZSkJXDxB03u1DShrU54i88hgGziNdCwvsjWAn03EuOr27S6lUk_cg-UYNP_nhAr9qArnrGIGaXIFn-WznUcEh63EngupTkaRxuMmHozZ9lqn2bNcYnyUA8tCH-FukB6fOEdWKbwgGwUgfSPfCwCMcw3n6JxpYIGraHrwZn-jziZQWUMTFfkbYpefTG0yvdL-HSvNd1q6u1o-bkk9h8IDf7oP4hXUJ1szqAKS4rOktmTSEK7pLiAUrQ
+                - heading "Außendienstmitarbeiter Werkzeuge (m/w/d)" [level=3] [ref=f17e418]
+                - generic [ref=f17e424]:
+                  - generic [ref=f17e425]: www.stepstone.de
+                  - generic [ref=f17e427]: https://www.stepstone.de › stellenan...
+              - generic [ref=f17e429]:
+                - generic [ref=f17e430]: ·
+                - link "Translate this page" [ref=f17e431] [cursor=pointer]:
+                  - /url: /goto?url=CAESkQIB6zswFQAxjTU0ZZLI6u6Bg1YuNGihZouOQPztaSxhGbDRTWIyl42bfF6KMbVKAcqmgZtM7ojEe9Wy56YTgmzNK3hh0fJN7ReGWqPMtMa49uz5NMMfTQ0qmo4rMXIdvTaNmJXdlehUcmHPgizyYChjoFy7OR6M2SaoEr6vRzVNLW5NcyrnHnmFND9Ye0uexMqSQlLP5NP_b_9WkLWOREqhfq2xP9OUoL8q4h48Yk4hBa9rWTbgpoWOseCyTZzpUZyD5sFxxyM0iHHUVmRqrKdWQ8zaFsOfJkLTq_rFQrK3kzVA3uPjZNaIi-8d6TLXsliXeltuRiPJVvTtAwDfROtVz2S3fGLDfaM9HYzFNQ7Lrbc
+              - button "About this result" [ref=f17e436] [cursor=pointer]
+            - generic [ref=f17e443]:
+              - emphasis [ref=f17e444]: Aktuelles Stellenangebot als Außendienstmitarbeiter Werkzeuge (m/w/d
+              - text: ) in Ludwigsburg bei der Firma HAHN+KOLB Werkzeuge GmbH.
+          - generic [ref=f17e448]:
+            - generic [ref=f17e451]:
+              - link "Außendienstmitarbeiter Werkzeuge (m/w/d) StudySmarter https://talents.studysmarter.de › auss..." [ref=f17e453] [cursor=pointer]:
+                - /url: /goto?url=CAESrgEB6zswFYC1TxKs1S4Z-gzjfgWEi_lcYhIuJ0VulPwtljRgzyPREoNvB4U6WVxXtFvZWo2RibJFBwq9e18SzRtxj6_GABfdUZdoJJ9FmFNlBdJYmsqjWSQocvnrnjZPcmqh6laAhpAcygVwjwXh-kTI6GvL551XhXctUhUFGEDfySDonSMvTWBoAoT3UytNBZUVrbdT-wMCYk_FXmesmRAREqF-glV2RPjZOW9dzts
+                - heading "Außendienstmitarbeiter Werkzeuge (m/w/d)" [level=3] [ref=f17e454]
+                - generic [ref=f17e460]:
+                  - generic [ref=f17e461]: StudySmarter
+                  - generic [ref=f17e463]: https://talents.studysmarter.de › auss...
+              - generic [ref=f17e465]:
+                - generic [ref=f17e466]: ·
+                - link "Translate this page" [ref=f17e467] [cursor=pointer]:
+                  - /url: /goto?url=CAES-AEB6zswFZl6LWM7zOy11uL-Xa3_qwGZraJIqrRDGSDcXTGCGVqjaZ-IIZPk9B5QrGUaD6ocaC5LW1cJJyUGOSJiP2gxSlxfPas0koyQxaAe_P3ffUX7UxeNhfXEyB1LMDyP0EICCfRYeyObL-z5WubyUY923-SmN2kASkZ-Ck-fD3FHaQNyQuTUjtTA0pNvE5xqcQpA6tL89NE5XMZplAp73oqkomhMCEglci5QpOpqYjQg-tjFcPVbUg5JwvGHRAoVG6JMDy87u9m71Ia0MIwPx0MUFeBezzqx3q2sgpfZbFLHi7SA0naoF4MIqCpdpjJQAAGyl86cDQ
+              - button "About this result" [ref=f17e472] [cursor=pointer]
+            - generic [ref=f17e479]:
+              - emphasis [ref=f17e480]: Starte durch als Außendienstmitarbeiter Werkzeuge (m/w/d
+              - text: ) bei HAHN+KOLB Werkzeuge GmbH Jetzt einfach bewerben auf Europas größter Gen-Z Job-Plattform!
+          - generic [ref=f17e484]:
+            - generic [ref=f17e487]:
+              - link "Offene Stellen bei HAHN+KOLB Werkzeuge GmbH XING https://www.xing.com › jobs" [ref=f17e489] [cursor=pointer]:
+                - /url: /goto?url=CAEScQHrOzAVIvGkpaKPKyzdNi0IxRBD3NpH_R7IJ3ArBvqwcih4heTGKGcgnFrxZoTAVp3mQ2-4Qathj2FwGTvATNNqUMZTlTfEtXviT2mQoCjv_I5yZe3vFXlX653Oigczd0newKCfFxJTIxuFiDuIEx-R
+                - heading "Offene Stellen bei HAHN+KOLB Werkzeuge GmbH" [level=3] [ref=f17e490]
+                - generic [ref=f17e496]:
+                  - generic [ref=f17e497]: XING
+                  - generic [ref=f17e499]: https://www.xing.com › jobs
+              - generic [ref=f17e501]:
+                - generic [ref=f17e502]: ·
+                - link "Translate this page" [ref=f17e503] [cursor=pointer]:
+                  - /url: /goto?url=CAESugEB6zswFeO3rC5Yf5oTvwDOxw_SB768Oo9Qe5QzUbqyzWEnznnYL1MVbpRrK580kqO5b5wqQ_gTEuVp3u_tH7khFYgDPio2B30Bk715kdvKEUNdpE0sXPqe7JSOm62A0K5RSZRho5zAATOSSbDxraS9giWbsi90Iu9DBpB8Urz_VlKr3nyL5TKFObOmT9KiR-BEocZvyO0a-1u0_Btqu8TLU7dH5jDjDPvqgev6WyE7gsEO1MFQVNTXwRQ
+              - button "About this result" [ref=f17e508] [cursor=pointer]
+            - generic [ref=f17e515]:
+              - text: Auf Job-Suche? Hier siehst Du aktuelle Stellenangebote von
+              - emphasis [ref=f17e516]: HAHN
+              - text: +
+              - emphasis [ref=f17e517]: KOLB
+              - text: Werkzeuge GmbH. Informier Dich auch über Vorteile für Mitarbeitende und bewirb Dich ...
+            - generic [ref=f17e519]:
+              - text: "Missing: Initiativbewerbung ‎| Show results with:"
+              - link "Initiativbewerbung" [ref=f17e520] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&q=Hahn%2BKolb+Karriere+%22Initiativbewerbung%22&sa=X&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQ5t4CegQINRAB
+          - generic [ref=f17e524]:
+            - generic [ref=f17e527]:
+              - link "Beruf und Karriere bei HAHN+KOLB Werkzeuge GmbH Indeed Deutschland https://de.indeed.com › cmp › Ha..." [ref=f17e529] [cursor=pointer]:
+                - /url: /goto?url=CAESbQHrOzAVGvzbv2cy-CSruRiOt7xJcSMTFlrCwGxaK8gLefbNg3q3Sq038ACJvrD2H8qtvfzcn3ZHvS4bWu4ItYt5zEBmmU9Nw_Z7odZw3Kj9n5ntWy5kBuCgPptv8tUXR-i4naSHwaQf5_sIQ1Y
+                - heading "Beruf und Karriere bei HAHN+KOLB Werkzeuge GmbH" [level=3] [ref=f17e530]
+                - generic [ref=f17e536]:
+                  - generic [ref=f17e537]: Indeed Deutschland
+                  - generic [ref=f17e539]: https://de.indeed.com › cmp › Ha...
+              - generic [ref=f17e541]:
+                - generic [ref=f17e542]: ·
+                - link "Translate this page" [ref=f17e543] [cursor=pointer]:
+                  - /url: /goto?url=CAESuAEB6zswFVjfMMeFymd2L9HyEkYtS-fDpshg3q4NRNTVk7f3EIe5ChVpSfnWCA73GNyory_IsZ14ESqiBuUzrp_zyEzQY7pk8H7MWWYBSPPTn_9BydSPSzRlTq9jnBcBDltL2iVQ0c8nuoal20_4SffZ36ekJFbBLJWf5V64Cl09qXTOBVjnWtpNtYNk8zOpG3TrN43dA0Wu2z2YTVyn9lo-nBWrIm35TaTAxxXOXYWPk0o-KMbKJmmr
+              - button "About this result" [ref=f17e548] [cursor=pointer]
+            - generic [ref=f17e555]:
+              - text: Erfahren Sie von denjenigen, die es am besten wissen, was bei
+              - emphasis [ref=f17e556]: HAHN
+              - text: +
+              - emphasis [ref=f17e557]: KOLB
+              - text: Werkzeuge GmbH gut funktioniert. Erhalten Sie Insider-Einblicke zu
+              - emphasis [ref=f17e558]: Jobs
+              - text: ", ..."
+            - generic [ref=f17e560]:
+              - text: "Missing: Initiativbewerbung ‎| Show results with:"
+              - link "Initiativbewerbung" [ref=f17e561] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&q=Hahn%2BKolb+Karriere+%22Initiativbewerbung%22&sa=X&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQ5t4CegQIMhAB
+        - generic [ref=f17e563]:
+          - generic [ref=f17e568]:
+            - heading "People also search for" [level=2] [ref=f17e570]
+            - generic [ref=f17e572]:
+              - generic [ref=f17e573]:
+                - link "HAHN und KOLB Außendienst" [ref=f17e577] [cursor=pointer]:
+                  - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&q=HAHN+und+KOLB+Au%C3%9Fendienst&sa=X&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQ1QJ6BAg-EAE
+                - link "HAHN und KOLB kununu" [ref=f17e591] [cursor=pointer]:
+                  - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&q=HAHN+und+KOLB+kununu&sa=X&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQ1QJ6BAhDEAE
+                - link "HAHN und KOLB Mitarbeiter" [ref=f17e605] [cursor=pointer]:
+                  - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&q=HAHN+und+KOLB+Mitarbeiter&sa=X&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQ1QJ6BAhEEAE
+                - link "HAHN und KOLB Ausbildung" [ref=f17e619] [cursor=pointer]:
+                  - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&q=HAHN+und+KOLB+Ausbildung&sa=X&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQ1QJ6BAg9EAE
+              - generic [ref=f17e630]:
+                - link "HAHN und KOLB Standorte" [ref=f17e634] [cursor=pointer]:
+                  - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&q=HAHN+und+KOLB+Standorte&sa=X&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQ1QJ6BAhBEAE
+                - link "Hoffmann Group Karriere" [ref=f17e648] [cursor=pointer]:
+                  - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&q=Hoffmann+Group+Karriere&sa=X&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQ1QJ6BAhCEAE
+                - link "HAHN und KOLB Würth" [ref=f17e662] [cursor=pointer]:
+                  - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&q=HAHN+und+KOLB+W%C3%BCrth&sa=X&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQ1QJ6BAhAEAE
+                - link "Hahn und kolb impressum" [ref=f17e676] [cursor=pointer]:
+                  - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&q=Hahn+und+kolb+impressum&sa=X&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQ1QJ6BAg_EAE
+          - navigation [ref=f17e687]:
+            - heading "Page navigation" [level=1] [ref=f17e688]
+            - text: "1"
+            - link "Page 2" [ref=f17e691] [cursor=pointer]:
+              - /url: /search?q=Hahn%2BKolb+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&ei=35ndatfiAYyYseMPoOSCwAY&start=10&sa=N&sstk=AS6-VmIaD9Q_7YrnXqtCT_6l_apVIQE2_84x8EaCwlpMueTx1flQGUKPeHjouI-GnyOtHYsPOA-hyafaA4-mDoAraPnEFiqXxspkbg&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQ8tMDegQINxAE
+              - text: "2"
+            - link "Page 3" [ref=f17e693] [cursor=pointer]:
+              - /url: /search?q=Hahn%2BKolb+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&ei=35ndatfiAYyYseMPoOSCwAY&start=20&sa=N&sstk=AS6-VmIaD9Q_7YrnXqtCT_6l_apVIQE2_84x8EaCwlpMueTx1flQGUKPeHjouI-GnyOtHYsPOA-hyafaA4-mDoAraPnEFiqXxspkbg&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQ8tMDegQINxAG
+              - text: "3"
+            - link "Page 4" [ref=f17e695] [cursor=pointer]:
+              - /url: /search?q=Hahn%2BKolb+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&ei=35ndatfiAYyYseMPoOSCwAY&start=30&sa=N&sstk=AS6-VmIaD9Q_7YrnXqtCT_6l_apVIQE2_84x8EaCwlpMueTx1flQGUKPeHjouI-GnyOtHYsPOA-hyafaA4-mDoAraPnEFiqXxspkbg&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQ8tMDegQINxAI
+              - text: "4"
+            - heading [level=2] [ref=f17e697]:
+              - link "Next" [ref=f17e698] [cursor=pointer]:
+                - /url: /search?q=Hahn%2BKolb+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntiHEKEfwNR-NC0AJkwdPUj7fDLXQ:1792907743037&ei=35ndatfiAYyYseMPoOSCwAY&start=10&sa=N&sstk=AS6-VmIaD9Q_7YrnXqtCT_6l_apVIQE2_84x8EaCwlpMueTx1flQGUKPeHjouI-GnyOtHYsPOA-hyafaA4-mDoAraPnEFiqXxspkbg&ved=2ahUKEwiXzo3pvdSXAxUMTGwGHSCyAGgQ8NMDegQINxAK
+        - navigation
+    - contentinfo [ref=f17e701]:
+      - heading "Footer links" [level=1] [ref=f17e702]
+      - generic [ref=f17e706]:
+        - generic [ref=f17e708]:
+          - text: India
+          - generic [ref=f17e710]:
+            - button "Konappana Agrahara, Karnataka - From your IP address" [ref=f17e712] [cursor=pointer]:
+              - generic [ref=f17e713]: Konappana Agrahara, Karnataka
+              - generic [ref=f17e715]:
+                - text: "-"
+                - generic [ref=f17e716]: From your IP address
+            - text: "-"
+            - button "Update location" [ref=f17e718] [cursor=pointer]
+        - generic [ref=f17e721]:
+          - link "Help" [ref=f17e722] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1
+          - link "Send feedback" [ref=f17e723] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy" [ref=f17e724] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+          - link "Terms" [ref=f17e725] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en-IN&fg=1

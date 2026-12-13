@@ -1,0 +1,384 @@
+- generic [ref=f25e1]:
+  - generic [ref=f25e2]:
+    - banner [ref=f25e3]:
+      - generic [ref=f25e4]:
+        - generic:
+          - button "Zum Inhaltsbereich springen" [ref=f25e5]: Inhaltsbereich
+          - button "Zum Suchfeld springen" [ref=f25e6]: Suche
+          - button "Zur Fußzeile springen" [ref=f25e7]: Fußzeile
+        - link [ref=f25e9] [cursor=pointer]:
+          - /url: /
+          - img "dotSource - deine Digitalagentur" [ref=f25e10]
+        - search [ref=f25e12]:
+          - button "Suche öffnen" [ref=f25e14]
+        - button "Navigation öffnen" [ref=f25e16] [cursor=pointer]
+    - navigation "Service" [ref=f25e17]:
+      - link "Kontakt" [ref=f25e18] [cursor=pointer]:
+        - /url: /kontakt/
+      - link "Newsletter abonnieren" [ref=f25e19] [cursor=pointer]:
+        - /url: /newsletter-abonnieren/
+      - link "zum Seitenanfang" [ref=f25e373] [cursor=pointer]:
+        - /url: "#top"
+    - main "Inhaltsbereich" [ref=f25e21]:
+      - img "background-image" [ref=f25e24]
+      - generic [ref=f25e25]:
+        - region [ref=f25e28]:
+          - list [ref=f25e29]:
+            - listitem [ref=f25e30]:
+              - link "Initiativbewerbung" [ref=f25e31] [cursor=pointer]:
+                - /url: "#c13926"
+        - navigation [ref=f25e33]:
+          - generic [ref=f25e34]:
+            - paragraph [ref=f25e35]: "You are here:"
+            - list [ref=f25e36]:
+              - listitem [ref=f25e37]:
+                - link "Startseite" [ref=f25e38] [cursor=pointer]:
+                  - /url: /
+              - listitem [ref=f25e39]:
+                - link "Karriere" [ref=f25e40] [cursor=pointer]:
+                  - /url: /karriere/
+              - listitem [ref=f25e41]:
+                - generic [ref=f25e42]: Initiativbewerbung
+        - generic [ref=f25e43]:
+          - generic [ref=f25e48]:
+            - generic [ref=f25e49]:
+              - heading "Initiativbewerbung" [level=1] [ref=f25e50]
+              - paragraph [ref=f25e52]: Sympathische Menschen. Gute Ideen.
+            - table [ref=f25e54]:
+              - rowgroup [ref=f25e55]:
+                - row [ref=f25e56]:
+                  - cell [ref=f25e57]:
+                    - link "Jetzt bewerben" [ref=f25e58] [cursor=pointer]:
+                      - /url: "#c13926"
+          - generic [ref=f25e62]:
+            - generic [ref=f25e66]:
+              - heading "DAS ERWARTET DICH:" [level=2] [ref=f25e67]
+              - list [ref=f25e68]:
+                - listitem [ref=f25e69]:
+                  - strong [ref=f25e70]: "Spannende Digitalprojekte:"
+                  - text: für namhafte Marken und Unternehmen
+                - listitem [ref=f25e71]:
+                  - strong [ref=f25e72]: "Modern Tech Stack:"
+                  - text: Arbeiten mit aktuellen Tools, Frameworks und Plattformen
+                - listitem [ref=f25e73]:
+                  - strong [ref=f25e74]: "Agiles Umfeld:"
+                  - text: mit flachen Hierarchien, Scrum-Teams und echtem Gestaltungsspielraum
+                - listitem [ref=f25e75]:
+                  - strong [ref=f25e76]: "Wertschätzung & Teamspirit:"
+                  - text: offener Austausch, ehrliches Feedback und gemeinsame Erfolge
+                - listitem [ref=f25e77]:
+                  - strong [ref=f25e78]: "Interdisziplinäre Teams:"
+                  - text: Zusammenarbeit zwischen Dev, UX, Marketing & Strategie
+            - generic [ref=f25e82]:
+              - heading "DAS BRINGST DU MIT:" [level=2] [ref=f25e83]
+              - list [ref=f25e84]:
+                - listitem [ref=f25e85]:
+                  - strong [ref=f25e86]: "Digital Mindset:"
+                  - text: neugierig, technikaffin und offen für neue Entwicklungen
+                - listitem [ref=f25e87]:
+                  - strong [ref=f25e88]: "Teamplayer-Mentalität:"
+                  - text: Austausch, Feedback und gemeinsames Vorankommen sind für Dich selbstverständlich
+                - listitem [ref=f25e89]:
+                  - strong [ref=f25e90]: "Lernbereitschaft:"
+                  - text: Du willst wachsen, Dich weiterentwickeln und Neues ausprobieren
+                - listitem [ref=f25e91]:
+                  - strong [ref=f25e92]: "Fachliche Stärken:"
+                  - text: z. B. in Development, UX/UI Design, Marketing, Kommunikation oder Projektmanagement
+                - listitem [ref=f25e93]:
+                  - strong [ref=f25e94]: "Innovationsgeist:"
+                  - text: Du bringst Ideen ein, erkennst Potenziale und scheust Dich nicht vor Veränderung
+          - generic [ref=f25e97]:
+            - link:
+              - /url: "#c89706"
+            - heading "Jobs @dotSource" [level=2] [ref=f25e98]
+            - paragraph [ref=f25e99]: Werde Teil des dotSource-Teams und entwickle digitale Lösungen für namhafte Kunden!
+            - paragraph [ref=f25e100]:
+              - text: Unsere Hipster, Hacker & Hustler zeigen Dir
+              - link "hier" [ref=f25e101] [cursor=pointer]:
+                - /url: /hipster-hacker-hustler/
+              - text: ", was Dich bei uns erwartet!"
+          - generic [ref=f25e104]:
+            - heading "Initiativbewerbung" [level=2] [ref=f25e106]
+            - generic [ref=f25e107]:
+              - paragraph [ref=f25e114]: Wir freuen uns auf Deine Bewerbung!
+              - generic [ref=f25e117]:
+                - generic [ref=f25e118]: Anrede *
+                - generic [ref=f25e119]:
+                  - generic [ref=f25e120]: Frau
+                  - combobox "Anrede *" [ref=f25e121]:
+                    - option "bitte wählen"
+                    - option "Herr"
+                    - option "Frau" [selected]
+                    - option "Divers"
+                    - option "Keine Angabe"
+              - generic [ref=f25e122]:
+                - generic [ref=f25e124]:
+                  - generic [ref=f25e125]: Vorname *
+                  - textbox "Vorname *" [ref=f25e127]: Kranti
+                - generic [ref=f25e129]:
+                  - generic [ref=f25e130]: Nachname *
+                  - textbox "Nachname *" [ref=f25e132]: Chavan
+              - generic [ref=f25e133]:
+                - generic [ref=f25e135]:
+                  - generic [ref=f25e136]: E-Mail *
+                  - textbox "E-Mail *" [ref=f25e138]: krantichavan198@gmail.com
+                - generic [ref=f25e140]:
+                  - generic [ref=f25e141]: Telefon *
+                  - textbox "Telefon *" [ref=f25e143]: "+4915750174177"
+              - generic [ref=f25e146]:
+                - generic [ref=f25e147]: Wunschstandort *
+                - generic [ref=f25e148]:
+                  - generic [ref=f25e149]: Berlin
+                  - combobox "Wunschstandort *" [ref=f25e150]:
+                    - option "bitte wählen"
+                    - option "Jena"
+                    - option "Dresden"
+                    - option "Leipzig"
+                    - option "Berlin" [selected]
+              - generic [ref=f25e151]:
+                - generic [ref=f25e153]:
+                  - text: LinkedIn/Xing
+                  - textbox "LinkedIn/Xing" [ref=f25e155]: https://www.linkedin.com/in/kranti-chavan-84a155191
+                - generic [ref=f25e157]:
+                  - text: GitHub
+                  - textbox "GitHub" [ref=f25e159]
+              - paragraph [ref=f25e163]: Wie bist Du auf unsere Stellen aufmerksam geworden?
+              - generic [ref=f25e166]:
+                - text: Kanal
+                - generic [ref=f25e167]:
+                  - generic [ref=f25e168]: LinkedIn
+                  - combobox "Kanal" [ref=f25e169]:
+                    - option "bitte wählen"
+                    - option "dotSource Website"
+                    - option "Jobbörse der Arbeitsagentur"
+                    - option "Xing"
+                    - option "LinkedIn" [selected]
+                    - option "Stepstone"
+                    - option "Indeed"
+                    - option "Mitarbeiterempfehlung"
+                    - option "Google Jobs"
+                    - option "Messe/Veranstaltung"
+                    - option "Universität/Hochschule"
+                    - option "Google/Social Media Anzeige"
+                    - option "Sonstige"
+              - paragraph [ref=f25e173]: Bitte lade hier Deine Bewerbungsunterlagen als PDF hoch.
+              - paragraph [ref=f25e177]: "* Lebenslauf / Komplette Bewerbungsunterlagen"
+              - generic [ref=f25e180]:
+                - generic [ref=f25e181]: "*"
+                - button "*" [active] [ref=f25e182]
+              - paragraph [ref=f25e186]: Anschreiben
+              - textbox [aria-hidden] [ref=f25e187]
+              - button [ref=f25e190]
+              - paragraph [ref=f25e194]: Weitere Dokumente
+              - generic [ref=f25e195]:
+                - button [ref=f25e197]
+                - button [ref=f25e199]
+              - generic [ref=f25e200]:
+                - button [ref=f25e202]
+                - button [ref=f25e204]
+              - generic [ref=f25e205]:
+                - checkbox [ref=f25e207]
+                - paragraph [ref=f25e213]:
+                  - text: "* Ich habe die"
+                  - link "Information zur Datenverarbeitung im Bewerbungsverfahren" [ref=f25e214] [cursor=pointer]:
+                    - /url: /karriere/datenschutz-jobs/
+                  - text: zur Kenntnis genommen.
+              - navigation [ref=f25e216]:
+                - toolbar [ref=f25e217]:
+                  - group [ref=f25e218]:
+                    - button "Absenden" [ref=f25e220] [cursor=pointer]
+          - link:
+            - /url: "#c90136"
+          - generic [ref=f25e223]:
+            - heading "Von der Bewerbung zum Traumjob – so einfach geht’s!" [level=2] [ref=f25e224]
+            - paragraph [ref=f25e225]: Erfahre, wie Du in wenigen Schritten Teil von dotSource wirst und mit Deinen Skills so richtig durchstartest!
+            - paragraph [ref=f25e226]:
+              - link "Hier erfährst Du mehr" [ref=f25e227] [cursor=pointer]:
+                - /url: /karriere/jobs/#c89644
+          - generic [ref=f25e231]:
+            - heading "Du hast Fragen zu deiner Bewerbung? Wir helfen dir gern weiter." [level=2] [ref=f25e232]
+            - generic [ref=f25e234]:
+              - 'img "dotSource Human Ressources Manager: Patricia Reuter, Katharina Hähnel und Peggy Lerner helfen euch bei Fragen weiter" [ref=f25e236]'
+              - generic [ref=f25e237]:
+                - paragraph [ref=f25e238]: Patricia, Katharina und Peggy
+                - paragraph [ref=f25e239]: Human Resources Manager
+                - paragraph [ref=f25e240]:
+                  - link "+49 3641 797 9009" [ref=f25e241] [cursor=pointer]:
+                    - /url: tel:+4936417979009
+                - paragraph [ref=f25e242]:
+                  - link "jobs(at)dotSource.de" [ref=f25e243] [cursor=pointer]:
+                    - /url: "#"
+    - contentinfo "Fußzeile" [ref=f25e244]:
+      - generic [ref=f25e249]:
+        - generic [ref=f25e250]:
+          - navigation [ref=f25e254]:
+            - heading "Mehr von dotSource" [level=4] [ref=f25e255]
+            - list [ref=f25e256]:
+              - listitem [ref=f25e257]:
+                - link "Partner" [ref=f25e258] [cursor=pointer]:
+                  - /url: /agentur/dotsource-partner/
+              - listitem [ref=f25e259]:
+                - link "Digital Business School" [ref=f25e260] [cursor=pointer]:
+                  - /url: https://www.digital-business-school.de
+              - listitem [ref=f25e261]:
+                - link "Labs" [ref=f25e262] [cursor=pointer]:
+                  - /url: https://www.dotsource.de/labs/
+              - listitem [ref=f25e263]:
+                - link "Handelskraft" [ref=f25e264] [cursor=pointer]:
+                  - /url: https://www.handelskraft.de
+          - generic [ref=f25e267]:
+            - heading "Folgen Sie uns" [level=4] [ref=f25e268]
+            - list [ref=f25e269]:
+              - listitem [ref=f25e270]:
+                - link "Folge uns auf LinkedIn" [ref=f25e271] [cursor=pointer]:
+                  - /url: https://de.linkedin.com/company/dotsource-gmbh
+              - listitem [ref=f25e272]:
+                - link "Folge uns auf Xing" [ref=f25e273] [cursor=pointer]:
+                  - /url: https://www.xing.com/companies/dotsourcegmbh
+              - listitem [ref=f25e274]:
+                - link "Werde unser Fan auf Facebook" [ref=f25e275] [cursor=pointer]:
+                  - /url: https://de-de.facebook.com/pages/dotSource/306240214035
+              - listitem [ref=f25e276]:
+                - link "Folge uns auf Instagram" [ref=f25e277] [cursor=pointer]:
+                  - /url: https://www.instagram.com/dotsource_de/
+              - listitem [ref=f25e278]:
+                - link "Besuch uns auf Youtube" [ref=f25e279] [cursor=pointer]:
+                  - /url: https://www.youtube.com/c/DotsourceDe
+              - listitem [ref=f25e280]:
+                - link "Folge uns auf TikTok" [ref=f25e281] [cursor=pointer]:
+                  - /url: https://www.tiktok.com/@dotsource_de
+        - generic [ref=f25e282]:
+          - generic [ref=f25e285]:
+            - heading "KONTAKTFORMULAR" [level=4] [ref=f25e287]
+            - iframe [ref=f25e288]:
+              - generic [ref=f26e2]:
+                - generic [ref=f26e3]:
+                  - paragraph [ref=f26e4]: Wir freuen uns auf Ihre Anfrage!
+                  - paragraph [ref=f26e5]:
+                    - text: Mit Betätigung des Absenden-Buttons bestätigen Sie, dass Sie unsere
+                    - link "Datenschutzhinweise" [ref=f26e6] [cursor=pointer]:
+                      - /url: https://www.dotsource.de/datenschutz/
+                    - text: gelesen haben und diesen zustimmen.
+                  - paragraph [ref=f26e7]: "* Pflichtfelder"
+                - generic [ref=f26e8]:
+                  - generic [ref=f26e9]:
+                    - generic [ref=f26e10]:
+                      - generic [ref=f26e11]: Unternehmen*
+                      - textbox "Unternehmen*" [ref=f26e13]
+                    - generic [ref=f26e14]:
+                      - generic [ref=f26e15]: Vorname*
+                      - textbox "Vorname*" [ref=f26e17]
+                    - generic [ref=f26e18]:
+                      - generic [ref=f26e19]: Nachname*
+                      - textbox "Nachname*" [ref=f26e21]
+                    - generic [ref=f26e22]:
+                      - generic [ref=f26e23]: E-Mail*
+                      - textbox "E-Mail*" [ref=f26e25]:
+                        - /placeholder: bitte geschäftliche E-Mail
+                  - generic [ref=f26e26]:
+                    - generic [ref=f26e27]:
+                      - generic [ref=f26e28]: Ihre Nachricht*
+                      - textbox "Ihre Nachricht*" [ref=f26e30]
+                    - button "Absenden" [ref=f26e33] [cursor=pointer]
+          - generic [ref=f25e291]:
+            - heading "Standorte" [level=4] [ref=f25e293]
+            - generic [ref=f25e294]:
+              - generic [ref=f25e295]:
+                - generic [ref=f25e297]:
+                  - paragraph [ref=f25e298]:
+                    - link "Head Office Jena" [ref=f25e299] [cursor=pointer]:
+                      - /url: https://maps.google.com/maps?daddr=Goethestr+1+07743+Jena
+                  - paragraph [ref=f25e300]: Goethestraße 1
+                  - paragraph [ref=f25e301]: 07743 Jena
+                  - paragraph [ref=f25e302]:
+                    - link "t +49 3641 797 9000" [ref=f25e303] [cursor=pointer]:
+                      - /url: tel:+4936417979000
+                  - paragraph [ref=f25e304]: f +49 3641 797 9099
+                  - paragraph [ref=f25e305]:
+                    - link "office-jena(at)dotsource.de" [ref=f25e306] [cursor=pointer]:
+                      - /url: "#"
+                - generic [ref=f25e308]:
+                  - paragraph [ref=f25e309]:
+                    - link "Office Berlin" [ref=f25e310] [cursor=pointer]:
+                      - /url: https://www.google.com/maps/dir//Hardenbergstraße+9,+10623+Berlin
+                  - paragraph [ref=f25e311]: Hardenbergstraße 9
+                  - paragraph [ref=f25e312]: 10623 Berlin
+                  - paragraph [ref=f25e313]:
+                    - link "t +49 30 220 122 360" [ref=f25e314] [cursor=pointer]:
+                      - /url: tel:+4930220122360
+                  - paragraph [ref=f25e315]:
+                    - link "office-berlin(at)dotsource.de" [ref=f25e316] [cursor=pointer]:
+                      - /url: "#"
+              - generic [ref=f25e317]:
+                - generic [ref=f25e319]:
+                  - paragraph [ref=f25e320]:
+                    - link "Office Leipzig" [ref=f25e321] [cursor=pointer]:
+                      - /url: https://www.google.com/maps/dir//Hainstraße+1-3,+Leipzig/
+                  - paragraph [ref=f25e322]: Hainstraße 1-3
+                  - paragraph [ref=f25e323]: 04109 Leipzig
+                  - paragraph [ref=f25e324]:
+                    - link "t +49 341 9919 1000" [ref=f25e325] [cursor=pointer]:
+                      - /url: tel:+4934199191000
+                  - paragraph [ref=f25e326]:
+                    - link "office-leipzig(at)dotsource.de" [ref=f25e327] [cursor=pointer]:
+                      - /url: "#"
+                - generic [ref=f25e329]:
+                  - paragraph [ref=f25e330]:
+                    - link "Office Dresden" [ref=f25e331] [cursor=pointer]:
+                      - /url: https://www.google.com/maps/dir//Bergstraße+19,+01069+Dresden/
+                  - paragraph [ref=f25e332]: Bergstraße 19
+                  - paragraph [ref=f25e333]: 01069 Dresden
+                  - paragraph [ref=f25e334]:
+                    - link "t +49 351 7999 9000" [ref=f25e335] [cursor=pointer]:
+                      - /url: tel:+4935179999000
+                  - paragraph [ref=f25e336]:
+                    - link "office-dresden(at)dotsource.de" [ref=f25e337] [cursor=pointer]:
+                      - /url: "#"
+              - generic [ref=f25e340]:
+                - paragraph [ref=f25e341]:
+                  - link "Office Stuttgart" [ref=f25e342] [cursor=pointer]:
+                    - /url: https://www.google.com/maps/dir//Feuerseeplatz+14,+Stuttgart/
+                - paragraph [ref=f25e343]: Feuerseeplatz 14
+                - paragraph [ref=f25e344]: 70176 Stuttgart
+                - paragraph [ref=f25e345]:
+                  - link "t +49 711 252769 50" [ref=f25e346] [cursor=pointer]:
+                    - /url: tel:+49071125276950
+                - paragraph [ref=f25e347]:
+                  - link "office-stuttgart(at)dotsource.de" [ref=f25e348] [cursor=pointer]:
+                    - /url: "#"
+        - generic [ref=f25e349]:
+          - navigation [ref=f25e353]:
+            - paragraph [ref=f25e354]: Weitere Links
+            - list [ref=f25e355]:
+              - listitem [ref=f25e356]:
+                - link "Kontakt" [ref=f25e357] [cursor=pointer]:
+                  - /url: /kontakt/
+              - listitem [ref=f25e358]:
+                - link "Standorte" [ref=f25e359] [cursor=pointer]:
+                  - /url: /standorte/
+              - listitem [ref=f25e360]:
+                - link "Presse" [ref=f25e361] [cursor=pointer]:
+                  - /url: /agentur/presse/
+              - listitem [ref=f25e362]:
+                - link "Datenschutz" [ref=f25e363] [cursor=pointer]:
+                  - /url: /datenschutz/
+              - listitem [ref=f25e364]:
+                - link "Impressum" [ref=f25e365] [cursor=pointer]:
+                  - /url: /impressum/
+              - listitem [ref=f25e366]:
+                - link "AGB" [ref=f25e367] [cursor=pointer]:
+                  - /url: /allgemeine-geschaeftsbedingungen-agb/
+              - listitem [ref=f25e368]:
+                - link "Fakten" [ref=f25e369] [cursor=pointer]:
+                  - /url: /fakten/
+          - paragraph [ref=f25e372]: © 2026 dotSource SE - Digital Success right from the start
+  - generic [ref=f25e374]:
+    - generic [ref=f25e375]: Datenschutzeinstellungen
+    - paragraph [ref=f25e378]:
+      - text: Wir verwenden Cookies und ähnliche Technologien, um Ihre Erfahrung auf unserer Website zu verbessern und Ihnen personalisierte Inhalte anzuzeigen. Durch Klicken auf »Akzeptieren« stimmen Sie der Verwendung solcher Technologien zu. Weitere Informationen finden Sie in unserer
+      - link "Datenschutzerklärung" [ref=f25e379] [cursor=pointer]:
+        - /url: https://www.dotsource.de/datenschutz/
+      - text: .
+    - generic [ref=f25e381]:
+      - button "Einstellungen" [ref=f25e382] [cursor=pointer]
+      - button "Akzeptieren" [ref=f25e383] [cursor=pointer]

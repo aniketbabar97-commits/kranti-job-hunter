@@ -1,0 +1,145 @@
+- generic [active] [ref=f53e1]:
+  - navigation "Skip links":
+    - list:
+      - listitem:
+        - link "Skip to main content" [ref=f53e2] [cursor=pointer]:
+          - /url: "#main-content"
+      - listitem:
+        - link "Skip to main menu" [ref=f53e3] [cursor=pointer]:
+          - /url: "#main-nav"
+      - listitem:
+        - link "Skip to search form" [ref=f53e4] [cursor=pointer]:
+          - /url: "#search-form"
+  - generic [ref=f53e6]:
+    - banner [ref=f53e7]:
+      - generic [ref=f53e13]:
+        - generic [ref=f53e15]:
+          - link "Link to homepage":
+            - /url: /int-en
+            - img [aria-hidden] [ref=f53e16] [cursor=pointer]
+            - img [aria-hidden] [ref=f53e18] [cursor=pointer]
+        - generic [ref=f53e20]:
+          - generic [ref=f53e21]:
+            - button "Locations" [ref=f53e23] [cursor=pointer]
+            - generic [ref=f53e28]:
+              - link "English" [ref=f53e29] [cursor=pointer]:
+                - /url: /de-en/careers
+              - link "French" [ref=f53e30] [cursor=pointer]:
+                - /url: /de-en/careers
+          - generic [ref=f53e31]:
+            - navigation [ref=f53e33]:
+              - list [ref=f53e34]:
+                - listitem [ref=f53e35]:
+                  - button "Expertise" [ref=f53e36] [cursor=pointer]
+                - listitem [ref=f53e37]:
+                  - link "Case Studies" [ref=f53e38] [cursor=pointer]:
+                    - /url: /int-en/case-studies
+                - listitem [ref=f53e39]:
+                  - link "Insights" [ref=f53e40] [cursor=pointer]:
+                    - /url: /int-en/insights
+                - listitem [ref=f53e41]:
+                  - button "Careers" [ref=f53e42] [cursor=pointer]
+                - listitem [ref=f53e43]:
+                  - button "About" [ref=f53e44] [cursor=pointer]
+              - link "Contact us" [ref=f53e47] [cursor=pointer]:
+                - /url: /int-en/contact-us
+            - search [ref=f53e48]:
+              - generic [ref=f53e49]:
+                - generic [ref=f53e50]: I am searching for
+                - textbox "I am searching for" [ref=f53e52]
+                - button "Search" [ref=f53e53] [cursor=pointer]:
+                  - img "Search" [ref=f53e54]
+    - main [ref=f53e56]:
+      - generic [ref=f53e57]: The requested page could not be found.
+    - contentinfo [ref=f53e62]:
+      - generic [ref=f53e64]:
+        - list [ref=f53e75]:
+          - listitem [ref=f53e76]:
+            - link [ref=f53e77] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/sqli
+              - img "LinkedIn icon" [ref=f53e79]
+          - listitem [ref=f53e81]:
+            - link [ref=f53e82] [cursor=pointer]:
+              - /url: https://x.com/SQLI_FR
+              - img "X icon" [ref=f53e84]
+          - listitem [ref=f53e86]:
+            - link [ref=f53e87] [cursor=pointer]:
+              - /url: https://www.youtube.com/SQLIGROUP
+              - img "YouTube icon" [ref=f53e89]
+        - list [ref=f53e95]:
+          - listitem [ref=f53e96]:
+            - generic [ref=f53e97]: Expertise
+            - list [ref=f53e98]:
+              - listitem [ref=f53e99]:
+                - link "Experience Strategy, Marketing & Design" [ref=f53e100] [cursor=pointer]:
+                  - /url: /int-en/expertise/experience-strategy-marketing-design
+              - listitem [ref=f53e101]:
+                - link "Customer Activation" [ref=f53e102] [cursor=pointer]:
+                  - /url: /int-en/expertise/customer-activation
+              - listitem [ref=f53e103]:
+                - link "Experience Platform" [ref=f53e104] [cursor=pointer]:
+                  - /url: /int-en/expertise/experience-platform
+              - listitem [ref=f53e105]:
+                - link "Data & AI" [ref=f53e106] [cursor=pointer]:
+                  - /url: /int-en/expertise/data-ai
+              - listitem [ref=f53e107]:
+                - link "Application Engineering" [ref=f53e108] [cursor=pointer]:
+                  - /url: /int-en/expertise/application-engineering
+              - listitem [ref=f53e109]:
+                - link "Digital Continuity" [ref=f53e110] [cursor=pointer]:
+                  - /url: /int-en/expertise/digital-continuity
+          - listitem [ref=f53e111]:
+            - link "Case Studies" [ref=f53e112] [cursor=pointer]:
+              - /url: /int-en/case-studies
+          - listitem [ref=f53e113]:
+            - link "Insights" [ref=f53e114] [cursor=pointer]:
+              - /url: /int-en/insights
+          - listitem [ref=f53e115]:
+            - generic [ref=f53e116]: Careers
+            - list [ref=f53e117]:
+              - listitem [ref=f53e118]:
+                - link "Join SQLI" [ref=f53e119] [cursor=pointer]:
+                  - /url: /int-en/careers
+              - listitem [ref=f53e120]:
+                - link "Jobs" [ref=f53e121] [cursor=pointer]:
+                  - /url: /int-en/careers/our-jobs?f%5B0%5D=
+          - listitem [ref=f53e122]:
+            - generic [ref=f53e123]: About
+            - list [ref=f53e124]:
+              - listitem [ref=f53e125]:
+                - link "SQLI Group" [ref=f53e126] [cursor=pointer]:
+                  - /url: /int-en/sqli-group
+              - listitem [ref=f53e127]:
+                - link "Governance" [ref=f53e128] [cursor=pointer]:
+                  - /url: /int-en/management-committee
+              - listitem [ref=f53e129]:
+                - link "Ethics & Compliance" [ref=f53e130] [cursor=pointer]:
+                  - /url: /int-en/ethics-compliance
+              - listitem [ref=f53e131]:
+                - link "CSR commitments" [ref=f53e132] [cursor=pointer]:
+                  - /url: /int-en/our-csr-policy
+              - listitem [ref=f53e133]:
+                - link "Partners" [ref=f53e134] [cursor=pointer]:
+                  - /url: /int-en/our-partners
+              - listitem [ref=f53e135]:
+                - link "News & Events" [ref=f53e136] [cursor=pointer]:
+                  - /url: /int-en/news-events
+        - generic [ref=f53e140]:
+          - generic [ref=f53e141]: © 2026 SQLI - All rights reserved.
+          - list [ref=f53e142]:
+            - listitem [ref=f53e143]:
+              - link "Legal information" [ref=f53e144] [cursor=pointer]:
+                - /url: /int-en/legal-information
+            - listitem [ref=f53e145]:
+              - link "Privacy center" [ref=f53e146] [cursor=pointer]:
+                - /url: /int-en/privacy-center-hub
+            - listitem [ref=f53e147]:
+              - link "Cookie policy" [ref=f53e148] [cursor=pointer]:
+                - /url: /int-en/cookie-policy
+            - listitem [ref=f53e149]:
+              - 'link "Accessibility : partially-compliant" [ref=f53e150] [cursor=pointer]':
+                - /url: /int-en/accessibility-statement
+            - listitem [ref=f53e151] [cursor=pointer]:
+              - link "Consent choices" [ref=f53e152]:
+                - /url: javascript:Didomi.preferences.show()
+  - status [ref=f53e153]

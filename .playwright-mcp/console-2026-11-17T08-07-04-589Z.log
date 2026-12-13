@@ -1,0 +1,19 @@
+[     356ms] [LOG] JQMIGRATE: Migrate is installed, version 3.3.0 @ https://performancemanager.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js:5
+[     364ms] [LOG] JQMIGRATE: Migrate plugin loaded multiple times @ https://performancemanager.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery-migrate.js:2
+[     364ms] [LOG] JQMIGRATE: Migrate is installed, version 3.3.0 @ https://performancemanager.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery-migrate.js:2
+[     815ms] [WARNING] jQuery.Deferred exception: Cannot read properties of undefined (reading 'addEventListener') TypeError: Cannot read properties of undefined (reading 'addEventListener')
+    at HTMLDocument.<anonymous> (https://jobs.buschvacuum.com/pfeiffervacuum/job/Asslar-Inhouse-Consultant-SAP-Commerce-Cloud-%28mwd%29-HE-35614/1377240857/:51:9)
+    at e (https://performancemanager.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js:2:30005)
+    at t (https://performancemanager.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js:2:30307) undefined @ https://performancemanager.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js:2
+[     818ms] [WARNING] jQuery.Deferred exception: Cannot read properties of undefined (reading 'on') TypeError: Cannot read properties of undefined (reading 'on')
+    at HTMLDocument.<anonymous> (https://jobs.buschvacuum.com/platform/js/j2w/j2w.bootstrap.dropdown.js:50:68)
+    at e (https://performancemanager.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js:2:30005)
+    at t (https://performancemanager.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js:2:30307) undefined @ https://performancemanager.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js:2
+[     882ms] Uncaught TypeError: Cannot read properties of undefined (reading 'addEventListener')
+    at <anonymous> (https://jobs.buschvacuum.com/pfeiffervacuum/job/Asslar-Inhouse-Consultant-SAP-Commerce-Cloud-%28mwd%29-HE-35614/1377240857/:51:9)
+    at e (https://performancemanager.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js:2:30005)
+    at t (https://performancemanager.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js:2:30307)
+[     883ms] Uncaught TypeError: Cannot read properties of undefined (reading 'on')
+    at <anonymous> (https://jobs.buschvacuum.com/platform/js/j2w/j2w.bootstrap.dropdown.js:50:68)
+    at e (https://performancemanager.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js:2:30005)
+    at t (https://performancemanager.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js:2:30307)

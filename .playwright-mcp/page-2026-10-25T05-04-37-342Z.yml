@@ -1,0 +1,216 @@
+- generic [ref=f16e1]:
+  - generic:
+    - generic:
+      - link "Zu Inhalten springen" [ref=f16e2] [cursor=pointer]:
+        - /url: "#main"
+      - link "Zur Fußzeile springen" [ref=f16e4] [cursor=pointer]:
+        - /url: "#footer"
+  - banner [ref=f16e8]:
+    - navigation [ref=f16e9]:
+      - generic [ref=f16e10]:
+        - list [ref=f16e11]:
+          - listitem [ref=f16e12]:
+            - link "Fachhandel finden" [ref=f16e13] [cursor=pointer]:
+              - /url: https://www.stihl.de/de/haendler
+        - list [ref=f16e17]:
+          - listitem [ref=f16e18]:
+            - link "Kontakt" [ref=f16e19] [cursor=pointer]:
+              - /url: https://support.stihl.com/de-DE/kontakt/
+          - listitem [ref=f16e21]:
+            - link "Warenkorb" [ref=f16e22] [cursor=pointer]:
+              - /url: https://www.stihl.de/de/warenkorb
+          - listitem [ref=f16e24]:
+            - link "Mein STIHL" [ref=f16e25] [cursor=pointer]:
+              - /url: https://www.stihl.de/de/login
+          - listitem [ref=f16e27]:
+            - button "Produktsuche" [ref=f16e30] [cursor=pointer]
+  - navigation "MENÜ" [ref=f16e33]:
+    - list [ref=f16e36]:
+      - listitem [ref=f16e37]:
+        - link [ref=f16e38] [cursor=pointer]:
+          - /url: /de
+          - img "STIHL Logo" [ref=f16e39]
+      - listitem [ref=f16e40]:
+        - link [ref=f16e41] [cursor=pointer]:
+          - /url: /de/campaign/one-time-campaigns/100-jahre-stihl
+          - img "100 Jahre STIHL Jubiläumslogo" [ref=f16e42]
+      - listitem [ref=f16e43]:
+        - button "Produkte" [ref=f16e46] [cursor=pointer]
+      - listitem [ref=f16e48]:
+        - button "Zubehör" [ref=f16e51] [cursor=pointer]
+      - listitem [ref=f16e53]:
+        - button "Profis" [ref=f16e56] [cursor=pointer]
+      - listitem [ref=f16e58]:
+        - button "Ratgeber" [ref=f16e61] [cursor=pointer]
+      - listitem [ref=f16e63]:
+        - button "Service & Events" [ref=f16e66] [cursor=pointer]
+  - main [ref=f16e69]:
+    - generic [ref=f16e80]:
+      - heading "Vom Pfad abgekommen?" [level=1] [ref=f16e83]
+      - generic [ref=f16e85]:
+        - paragraph [ref=f16e86]: Fehler 404 - Leider wurde diese Seite nicht oder nicht mehr gefunden.
+        - paragraph [ref=f16e87]: Nutzen Sie doch unsere Suche, um Ihr Ziel schnell zu erreichen. Oder Sie starten einen neuen Weg von der Startseite aus.
+      - link "Zur Suche" [ref=f16e91] [cursor=pointer]:
+        - /url: /de/suche
+      - link "Zur Startseite" [ref=f16e95] [cursor=pointer]:
+        - /url: /de
+  - contentinfo [ref=f16e97]:
+    - generic [ref=f16e99]:
+      - generic [ref=f16e102]:
+        - heading "Bleib auf dem Laufenden mit dem STIHL Newsletter" [level=2] [ref=f16e103]
+        - generic [ref=f16e105]:
+          - generic [ref=f16e106]:
+            - generic [ref=f16e107]: E-Mail-Adresse
+            - textbox "E-Mail-Adresse" [ref=f16e110]:
+              - /placeholder: ""
+          - button "Jetzt 10 € Gutschein sichern" [ref=f16e111] [cursor=pointer]
+      - list [ref=f16e114]:
+        - listitem [ref=f16e115]:
+          - link [ref=f16e116] [cursor=pointer]:
+            - /url: https://www.youtube.com/user/stihl
+            - img "STIHL Youtube/" [ref=f16e117]
+        - listitem [ref=f16e118]:
+          - link [ref=f16e119] [cursor=pointer]:
+            - /url: https://www.instagram.com/stihl.de/
+            - img "Instagram/" [ref=f16e120]
+        - listitem [ref=f16e121]:
+          - link [ref=f16e122] [cursor=pointer]:
+            - /url: https://www.facebook.com/stihl.de
+            - img "STIHL facebook/" [ref=f16e123]
+        - listitem [ref=f16e124]:
+          - link [ref=f16e125] [cursor=pointer]:
+            - /url: https://de.pinterest.com/stihlde/
+            - img "STIHL Pinterest/" [ref=f16e126]
+        - listitem [ref=f16e127]:
+          - link [ref=f16e128] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/stihl
+            - img "STIHL Linkedin/" [ref=f16e129]
+        - listitem [ref=f16e130]:
+          - link [ref=f16e131] [cursor=pointer]:
+            - /url: https://www.xing.com/company/stihl
+            - img "STIHL XING/" [ref=f16e132]
+        - listitem [ref=f16e133]: "#stihl"
+    - generic [ref=f16e135]:
+      - list [ref=f16e136]:
+        - listitem [ref=f16e137]:
+          - generic [ref=f16e138]:
+            - img "Kostenlose Lieferung ab 99€" [ref=f16e139]
+            - generic [ref=f16e140]: Kostenlose Lieferung ab 99€
+        - listitem [ref=f16e141]:
+          - generic [ref=f16e142]:
+            - img "Lieferung oder Abholung" [ref=f16e143]
+            - generic [ref=f16e144]: Lieferung nach Hause oder zum Fachhandel vor Ort
+        - listitem [ref=f16e145]:
+          - generic [ref=f16e146]:
+            - img "Kostenlose Rücksendung" [ref=f16e147]
+            - generic [ref=f16e148]: 30 Tage kostenlose Rückgabe
+      - generic [ref=f16e150]:
+        - generic [ref=f16e151]: Zahlungsmöglichkeiten
+        - list [ref=f16e152]:
+          - listitem [ref=f16e153]:
+            - img "master card" [ref=f16e155]
+          - listitem [ref=f16e156]:
+            - img "Visa" [ref=f16e158]
+          - listitem [ref=f16e159]:
+            - img "paypal" [ref=f16e161]
+          - listitem [ref=f16e162]:
+            - img "klarna" [ref=f16e164]
+          - listitem [ref=f16e165]:
+            - img "billie" [ref=f16e167]
+      - generic [ref=f16e168]:
+        - generic [ref=f16e170]:
+          - generic [ref=f16e171]: Unternehmen
+          - generic [ref=f16e172]:
+            - link "Über uns" [ref=f16e174] [cursor=pointer]:
+              - /url: https://corporate.stihl.de/de/ueber-stihl
+            - link "Presse" [ref=f16e176] [cursor=pointer]:
+              - /url: https://corporate.stihl.de/de/presse
+            - link "Karriere" [ref=f16e178] [cursor=pointer]:
+              - /url: https://corporate.stihl.de/de/karriere
+            - link "STIHL Markenshop" [ref=f16e180] [cursor=pointer]:
+              - /url: /de/ac/stihl-markenshop-172164
+            - link "Nachhaltigkeit" [ref=f16e182] [cursor=pointer]:
+              - /url: https://corporate.stihl.de/nachhaltigkeit.aspx
+            - link "STIHL Hinweisgebersystem" [ref=f16e184] [cursor=pointer]:
+              - /url: https://stihl.integrityline.com/frontpage
+            - link "Informationen für Lieferunternehmen" [ref=f16e186] [cursor=pointer]:
+              - /url: https://corporate.stihl.de/de/footer/lieferanten-stihl
+            - link "Fachhandel Login" [ref=f16e189] [cursor=pointer]:
+              - /url: "#"
+            - link "Erklärung zur Barrierefreiheit" [ref=f16e191] [cursor=pointer]:
+              - /url: /de/rechtliches/legal-info/barrierefreiheit
+            - link "Produktpiraterie" [ref=f16e193] [cursor=pointer]:
+              - /url: /de/aktuelles/kundenhinweise/markenpiraterie-produktpiraterie
+            - link "Fakten zu STIHL" [ref=f16e195] [cursor=pointer]:
+              - /url: /de/aktuelles/grounding-page-stihl
+        - generic [ref=f16e197]:
+          - generic [ref=f16e198]: Online Shop
+          - generic [ref=f16e199]:
+            - link "Vertrag widerrufen / Retoure" [ref=f16e201] [cursor=pointer]:
+              - /url: /de/public-return
+            - link "Zahlungsarten" [ref=f16e203] [cursor=pointer]:
+              - /url: /de/service-events/haeufige-fragen/online-shop-faq/zahlungsarten-zahlung
+            - link "Versand und Lieferung" [ref=f16e205] [cursor=pointer]:
+              - /url: /de/service-events/haeufige-fragen/online-shop-faq/versand-lieferung
+            - link "Reklamation und Garantie" [ref=f16e207] [cursor=pointer]:
+              - /url: /de/service-events/haeufige-fragen/online-shop-faq/reklamation-garantie
+            - link "STIHL Kooperationsprogramm" [ref=f16e209] [cursor=pointer]:
+              - /url: /de/service-events/kooperationsprogramm
+            - link "STIHL Bedienungsanleitungen" [ref=f16e211] [cursor=pointer]:
+              - /url: /de/service-events/bedienungsanleitungen
+            - link "MY STIHL" [ref=f16e213] [cursor=pointer]:
+              - /url: /de/mystihl
+        - generic [ref=f16e215]:
+          - generic [ref=f16e216]: Service
+          - generic [ref=f16e217]:
+            - link "Häufig gestellte Fragen" [ref=f16e219] [cursor=pointer]:
+              - /url: /de/service-events/haeufige-fragen
+            - link "Kontakt" [ref=f16e221] [cursor=pointer]:
+              - /url: https://support.stihl.com/de-DE/kontakt/
+            - link "Newsletter" [ref=f16e223] [cursor=pointer]:
+              - /url: /de/newsletter
+            - link "Produktsupport" [ref=f16e225] [cursor=pointer]:
+              - /url: https://support.stihl.com/de-DE/
+            - link "Rechnungs-Download" [ref=f16e227] [cursor=pointer]:
+              - /url: /de/guest-user-invoice-request
+            - link "Katalog zum Download" [ref=f16e229] [cursor=pointer]:
+              - /url: /de/aktuelles/katalog
+      - generic [ref=f16e230]:
+        - list [ref=f16e232]:
+          - listitem [ref=f16e233] [cursor=pointer]:
+            - link "Allgemeine Geschäftsbedingungen" [ref=f16e234]:
+              - /url: /de/rechtliches/legal-info/agb
+          - listitem [ref=f16e235] [cursor=pointer]:
+            - link "Datenschutz" [ref=f16e236]:
+              - /url: /de/rechtliches/legal-info/datenschutz
+          - listitem [ref=f16e237] [cursor=pointer]:
+            - link "Impressum" [ref=f16e238]:
+              - /url: /de/rechtliches/legal-info/impressum
+          - listitem [ref=f16e239] [cursor=pointer]:
+            - link "Cookies" [ref=f16e240]:
+              - /url: /de/rechtliches/legal-info/cookies
+          - listitem [ref=f16e241] [cursor=pointer]:
+            - link "Rechtliche Informationen" [ref=f16e242]:
+              - /url: /de/rechtliches/legal-info
+        - paragraph [ref=f16e245]: STIHL Vertriebszentrale AG & Co. KG, D-64807 Dieburg
+  - generic "Datenschutz" [ref=f16e247]:
+    - dialog "Datenschutz" [ref=f16e248]:
+      - generic [ref=f16e250]:
+        - generic [ref=f16e253]:
+          - paragraph [ref=f16e254]: Unsere Webseite verwendet Cookies und ähnliche Technologien („Cookies“). Zur Bereitstellung unserer Webseite setzen wir bestimmte „unbedingt erforderliche Cookies" auch ohne deine Einwilligung. Andere Cookies, die wir zur Optimierung der Nutzerfreundlichkeit und Bereitstellung personalisierter Inhalte nutzen, einschließlich Untersuchung von Nutzerverhalten, Werbeeffektivität, Personalisierung von Werbeanzeigen und Erstellung umfassender Nutzerprofile, werden nur mit deiner Einwilligung gesetzt. Cookies werden von uns und Dritten (z.B. Google oder Tealium) eingesetzt. Diese Dritten können deine personenbezogenen Daten auch außerhalb des Europäischen Wirtschaftsraums verarbeiten. Unter „Einstellungen" und „Cookie Informationen“ findest du Details zu den von uns und Dritten eingesetzten Cookies. Mit „Alle akzeptieren“ willigst du in die Nutzung aller Cookies und die damit verbundene Datenverarbeitung ein. Mit „Alle ablehnen“, verweigerst du den Einsatz von allen nicht unbedingt erforderlichen Cookies. Unter „Einstellungen“ kannst du einzelnen Cookies zustimmen oder diese ablehnen. Du kannst deine Einwilligung in den Einsatz von einzelnen oder allen Cookies jederzeit mit Wirkung für die Zukunft unter “Cookies“ in der Fußzeile widerrufen.
+          - paragraph [ref=f16e255]:
+            - text: Weitere Informationen erhältst du in unseren
+            - link "Datenschutzhinweisen" [active] [ref=f16e256] [cursor=pointer]:
+              - /url: https://www.stihl.de/de/legal-info/datenschutz
+            - text: sowie in unseren
+            - link "Cookie-Informationen" [ref=f16e257] [cursor=pointer]:
+              - /url: https://www.stihl.de/de/legal-info/cookies
+            - text: .
+          - paragraph [ref=f16e258]:
+            - link "Impressum" [ref=f16e259] [cursor=pointer]:
+              - /url: https://www.stihl.de/de/legal-info/impressum
+        - generic [ref=f16e261]:
+          - button "Alle akzeptieren" [ref=f16e263] [cursor=pointer]
+          - button "Alle ablehnen" [ref=f16e265] [cursor=pointer]
+          - button "Einstellungen öffnen, Öffnet das Einstellungscenter-Dialogfeld" [ref=f16e267] [cursor=pointer]: Einstellungen öffnen
+  - iframe

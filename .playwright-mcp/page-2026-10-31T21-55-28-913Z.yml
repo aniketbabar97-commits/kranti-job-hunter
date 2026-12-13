@@ -1,0 +1,163 @@
+- generic [active] [ref=f4e1]:
+  - link "Zum Hauptinhalt springen" [ref=f4e2] [cursor=pointer]:
+    - /url: "#content"
+  - generic [ref=f4e3]:
+    - banner [ref=f4e4]:
+      - generic [ref=f4e6]:
+        - link [ref=f4e8] [cursor=pointer]:
+          - /url: /de-de/
+          - img "Hilti Careers logo" [ref=f4e9]
+        - navigation [ref=f4e11]:
+          - generic [ref=f4e12]:
+            - list [ref=f4e13]:
+              - listitem [ref=f4e14]:
+                - button "Über uns" [ref=f4e15] [cursor=pointer]
+              - listitem [ref=f4e16]:
+                - button "Unsere Überzeugungen" [ref=f4e17] [cursor=pointer]
+              - listitem [ref=f4e18]:
+                - button "Unsere Tätigkeitsbereiche" [ref=f4e19] [cursor=pointer]
+              - listitem [ref=f4e20]:
+                - link "Standorte" [ref=f4e21] [cursor=pointer]:
+                  - /url: /de-de/standorte/
+              - listitem [ref=f4e22]:
+                - button "Events" [ref=f4e23] [cursor=pointer]
+              - listitem [ref=f4e24]:
+                - link "Jobs (current)" [ref=f4e25] [cursor=pointer]:
+                  - /url: /de-de/jobs/
+                  - text: Jobs
+                  - generic [ref=f4e26]: (current)
+              - listitem [ref=f4e27]:
+                - link "Life at Hilti" [ref=f4e28] [cursor=pointer]:
+                  - /url: /de-de/life-at-hilti/
+            - list [ref=f4e29]:
+              - listitem [ref=f4e30]:
+                - link "Gespeicherte Jobs" [ref=f4e31] [cursor=pointer]:
+                  - /url: /de-de/jobs/gespeicherte-jobs/
+                  - generic: "0"
+              - listitem [ref=f4e36]:
+                - button "Deutsch (Deutschland)" [ref=f4e37] [cursor=pointer]:
+                  - generic [ref=f4e38]: Sprache (de-DE)
+    - navigation "Breadcrumb" [ref=f4e45]:
+      - list [ref=f4e46]:
+        - listitem [ref=f4e47]:
+          - link "Startseite" [ref=f4e48] [cursor=pointer]:
+            - /url: /de-de/
+        - listitem [ref=f4e49]: Jobs
+  - main [ref=f4e51]:
+    - generic [ref=f4e52]:
+      - heading "Jobs" [level=1] [ref=f4e54]
+      - generic [ref=f4e55]:
+        - complementary [ref=f4e56]:
+          - group "Jobs filtern" [ref=f4e59]:
+            - generic [ref=f4e61]:
+              - generic [ref=f4e62]:
+                - generic [ref=f4e63]: Suchbegriff eingeben
+                - link "Filter löschen" [ref=f4e64] [cursor=pointer]:
+                  - /url: /de-de/jobs/#content
+              - searchbox "Suchbegriff eingeben" [ref=f4e65]: Initiativbewerbung
+            - button "Land" [ref=f4e68] [cursor=pointer]
+            - button "Region" [ref=f4e73] [cursor=pointer]
+            - button "Karrierebereiche" [ref=f4e78] [cursor=pointer]
+            - button "Berufserfahrung" [ref=f4e83] [cursor=pointer]
+            - button "Sprache wählen" [ref=f4e88] [cursor=pointer]
+            - button "Filter anwenden" [ref=f4e91] [cursor=pointer]
+            - heading "Suchhilfe" [level=2] [ref=f4e92]
+            - paragraph [ref=f4e94]: "Tipp: Du kannst das Platzhalterzeichen * verwenden, um teilweise Suchbegriffe zuzuordnen, z.B. \"tech*\" würde \"Techniker\", \"technisch\" oder \"Technologie\" übereinstimmen."
+        - paragraph [ref=f4e97]: Sorry, the job search is currently unavailable at the present time. Please check back later.
+  - contentinfo [ref=f4e98]:
+    - generic [ref=f4e100]:
+      - generic [ref=f4e101]:
+        - button "Über uns"
+        - list [ref=f4e102]:
+          - listitem [ref=f4e103]:
+            - link "Kultur und Werte" [ref=f4e104] [cursor=pointer]:
+              - /url: /de-de/uber-uns/kultur-werte/
+          - listitem [ref=f4e105]:
+            - link "Sustainability" [ref=f4e106] [cursor=pointer]:
+              - /url: /de-de/uber-uns/sustainability/
+          - listitem [ref=f4e107]:
+            - link "Vielfalt, Chancengleichheit & Inklusion" [ref=f4e108] [cursor=pointer]:
+              - /url: /de-de/uber-uns/vielfalt-chancengleichheit-inklusion/
+          - listitem [ref=f4e109]:
+            - link "Unsere Innovation" [ref=f4e110] [cursor=pointer]:
+              - /url: /de-de/uber-uns/unsere-innovation/
+          - listitem [ref=f4e111]:
+            - link "Unsere Einstellung zur Personalentwicklung" [ref=f4e112] [cursor=pointer]:
+              - /url: /de-de/unsere-uberzeugungen/unser-personalansatz/
+          - listitem [ref=f4e113]:
+            - link "Deine Stärken im Fokus" [ref=f4e114] [cursor=pointer]:
+              - /url: /de-de/unsere-uberzeugungen/deine-starken-im-fokus/
+          - listitem [ref=f4e115]:
+            - link "Lebenslanges Lernen" [ref=f4e116] [cursor=pointer]:
+              - /url: /de-de/unsere-uberzeugungen/lebenslanges-lernen/
+      - generic [ref=f4e117]:
+        - button "Unsere Tätigkeitsbereiche"
+        - list [ref=f4e118]:
+          - listitem [ref=f4e119]:
+            - link "Vertrieb und Engineering" [ref=f4e120] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/vertrieb-engineering/
+          - listitem [ref=f4e121]:
+            - link "Digital" [ref=f4e122] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/digital/
+          - listitem [ref=f4e123]:
+            - link "Forschung & Entwicklung" [ref=f4e124] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/forschung-entwicklung/
+          - listitem [ref=f4e125]:
+            - link "Marketing" [ref=f4e126] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/marketing/
+          - listitem [ref=f4e127]:
+            - link "Global Operations" [ref=f4e128] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/global-operations/
+          - listitem [ref=f4e129]:
+            - link "Zentralfunktionen" [ref=f4e130] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/zentralfunktionen/
+          - listitem [ref=f4e131]:
+            - link "Studierende & Absolvierende" [ref=f4e132] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/studierende-absolvierende/
+          - listitem [ref=f4e133]:
+            - link "Ausbildung" [ref=f4e134] [cursor=pointer]:
+              - /url: /de-de/unsere-tatigkeitsbereiche/auszubildene/
+      - generic [ref=f4e135]:
+        - button "Unser Bewerbungsprozess"
+        - list [ref=f4e136]:
+          - listitem [ref=f4e137]:
+            - link "Tipps für Vorstellungsgespräche" [ref=f4e138] [cursor=pointer]:
+              - /url: /de-de/tipps-fur-vorstellungsgesprache/
+          - listitem [ref=f4e139]:
+            - link "Häufig gestellte Fragen" [ref=f4e140] [cursor=pointer]:
+              - /url: /de-de/faqs-haufig-gestellte-fragen/
+    - generic [ref=f4e143]:
+      - generic [ref=f4e145]:
+        - paragraph [ref=f4e146]: Folge Hilti
+        - list [ref=f4e147]:
+          - listitem [ref=f4e148]:
+            - link "Facebook page (Opens in new window)" [ref=f4e149] [cursor=pointer]:
+              - /url: https://www.facebook.com/hiltikarrieredeutschland
+          - listitem [ref=f4e152]:
+            - link "LinkedIn page (Opens in new window)" [ref=f4e153] [cursor=pointer]:
+              - /url: https://de.linkedin.com/company/hilti-deutschland-ag
+          - listitem [ref=f4e156]:
+            - link "YouTube page (Opens in new window)" [ref=f4e157] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCehvSg5owBDiKQafVpQlGwg
+          - listitem [ref=f4e160]:
+            - link "Instagram page (Opens in new window)" [ref=f4e161] [cursor=pointer]:
+              - /url: https://www.instagram.com/hiltikarrieredeutschland/
+      - list [ref=f4e165]:
+        - listitem [ref=f4e166]:
+          - link "Cookies" [ref=f4e167] [cursor=pointer]:
+            - /url: /de-de/cookies/
+        - listitem [ref=f4e168]:
+          - link "Nutzungsbestimmungen" [ref=f4e169] [cursor=pointer]:
+            - /url: /de-de/access-agreement/
+        - listitem [ref=f4e170]:
+          - link "Seitenverzeichnis" [ref=f4e171] [cursor=pointer]:
+            - /url: /de-de/sitemap/
+        - listitem [ref=f4e172]:
+          - link "Impressum" [ref=f4e173] [cursor=pointer]:
+            - /url: /de-de/impressum/
+        - listitem [ref=f4e174]:
+          - link "Datenschutz" [ref=f4e175] [cursor=pointer]:
+            - /url: /de-de/datenschutzerklarung/
+        - listitem [ref=f4e176]:
+          - link "Einwilligungsmöglichkeiten" [ref=f4e177] [cursor=pointer]:
+            - /url: javascript:Didomi.preferences.show()

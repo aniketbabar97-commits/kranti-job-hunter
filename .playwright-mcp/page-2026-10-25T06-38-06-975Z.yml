@@ -1,0 +1,414 @@
+- generic [ref=f5e1]:
+  - banner [ref=f5e2]:
+    - navigation "Newsfeed" [ref=f5e3]:
+      - list [ref=f5e4]:
+        - listitem [ref=f5e5]:
+          - generic [ref=f5e6]: 
+          - link "News" [ref=f5e7] [cursor=pointer]:
+            - /url: https://arineo.com/en/news-en/
+        - listitem [ref=f5e8]: Language
+    - navigation "Main" [ref=f5e9]:
+      - link [ref=f5e11] [cursor=pointer]:
+        - /url: https://arineo.com/en/
+        - img "Arineo GmbH" [ref=f5e12]
+      - generic [ref=f5e13] [cursor=pointer]: 
+  - generic [ref=f5e18]:
+    - heading "Current job offers" [level=1] [ref=f5e19]
+    - generic [ref=f5e20]:
+      - paragraph [ref=f5e21]: "23"
+      - paragraph [ref=f5e22]: vacancies
+  - main [ref=f5e25]:
+    - generic [ref=f5e27]:
+      - heading "Job Search" [level=1] [ref=f5e28]
+      - generic [ref=f5e29]:
+        - generic [ref=f5e30]:
+          - generic [ref=f5e32] [cursor=pointer]:
+            - generic [ref=f5e33]: 
+            - textbox [ref=f5e35]:
+              - /placeholder: What kind of job are you looking for?
+          - generic [ref=f5e37] [cursor=pointer]:
+            - generic [ref=f5e38]: 
+            - paragraph [ref=f5e39]: Select location
+            - paragraph
+          - button "More filter" [ref=f5e40]
+          - text:    
+        - button "Search jobs" [ref=f5e41] [cursor=pointer]
+    - generic [ref=f5e42]:
+      - heading "Jobs found for given Jobtitle" [level=2] [ref=f5e44]
+      - generic [ref=f5e45]:
+        - generic [ref=f5e47]:
+          - generic [ref=f5e48]:
+            - generic [ref=f5e49]: Fulltime
+            - link [ref=f5e51] [cursor=pointer]:
+              - /url: /jobs/jobdetails/2842903/sales-manager-microsoft-ai-power-platform-all-genders
+              - heading "Sales Manager Microsoft AI & Power Platform (all genders)" [level=2] [ref=f5e52]
+            - generic [ref=f5e53]:
+              - generic [ref=f5e54]: 
+              - list [ref=f5e55]:
+                - listitem [ref=f5e56]: Remote in Germany,
+                - listitem [ref=f5e57]: Göttingen,
+                - listitem [ref=f5e58]: Munich,
+                - listitem [ref=f5e59]: Butzbach,
+                - listitem [ref=f5e60]: Hamburg,
+                - listitem [ref=f5e61]: Düsseldorf,
+                - listitem [ref=f5e62]: Bielefeld,
+                - listitem [ref=f5e63]: Chemnitz,
+                - listitem [ref=f5e64]: Nuremberg-Fürth,
+                - listitem [ref=f5e65]: Aachen,
+                - listitem [ref=f5e66]: Bremen,
+                - listitem [ref=f5e67]: Paderborn
+          - link "Show job" [ref=f5e68] [cursor=pointer]:
+            - /url: /jobs/jobdetails/2842903/sales-manager-microsoft-ai-power-platform-all-genders
+        - generic [ref=f5e70]:
+          - generic [ref=f5e71]:
+            - generic [ref=f5e72]: Fulltime
+            - link [ref=f5e74] [cursor=pointer]:
+              - /url: /jobs/jobdetails/2772560/senior-consultant-d365-fscm-trade-logistics-all-genders
+              - heading "Senior Consultant D365 FSCM Trade & Logistics (all genders)" [level=2] [ref=f5e75]
+            - generic [ref=f5e76]:
+              - generic [ref=f5e77]: 
+              - list [ref=f5e78]:
+                - listitem [ref=f5e79]: Remote in Germany,
+                - listitem [ref=f5e80]: Göttingen,
+                - listitem [ref=f5e81]: Munich,
+                - listitem [ref=f5e82]: Butzbach,
+                - listitem [ref=f5e83]: Hamburg,
+                - listitem [ref=f5e84]: Düsseldorf,
+                - listitem [ref=f5e85]: Bielefeld,
+                - listitem [ref=f5e86]: Chemnitz,
+                - listitem [ref=f5e87]: Nuremberg-Fürth,
+                - listitem [ref=f5e88]: Aachen,
+                - listitem [ref=f5e89]: Bremen,
+                - listitem [ref=f5e90]: Paderborn
+          - link "Show job" [ref=f5e91] [cursor=pointer]:
+            - /url: /jobs/jobdetails/2772560/senior-consultant-d365-fscm-trade-logistics-all-genders
+        - generic [ref=f5e93]:
+          - generic [ref=f5e94]:
+            - generic [ref=f5e95]: Fulltime
+            - link [ref=f5e97] [cursor=pointer]:
+              - /url: /jobs/jobdetails/2772458/consultant-d365-fscm-trade-logistics-all-genders
+              - heading "Consultant D365 FSCM Trade & Logistics (all genders)" [level=2] [ref=f5e98]
+            - generic [ref=f5e99]:
+              - generic [ref=f5e100]: 
+              - list [ref=f5e101]:
+                - listitem [ref=f5e102]: Remote in Germany,
+                - listitem [ref=f5e103]: Göttingen,
+                - listitem [ref=f5e104]: Munich,
+                - listitem [ref=f5e105]: Butzbach,
+                - listitem [ref=f5e106]: Hamburg,
+                - listitem [ref=f5e107]: Düsseldorf,
+                - listitem [ref=f5e108]: Bielefeld,
+                - listitem [ref=f5e109]: Chemnitz,
+                - listitem [ref=f5e110]: Nuremberg-Fürth,
+                - listitem [ref=f5e111]: Aachen,
+                - listitem [ref=f5e112]: Bremen,
+                - listitem [ref=f5e113]: Paderborn
+          - link "Show job" [ref=f5e114] [cursor=pointer]:
+            - /url: /jobs/jobdetails/2772458/consultant-d365-fscm-trade-logistics-all-genders
+        - generic [ref=f5e116]:
+          - generic [ref=f5e117]:
+            - generic [ref=f5e118]: Fulltime
+            - link [ref=f5e120] [cursor=pointer]:
+              - /url: /jobs/jobdetails/2762117/senior-consultant-microsoft-dynamics-365-fscm-production-all-genders
+              - heading "Senior Consultant Microsoft Dynamics 365 FSCM - Production (all genders)" [level=2] [ref=f5e121]
+            - generic [ref=f5e122]:
+              - generic [ref=f5e123]: 
+              - list [ref=f5e124]:
+                - listitem [ref=f5e125]: Remote in Germany,
+                - listitem [ref=f5e126]: Göttingen,
+                - listitem [ref=f5e127]: Munich,
+                - listitem [ref=f5e128]: Butzbach,
+                - listitem [ref=f5e129]: Hamburg,
+                - listitem [ref=f5e130]: Düsseldorf,
+                - listitem [ref=f5e131]: Bielefeld,
+                - listitem [ref=f5e132]: Chemnitz,
+                - listitem [ref=f5e133]: Nuremberg-Fürth,
+                - listitem [ref=f5e134]: Aachen,
+                - listitem [ref=f5e135]: Bremen,
+                - listitem [ref=f5e136]: Paderborn
+          - link "Show job" [ref=f5e137] [cursor=pointer]:
+            - /url: /jobs/jobdetails/2762117/senior-consultant-microsoft-dynamics-365-fscm-production-all-genders
+        - generic [ref=f5e139]:
+          - generic [ref=f5e140]:
+            - generic [ref=f5e141]: Fulltime
+            - link [ref=f5e143] [cursor=pointer]:
+              - /url: /jobs/jobdetails/2762068/consultant-microsoft-dynamics-365-fscm-production-all-genders
+              - heading "Consultant Microsoft Dynamics 365 FSCM - Production (all genders)" [level=2] [ref=f5e144]
+            - generic [ref=f5e145]:
+              - generic [ref=f5e146]: 
+              - list [ref=f5e147]:
+                - listitem [ref=f5e148]: Remote in Germany,
+                - listitem [ref=f5e149]: Göttingen,
+                - listitem [ref=f5e150]: Munich,
+                - listitem [ref=f5e151]: Butzbach,
+                - listitem [ref=f5e152]: Hamburg,
+                - listitem [ref=f5e153]: Düsseldorf,
+                - listitem [ref=f5e154]: Bielefeld,
+                - listitem [ref=f5e155]: Chemnitz,
+                - listitem [ref=f5e156]: Nuremberg-Fürth,
+                - listitem [ref=f5e157]: Aachen,
+                - listitem [ref=f5e158]: Bremen,
+                - listitem [ref=f5e159]: Paderborn
+          - link "Show job" [ref=f5e160] [cursor=pointer]:
+            - /url: /jobs/jobdetails/2762068/consultant-microsoft-dynamics-365-fscm-production-all-genders
+        - generic [ref=f5e162]:
+          - generic [ref=f5e163]:
+            - generic [ref=f5e164]: Fulltime
+            - link [ref=f5e166] [cursor=pointer]:
+              - /url: /jobs/jobdetails/2694234/senior-consultant-microsoft-dynamics-365-customer-service-all-genders
+              - heading "Senior Consultant Microsoft Dynamics 365 Customer Service (all genders)" [level=2] [ref=f5e167]
+            - generic [ref=f5e168]:
+              - generic [ref=f5e169]: 
+              - list [ref=f5e170]:
+                - listitem [ref=f5e171]: Remote in Germany,
+                - listitem [ref=f5e172]: Göttingen,
+                - listitem [ref=f5e173]: Munich,
+                - listitem [ref=f5e174]: Butzbach,
+                - listitem [ref=f5e175]: Hamburg,
+                - listitem [ref=f5e176]: Düsseldorf,
+                - listitem [ref=f5e177]: Bielefeld,
+                - listitem [ref=f5e178]: Chemnitz,
+                - listitem [ref=f5e179]: Nuremberg-Fürth,
+                - listitem [ref=f5e180]: Aachen,
+                - listitem [ref=f5e181]: Bremen,
+                - listitem [ref=f5e182]: Paderborn
+          - link "Show job" [ref=f5e183] [cursor=pointer]:
+            - /url: /jobs/jobdetails/2694234/senior-consultant-microsoft-dynamics-365-customer-service-all-genders
+        - generic [ref=f5e185]:
+          - generic [ref=f5e186]:
+            - generic [ref=f5e187]: Fulltime
+            - link [ref=f5e189] [cursor=pointer]:
+              - /url: /jobs/jobdetails/2576345/senior-consultant-microsoft-dynamics-365-fscm-finance-all-genders
+              - heading "Senior Consultant Microsoft Dynamics 365 FSCM - Finance (all genders)" [level=2] [ref=f5e190]
+            - generic [ref=f5e191]:
+              - generic [ref=f5e192]: 
+              - list [ref=f5e193]:
+                - listitem [ref=f5e194]: Remote in Germany,
+                - listitem [ref=f5e195]: Göttingen,
+                - listitem [ref=f5e196]: Munich,
+                - listitem [ref=f5e197]: Butzbach,
+                - listitem [ref=f5e198]: Hamburg,
+                - listitem [ref=f5e199]: Düsseldorf,
+                - listitem [ref=f5e200]: Bielefeld,
+                - listitem [ref=f5e201]: Chemnitz,
+                - listitem [ref=f5e202]: Nuremberg-Fürth,
+                - listitem [ref=f5e203]: Aachen,
+                - listitem [ref=f5e204]: Bremen,
+                - listitem [ref=f5e205]: Paderborn
+          - link "Show job" [ref=f5e206] [cursor=pointer]:
+            - /url: /jobs/jobdetails/2576345/senior-consultant-microsoft-dynamics-365-fscm-finance-all-genders
+        - generic [ref=f5e208]:
+          - generic [ref=f5e209]:
+            - generic [ref=f5e210]: Fulltime
+            - link [ref=f5e212] [cursor=pointer]:
+              - /url: /jobs/jobdetails/2565540/senior-consultant-microsoft-dynamics-365-field-service-all-genders
+              - heading "Senior Consultant Microsoft Dynamics 365 Field Service (all genders)" [level=2] [ref=f5e213]
+            - generic [ref=f5e214]:
+              - generic [ref=f5e215]: 
+              - list [ref=f5e216]:
+                - listitem [ref=f5e217]: Remote in Germany,
+                - listitem [ref=f5e218]: Göttingen,
+                - listitem [ref=f5e219]: Munich,
+                - listitem [ref=f5e220]: Butzbach,
+                - listitem [ref=f5e221]: Hamburg,
+                - listitem [ref=f5e222]: Düsseldorf,
+                - listitem [ref=f5e223]: Bielefeld,
+                - listitem [ref=f5e224]: Chemnitz,
+                - listitem [ref=f5e225]: Nuremberg-Fürth,
+                - listitem [ref=f5e226]: Aachen,
+                - listitem [ref=f5e227]: Bremen,
+                - listitem [ref=f5e228]: Paderborn
+          - link "Show job" [ref=f5e229] [cursor=pointer]:
+            - /url: /jobs/jobdetails/2565540/senior-consultant-microsoft-dynamics-365-field-service-all-genders
+        - generic [ref=f5e231]:
+          - generic [ref=f5e232]:
+            - generic [ref=f5e233]:
+              - generic [ref=f5e234]: Fulltime
+              - generic [ref=f5e235]: Parttime
+            - link [ref=f5e236] [cursor=pointer]:
+              - /url: /jobs/jobdetails/2449777/senior-consultant-microsoft-data-ai-solutions-all-genders
+              - heading "Senior Consultant Microsoft Data & AI Solutions (all genders)" [level=2] [ref=f5e237]
+            - generic [ref=f5e238]:
+              - generic [ref=f5e239]: 
+              - list [ref=f5e240]:
+                - listitem [ref=f5e241]: Remote in Germany,
+                - listitem [ref=f5e242]: Göttingen,
+                - listitem [ref=f5e243]: Munich,
+                - listitem [ref=f5e244]: Butzbach,
+                - listitem [ref=f5e245]: Hamburg,
+                - listitem [ref=f5e246]: Düsseldorf,
+                - listitem [ref=f5e247]: Bielefeld,
+                - listitem [ref=f5e248]: Chemnitz,
+                - listitem [ref=f5e249]: Nuremberg-Fürth,
+                - listitem [ref=f5e250]: Aachen,
+                - listitem [ref=f5e251]: Bremen,
+                - listitem [ref=f5e252]: Paderborn
+          - link "Show job" [ref=f5e253] [cursor=pointer]:
+            - /url: /jobs/jobdetails/2449777/senior-consultant-microsoft-data-ai-solutions-all-genders
+        - generic [ref=f5e255]:
+          - generic [ref=f5e256]:
+            - generic [ref=f5e257]: Fulltime
+            - link [ref=f5e259] [cursor=pointer]:
+              - /url: /jobs/jobdetails/2408719/solution-architect-microsoft-power-platform-all-genders
+              - heading "Solution Architect Microsoft Power Platform (all genders)" [level=2] [ref=f5e260]
+            - generic [ref=f5e261]:
+              - generic [ref=f5e262]: 
+              - list [ref=f5e263]:
+                - listitem [ref=f5e264]: Remote in Germany,
+                - listitem [ref=f5e265]: Göttingen,
+                - listitem [ref=f5e266]: Munich,
+                - listitem [ref=f5e267]: Butzbach,
+                - listitem [ref=f5e268]: Hamburg,
+                - listitem [ref=f5e269]: Düsseldorf,
+                - listitem [ref=f5e270]: Bielefeld,
+                - listitem [ref=f5e271]: Chemnitz,
+                - listitem [ref=f5e272]: Nuremberg-Fürth,
+                - listitem [ref=f5e273]: Aachen,
+                - listitem [ref=f5e274]: Bremen,
+                - listitem [ref=f5e275]: Paderborn
+          - link "Show job" [ref=f5e276] [cursor=pointer]:
+            - /url: /jobs/jobdetails/2408719/solution-architect-microsoft-power-platform-all-genders
+      - generic [ref=f5e277]:
+        - generic [ref=f5e278]:
+          - link "":
+            - /url: /jobs?page=-1&size=10&country=&fullTime=&partTime=&searchTerm=
+          - link "1" [ref=f5e279] [cursor=pointer]:
+            - /url: /jobs?page=0&size=10&country=&fullTime=&partTime=&searchTerm=
+          - link "2" [ref=f5e280] [cursor=pointer]:
+            - /url: /jobs?page=1&size=10&country=&fullTime=&partTime=&searchTerm=
+          - link "3" [ref=f5e281] [cursor=pointer]:
+            - /url: /jobs?page=2&size=10&country=&fullTime=&partTime=&searchTerm=
+          - link "" [ref=f5e282] [cursor=pointer]:
+            - /url: /jobs?page=1&size=10&country=&fullTime=&partTime=&searchTerm=
+        - combobox [ref=f5e286]:
+          - option "10" [selected]
+          - option "20"
+          - option "30"
+    - generic [ref=f5e287]:
+      - generic [ref=f5e288]: 
+      - heading "Haven't found the right job?" [level=2] [ref=f5e289]
+      - paragraph [ref=f5e290]: Then feel free to apply spontaneously!
+      - link "Unsolicited application" [ref=f5e291] [cursor=pointer]:
+        - /url: /jobs/jobdetails/1253816/application
+    - generic [ref=f5e292]:
+      - generic [ref=f5e293]:
+        - heading "Your Contact Person for Questions" [level=3] [ref=f5e294]
+        - generic [ref=f5e295]:
+          - img "Contact Person" [ref=f5e296]
+          - generic [ref=f5e297]:
+            - heading "Jennifer Emrich" [level=4] [ref=f5e298]
+            - paragraph [ref=f5e299]: HR Management und Recruiting Specialist
+            - generic [ref=f5e300]:
+              - generic [aria-hidden] [ref=f5e301]: 
+              - link "+49 551 521381154" [ref=f5e302] [cursor=pointer]:
+                - /url: tel:+49 551 521381154
+            - generic [ref=f5e303]: Please apply exclusively via the Arineo job portal (jobs.arineo.com).
+            - generic [ref=f5e304]:
+              - generic [aria-hidden] [ref=f5e305]: 
+              - link "jennifer.emrich@arineo.com" [ref=f5e306] [cursor=pointer]:
+                - /url: mailto:jennifer.emrich@arineo.com
+            - generic [ref=f5e307]:
+              - link "LinkedIn" [ref=f5e308] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/arineo/
+                - generic [ref=f5e309]: 
+              - link "Xing" [ref=f5e310] [cursor=pointer]:
+                - /url: https://www.xing.com/companies/arineogmbh
+                - generic [ref=f5e311]: 
+        - generic [ref=f5e312]:
+          - img "Kununu Top Company 2026" [ref=f5e313]
+          - link [ref=f5e314] [cursor=pointer]:
+            - /url: https://kununu.com/de/arineo1?utm_medium=affiliate&utm_source=widget&utm_content=widget_score_logo_small&rfr=affiliate_widget%22
+            - img "kununu widget" [ref=f5e315]
+      - generic [ref=f5e317]:
+        - generic [ref=f5e318]:
+          - generic [ref=f5e319]: 
+          - heading "We are" [level=3] [ref=f5e320]
+          - generic [ref=f5e321]: awarded.
+        - generic [ref=f5e322]:
+          - img "Microsoft Solutions Partner" [ref=f5e323]
+          - img "SAP Gold Partner" [ref=f5e324]
+          - img "Lünendonk" [ref=f5e325]
+          - img "Charta der Vielfalt" [ref=f5e326]
+          - img "Klischee Frei" [ref=f5e327]
+          - img "Zertifikat Beruf und Familie" [ref=f5e328]
+  - contentinfo [ref=f5e329]:
+    - generic [ref=f5e333]:
+      - generic [ref=f5e334]:
+        - link [ref=f5e336] [cursor=pointer]:
+          - /url: https://arineo.com/en/
+          - img "Logo" [ref=f5e337]
+        - navigation "Footer" [ref=f5e338]:
+          - list [ref=f5e339]:
+            - listitem [ref=f5e340]:
+              - link "Privacy Policy" [ref=f5e341] [cursor=pointer]:
+                - /url: /privacy-policy
+            - listitem [ref=f5e342]:
+              - link "Legal Notice" [ref=f5e343] [cursor=pointer]:
+                - /url: https://arineo.com/en/legal-disclosure/
+            - listitem [ref=f5e344]:
+              - link "Blog" [ref=f5e345] [cursor=pointer]:
+                - /url: https://arineo.com/en/blog-en/
+          - list [ref=f5e346]:
+            - listitem [ref=f5e347]:
+              - link "LinkedIn" [ref=f5e348] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/arineo/
+                - generic [aria-hidden] [ref=f5e349]: 
+            - listitem [ref=f5e350]:
+              - link "Xing" [ref=f5e351] [cursor=pointer]:
+                - /url: https://www.xing.com/pages/arineogmbh
+                - generic [aria-hidden] [ref=f5e352]: 
+      - navigation "Settings" [ref=f5e354]:
+        - list [ref=f5e355]:
+          - listitem [ref=f5e356]: © by Arineo GmbH 2026
+          - listitem [ref=f5e357]:
+            - link "Diversity Statement" [ref=f5e358] [cursor=pointer]:
+              - /url: https://arineo.com/en/diversity-statement/
+  - complementary [active]:
+    - group "Consent Management Platform Interface":
+      - dialog [ref=f5e361]:
+        - generic [ref=f5e363]:
+          - button "Select language" [ref=f5e365] [cursor=pointer]
+          - generic [ref=f5e366]:
+            - heading "Privacy Settings" [level=2] [ref=f5e367]
+            - generic:
+              - generic:
+                - paragraph: We need your consent before you can continue to visit our website.
+                - paragraph: If you are under 16 years of age and wish to consent to optional services, you must ask your parent or guardian for permission.
+                - paragraph: We use Cookies and other technologies on our website. Some of them are essential, while others help us improve this website and your experience.
+                - paragraph: Personal data may be processed (e.g. IP addresses), e.g. for personalized ads and content or ad and content measurement.
+                - paragraph:
+                  - text: For more information about how we use your data, please see our
+                  - link "privacy policy" [ref=f5e368] [cursor=pointer]:
+                    - /url: https://jobs.arineo.com/privacy-policy
+                  - text: .
+                - paragraph: There is no obligation to consent to the processing of your data in order to use this service.
+                - paragraph:
+                  - text: You can revoke or adjust your selection at any time under
+                  - button "Settings" [ref=f5e369] [cursor=pointer]
+                  - text: .
+                - paragraph: Please note that due to individual settings, not all functions of the website may be available.
+          - navigation "Header including language selection and external links" [ref=f5e370]:
+            - link "Open Privacy Policy" [ref=f5e371] [cursor=pointer]:
+              - /url: https://jobs.arineo.com/privacy-policy
+              - text: Privacy Policy
+            - link "Open Imprint" [ref=f5e372] [cursor=pointer]:
+              - /url: https://arineo.com/impressum
+              - text: Imprint
+          - generic [ref=f5e373]:
+            - generic [ref=f5e374] [cursor=pointer]:
+              - generic: Marketing
+              - switch "Marketing" [ref=f5e375]
+            - generic [ref=f5e376] [cursor=pointer]:
+              - generic: Statistics
+              - switch "Statistics" [ref=f5e377]
+            - generic [aria-hidden] [ref=f5e378]:
+              - generic: Essential
+              - switch [checked] [disabled] [aria-hidden] [ref=f5e379]
+        - generic [ref=f5e380]:
+          - generic [ref=f5e382]:
+            - button "more" [ref=f5e383] [cursor=pointer]
+            - button "Save Services" [ref=f5e384] [cursor=pointer]
+            - button "Deny" [ref=f5e385] [cursor=pointer]
+            - button "Accept All" [ref=f5e386] [cursor=pointer]
+          - link "Powered by Usercentrics Consent Management" [ref=f5e388] [cursor=pointer]:
+            - /url: https://usercentrics.com/consent-management-platform-powered-by-usercentrics/?utm_source=banner_uc&utm_medium=referral&utm_content=v3

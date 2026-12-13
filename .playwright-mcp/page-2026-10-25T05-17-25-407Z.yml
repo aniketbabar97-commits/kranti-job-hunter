@@ -1,0 +1,61 @@
+- generic [ref=f9e3]:
+  - generic [ref=f9e4]:
+    - banner [ref=f9e5]:
+      - generic:
+        - link "Zum Hauptinhalt":
+          - /url: "#skipContent"
+      - text: 
+      - navigation "Header" [ref=f9e6]:
+        - generic [ref=f9e8]:
+          - link [ref=f9e11] [cursor=pointer]:
+            - /url: https://www.orbis.de/
+            - img "ORBIS Group" [ref=f9e12]
+          - list [ref=f9e18]:
+            - listitem [ref=f9e19]:
+              - link "Unternehmen" [ref=f9e20] [cursor=pointer]:
+                - /url: https://www.orbis.de/unternehmen/
+            - listitem [ref=f9e21]:
+              - link "SAP by ORBIS" [ref=f9e22] [cursor=pointer]:
+                - /url: https://www.orbis.de/sap/
+            - listitem [ref=f9e23]:
+              - link "Microsoft by ORBIS" [ref=f9e24] [cursor=pointer]:
+                - /url: https://www.orbis.de/microsoft/
+            - listitem [ref=f9e25]:
+              - link "Karriere" [ref=f9e26] [cursor=pointer]:
+                - /url: https://www.orbis.de/karriere/
+        - generic [ref=f9e34]:
+          - generic:
+            - list:
+              - listitem
+    - main [ref=f9e36]:
+      - generic [ref=f9e37]:
+        - region "Zum Hauptinhalt"
+        - region "Karrierechancen:Anmelden" [ref=f9e40]:
+          - generic [ref=f9e42]:
+            - 'heading "Karrierechancen: Anmelden" [level=1] [ref=f9e44]'
+            - generic [ref=f9e47]:
+              - generic [ref=f9e48]:
+                - heading "Hast Du schon ein Konto?" [level=2] [ref=f9e49]
+                - paragraph [ref=f9e50]: Gib Deine E-Mail und Dein Passwort ein (beide unterscheiden Groß- und Kleinschreibung).
+                - generic [ref=f9e51]: "*weist auf ein erforderliches Feld hin."
+              - generic "Erforderlich" [ref=f9e52]: E-Mail-Adresse:*
+              - textbox "E-Mail-Adresse:" [ref=f9e53]
+              - generic "Erforderlich" [ref=f9e54]: Kennwort:*
+              - generic [ref=f9e55]:
+                - textbox "Kennwort:" [ref=f9e56]
+                - button "Anzeigen" [ref=f9e57] [cursor=pointer]
+              - button "Anmelden" [ref=f9e60] [cursor=pointer]
+              - link "Hast Du Dein Kennwort vergessen?" [ref=f9e62] [cursor=pointer]:
+                - /url: /career?company=orbisag&site=&lang=de_DE&requestParams=5j3w8nUbvHLTg9LRB%2boCOIsSlG542m1R3UqCQRCd%2fElNKSXorleQ1Miki5LMEgqCqJsuvsb9Jt3Y%0adj93xzSCnqgeInqCuuwFooveodWCPqmFXZZzzsycs%2fvwCWlnoXSFN1geslTlA3T9I4zSmben55WL%0alyQk2rCgDIZtFGxsB3Lct%2bT6RoXjaHsHJqswyvqz6HeeIeUk09DC8vnhtKtC3SufsJW6t%2fX4evb%2b%0asXq3nwAYR14%2bxwAMWaEkae6EwwHcQ%2fIbz16ZrquOqMtQEmiJbOCRwNIgkDPCVLWxvsmQd0ZIVM0o%0aUrdxOn2JypHnffWxjEhJTXF%2bviUtCWZYFMZaUsjS6GDWS6FSa9Sr9Y1Grb5W8UrpOprJalSnjux%2f%0a0zLCXEeof50kPGZsVzrsxW%2b5n2jaxbssTZKiTyLF1I4POXnFmUEhBa09hqL%2fiVFTkeVdS8gU%2fnUz%0a%2fgKpIYmm&login_ns=forgot_pwd&career_ns=job%5fapplication&career_job_req_id=2948&jobPipeline=Direct&clientId=jobs2web&_s.crb=bB37BcShm0RGy021itVbuh1LQzu1h1Ut1%2fNhgaOk0ok%3d
+              - paragraph
+              - heading "Hast Du Dich noch nicht als Benutzer angemeldet?" [level=2] [ref=f9e63]
+              - generic [ref=f9e64]:
+                - link "Richte Dir ein Benutzerkonto ein," [ref=f9e65] [cursor=pointer]:
+                  - /url: /career?company=orbisag&site=&lang=de_DE&requestParams=5j3w8nUbvHLTg9LRB%2boCOIsSlG542m1R3UqCQRCd%2fElNKSXorleQ1Miki5LMEgqCqJsuvsb9Jt3Y%0adj93xzSCnqgeInqCuuwFooveodWCPqmFXZZzzsycs%2fvwCWlnoXSFN1geslTlA3T9I4zSmben55WL%0alyQk2rCgDIZtFGxsB3Lct%2bT6RoXjaHsHJqswyvqz6HeeIeUk09DC8vnhtKtC3SufsJW6t%2fX4evb%2b%0asXq3nwAYR14%2bxwAMWaEkae6EwwHcQ%2fIbz16ZrquOqMtQEmiJbOCRwNIgkDPCVLWxvsmQd0ZIVM0o%0aUrdxOn2JypHnffWxjEhJTXF%2bviUtCWZYFMZaUsjS6GDWS6FSa9Sr9Y1Grb5W8UrpOprJalSnjux%2f%0a0zLCXEeof50kPGZsVzrsxW%2b5n2jaxbssTZKiTyLF1I4POXnFmUEhBa09hqL%2fiVFTkeVdS8gU%2fnUz%0a%2fgKpIYmm&login_ns=register&career_ns=job%5fapplication&career_job_req_id=2948&jobPipeline=Direct&clientId=jobs2web&_s.crb=bB37BcShm0RGy021itVbuh1LQzu1h1Ut1%2fNhgaOk0ok%3d
+                - text: um Dich auf unsere Stellenangebote zu bewerben.
+                - paragraph
+  - contentinfo [ref=f9e68]:
+    - generic [ref=f9e69]:
+      - generic:
+        - generic:
+          - list

@@ -1,0 +1,66 @@
+- generic [ref=f89e1]:
+  - link "Skip to content" [ref=f89e2] [cursor=pointer]:
+    - /url: ""
+  - link "Skip to sidebar" [ref=f89e3] [cursor=pointer]:
+    - /url: ""
+  - generic [ref=f89e5]:
+    - paragraph [ref=f89e6]: This website is also available in your language.
+    - generic [ref=f89e7]:
+      - generic [ref=f89e8]:
+        - combobox "Land wählen" [ref=f89e9]:
+          - option "German"
+          - option "English" [selected]
+        - link "Go" [ref=f89e10] [cursor=pointer]:
+          - /url: https://www.valantic.com/en/careers/initiativ/
+      - button "Close" [ref=f89e11] [cursor=pointer]
+  - generic [ref=f89e14]:
+    - generic [ref=f89e15]:
+      - button "Open sidebar" [ref=f89e16] [cursor=pointer]
+      - link "Zur Website" [ref=f89e18] [cursor=pointer]:
+        - /url: https://www.valantic.com/de/
+      - link "Zur Startseite" [ref=f89e21] [cursor=pointer]:
+        - /url: https://www.valantic.com/de/karriere/
+        - text: Jobs
+    - button "Languages" [ref=f89e23] [cursor=pointer]
+  - generic [ref=f89e25]:
+    - generic [ref=f89e26]:
+      - img "Foto von einer glücklichen Frau, die vor einem Laptop sitzt." [ref=f89e28]
+      - generic [ref=f89e29]:
+        - heading "Initiativ Jobs" [level=1] [ref=f89e30]
+        - paragraph [ref=f89e34]: Du bist in unseren Stellenangeboten nicht fündig geworden? Bewirb dich trotzdem gerne bei uns. Wir sind immer auf der Suche nach engagierten Talenten. Wichtiger als Qualifizierungen sind bei uns die Menschen mit ihren Qualitäten. Wenn es passt, finden wir vielleicht oder wir kreieren einfach die richtige Stelle für dich. Bei valantic erwarten dich flexible Arbeitszeiten, viele Weiterentwicklungsmöglichkeiten und zahlreiche Benefits, dafür solltest du ein hohes Maß an Eigeninitiative, Ambition und Begeisterung mitbringen.
+      - generic [ref=f89e35]:
+        - heading "1 passender Job" [level=2] [ref=f89e36]
+        - link [ref=f89e38] [cursor=pointer]:
+          - /url: https://www.valantic.com/de/karriere/stellenangebote/initiativbewerbung-217/
+          - paragraph [ref=f89e39]: Initiativbewerbung
+          - list [ref=f89e40]:
+            - listitem [ref=f89e41]: München
+    - list [ref=f89e46]:
+      - listitem [ref=f89e47]:
+        - button "Privatsphäre-Einstellungen" [ref=f89e48] [cursor=pointer]
+      - listitem [ref=f89e49]:
+        - link "Datenschutzerklärung" [ref=f89e50] [cursor=pointer]:
+          - /url: https://www.valantic.com/de/datenschutzerklaerung/
+      - listitem [ref=f89e51]:
+        - link "Impressum und Rechtshinweise" [ref=f89e52] [cursor=pointer]:
+          - /url: https://www.valantic.com/de/impressum-und-rechtshinweise/
+  - contentinfo
+  - dialog [ref=f89e53]:
+    - generic [ref=f89e54]:
+      - generic [ref=f89e55]:
+        - heading "Privatsphäre-Einstellungen" [level=2] [ref=f89e56]
+        - paragraph [ref=f89e57]:
+          - text: Wir und unsere 37 Partner nutzen Cookies, um die volle Funktionalität zu gewährleisten, die Leistungsfähigkeit zu bewerten, Funktionen zur Nutzung in sozialen Medien bereitzustellen und Ihnen relevantere Inhalte anzubieten. Cookies können auch für unsere eigenen Zwecke oder die Zwecke unserer Partner gesetzt werden, um durch die Erstellung von Nutzungsprofilen gezieltere Werbung zu schalten und den Erfolg dieser Werbekampagnen bewerten zu können. Bei Zustimmung kann es zu Datenübertragungen in Nicht EU/Nicht EWR-Staaten kommen. Lesen Sie bitte unsere
+          - link "Cookie-Richtlinie und Datenschutzrichtlinie" [ref=f89e58] [cursor=pointer]:
+            - /url: https://www.valantic.com/de/datenschutzerklaerung/
+          - text: wenn Sie mehr darüber erfahren möchten. Sie haben das Recht ihre Einwilligung jederzeit in den Privatsphäre-Einstellungen zu widerrufen oder anzupassen.
+      - generic [ref=f89e59]:
+        - generic [ref=f89e60]:
+          - button "Alle akzeptieren" [ref=f89e61] [cursor=pointer]
+          - button "Nur notwendige akzeptieren" [ref=f89e62] [cursor=pointer]
+        - button "Einstellungen verwalten" [ref=f89e64] [cursor=pointer]
+    - generic [ref=f89e67]:
+      - link "Datenschutzerklärung" [ref=f89e68] [cursor=pointer]:
+        - /url: https://www.valantic.com/de/datenschutzerklaerung/
+      - link "Impressum" [ref=f89e69] [cursor=pointer]:
+        - /url: https://www.valantic.com/de/impressum-und-rechtshinweise/

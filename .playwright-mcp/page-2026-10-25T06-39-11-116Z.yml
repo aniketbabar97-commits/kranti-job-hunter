@@ -1,0 +1,664 @@
+- generic [active] [ref=f5e1]:
+  - dialog "cookieconsent" [ref=f5e2]:
+    - generic [ref=f5e3]:
+      - text: Um Ihnen einen bestmöglichen Service zu bieten und die Verwendung mancher Funktionen zu erleichtern, verwenden wir Cookies. Mit der Nutzung dieser Seite erklären Sie sich mit der Verwendung von Cookies einverstanden. Ihre Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen. Mit Zustimmung des Trackings (Ja, ich bin einverstanden) werden die entsprechenden Cookies gesetzt. Mit Ablehnung des Tracking (Ablehnen) werden ausschließlich für den Betrieb der Website essenzielle Cookies gesetzt. Mehr Informationen darüber, welche Daten gespeichert werden, erhalten Sie
+      - button "hier." [ref=f5e4] [cursor=pointer]
+    - generic [ref=f5e5]:
+      - button "allow cookies" [ref=f5e6] [cursor=pointer]: Ja, ich bin einverstanden
+      - generic [ref=f5e7]:
+        - button "choose cookies" [ref=f5e8] [cursor=pointer]: Cookies anpassen
+        - button "deny cookies" [ref=f5e9] [cursor=pointer]: Ablehnen
+  - generic [ref=f5e10]:
+    - generic [ref=f5e11]:
+      - link [ref=f5e13] [cursor=pointer]:
+        - /url: /de
+        - img "Logo" [ref=f5e14]
+      - generic [ref=f5e15]:
+        - combobox [ref=f5e17]:
+          - option
+          - option
+          - option [selected]
+          - option
+          - option
+          - option
+          - option
+          - option
+          - option
+          - option
+          - option
+          - option
+          - option
+        - list [ref=f5e20]:
+          - listitem [ref=f5e21]:
+            - link "Stellenangebote" [ref=f5e22] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/stellenangebote.html
+    - generic [ref=f5e27]:
+      - generic [ref=f5e28]:
+        - heading "Aktuelle Stellenangebote" [level=1] [ref=f5e29]
+        - paragraph [ref=f5e30]
+        - paragraph [ref=f5e31]:
+          - text: Um den Erfolg der Hoffmann Group weiter voranzutreiben, suchen wir Auszubildende, PraktikantInnen, WerkstudentInnen und BerufseinsteigerInnen sowie erfahrene Fach- und Führungskräfte.Falls keine passende Stelle dabei ist, bieten wir auch die Möglichkeit für
+          - link "Initiativbewerbungen" [ref=f5e32] [cursor=pointer]:
+            - /url: https://career.hoffmann-group.com/initiativstelle-de-f11.html
+          - text: "an. Weitere Stellen aus dem Unternehmensverbund:"
+          - link "SFS Group" [ref=f5e33] [cursor=pointer]:
+            - /url: https://join.sfs.com/de/de
+          - text: ","
+          - link "Gödde" [ref=f5e34] [cursor=pointer]:
+            - /url: http://www.goedde.com/de/karriere/
+          - text: ","
+          - link "Perschmann" [ref=f5e35] [cursor=pointer]:
+            - /url: http://www.perschmann.de/perschmann-gruppe/karriere/stellenmarkt/
+          - text: ","
+          - link "Oltrogge" [ref=f5e36] [cursor=pointer]:
+            - /url: http://www.oltrogge-werkzeuge.de/unternehmen/stellenangebote
+          - text: .
+        - paragraph [ref=f5e37]: Wir freuen uns auf Ihre Bewerbung!
+        - paragraph [ref=f5e38]
+      - region "Filterbereich für Stellenanzeigen" [ref=f5e39]:
+        - generic [ref=f5e45]:
+          - generic [ref=f5e46]:
+            - textbox "Suchbegriff" [ref=f5e51]
+            - textbox "PLZ oder Ort" [ref=f5e56]
+            - combobox "Umkreis" [ref=f5e60] [cursor=pointer]:
+              - generic [ref=f5e61]: 
+              - generic [ref=f5e62]: 10 km
+            - link "Aktualisieren" [ref=f5e64] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/stellenangebote.html
+          - generic [ref=f5e65]:
+            - generic [ref=f5e66]: erweiterte Suche
+            - separator [ref=f5e67]
+            - generic [ref=f5e68]: 
+          - text:   
+      - generic [ref=f5e69]:
+        - generic [ref=f5e70]:
+          - generic [ref=f5e71]:
+            - link "(Senior) Projekt Manager (m/w/d)" [ref=f5e73] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Senior-Projekt-Manager-mwd-de-j2159.html
+            - link "DE - München" [ref=f5e76] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e77]: 
+              - text: DE - München
+          - generic [ref=f5e78]:
+            - link "Anwendungstechniker (m/w/d) Automation Österreich" [ref=f5e80] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Anwendungstechniker-mwd-Automation-oesterreich-de-j2036.html
+            - link "AT - Zell am Moos" [ref=f5e83] [cursor=pointer]:
+              - /url: karte.html#13/47.903900/13.320032
+              - generic [aria-hidden] [ref=f5e84]: 
+              - text: AT - Zell am Moos
+          - generic [ref=f5e85]:
+            - link "Anwendungstechniker Zerspanung (m/w/d) im Vertriebsinnendienst (Showroom)" [ref=f5e87] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Anwendungstechniker-Zerspanung-mwd-im-Vertriebsinnendienst-de-j2126.html
+            - link "DE - Nürnberg" [ref=f5e90] [cursor=pointer]:
+              - /url: karte.html#13/49.423280/11.134103
+              - generic [aria-hidden] [ref=f5e91]: 
+              - text: DE - Nürnberg
+          - generic [ref=f5e92]:
+            - link "Application Consultant (m/w/d)" [ref=f5e94] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Application-Consultant-mwd-de-j2142.html
+            - link "DE - Essen" [ref=f5e97] [cursor=pointer]:
+              - /url: karte.html#13/51.455217/6.999640
+              - generic [aria-hidden] [ref=f5e98]: 
+              - text: DE - Essen
+          - generic [ref=f5e99]:
+            - link "Specialist Verspaning - Regio Limburg (BE) / Kempen / Antwerpen" [ref=f5e101] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Specialist-Verspaning-Regio-Limburg-BE-Kempen-Antwerpen-nl-j2003.html
+            - link "NL - Borne" [ref=f5e104] [cursor=pointer]:
+              - /url: karte.html#13/52.287952/6.752392
+              - generic [aria-hidden] [ref=f5e105]: 
+              - text: NL - Borne
+          - generic [ref=f5e106]:
+            - link "Technicien spécialisé en Outils Coupants H/F - secteur Sud-Ouest" [ref=f5e108] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Technicien-spcialis-en-Outils-Coupants-HF-secteur-Sud-Oues-fr-j2177.html
+            - link "FR - Drusenheim" [ref=f5e111] [cursor=pointer]:
+              - /url: karte.html#13/48.755500/7.944520
+              - generic [aria-hidden] [ref=f5e112]: 
+              - text: FR - Drusenheim
+          - generic [ref=f5e113]:
+            - link "Attaché Technico-commercial H/F - secteur Nantes (44)" [ref=f5e115] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Attach-Technico-commercial-HF-secteur-Nantes-44-fr-j1915.html
+            - link "FR - Drusenheim" [ref=f5e118] [cursor=pointer]:
+              - /url: karte.html#13/48.755500/7.944520
+              - generic [aria-hidden] [ref=f5e119]: 
+              - text: FR - Drusenheim
+          - generic [ref=f5e120]:
+            - link "Attaché Technico-commercial H/F - Région Centre" [ref=f5e122] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Attach-Technico-commercial-HF-Rgion-Centre-fr-j2141.html
+            - link "FR - Drusenheim" [ref=f5e125] [cursor=pointer]:
+              - /url: karte.html#13/48.755500/7.944520
+              - generic [aria-hidden] [ref=f5e126]: 
+              - text: FR - Drusenheim
+          - generic [ref=f5e127]:
+            - link "Ausbildung als Mechatroniker (m/w/d)" [ref=f5e129] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Ausbildung-als-Mechatroniker-mwd-de-j2237.html
+            - link "DE - Nürnberg" [ref=f5e132] [cursor=pointer]:
+              - /url: karte.html#13/49.423280/11.134103
+              - generic [aria-hidden] [ref=f5e133]: 
+              - text: DE - Nürnberg
+          - generic [ref=f5e134]:
+            - link "Ausbildung zum Fachinformatiker für Anwendungsentwicklung (m/w/d)" [ref=f5e136] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Ausbildung-zum-Fachinformatiker-fuer-Anwendungsentwicklung-de-j2212.html
+            - link "DE - München" [ref=f5e139] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e140]: 
+              - text: DE - München
+          - generic [ref=f5e141]:
+            - link "Ausbildung zum Fachinformatiker für Daten- und Prozessanalyse (m/w/d)" [ref=f5e143] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Ausbildung-zum-Fachinformatiker-fuer-Daten-und-Prozessanal-de-j2213.html
+            - link "DE - München" [ref=f5e146] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e147]: 
+              - text: DE - München
+          - generic [ref=f5e148]:
+            - link "Ausbildung zum Fachinformatiker für Systemintegration (m/w/d)" [ref=f5e150] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Ausbildung-zum-Fachinformatiker-fuer-Systemintegration-mwd-de-j2214.html
+            - link "DE - München" [ref=f5e153] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e154]: 
+              - text: DE - München
+          - generic [ref=f5e155]:
+            - link "Ausbildung zum Handelsfachwirt (m/w/d)" [ref=f5e157] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Ausbildung-zum-Handelsfachwirt-mwd-de-j2211.html
+            - link "DE - München" [ref=f5e160] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e161]: 
+              - text: DE - München
+          - generic [ref=f5e162]:
+            - link "Ausbildung zur Fachkraft für Lagerlogistik (m/w/d)" [ref=f5e164] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Ausbildung-zur-Fachkraft-fuer-Lagerlogistik-mwd-de-j2234.html
+            - generic [ref=f5e165]:
+              - link "DE - Nürnberg" [ref=f5e167] [cursor=pointer]:
+                - /url: karte.html#13/49.423280/11.134103
+                - generic [aria-hidden] [ref=f5e168]: 
+                - text: DE - Nürnberg
+              - link "DE - Odelzhausen" [ref=f5e170] [cursor=pointer]:
+                - /url: karte.html#13/48.302353/11.209428
+                - generic [aria-hidden] [ref=f5e171]: 
+                - text: DE - Odelzhausen
+          - generic [ref=f5e172]:
+            - link "Auszubildender Kaufmann/-frau für Büromanagement (m/w/d)" [ref=f5e174] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Auszubildender-Kaufmann-frau-fuer-Bueromanagement-mwd-de-j2209.html
+            - generic [ref=f5e175]:
+              - link "DE - Bremen" [ref=f5e177] [cursor=pointer]:
+                - /url: karte.html#13/53.014747/9.069775
+                - generic [aria-hidden] [ref=f5e178]: 
+                - text: DE - Bremen
+              - link "DE - München" [ref=f5e180] [cursor=pointer]:
+                - /url: karte.html#13/48.149666/11.447519
+                - generic [aria-hidden] [ref=f5e181]: 
+                - text: DE - München
+              - link "DE - Nürnberg" [ref=f5e183] [cursor=pointer]:
+                - /url: karte.html#13/49.423280/11.134103
+                - generic [aria-hidden] [ref=f5e184]: 
+                - text: DE - Nürnberg
+          - generic [ref=f5e185]:
+            - link "Auszubildender Kaufmann/-frau für Groß- und Außenhandelsmanagement (m/w/d)" [ref=f5e187] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Auszubildender-Kaufmann-frau-fuer-Gross-und-Aussenhandelsm-de-j2215.html
+            - generic [ref=f5e188]:
+              - link "DE - Bremen" [ref=f5e190] [cursor=pointer]:
+                - /url: karte.html#13/53.014747/9.069775
+                - generic [aria-hidden] [ref=f5e191]: 
+                - text: DE - Bremen
+              - link "DE - München" [ref=f5e193] [cursor=pointer]:
+                - /url: karte.html#13/48.149666/11.447519
+                - generic [aria-hidden] [ref=f5e194]: 
+                - text: DE - München
+              - link "DE - Nürnberg" [ref=f5e196] [cursor=pointer]:
+                - /url: karte.html#13/49.423280/11.134103
+                - generic [aria-hidden] [ref=f5e197]: 
+                - text: DE - Nürnberg
+          - generic [ref=f5e198]:
+            - link "Business Developer H/F" [ref=f5e200] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Business-Developer-HF-fr-j2121.html
+            - link "FR - Drusenheim" [ref=f5e203] [cursor=pointer]:
+              - /url: karte.html#13/48.755500/7.944520
+              - generic [aria-hidden] [ref=f5e204]: 
+              - text: FR - Drusenheim
+          - generic [ref=f5e205]:
+            - link "Debitorenbuchhalter (m/w/d)" [ref=f5e207] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Debitorenbuchhalter-mwd-de-j2087.html
+            - link "DE - München" [ref=f5e210] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e211]: 
+              - text: DE - München
+          - generic [ref=f5e212]:
+            - link "Dualer Student Informatik (m/w/d)" [ref=f5e214] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Dualer-Student-Informatik-mwd-de-j2219.html
+            - link "DE - München" [ref=f5e217] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e218]: 
+              - text: DE - München
+          - generic [ref=f5e219]:
+            - link "Dualer Student Wirtschaftsinformatik (m/w/d)" [ref=f5e221] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Dualer-Student-Wirtschaftsinformatik-mwd-de-j2220.html
+            - link "DE - München" [ref=f5e224] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e225]: 
+              - text: DE - München
+          - generic [ref=f5e226]:
+            - link "Dualer Student Wirtschaftsingenieurwesen (m/w/d)" [ref=f5e228] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Dualer-Student-Wirtschaftsingenieurwesen-mwd-de-j2222.html
+            - link "DE - München" [ref=f5e231] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e232]: 
+              - text: DE - München
+          - generic [ref=f5e233]:
+            - link "Sales eBusiness Specialist - Sost. Maternità" [ref=f5e235] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Sales-eBusiness-Specialist-Sost-Maternit-it-j2144.html
+            - link "IT - Vigonza" [ref=f5e238] [cursor=pointer]:
+              - /url: karte.html#13/45.439821/11.941630
+              - generic [aria-hidden] [ref=f5e239]: 
+              - text: IT - Vigonza
+          - generic [ref=f5e240]:
+            - link "eBusiness Projektmanager (m/w/d) - München" [ref=f5e242] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/eBusiness-Projektmanager-mwd-Muenchen-de-j2193.html
+            - generic [ref=f5e243]:
+              - link "DE - München" [ref=f5e245] [cursor=pointer]:
+                - /url: karte.html#13/48.149666/11.447519
+                - generic [aria-hidden] [ref=f5e246]: 
+                - text: DE - München
+              - link "DE - Nürnberg" [ref=f5e248] [cursor=pointer]:
+                - /url: karte.html#13/49.423280/11.134103
+                - generic [aria-hidden] [ref=f5e249]: 
+                - text: DE - Nürnberg
+          - generic [ref=f5e250]:
+            - link "eBusiness Projektmanager (m/w/d) - Nürnberg" [ref=f5e252] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/eBusiness-Projektmanager-mwd-Nuernberg-de-j2152.html
+            - link "DE - Nürnberg" [ref=f5e255] [cursor=pointer]:
+              - /url: karte.html#13/49.423280/11.134103
+              - generic [aria-hidden] [ref=f5e256]: 
+              - text: DE - Nürnberg
+          - generic [ref=f5e257]:
+            - link "Embedded Software Engineer (m/w/d)" [ref=f5e259] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Embedded-Software-Engineer-mwd-de-j2062.html
+            - link "DE - München" [ref=f5e262] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e263]: 
+              - text: DE - München
+          - generic [ref=f5e264]:
+            - link "Fachberater Betriebseinrichtungen (m/w/d) - Innendienst" [ref=f5e266] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Fachberater-Betriebseinrichtungen-mwd-Innendienst-de-j2097.html
+            - generic [ref=f5e267]:
+              - link "DE - München" [ref=f5e269] [cursor=pointer]:
+                - /url: karte.html#13/48.149666/11.447519
+                - generic [aria-hidden] [ref=f5e270]: 
+                - text: DE - München
+              - link "DE - Nürnberg" [ref=f5e272] [cursor=pointer]:
+                - /url: karte.html#13/49.423280/11.134103
+                - generic [aria-hidden] [ref=f5e273]: 
+                - text: DE - Nürnberg
+          - generic [ref=f5e274]:
+            - link "Fachberater PSA im Außendienst (m/w/d) Raum Süd-Bayern/ Österreich" [ref=f5e276] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Fachberater-PSA-im-Aussendienst-mwd-Raum-Sued-Bayern-oeste-de-j2143.html
+            - link "DE - München" [ref=f5e279] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e280]: 
+              - text: DE - München
+          - generic [ref=f5e281]:
+            - link "Fertigungsoptimierer (m/w/d) Zerspanung & Digitalisierung – Österreich Ost" [ref=f5e283] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Fertigungsoptimierer-mwd-Zerspanung-Digitalisierung-oester-de-j2120.html
+            - link "AT - Zell am Moos" [ref=f5e286] [cursor=pointer]:
+              - /url: karte.html#13/47.903900/13.320032
+              - generic [aria-hidden] [ref=f5e287]: 
+              - text: AT - Zell am Moos
+          - generic [ref=f5e288]:
+            - link "Fertigungsoptimierer (m/w/d) Zerspanung & Digitalisierung – südlich von München" [ref=f5e290] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Fertigungsoptimierer-mwd-Zerspanung-Digitalisierung-suedli-de-j2079.html
+            - link "DE - München" [ref=f5e293] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e294]: 
+              - text: DE - München
+          - generic [ref=f5e295]:
+            - link "Gebietsverkaufsleiter (m/w/d) für die Region Schweinfurt, Hassberge und Rhön Grabfeld" [ref=f5e297] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Gebietsverkaufsleiter-mwd-fuer-die-Region-Schweinfurt-Hass-de-j2161.html
+            - link "DE - Nürnberg" [ref=f5e300] [cursor=pointer]:
+              - /url: karte.html#13/49.423280/11.134103
+              - generic [aria-hidden] [ref=f5e301]: 
+              - text: DE - Nürnberg
+          - generic [ref=f5e302]:
+            - link "Gebietsverkaufsleiter (m/w/d) für die Region Vorarlberg" [ref=f5e304] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Gebietsverkaufsleiter-mwd-fuer-die-Region-Vorarlberg-de-j2173.html
+            - link "AT - Zell am Moos" [ref=f5e307] [cursor=pointer]:
+              - /url: karte.html#13/47.903900/13.320032
+              - generic [aria-hidden] [ref=f5e308]: 
+              - text: AT - Zell am Moos
+          - generic [ref=f5e309]:
+            - link "Gebietsverkaufsleiter (m/w/d) Ludwigshafen, Heidelberg und Mannheim" [ref=f5e311] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Gebietsverkaufsleiter-mwd-Ludwigshafen-Heidelberg-und-Mann-de-j2109.html
+            - link "DE - Göppingen" [ref=f5e314] [cursor=pointer]:
+              - /url: karte.html#13/48.697835/9.674175
+              - generic [aria-hidden] [ref=f5e315]: 
+              - text: DE - Göppingen
+          - generic [ref=f5e316]:
+            - link "Haustechniker / Elektroniker (m/w/d) Gebäudetechnik" [ref=f5e318] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Haustechniker-Elektroniker-mwd-Gebaeudetechnik-de-j2000.html
+            - link "DE - Nürnberg" [ref=f5e321] [cursor=pointer]:
+              - /url: karte.html#13/49.423280/11.134103
+              - generic [aria-hidden] [ref=f5e322]: 
+              - text: DE - Nürnberg
+          - generic [ref=f5e323]:
+            - link "HR Business Partner (m/w/d)" [ref=f5e325] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/HR-Business-Partner-mwd-de-j2155.html
+            - link "DE - Nürnberg" [ref=f5e328] [cursor=pointer]:
+              - /url: karte.html#13/49.423280/11.134103
+              - generic [aria-hidden] [ref=f5e329]: 
+              - text: DE - Nürnberg
+          - generic [ref=f5e330]:
+            - link "Inside Sales Representative (m/f/x) - Plzeň" [ref=f5e332] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Inside-Sales-Representative-mfx-Plze-de-j2064.html
+            - link "CZ - Ejpovice" [ref=f5e335] [cursor=pointer]:
+              - /url: karte.html#13/49.739694/13.511057
+              - generic [aria-hidden] [ref=f5e336]: 
+              - text: CZ - Ejpovice
+          - generic [ref=f5e337]:
+            - link "Junior Sales Controller (m/w/d)" [ref=f5e339] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Junior-Sales-Controller-mwd-de-j2135.html
+            - link "DE - München" [ref=f5e342] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e343]: 
+              - text: DE - München
+          - generic [ref=f5e344]:
+            - link "Key Accountmanager - Nederland" [ref=f5e346] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Key-Accountmanager-Nederland-nl-j2204.html
+            - link "NL - Borne" [ref=f5e349] [cursor=pointer]:
+              - /url: karte.html#13/52.287952/6.752392
+              - generic [aria-hidden] [ref=f5e350]: 
+              - text: NL - Borne
+          - generic [ref=f5e351]:
+            - link "Küchenhilfe (m/w/d)" [ref=f5e353] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Kuechenhilfe-mwd-de-j2171.html
+            - link "DE - München" [ref=f5e356] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e357]: 
+              - text: DE - München
+          - generic [ref=f5e358]:
+            - link "Kundenbetreuer Innenvertrieb (m/w/d) - Standort München" [ref=f5e360] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Kundenbetreuer-Innenvertrieb-mwd-Standort-Muenchen-de-j2093.html
+            - link "DE - München" [ref=f5e363] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e364]: 
+              - text: DE - München
+          - generic [ref=f5e365]:
+            - link "Kundenbetreuer Innenvertrieb (m/w/d) - Standort Nürnberg" [ref=f5e367] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Kundenbetreuer-Innenvertrieb-mwd-Standort-Nuernberg-de-j2094.html
+            - link "DE - Nürnberg" [ref=f5e370] [cursor=pointer]:
+              - /url: karte.html#13/49.423280/11.134103
+              - generic [aria-hidden] [ref=f5e371]: 
+              - text: DE - Nürnberg
+          - generic [ref=f5e372]:
+            - link "Lagerarbeiter (m/w/d) im Bereich Goods Receipt" [ref=f5e374] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Lagerarbeiter-mwd-im-Bereich-Goods-Receipt-de-j2162.html
+            - link "DE - Odelzhausen" [ref=f5e377] [cursor=pointer]:
+              - /url: karte.html#13/48.302353/11.209428
+              - generic [aria-hidden] [ref=f5e378]: 
+              - text: DE - Odelzhausen
+          - generic [ref=f5e379]:
+            - link "Lagerarbeiter (m/w/d) zur Containerbeladung im Bereich Yardmanagement" [ref=f5e381] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Lagerarbeiter-mwd-zur-Containerbeladung-im-Bereich-Yardman-de-j2195.html
+            - link "DE - Nürnberg" [ref=f5e384] [cursor=pointer]:
+              - /url: karte.html#13/49.423280/11.134103
+              - generic [aria-hidden] [ref=f5e385]: 
+              - text: DE - Nürnberg
+          - generic [ref=f5e386]:
+            - link "Lead Developer (m/w/d) - Java" [ref=f5e388] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Lead-Developer-mwd-Java-de-j1966.html
+            - link "DE - Essen" [ref=f5e391] [cursor=pointer]:
+              - /url: karte.html#13/51.455217/6.999640
+              - generic [aria-hidden] [ref=f5e392]: 
+              - text: DE - Essen
+          - generic [ref=f5e393]:
+            - link "Leiter Partner Business (m/w/d)" [ref=f5e395] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Leiter-Partner-Business-mwd-de-j2084.html
+            - link "DE - München" [ref=f5e398] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e399]: 
+              - text: DE - München
+          - generic [ref=f5e400]:
+            - link "Logistikmitarbeiter (m/w/d) Odelzhausen" [ref=f5e402] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Logistikmitarbeiter-mwd-Odelzhausen-de-j437.html
+            - link "DE - Odelzhausen" [ref=f5e405] [cursor=pointer]:
+              - /url: karte.html#13/48.302353/11.209428
+              - generic [aria-hidden] [ref=f5e406]: 
+              - text: DE - Odelzhausen
+          - generic [ref=f5e407]:
+            - link "Freelance DTP-specialist / Content Marketeer" [ref=f5e409] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Freelance-DTP-specialist-Content-Marketeer-nl-j2255.html
+            - link "NL - Borne" [ref=f5e412] [cursor=pointer]:
+              - /url: karte.html#13/52.287952/6.752392
+              - generic [aria-hidden] [ref=f5e413]: 
+              - text: NL - Borne
+          - generic [ref=f5e414]:
+            - link "Technicien en Métrologie H/F" [ref=f5e416] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Technicien-en-Mtrologie-HF-fr-j2106.html
+            - link "FR - Drusenheim" [ref=f5e419] [cursor=pointer]:
+              - /url: karte.html#13/48.755500/7.944520
+              - generic [aria-hidden] [ref=f5e420]: 
+              - text: FR - Drusenheim
+          - generic [ref=f5e421]:
+            - link "Mitarbeiter (m/w/d) Logistic Maintenance" [ref=f5e423] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Mitarbeiter-mwd-Logistic-Maintenance-de-j2153.html
+            - link "DE - Nürnberg" [ref=f5e426] [cursor=pointer]:
+              - /url: karte.html#13/49.423280/11.134103
+              - generic [aria-hidden] [ref=f5e427]: 
+              - text: DE - Nürnberg
+          - generic [ref=f5e428]:
+            - link "Mitarbeiter Produktion/Logistik (m/w/d) Schwerpunkt Maschinenbedienung Salvagnini S4/P4/P4M/P1" [ref=f5e430] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Mitarbeiter-ProduktionLogistik-mwd-Schwerpunkt-Maschinenbe-de-j2245.html
+            - link "DE - Reutlingen" [ref=f5e433] [cursor=pointer]:
+              - /url: karte.html#13/48.565264/9.246224
+              - generic [aria-hidden] [ref=f5e434]: 
+              - text: DE - Reutlingen
+          - generic [ref=f5e435]:
+            - link "Mitarbeiter Produktion/Logistik (m/w/d) Schwerpunkt Maschinenbedienung TRUMPF TruPunch 5000 (Schneiden und Stanzen)" [ref=f5e437] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Mitarbeiter-ProduktionLogistik-mwd-Schwerpunkt-Maschinenbe-de-j2244.html
+            - link "DE - Reutlingen" [ref=f5e440] [cursor=pointer]:
+              - /url: karte.html#13/48.565264/9.246224
+              - generic [aria-hidden] [ref=f5e441]: 
+              - text: DE - Reutlingen
+          - generic [ref=f5e442]:
+            - link "Internal Product Specialist Meettechniek" [ref=f5e444] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Internal-Product-Specialist-Meettechniek-nl-j2179.html
+            - link "NL - Borne" [ref=f5e447] [cursor=pointer]:
+              - /url: karte.html#13/52.287952/6.752392
+              - generic [aria-hidden] [ref=f5e448]: 
+              - text: NL - Borne
+          - generic [ref=f5e449]:
+            - link "Pricing Analyst (m/w/d)" [ref=f5e451] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Pricing-Analyst-mwd-de-j2242.html
+            - link "DE - München" [ref=f5e454] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e455]: 
+              - text: DE - München
+          - generic [ref=f5e456]:
+            - link "Projektmanager Unternehmensentwicklung (m/w/d)" [ref=f5e458] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Projektmanager-Unternehmensentwicklung-mwd-de-j2194.html
+            - link "DE - Reutlingen" [ref=f5e461] [cursor=pointer]:
+              - /url: karte.html#13/48.565264/9.246224
+              - generic [aria-hidden] [ref=f5e462]: 
+              - text: DE - Reutlingen
+          - generic [ref=f5e463]:
+            - link "Referent Ausbildung (m/w/d)" [ref=f5e465] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Referent-Ausbildung-mwd-de-j2156.html
+            - link "DE - Nürnberg" [ref=f5e468] [cursor=pointer]:
+              - /url: karte.html#13/49.423280/11.134103
+              - generic [aria-hidden] [ref=f5e469]: 
+              - text: DE - Nürnberg
+          - generic [ref=f5e470]:
+            - link "Regional Sales Manager (m/f/x) - Eastern Romania" [ref=f5e472] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Regional-Sales-Manager-mfx-Eastern-Romania-de-j1989.html
+            - link "RO - Rumänien" [ref=f5e475] [cursor=pointer]:
+              - /url: karte.html#13/44.426767/26.102538
+              - generic [aria-hidden] [ref=f5e476]: 
+              - text: RO - Rumänien
+          - generic [ref=f5e477]:
+            - link "Sachbearbeiter (m/w/d) Kundenservice & Reklamationen" [ref=f5e479] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Sachbearbeiter-mwd-Kundenservice-Reklamationen-de-j2251.html
+            - link "DE - Nürnberg" [ref=f5e482] [cursor=pointer]:
+              - /url: karte.html#13/49.423280/11.134103
+              - generic [aria-hidden] [ref=f5e483]: 
+              - text: DE - Nürnberg
+          - generic [ref=f5e484]:
+            - link "Sachbearbeiter Order & Quotation Management (m/w/d)" [ref=f5e486] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Sachbearbeiter-Order-Quotation-Management-mwd-de-j2112.html
+            - link "DE - Nürnberg" [ref=f5e489] [cursor=pointer]:
+              - /url: karte.html#13/49.423280/11.134103
+              - generic [aria-hidden] [ref=f5e490]: 
+              - text: DE - Nürnberg
+          - generic [ref=f5e491]:
+            - link "SAP Inhouse Consultant (m/w/d)" [ref=f5e493] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/SAP-Inhouse-Consultant-mwd-de-j2124.html
+            - link "DE - München" [ref=f5e496] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e497]: 
+              - text: DE - München
+          - generic [ref=f5e498]:
+            - link "Schülerpraktikum (m/w/d)" [ref=f5e500] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Schuelerpraktikum-mwd-de-j400.html
+            - generic [ref=f5e501]:
+              - link "DE - Bremen" [ref=f5e503] [cursor=pointer]:
+                - /url: karte.html#13/53.014747/9.069775
+                - generic [aria-hidden] [ref=f5e504]: 
+                - text: DE - Bremen
+              - link "DE - München" [ref=f5e506] [cursor=pointer]:
+                - /url: karte.html#13/48.149666/11.447519
+                - generic [aria-hidden] [ref=f5e507]: 
+                - text: DE - München
+              - link "DE - Nürnberg" [ref=f5e509] [cursor=pointer]:
+                - /url: karte.html#13/49.423280/11.134103
+                - generic [aria-hidden] [ref=f5e510]: 
+                - text: DE - Nürnberg
+              - link "DE - Odelzhausen" [ref=f5e512] [cursor=pointer]:
+                - /url: karte.html#13/48.302353/11.209428
+                - generic [aria-hidden] [ref=f5e513]: 
+                - text: DE - Odelzhausen
+          - generic [ref=f5e514]:
+            - link "Senior Data Platform Engineer (m/w/d)" [ref=f5e516] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Senior-Data-Platform-Engineer-mwd-de-j2241.html
+            - link "DE - München" [ref=f5e519] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e520]: 
+              - text: DE - München
+          - generic [ref=f5e521]:
+            - link "Senior Software Engineer (m/w/d)" [ref=f5e523] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Senior-Software-Engineer-mwd-de-j2181.html
+            - link "DE - München" [ref=f5e526] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e527]: 
+              - text: DE - München
+          - generic [ref=f5e528]:
+            - link "Senior Software Engineer (m/w/d) - ToolScout" [ref=f5e530] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Senior-Software-Engineer-mwd-ToolScout-de-j2190.html
+            - link "DE - München" [ref=f5e533] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e534]: 
+              - text: DE - München
+          - generic [ref=f5e535]:
+            - link "Service Manager Automationsprodukte (m/w/d) - Vertriebsinnendienst" [ref=f5e537] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Service-Manager-Automationsprodukte-mwd-Vertriebsinnendien-de-j2108.html
+            - link "DE - Nürnberg" [ref=f5e540] [cursor=pointer]:
+              - /url: karte.html#13/49.423280/11.134103
+              - generic [aria-hidden] [ref=f5e541]: 
+              - text: DE - Nürnberg
+          - generic [ref=f5e542]:
+            - link "Specialist Meettechniek - België" [ref=f5e544] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Specialist-Meettechniek-Belgi-nl-j2174.html
+            - link "NL - Borne" [ref=f5e547] [cursor=pointer]:
+              - /url: karte.html#13/52.287952/6.752392
+              - generic [aria-hidden] [ref=f5e548]: 
+              - text: NL - Borne
+          - generic [ref=f5e549]:
+            - link "Social Media Performance & Growth Specialist (m/w/d)" [ref=f5e551] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Social-Media-Performance-Growth-Specialist-mwd-de-j2208.html
+            - link "DE - München" [ref=f5e554] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e555]: 
+              - text: DE - München
+          - generic [ref=f5e556]:
+            - link "Teamleitung (m/w/d) im Bereich Export / Dispatch" [ref=f5e558] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Teamleitung-mwd-im-Bereich-Export-Dispatch-de-j2047.html
+            - link "DE - Odelzhausen" [ref=f5e561] [cursor=pointer]:
+              - /url: karte.html#13/48.302353/11.209428
+              - generic [aria-hidden] [ref=f5e562]: 
+              - text: DE - Odelzhausen
+          - generic [ref=f5e563]:
+            - link "Technischer Einkäufer Services (m/w/d)" [ref=f5e565] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Technischer-Einkaeufer-Services-mwd-de-j2134.html
+            - link "DE - München" [ref=f5e568] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e569]: 
+              - text: DE - München
+          - generic [ref=f5e570]:
+            - link "Technischer Kunden-Support (m/w/d) - Warenausgabesysteme" [ref=f5e572] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Technischer-Kunden-Support-mwd-Warenausgabesysteme-de-j2110.html
+            - link "DE - München" [ref=f5e575] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e576]: 
+              - text: DE - München
+          - generic [ref=f5e577]:
+            - link "Technischer Trainer (m/w/d) Zerspanung & Automation" [ref=f5e579] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Technischer-Trainer-mwd-Zerspanung-Automation-de-j2056.html
+            - link "DE - München" [ref=f5e582] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e583]: 
+              - text: DE - München
+          - generic [ref=f5e584]:
+            - link "Tecnico Service Vending machines" [ref=f5e586] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Tecnico-Service-Vending-machines-it-j2131.html
+            - link "IT - Vigonza" [ref=f5e589] [cursor=pointer]:
+              - /url: karte.html#13/45.439821/11.941630
+              - generic [aria-hidden] [ref=f5e590]: 
+              - text: IT - Vigonza
+          - generic [ref=f5e591]:
+            - link "Vertriebsmitarbeiter Innendienst (m/w/d) - Arbeitsschutz" [ref=f5e593] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Vertriebsmitarbeiter-Innendienst-mwd-Arbeitsschutz-de-j2176.html
+            - generic [ref=f5e594]:
+              - link "DE - München" [ref=f5e596] [cursor=pointer]:
+                - /url: karte.html#13/48.149666/11.447519
+                - generic [aria-hidden] [ref=f5e597]: 
+                - text: DE - München
+              - link "DE - Nürnberg" [ref=f5e599] [cursor=pointer]:
+                - /url: karte.html#13/49.423280/11.134103
+                - generic [aria-hidden] [ref=f5e600]: 
+                - text: DE - Nürnberg
+          - generic [ref=f5e601]:
+            - link "Werkstudent (m/w/d) - Strategy & Projects" [ref=f5e603] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Werkstudent-mwd-Strategy-Projects-de-j2240.html
+            - link "DE - München" [ref=f5e606] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e607]: 
+              - text: DE - München
+          - generic [ref=f5e608]:
+            - link "Werkstudent (m/w/d) Embedded Software" [ref=f5e610] [cursor=pointer]:
+              - /url: https://career.hoffmann-group.com/Werkstudent-mwd-Embedded-Software-de-j2182.html
+            - link "DE - München" [ref=f5e613] [cursor=pointer]:
+              - /url: karte.html#13/48.149666/11.447519
+              - generic [aria-hidden] [ref=f5e614]: 
+              - text: DE - München
+        - link [ref=f5e618] [cursor=pointer]:
+          - /url: https://www.rexx-systems.com
+          - img "Rexx Systems - software for success" [ref=f5e619]
+      - link "zur Job-Benachrichtigung" [ref=f5e622] [cursor=pointer]:
+        - /url: https://career.hoffmann-group.com/jobalert.html
+        - text: JobBenachrichtigung
+      - link "Karte" [ref=f5e624] [cursor=pointer]:
+        - /url: karte.html
+        - generic [aria-hidden] [ref=f5e625]: 
+        - text: Karte
+    - generic [ref=f5e628]:
+      - link "Datenschutz" [ref=f5e629] [cursor=pointer]:
+        - /url: https://career.hoffmann-group.com/datenschutz.html
+      - link "Impressum" [ref=f5e630] [cursor=pointer]:
+        - /url: https://career.hoffmann-group.com/impressum.html
+      - generic [ref=f5e631]:
+        - link [ref=f5e632] [cursor=pointer]:
+          - /url: https://www.facebook.com/hoffmanngroup1919/
+          - generic [aria-hidden] [ref=f5e633]: 
+        - link [ref=f5e634] [cursor=pointer]:
+          - /url: https://www.youtube.com/user/HoffmannWerkzeuge
+          - generic [aria-hidden] [ref=f5e635]: 
+        - link [ref=f5e636] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/hoffmann-group/
+          - generic [aria-hidden] [ref=f5e637]: 
+        - link [ref=f5e638] [cursor=pointer]:
+          - /url: https://www.xing.com/companies/hoffmanngroup
+          - generic [aria-hidden] [ref=f5e639]: 

@@ -1,0 +1,186 @@
+- generic [ref=f2e1]:
+  - dialog "Willkommen bei Festo Einverständnis-Verwaltung" [ref=f2e4]:
+    - document [active] [ref=f2e5]:
+      - generic [ref=f2e8]:
+        - paragraph [ref=f2e9]: Festo verwendet Cookies
+        - text: Wir verwenden Cookies, um die Inhalte unserer Webseite nutzerfreundlicher zu gestalten und Ihnen auf Basis Ihrer Interessen angepasste Inhalte und Werbeanzeigen darzustellen. Sie können auswählen und zustimmen, welche Einstellungen für Sie optimal sind. Weitere Informationen finden Sie in unserer
+        - link "Datenschutzerklärung" [ref=f2e10] [cursor=pointer]:
+          - /url: https://www.festo.com/de/de/e/privacy-statement-id_3749
+        - text: .
+      - generic [ref=f2e11]:
+        - button "Einstellungen" [ref=f2e12] [cursor=pointer]
+        - button "Nur notwendige Cookies" [ref=f2e14] [cursor=pointer]
+        - button "Alle Cookies akzeptieren" [ref=f2e16] [cursor=pointer]
+  - banner [ref=f2e18]:
+    - navigation [ref=f2e19]:
+      - img [ref=f2e21] [cursor=pointer]
+      - generic [ref=f2e25]:
+        - list [ref=f2e27]:
+          - listitem [ref=f2e28]:
+            - button [ref=f2e33] [cursor=pointer]
+          - listitem [ref=f2e37]:
+            - link [ref=f2e39] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/cart
+          - listitem [ref=f2e44]:
+            - generic [ref=f2e46]:
+              - link [ref=f2e49] [cursor=pointer]:
+                - /url: https://www.festo.com/locale
+              - generic [ref=f2e55]: DE
+        - link [ref=f2e56] [cursor=pointer]:
+          - /url: https://www.festo.com/de/de
+          - img "#" [ref=f2e57]
+    - generic [ref=f2e64]:
+      - button [ref=f2e65] [cursor=pointer]
+      - searchbox "Search" [ref=f2e71]
+      - button [ref=f2e72] [cursor=pointer]
+  - generic [ref=f2e77]:
+    - link "Virtueller Assistent Maximieren Sie Ihre Effizienz durch fachkundige Beratung Direkte Unterstützung durch unseren virtuellen Assistenten! Nutzen Sie den KI-gestützten Support, um Hilfe bei der Installation, Fehlerbehebung, technischen Details und Automatisierung Ihres Produkts zu erhalten. Jetzt fragen" [ref=f2e79] [cursor=pointer]:
+      - /url: https://virtual-assistant.festo.com/
+      - img "Virtueller Assistent" [ref=f2e81]
+      - generic [ref=f2e82]:
+        - generic [ref=f2e83]: Maximieren Sie Ihre Effizienz durch fachkundige Beratung
+        - generic [ref=f2e84]: Direkte Unterstützung durch unseren virtuellen Assistenten!
+        - generic [ref=f2e85]: Nutzen Sie den KI-gestützten Support, um Hilfe bei der Installation, Fehlerbehebung, technischen Details und Automatisierung Ihres Produkts zu erhalten.
+        - button "Jetzt fragen" [ref=f2e86]
+    - link "Semicon 10.-13. November 2026 | München SEMICON EUROPA" [ref=f2e88] [cursor=pointer]:
+      - /url: https://www.festo.com/de/de/e/ueber-festo/messen-und-veranstaltungen/semicon-europe-2026-id_4181194?source=homepagebanner
+      - img "Semicon" [ref=f2e90]
+      - generic [ref=f2e91]:
+        - generic [ref=f2e92]: 10.-13. November 2026 | München
+        - generic [ref=f2e93]: SEMICON EUROPA
+    - link "SPS 2026 24.-26. November 2026 | Nürnberg SPS 2026" [ref=f2e95] [cursor=pointer]:
+      - /url: https://www.festo.com/de/de/e/ueber-festo/messen-und-veranstaltungen/sps-id_2008563
+      - img "SPS 2026" [ref=f2e97]
+      - generic [ref=f2e98]:
+        - generic [ref=f2e99]: 24.-26. November 2026 | Nürnberg
+        - generic [ref=f2e100]: SPS 2026
+  - generic [ref=f2e107]:
+    - generic [ref=f2e109]:
+      - 'link "Halbleiterindustrie Halbleiter Präzision und Leistung: optimaler Produktions-Durchsatz Zur Halbleiterindustrie" [ref=f2e110] [cursor=pointer]':
+        - /url: https://www.festo.com/de/de/e/loesungen/branchen/elektronikindustrie/halbleiterindustrie-id_6943
+        - img "Halbleiterindustrie" [ref=f2e113]
+        - generic [ref=f2e114]:
+          - heading "Halbleiter" [level=4] [ref=f2e115]
+          - paragraph [ref=f2e117]: "Präzision und Leistung: optimaler Produktions-Durchsatz"
+          - generic [ref=f2e118]: Zur Halbleiterindustrie
+      - link "Elektrisch Automatisieren Konnektivität Durchgängige Connectivity vom Werkstück bis in die Cloud Elektrisch Automatisieren" [ref=f2e120] [cursor=pointer]:
+        - /url: https://www2.festo.com/Electric-Automation?fwacid=8b8a53f7185ea451
+        - img "Elektrisch Automatisieren" [ref=f2e123]
+        - generic [ref=f2e124]:
+          - heading "Konnektivität" [level=4] [ref=f2e125]
+          - paragraph [ref=f2e127]: Durchgängige Connectivity vom Werkstück bis in die Cloud
+          - generic [ref=f2e128]: Elektrisch Automatisieren
+    - generic [ref=f2e131]:
+      - link "Wasserstoff Wasserstoff Sichere, effiziente Automation in der Wertschöpfungskette Zur Wasserstoffproduktion" [ref=f2e132] [cursor=pointer]:
+        - /url: https://www.festo.com/de/de/e/loesungen/branchen/prozessindustrie/automatisierung-fuer-gruenen-wasserstoff-id_1675750
+        - img "Wasserstoff" [ref=f2e135]
+        - generic [ref=f2e136]:
+          - heading "Wasserstoff" [level=4] [ref=f2e137]
+          - paragraph [ref=f2e139]: Sichere, effiziente Automation in der Wertschöpfungskette
+          - generic [ref=f2e140]: Zur Wasserstoffproduktion
+      - link "Life Science Life Science Smarte Lösungen für Laborgeräte und medizinische Geräte Zu Life Science" [ref=f2e142] [cursor=pointer]:
+        - /url: https://www.festo.com/de/de/e/loesungen/branchen/life-science-id_128139
+        - img "Life Science" [ref=f2e145]
+        - generic [ref=f2e146]:
+          - heading "Life Science" [level=4] [ref=f2e147]
+          - paragraph [ref=f2e149]: Smarte Lösungen für Laborgeräte und medizinische Geräte
+          - generic [ref=f2e150]: Zu Life Science
+  - generic [ref=f2e154]:
+    - button [ref=f2e155] [cursor=pointer]
+    - button [ref=f2e158] [cursor=pointer]
+  - contentinfo [ref=f2e166]:
+    - generic [ref=f2e167]:
+      - generic [ref=f2e168]:
+        - link [ref=f2e169] [cursor=pointer]:
+          - /url: https://www.festo.com/facebook
+        - link [ref=f2e172] [cursor=pointer]:
+          - /url: https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Ffesto%2F&data=05%7C02%7Ccarmen.schmohl%40festo.com%7C039ac874f59a45e60b3c08dd34808241%7Ca1ae89fb21b940bf9d82a10ae85a2407%7C0%7C0%7C638724448722114535%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=2ojPYrF6PGCedr3Dg8s0mnLC0DKt3rnpHOkxmrfd0wg%3D&reserved=0
+        - link [ref=f2e176] [cursor=pointer]:
+          - /url: https://www.youtube.com/user/FestoHQ
+        - link [ref=f2e179] [cursor=pointer]:
+          - /url: https://www.instagram.com/festo_global/
+        - link [ref=f2e182] [cursor=pointer]:
+          - /url: https://www.xing.com/pages/festovertriebgmbh-co-kg
+      - generic [ref=f2e186]:
+        - generic [ref=f2e187]:
+          - paragraph [ref=f2e188]: Mein Konto
+          - generic [ref=f2e189]:
+            - paragraph [ref=f2e191]: Jetzt auf Services und Informationen von Festo zugreifen. Gleich einloggen oder einfach und schnell neu registrieren!
+            - link "Anmeldung" [ref=f2e192] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/login/
+        - generic [ref=f2e193]:
+          - paragraph [ref=f2e194]: Highlights
+          - generic [ref=f2e195]:
+            - link "Online Shop" [ref=f2e197] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/support/weitere-services/beschaffung-und-lieferung-id_21549
+            - link "Registrierung" [ref=f2e199] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/login
+            - link "Mein Konto" [ref=f2e201] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/login
+            - link "Virtual Assistant" [ref=f2e203] [cursor=pointer]:
+              - /url: https://virtual-assistant.festo.com/
+            - link "Engineering Tools" [ref=f2e205] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/loesungen/digitale-transformation/digitale-engineering-tools-id_253334
+            - link "Elektrische Automatisierung" [ref=f2e207] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/loesungen/automatisierungstechnologien-id_4158
+            - link "Produkte" [ref=f2e209] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/c/produkte-id_pim1
+            - link "Highlights" [ref=f2e211] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/produkte/neuheiten-id_651422
+            - link "Vertriebspartner" [ref=f2e213] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/support/finden-sie-ihren-vertriebspartner-id_35195
+            - link "Über Festo" [ref=f2e215] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/ueber-festo-id_3847
+        - generic [ref=f2e216]:
+          - paragraph [ref=f2e217]: Kontakt
+          - generic [ref=f2e218]:
+            - link "Kontakt aufnehmen" [ref=f2e220] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/kontakt-id_59297
+            - link "Newsletter" [ref=f2e222] [cursor=pointer]:
+              - /url: https://www2.festo.com/Newsletter-anmelden?source=foxfooter
+            - link "Technischer Support" [ref=f2e224] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/technischer-support-id_646900
+            - link "Festo Online Services" [ref=f2e226] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/support/support-erhalten/online-service-experiences-id_2020809
+            - link "Technische Bildung" [ref=f2e228] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/technische-bildung-id_3776
+            - link "Presseportal" [ref=f2e230] [cursor=pointer]:
+              - /url: https://press.festo.com
+            - link "Jobs und Karriere" [ref=f2e232] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/karriere-id_3685/
+        - generic [ref=f2e233]:
+          - paragraph [ref=f2e234]: Lösungen
+          - generic [ref=f2e235]:
+            - link "Service und Support" [ref=f2e237] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/support-id_21695
+            - link "Ersatzteilkatalog" [ref=f2e239] [cursor=pointer]:
+              - /url: https://www.festo.com/spc/de_de/SparePartsCatalogue/
+            - link "Branchen" [ref=f2e241] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/loesungen/branchen-id_3834
+            - link "Digitalisierung" [ref=f2e243] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/loesungen/digitale-transformation-id_253122
+            - link "Energieeffizienz" [ref=f2e245] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/loesungen/sicherheit-und-nachhaltigkeit-id_5159
+            - link "Industrie 4.0" [ref=f2e247] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/industrie-4-0-technologien-id_14811
+            - link "Lieferantenportal (SIS)" [ref=f2e249] [cursor=pointer]:
+              - /url: https://sis.festo.com/de/de/festo-lieferanten-portal/index.html
+      - generic [ref=f2e250]:
+        - paragraph [ref=f2e252]: © 2026 Festo. Gewerblicher Online Shop.
+        - list [ref=f2e253]:
+          - listitem [ref=f2e254]:
+            - link "Impressum" [ref=f2e255] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/rechtliche-hinweise/-id_3741
+          - listitem [ref=f2e256]:
+            - link "Datenschutz" [ref=f2e257] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/datenschutz-id_3749
+          - listitem [ref=f2e258]: Cookie-Einstellungen
+          - listitem [ref=f2e259]:
+            - link "AGB" [ref=f2e260] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/rechtliche-hinweise/agb-id_3747
+          - listitem [ref=f2e261]:
+            - link "Tracking-Informationen" [ref=f2e262] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/datenschutz/web-tools-id_36410
+          - listitem [ref=f2e263]:
+            - link "Home" [ref=f2e264] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/

@@ -1,0 +1,279 @@
+- generic [ref=f7e2]:
+  - link "Skip to content" [ref=f7e4] [cursor=pointer]:
+    - /url: "#content"
+  - generic [ref=f7e5]:
+    - generic [ref=f7e10]:
+      - generic [ref=f7e11]:
+        - link "Netconomy GmbH logo Homepage" [ref=f7e12] [cursor=pointer]:
+          - /url: /
+          - img "Netconomy GmbH logo" [ref=f7e13]
+          - generic [ref=f7e14]: Homepage
+        - button "English" [ref=f7e16] [cursor=pointer]
+      - generic:
+        - navigation:
+          - list
+    - main [ref=f7e19]:
+      - generic [ref=f7e29]:
+        - heading "E-Commerce Cloud Solution Architect (f/m/x)" [level=1] [ref=f7e30]
+        - list [ref=f7e31]:
+          - listitem [ref=f7e32]: Hybrid
+          - listitem [ref=f7e34]:
+            - list [ref=f7e37]:
+              - listitem [ref=f7e38]:
+                - text: Berlin, Dortmund
+                - generic [ref=f7e39]: ","
+                - text: Germany
+          - listitem [ref=f7e40]: Business Advisory
+      - generic [ref=f7e50]:
+        - tablist [ref=f7e53]:
+          - tab "Job details" [ref=f7e54] [cursor=pointer]
+          - tab "Application" [selected] [ref=f7e55] [cursor=pointer]
+        - text: • • • • • • • • • • • • • • • • • • • • • • •
+        - tabpanel "Application" [ref=f7e56]:
+          - generic [ref=f7e57]:
+            - group "My information" [ref=f7e59]:
+              - paragraph [ref=f7e61]: Fill out the information below
+              - generic [ref=f7e63]:
+                - generic [ref=f7e64]:
+                  - text: Full name
+                  - generic [aria-hidden] [ref=f7e65]: "*"
+                - textbox "Full name" [ref=f7e66]: Kranti Chavan
+                - alert [ref=f7e67]
+              - generic [ref=f7e69]:
+                - generic [ref=f7e70]:
+                  - text: Email address
+                  - generic [aria-hidden] [ref=f7e71]: "*"
+                - textbox "Email address" [ref=f7e72]:
+                  - /placeholder: Your email address
+                  - text: krantichavan198@gmail.com
+                - alert [ref=f7e73]
+              - generic [ref=f7e74]:
+                - generic [ref=f7e75]:
+                  - text: Phone number
+                  - generic [aria-hidden] [ref=f7e76]: "*"
+                - generic [ref=f7e77]:
+                  - generic [ref=f7e78]:
+                    - 'combobox "Select country calling code: Germany" [ref=f7e79] [cursor=pointer]':
+                      - generic [ref=f7e80]: Germany
+                    - listbox
+                  - textbox "Phone number" [ref=f7e90]:
+                    - /placeholder: Your phone number
+                    - text: +49 1575 0174177
+                - alert [ref=f7e91]
+            - generic [ref=f7e92]:
+              - generic [ref=f7e93]:
+                - text: CV or resume
+                - generic [aria-hidden] [ref=f7e94]: "*"
+              - paragraph [ref=f7e95]: Upload your CV or resume file
+              - generic [ref=f7e97]:
+                - generic [ref=f7e98] [cursor=pointer]:
+                  - button "CV or resume" [ref=f7e99]
+                  - generic [aria-hidden] [ref=f7e100]: Upload a file or drag and drop here
+                  - generic [ref=f7e101]:
+                    - generic [ref=f7e102]: Upload a file or drag and drop here
+                    - text: "Accepted files: PDF, DOC, DOCX, JPEG and PNG up to 50MB."
+                - alert [ref=f7e103]
+            - generic [ref=f7e104]:
+              - generic [ref=f7e105]: Cover letter
+              - paragraph [ref=f7e106]: Upload your cover letter
+              - generic [ref=f7e107]:
+                - generic [ref=f7e108] [cursor=pointer]:
+                  - button "Cover letter" [ref=f7e109]
+                  - generic [aria-hidden] [ref=f7e110]: Upload a file or drag and drop here
+                  - generic [ref=f7e111]:
+                    - generic [ref=f7e112]: Upload a file or drag and drop here
+                    - text: "Accepted files: PDF, DOC, DOCX, JPEG and PNG up to 50MB."
+                - alert [ref=f7e113]
+              - button "Write it here instead" [ref=f7e114] [cursor=pointer]
+            - group "Questions" [ref=f7e117]:
+              - paragraph [ref=f7e119]: Please fill in additional questions
+              - generic [ref=f7e120]:
+                - generic [ref=f7e122]:
+                  - group "What is your preferred work location?" [ref=f7e123]:
+                    - generic [ref=f7e124]:
+                      - text: What is your preferred work location?
+                      - generic [aria-hidden] [ref=f7e125]: "*"
+                    - generic [ref=f7e126]:
+                      - generic [ref=f7e127]:
+                        - checkbox "Berlin" [checked] [active] [ref=f7e128]
+                        - generic [ref=f7e129] [cursor=pointer]: Berlin
+                      - generic [ref=f7e130]:
+                        - checkbox "Dortmund" [ref=f7e131]
+                        - generic [ref=f7e132] [cursor=pointer]: Dortmund
+                  - alert [ref=f7e133]
+                - generic [ref=f7e135]:
+                  - group "Do you have a valid work permit or legal authorization to work in your preferred work location?" [ref=f7e136]:
+                    - generic [ref=f7e137]:
+                      - text: Do you have a valid work permit or legal authorization to work in your preferred work location?
+                      - generic [aria-hidden] [ref=f7e138]: "*"
+                    - generic [ref=f7e139]:
+                      - generic [ref=f7e140]:
+                        - checkbox "Yes, I am a citizen or hold permanent residence (unlimited right to work, no sponsorship required)" [ref=f7e141]
+                        - generic [ref=f7e142] [cursor=pointer]: Yes, I am a citizen or hold permanent residence (unlimited right to work, no sponsorship required)
+                      - generic [ref=f7e143]:
+                        - checkbox "Yes, I currently hold a valid visa/work permit" [ref=f7e144]
+                        - generic [ref=f7e145] [cursor=pointer]: Yes, I currently hold a valid visa/work permit
+                      - generic [ref=f7e146]:
+                        - checkbox "No, I do not currently have authorization to work there" [ref=f7e147]
+                        - generic [ref=f7e148] [cursor=pointer]: No, I do not currently have authorization to work there
+                  - alert [ref=f7e149]
+                - generic [ref=f7e151]:
+                  - group "What is your preferred work set-up?" [ref=f7e152]:
+                    - generic [ref=f7e153]:
+                      - text: What is your preferred work set-up?
+                      - generic [aria-hidden] [ref=f7e154]: "*"
+                    - generic [ref=f7e155]:
+                      - generic [ref=f7e156]:
+                        - 'radio "Hybrid: I am willing to come to the office (at least twice/week)." [ref=f7e157]'
+                        - generic [ref=f7e158] [cursor=pointer]: "Hybrid: I am willing to come to the office (at least twice/week)."
+                      - generic [ref=f7e160]:
+                        - 'radio "Remote: I am not willing to relocate and/or want to work fully remote." [ref=f7e161]'
+                        - generic [ref=f7e162] [cursor=pointer]: "Remote: I am not willing to relocate and/or want to work fully remote."
+                      - generic [ref=f7e164]:
+                        - 'radio "Relocation: I want to relocate to my preferred work location." [ref=f7e165]'
+                        - generic [ref=f7e166] [cursor=pointer]: "Relocation: I want to relocate to my preferred work location."
+                  - alert [ref=f7e168]
+                - generic [ref=f7e170]:
+                  - group "How would you rate your German skills?" [ref=f7e171]:
+                    - generic [ref=f7e172]:
+                      - text: How would you rate your German skills?
+                      - generic [aria-hidden] [ref=f7e173]: "*"
+                    - generic [ref=f7e174]:
+                      - generic [ref=f7e175]:
+                        - 'radio "A1: Beginner Level" [ref=f7e176]'
+                        - generic [ref=f7e177] [cursor=pointer]: "A1: Beginner Level"
+                      - generic [ref=f7e179]:
+                        - 'radio "A2: Elementary Level" [ref=f7e180]'
+                        - generic [ref=f7e181] [cursor=pointer]: "A2: Elementary Level"
+                      - generic [ref=f7e183]:
+                        - 'radio "B1: Intermediate Level" [ref=f7e184]'
+                        - generic [ref=f7e185] [cursor=pointer]: "B1: Intermediate Level"
+                      - generic [ref=f7e187]:
+                        - 'radio "B2: Upper-Intermediate Level" [ref=f7e188]'
+                        - generic [ref=f7e189] [cursor=pointer]: "B2: Upper-Intermediate Level"
+                      - generic [ref=f7e191]:
+                        - 'radio "C1: Advanced Level" [ref=f7e192]'
+                        - generic [ref=f7e193] [cursor=pointer]: "C1: Advanced Level"
+                      - generic [ref=f7e195]:
+                        - 'radio "C2: Proficiency Level" [ref=f7e196]'
+                        - generic [ref=f7e197] [cursor=pointer]: "C2: Proficiency Level"
+                  - alert [ref=f7e199]
+                - generic [ref=f7e201]:
+                  - group "Do you currently use your German skills in your daily work?" [ref=f7e202]:
+                    - generic [ref=f7e203]:
+                      - text: Do you currently use your German skills in your daily work?
+                      - generic [aria-hidden] [ref=f7e204]: "*"
+                    - generic [ref=f7e205]:
+                      - generic [ref=f7e206]:
+                        - radio "Yes" [ref=f7e207]
+                        - generic [ref=f7e208] [cursor=pointer]: "Yes"
+                      - generic [ref=f7e210]:
+                        - radio "No" [ref=f7e211]
+                        - generic [ref=f7e212] [cursor=pointer]: "No"
+                  - alert [ref=f7e214]
+                - generic [ref=f7e216]:
+                  - group "Full-time Employment" [ref=f7e217]:
+                    - generic [ref=f7e218]:
+                      - text: Full-time Employment
+                      - generic [aria-hidden] [ref=f7e219]: "*"
+                    - generic [ref=f7e220]:
+                      - generic [ref=f7e221]:
+                        - checkbox "Yes" [ref=f7e222]
+                        - generic [ref=f7e223] [cursor=pointer]: "Yes"
+                      - generic [ref=f7e224]:
+                        - checkbox "No" [ref=f7e225]
+                        - generic [ref=f7e226] [cursor=pointer]: "No"
+                  - alert [ref=f7e227]
+                - generic [ref=f7e228]:
+                  - generic [ref=f7e229]:
+                    - generic [ref=f7e230]:
+                      - text: Availability / earliest starting date
+                      - generic [aria-hidden] [ref=f7e231]: "*"
+                    - generic [ref=f7e232]:
+                      - textbox "Availability / earliest starting date" [ref=f7e233]
+                      - button "Clear" [ref=f7e234] [cursor=pointer]
+                  - alert [ref=f7e235]
+                - generic [ref=f7e237]:
+                  - generic [ref=f7e238]:
+                    - text: What is your expected salary range (EUR gross per year)?
+                    - generic [aria-hidden] [ref=f7e239]: "*"
+                  - textbox "What is your expected salary range (EUR gross per year)?" [ref=f7e240]
+                  - alert [ref=f7e241]
+                - generic [ref=f7e243]:
+                  - group "How did you find out about us?" [ref=f7e244]:
+                    - generic [ref=f7e245]:
+                      - text: How did you find out about us?
+                      - generic [aria-hidden] [ref=f7e246]: "*"
+                    - generic [ref=f7e247]:
+                      - generic [ref=f7e248]:
+                        - radio "NETCONOMY employee" [ref=f7e249]
+                        - generic [ref=f7e250] [cursor=pointer]: NETCONOMY employee
+                      - generic [ref=f7e252]:
+                        - radio "Job Fairs (e.g. OpenIT, Lange Nacht der Bewerbung etc.)" [ref=f7e253]
+                        - generic [ref=f7e254] [cursor=pointer]: Job Fairs (e.g. OpenIT, Lange Nacht der Bewerbung etc.)
+                      - generic [ref=f7e256]:
+                        - radio "Job Platform (e.g. Stepstone, Joberty)" [ref=f7e257]
+                        - generic [ref=f7e258] [cursor=pointer]: Job Platform (e.g. Stepstone, Joberty)
+                      - generic [ref=f7e260]:
+                        - radio "Instagram" [ref=f7e261]
+                        - generic [ref=f7e262] [cursor=pointer]: Instagram
+                      - generic [ref=f7e264]:
+                        - radio "Facebook" [ref=f7e265]
+                        - generic [ref=f7e266] [cursor=pointer]: Facebook
+                      - generic [ref=f7e268]:
+                        - radio "LinkedIn" [ref=f7e269]
+                        - generic [ref=f7e270] [cursor=pointer]: LinkedIn
+                      - generic [ref=f7e272]:
+                        - radio "Other" [ref=f7e273]
+                        - generic [ref=f7e274] [cursor=pointer]: Other
+                  - alert [ref=f7e276]
+                - generic [ref=f7e278]:
+                  - generic [ref=f7e279]: Additional Document (e.g. Work / Residence Permit)
+                  - generic [ref=f7e280] [cursor=pointer]:
+                    - button "Additional Document (e.g. Work / Residence Permit)" [ref=f7e281]
+                    - generic [aria-hidden] [ref=f7e282]: Upload a file or drag and drop here
+                    - generic: Upload a file or drag and drop here
+                  - alert [ref=f7e284]
+                - generic [ref=f7e286]:
+                  - generic [ref=f7e287]: Additional Document (e.g. Educational Degree)
+                  - generic [ref=f7e288] [cursor=pointer]:
+                    - button "Additional Document (e.g. Educational Degree)" [ref=f7e289]
+                    - generic [aria-hidden] [ref=f7e290]: Upload a file or drag and drop here
+                    - generic: Upload a file or drag and drop here
+                  - alert [ref=f7e292]
+            - group "Legal Agreements" [ref=f7e294]:
+              - generic [ref=f7e298]:
+                - checkbox "I agree to the Privacy Policy Statement. *" [ref=f7e299]
+                - generic [ref=f7e302] [cursor=pointer]:
+                  - paragraph [ref=f7e303]:
+                    - text: I agree to the
+                    - link "Privacy Policy Statement" [ref=f7e304]:
+                      - /url: https://netconomy.net/privacy-policy/
+                    - text: .
+                  - text: "*"
+                - alert [ref=f7e305]
+            - alert [ref=f7e306]
+            - paragraph [ref=f7e308]: All fields marked with * are required.
+            - button "Send" [ref=f7e310] [cursor=pointer]
+    - generic [ref=f7e318]:
+      - generic [ref=f7e319]:
+        - link "Netconomy GmbH logo Homepage" [ref=f7e322] [cursor=pointer]:
+          - /url: /
+          - img "Netconomy GmbH logo" [ref=f7e323]
+          - generic [ref=f7e324]: Homepage
+        - generic [ref=f7e326]:
+          - link "Privacy Policy" [ref=f7e327] [cursor=pointer]:
+            - /url: https://netconomy.net/privacy-policy/
+          - link "Imprint" [ref=f7e328] [cursor=pointer]:
+            - /url: https://netconomy.net/imprint/
+          - link "Get in Touch" [ref=f7e329] [cursor=pointer]:
+            - /url: https://netconomy.net/contact/
+      - generic [ref=f7e332]:
+        - link "linkedin" [ref=f7e333] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/netconomy-gmbh/mycompany/
+        - link "kununu" [ref=f7e334] [cursor=pointer]:
+          - /url: https://www.kununu.com/at/netconomy-software-consulting
+        - link "instagram" [ref=f7e335] [cursor=pointer]:
+          - /url: https://www.instagram.com/netconomy/?hl=de
+        - link "youtube" [ref=f7e336] [cursor=pointer]:
+          - /url: https://www.youtube.com/channel/UCMKVIEk6u8oA3BA20sD0V0g

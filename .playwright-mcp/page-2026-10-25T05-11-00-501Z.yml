@@ -1,0 +1,185 @@
+- generic [active] [ref=f88e1]:
+  - generic [ref=f88e2]:
+    - banner:
+      - link [ref=f88e4] [cursor=pointer]:
+        - /url: https://www.rittal.com/de-de
+        - img "Rittal – Das System." [ref=f88e5]
+      - navigation "top menu" [ref=f88e6]:
+        - generic [ref=f88e9]:
+          - link "Startseite" [ref=f88e13] [cursor=pointer]:
+            - /url: /de-de/
+          - generic [ref=f88e14]:
+            - text: "|"
+            - link "Fehler 404 – Seite wurde nicht gefunden" [ref=f88e17] [cursor=pointer]:
+              - /url: /de-de/error404
+              - text: Fehler 404 – Seite wurd…
+      - navigation "side menu" [ref=f88e18]:
+        - generic [ref=f88e20]:
+          - generic [ref=f88e21]:
+            - generic "Inhalt wird geladen" [ref=f88e22]
+            - generic [ref=f88e23]:
+              - button "Online Shop" [ref=f88e24] [cursor=pointer]
+              - button "Produkte" [ref=f88e26] [cursor=pointer]
+              - button "Software" [ref=f88e28] [cursor=pointer]
+              - button "Lösungen" [ref=f88e30] [cursor=pointer]
+              - button "Konfiguration" [ref=f88e32] [cursor=pointer]
+              - button "Services" [ref=f88e34] [cursor=pointer]
+              - button "Unternehmen" [ref=f88e36] [cursor=pointer]
+          - link "Zur Suche" [ref=f88e39] [cursor=pointer]:
+            - /url: https://www.rittal.com/de-de/Suche
+      - navigation "meta navigation" [ref=f88e40]:
+        - generic [ref=f88e41]:
+          - link "Kundenmagazin" [ref=f88e42] [cursor=pointer]:
+            - /url: https://betop.friedhelm-loh-group.de/
+          - link "Kontakt" [ref=f88e46] [cursor=pointer]:
+            - /url: https://www.rittal.com/de-de/Unternehmen/Kontakt
+          - link "Karriere" [ref=f88e48] [cursor=pointer]:
+            - /url: https://www.rittal.com/de-de/Unternehmen/karriere
+          - link "Feedback" [ref=f88e50] [cursor=pointer]:
+            - /url: https://lohservices.eu.qualtrics.com/jfe/form/SV_0q4xhmhFulUZgvb
+          - link "Blog" [ref=f88e52] [cursor=pointer]:
+            - /url: https://www.rittal.com/de-de/blog
+          - button "Germany DE" [ref=f88e57] [cursor=pointer]
+          - generic [ref=f88e60] [cursor=pointer]
+          - button [ref=f88e62] [cursor=pointer]
+          - link "Anzahl" [ref=f88e64] [cursor=pointer]:
+            - /url: https://www.rittal.com/de-de/shop/cart
+            - generic "Anzahl" [ref=f88e66]: "0"
+      - generic:
+        - generic [ref=f88e69]:
+          - generic [ref=f88e70]: Schaltschränke
+          - generic [ref=f88e72]: Stromverteilung
+          - generic [ref=f88e74]: Klimatisierung
+          - generic [ref=f88e76]: IT-Infrastruktur
+          - generic [ref=f88e78]: Software & Service
+        - link [ref=f88e80] [cursor=pointer]:
+          - /url: https://www.rittal.com/de-de
+          - img "Rittal" [ref=f88e81]
+        - link [ref=f88e82] [cursor=pointer]:
+          - /url: https://www.friedhelm-loh-group.de/
+          - img "Friedhelm Loh Group" [ref=f88e83]
+    - main [ref=f88e86]:
+      - article [ref=f88e88]:
+        - group "1 / 1" [ref=f88e92]:
+          - generic [ref=f88e97]:
+            - paragraph [ref=f88e100]: 404 – Page Not Found
+            - paragraph [ref=f88e103]: Die von Ihnen gesuchte Seite existiert leider nicht
+        - generic [ref=f88e105]:
+          - paragraph [ref=f88e107]: Fehler 404 – Seite wurde nicht gefunden
+          - heading "Leider konnten wir die gesuchte Seite nicht anzeigen." [level=1] [ref=f88e108]
+        - group "1 / 1" [ref=f88e121]:
+          - generic [ref=f88e122]:
+            - link [ref=f88e124] [cursor=pointer]:
+              - /url: /de-de/Unternehmen/Portraet
+            - generic [ref=f88e125]:
+              - paragraph [ref=f88e126]: Porträt
+              - paragraph [ref=f88e127]:
+                - link "Die Zukunft beginnt jetzt" [ref=f88e128] [cursor=pointer]:
+                  - /url: /de-de/Unternehmen/Portraet
+              - paragraph [ref=f88e129]: Innovation steckt seit der Gründung 1961 in der DNA des Unternehmens. Erfahren Sie mehr über die Meilensteine des Familienunternehmens mit Wurzeln in Mittelhessen, unsere Vision und Verantwortung gegenüber den Menschen in unserer...
+              - link "Mehr lesen" [ref=f88e131] [cursor=pointer]:
+                - /url: /de-de/Unternehmen/Portraet
+        - generic:
+          - generic:
+            - generic:
+              - complementary "footnotes":
+                - list
+      - button "Zum Seitenanfang" [ref=f88e132] [cursor=pointer]
+    - contentinfo [ref=f88e134]:
+      - generic [ref=f88e135]:
+        - generic [ref=f88e136]:
+          - generic [ref=f88e138]:
+            - generic [ref=f88e139]: Rittal
+            - list [ref=f88e140]:
+              - listitem [ref=f88e141]:
+                - link "Produkte" [ref=f88e142] [cursor=pointer]:
+                  - /url: /de-de/products
+              - listitem [ref=f88e143]:
+                - link "Software" [ref=f88e144] [cursor=pointer]:
+                  - /url: /de-de/Software
+              - listitem [ref=f88e145]:
+                - link "Lösungen" [ref=f88e146] [cursor=pointer]:
+                  - /url: /de-de/Loesungen
+              - listitem [ref=f88e147]:
+                - link "Services" [ref=f88e148] [cursor=pointer]:
+                  - /url: /de-de/Services
+              - listitem [ref=f88e149]:
+                - link "Unternehmen" [ref=f88e150] [cursor=pointer]:
+                  - /url: /de-de/Unternehmen
+              - listitem [ref=f88e151]:
+                - link "Innovationen" [ref=f88e152] [cursor=pointer]:
+                  - /url: /de-de/products/Innovationen
+          - generic [ref=f88e154]:
+            - generic [ref=f88e155]: Produkte
+            - list [ref=f88e156]:
+              - listitem [ref=f88e157]:
+                - link "Alle Produkte auf einen Blick" [ref=f88e158] [cursor=pointer]:
+                  - /url: /de-de/Product-Sitemap
+              - listitem [ref=f88e159]:
+                - link "Schaltschränke" [ref=f88e160] [cursor=pointer]:
+                  - /url: https://www.rittal.com/de-de/products/PG20231215SCH101
+              - listitem [ref=f88e161]:
+                - link "Stromverteilung" [ref=f88e162] [cursor=pointer]:
+                  - /url: https://www.rittal.com/de-de/products/PG20231215POW101
+              - listitem [ref=f88e163]:
+                - link "Klimatisierung" [ref=f88e164] [cursor=pointer]:
+                  - /url: https://www.rittal.com/de-de/products/PG20231215KLI101
+              - listitem [ref=f88e165]:
+                - link "Rittal Automation Systems" [ref=f88e166] [cursor=pointer]:
+                  - /url: https://www.rittal.com/de-de/products/PG20231215RAS101
+              - listitem [ref=f88e167]:
+                - link "IT-Infrastruktur" [ref=f88e168] [cursor=pointer]:
+                  - /url: https://www.rittal.com/de-de/products/PG20231215ITI101
+              - listitem [ref=f88e169]:
+                - link "Systemausbau" [ref=f88e170] [cursor=pointer]:
+                  - /url: https://www.rittal.com/de-de/products/PG20231215ZUB101
+              - listitem
+              - listitem [ref=f88e171]:
+                - link "Zubehör- und Ersatzteilfinder" [ref=f88e172] [cursor=pointer]:
+                  - /url: /de-de/Services/zubehoer-und-ersatzteilfinder
+          - generic [ref=f88e174]:
+            - generic [ref=f88e175]: Lösungen
+            - list [ref=f88e176]:
+              - listitem [ref=f88e177]:
+                - link "Branchen" [ref=f88e178] [cursor=pointer]:
+                  - /url: /de-de/Loesungen/Branchenloesung
+              - listitem [ref=f88e179]:
+                - link "Referenzen" [ref=f88e180] [cursor=pointer]:
+                  - /url: /de-de/Loesungen/Referenzen
+              - listitem [ref=f88e181]:
+                - link "Technologien und Trends" [ref=f88e182] [cursor=pointer]:
+                  - /url: /de-de/Loesungen/Technologien-und-Trends
+          - generic [ref=f88e184]:
+            - generic [ref=f88e185]: Rechtliches
+            - list [ref=f88e186]:
+              - listitem [ref=f88e187]:
+                - link "Impressum" [ref=f88e188] [cursor=pointer]:
+                  - /url: /de-de/Rechtliches/Impressum
+              - listitem [ref=f88e189]:
+                - link "AGB" [ref=f88e190] [cursor=pointer]:
+                  - /url: /de-de/Rechtliches/AGB
+              - listitem [ref=f88e191]:
+                - link "Datenschutz" [ref=f88e192] [cursor=pointer]:
+                  - /url: /de-de/Rechtliches/Datenschutzerklaerung
+              - listitem [ref=f88e193]:
+                - link "Cookies" [ref=f88e194] [cursor=pointer]:
+                  - /url: /de-de/Rechtliches/Cookies
+              - listitem [ref=f88e195]:
+                - button "Cookie-Einstellungen" [ref=f88e196] [cursor=pointer]
+              - listitem [ref=f88e197]:
+                - link "Kontakt" [ref=f88e198] [cursor=pointer]:
+                  - /url: /de-de/Unternehmen/Kontakt
+        - generic [ref=f88e199]:
+          - generic "Facebook" [ref=f88e201]:
+            - link "Facebook" [ref=f88e202] [cursor=pointer]:
+              - /url: https://www.facebook.com/Rittal-148163301861021
+            - link "YouTube" [ref=f88e203] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/RittalTV
+            - link "LinkedIn" [ref=f88e204] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/2990946
+          - paragraph [ref=f88e206]: 2026 © Rittal GmbH & Co. KG
+  - generic:
+    - dialog "Datenschutz" [ref=f88e208]:
+      - generic [ref=f88e209]: Diese Website verwendet Cookies, um Ihnen ein optimales Erlebnis zu bieten und die Nutzung der Website zu analysieren. Durch die weitere Nutzung der Website stimmen Sie der Verwendung von Cookies zu.
+      - button "Schließen" [ref=f88e215] [cursor=pointer]
+    - text: Cookie-Einstellungen

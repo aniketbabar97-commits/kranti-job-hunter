@@ -1,0 +1,317 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=e2] [cursor=pointer]
+      - link "Accessibility help" [ref=e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+  - generic [ref=e8]:
+    - search [ref=e9]:
+      - generic [ref=e11]:
+        - link "Go to Google Home" [ref=e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQPHoECAYQBA
+        - generic [ref=e22]:
+          - combobox "Search" [ref=e24]: Hilti Karriere Initiativbewerbung Hilti Karriere Initiativbewerbung
+          - generic [ref=e25]:
+            - button "Clear" [ref=e29] [cursor=pointer]
+            - generic [ref=e34]:
+              - button "Search by voice" [ref=e37] [cursor=pointer]
+              - button "Search by image" [ref=e42] [cursor=pointer]
+    - generic [ref=e45]:
+      - button "Settings" [ref=e47] [cursor=pointer]
+      - button "Share" [ref=e52] [cursor=pointer]
+      - generic [ref=e58]:
+        - button "Google apps" [ref=e60] [cursor=pointer]
+        - link "Sign in" [ref=e65] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3DHilti%2BKarriere%2BInitiativbewerbung&ec=futura_srp_og_si_72236_p
+  - generic [ref=e67]:
+    - navigation [ref=e73]:
+      - generic [ref=e79]:
+        - list [ref=e80]:
+          - listitem [ref=e81]:
+            - link "AI Mode" [ref=e84] [cursor=pointer]:
+              - /url: /search?q=Hilti+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&udm=50&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0lS2mlW6hi7UPdFSHNp4UwuRXNlr8GWAkzrEtZ3y-2ascM2w_sIrx5zn273uz3zbeWWhx0gqVaVBdpScLTTx2ep7JrmPIyvcAK8b_hE9sxXZdO-crA&vsint=&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ2J8OegQIEhAD
+          - listitem [ref=e88]:
+            - link "All" [disabled] [ref=e89]
+          - listitem [ref=e92]:
+            - link "Images" [ref=e93] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0lS2mlW6hi7UPdFSHNp4UwuRXNlr8GWAkzrEtZ3y-2ascM2w_sIrx5zn273uz3zbeWWhx0gqVaVBdpScLTTx2ep7JrmPIyvcAK8b_hE9sxXZdO-crA&q=Hilti+Karriere+Initiativbewerbung&sa=X&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQtKgLegQIFxAB
+          - listitem [ref=e96]:
+            - link "Shopping" [ref=e97] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&udm=28&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0lS2mlW6hi7UPdFSHNp4UwuRXNlr8GWAkzrEtZ3y-2ascM2w_sIrx5zn273uz3zbeWWhx0gqVaVBdpScLTTx2ep7JrmPIyvcAK8b_hE9sxXZdO-crA&q=Hilti+Karriere+Initiativbewerbung&ved=1t:220175&ictx=111
+          - listitem [ref=e100]:
+            - link "Videos" [ref=e101] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&udm=vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0lS2mlW6hi7UPdFSHNp4UwuRXNlr8GWAkzrEtZ3y-2ascM2w_sIrx5zn273uz3zbeWWhx0gqVaVBdpScLTTx2ep7JrmPIyvcAK8b_hE9sxXZdO-crA&q=Hilti+Karriere+Initiativbewerbung&sa=X&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQtKgLegQIGBAB
+          - listitem [ref=e104]:
+            - link "Short videos" [ref=e105] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&udm=short_vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0lS2mlW6hi7UPdFSHNp4UwuRXNlr8GWAkzrEtZ3y-2ascM2w_sIrx5zn273uz3zbeWWhx0gqVaVBdpScLTTx2ep7JrmPIyvcAK8b_hE9sxXZdO-crA&q=Hilti+Karriere+Initiativbewerbung&sa=X&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQs6gLegQIFRAB
+          - listitem [ref=e108]:
+            - link "News" [ref=e109] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&q=Hilti+Karriere+Initiativbewerbung&tbm=nws&source=lnms&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0lS2mlW6hi7UPdFSHNp4UwuRXNlr8GWAkzrEtZ3y-2ascM2w_sIrx5zn273uz3zbeWWhx0gqVaVBdpScLTTx2ep7JrmPIyvcAK8b_hE9sxXZdO-crA&sa=X&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ0pQJegQIFBAB
+          - listitem [ref=e112]:
+            - button [ref=e113] [cursor=pointer]:
+              - generic "More filters" [ref=e114]: More
+        - button "Tools" [ref=e121] [cursor=pointer]
+    - heading "Search Results" [level=1] [ref=e128]
+    - generic [ref=e133]:
+      - generic [ref=e152]:
+        - heading "Searching Thinking a little longer" [level=2] [ref=e156]:
+          - generic [ref=e157]:
+            - generic [ref=e158]: Searching
+            - generic [ref=e160]: Thinking a little longer
+        - progressbar "Generating" [ref=e163]
+      - main [ref=e214]:
+        - generic [ref=e218]:
+          - generic [ref=e221]:
+            - heading "Webergebnisse" [level=2] [ref=e222]
+            - generic [ref=e223]:
+              - generic [ref=e226]:
+                - 'link "Hilti Careers: Deine Karriere bei Hilti Hilti Group https://careers.hilti.group › de-de" [ref=e228] [cursor=pointer]':
+                  - /url: /goto?url=CAESXQHrOzAVRynRbLNUVQH7d2HkEcWWlwIdlT3jXsHAnDYONXRsU_8NR_YEXdm1_U9SWJvese1oVBZQZFhjFL7eSw5izb-xMwoskN2dy2yz0RChat5MQuadY9xKa7AVsQ
+                  - 'heading "Hilti Careers: Deine Karriere bei Hilti" [level=3] [ref=e229]'
+                  - generic [ref=e235]:
+                    - generic [ref=e236]: Hilti Group
+                    - generic [ref=e238]: https://careers.hilti.group › de-de
+                - generic [ref=e240]:
+                  - generic [ref=e241]: ·
+                  - link "Translate this page" [ref=e242] [cursor=pointer]:
+                    - /url: /goto?url=CAESpgEB6zswFRzK3VuED_2FZhakThyFmsJZFls_aDV7Bri99vOQQSekRPqEuFECENUozuIUtLhINF_jd1edHJMOncsUvmCCMcaMymuo5w1qzHciatPINEI2GxXDtO5PK2oaIfwjVLGQAS9XDscZHmOtfJY6NkCDHzJbnv72SP0KfNsSz642F4XCmpg7TGGXqtQkz0ICEQOqNTVN_rIaD75ZYjDBu54JDT2f
+                - button "About this result" [ref=e247] [cursor=pointer]
+              - generic [ref=e253]:
+                - generic [ref=e254]:
+                  - emphasis [ref=e255]: Hilti ist der Arbeitgeber für individuelle und langanhaltende Karrieren
+                  - text: . Hier können Mitarbeitende ihr volles Potenzial entfalten, neue Chancen entdecken, ihre ...
+                - link "Read more" [ref=e256] [cursor=pointer]:
+                  - /url: /goto?url=CAESvgEB6zswFRmngYmTdyC403KQ1KShHvOjROS-aU320NBEkHJEYAEjKlec0QbyXAswhmAXDRofgKtu8Uvb1ioJDqNL13P0VLIdsxjH8xv9afUtZOMHM2ALEf4a2RNYDSObUCPpcOlFW2Fjw2D_QrcZGHdaRJ_KYc5WmFL3dlOUbkAhWPRnzKFfy0HOJFkZeUz_O8YlZepKkRNy0yl-GhA1tuSf225A4L2ohCxng67JoURns8XUpENFuGCAyUVFCq1C
+          - generic [ref=e260]:
+            - generic [ref=e263]:
+              - link "Jobs Hilti Careers https://careers.hilti.group › de-de › jobs" [ref=e265] [cursor=pointer]:
+                - /url: /goto?url=CAESYgHrOzAVQ2IygXi3FoJaWGnyNV6G7N66LhgKJEYOlDp7QnoGRmx_twZ7PNyIqGx5TnKa1xX8_Zb8qMd12M688YQAR80-ZzLSEu1O7PikV1K-LqVN7ALKIXLePltEr1Bvl8Wi
+                - heading "Jobs" [level=3] [ref=e266]
+                - generic [ref=e272]:
+                  - generic [ref=e273]: Hilti Careers
+                  - generic [ref=e275]: https://careers.hilti.group › de-de › jobs
+              - button "About this result" [ref=e281] [cursor=pointer]
+            - generic [ref=e287]:
+              - generic [ref=e288]:
+                - emphasis [ref=e289]: Jobs
+                - text: ; Hilti Indonesia Internship Program · Jakarta, Greater Jakarta, Indonesia; Marketing ; Operations Assistant · Uddingston, Scotland, United Kingdom; After ...
+              - link "Read more" [ref=e290] [cursor=pointer]:
+                - /url: /goto?url=CAESxQIB6zswFc9dMk2Cd0nSxmHBGwhFJKcXK-R8HFGeG_cn3sGG07Khsz_TL73dSuxWiJ5cbb9a1wuBqcXBfvS9j7V6OsZE6k46h2DJsLdQsn4JIYhn0f7F5Fg4hkM_0BJKyr9DsqryqBL8YZNeL0SBKTSRqekmVmXCchjoJwiMTPihM1ret91o5ltfPpVEnAbcm18swb40Y3JV55QRH88fdE8C_SRGmqvpNQIY8X-66fJ6CvOHwEB9GIfW5XaeTwo6Rq5bM28NQmhuCxgugxI4Pmcs6V1RCLnd7i2rXbShQJ0SrXGiraq1r_m_L23jS9KYrlzIWnk8GgcGc3eeBPUhYJjT5SFJIj1NTLWxmvPfNJzuBH6ZIc8QNT4RJHSxRmObZkRrv9UEye7XcrcTCZdxAdJcllMt4wgq6cGUZSkzabb4a4O4STRh
+          - generic [ref=e294]:
+            - generic [ref=e297]:
+              - link "Hilti Careers Hilti Careers https://careers.hilti.group › ..." [ref=e299] [cursor=pointer]:
+                - /url: /goto?url=CAESWgHrOzAVpuk5kAIESKT5lr3l91wn6gK4Fk-S4q8CmXwdwVa0VTZOI7CGmxpxoJ5Lk75qK9Jr5rBPTgAXu6jC4pWpathIVrRf3cTP7xoiuIUILkQ8WMPymgDyFA
+                - heading "Hilti Careers" [level=3] [ref=e300]
+                - generic [ref=e306]:
+                  - generic [ref=e307]: Hilti Careers
+                  - generic [ref=e309]: https://careers.hilti.group › ...
+              - button "About this result" [ref=e315] [cursor=pointer]
+            - generic [ref=e321]:
+              - generic [ref=e322]:
+                - emphasis [ref=e323]: Explore the wide range of career opportunities at Hilti
+                - text: ", discover what it means to be part of this market-leading business, and see where your best belongs."
+              - link "Read more" [ref=e324] [cursor=pointer]:
+                - /url: /goto?url=CAESqQEB6zswFfvs9S_fic_u3SaOGxVmhkL4nq9N8V4bs7IoNgjW4KJsIb_nx-08ylvwmZNjL3xGp70DXGXZJZ4D4dT3Woa5OhgOcZbI6QwodpqcgsXlRT-pZeZszoayMO-7H2L7UmOTpy7iXRlt5kFHkw6xPwYQkIxD6gB_M-aPjAHWPo2zBstDLDllp_H8LeHqKzp9KvusVEbhMu_EyPujccC0etUqyBDiBfwp
+            - generic [ref=e326]:
+              - text: "Missing: Initiativbewerbung ‎| Show results with:"
+              - link "Initiativbewerbung" [ref=e327] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&q=Hilti+Karriere+%22Initiativbewerbung%22&sa=X&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ5t4CegQIURAB
+          - generic [ref=e331]:
+            - generic [ref=e334]:
+              - 'link "Hilti Group: Jobs LinkedIn https://www.linkedin.com › company › hilti › jobs" [ref=e336] [cursor=pointer]':
+                - /url: /goto?url=CAESZwHrOzAVEPWfleMhOXR8x2j4nxsSBWzke2q_0szuvB-2r_8tMG-ambei0S6AVgh5RVckDwCyTT2WjJPyMbC-V2PfCEBd9AHbMMArFGF2OOLBzhlH2pudnoHgrMujPvBAOkYx4RkDPaM
+                - 'heading "Hilti Group: Jobs" [level=3] [ref=e337]'
+                - generic [ref=e343]:
+                  - generic [ref=e344]: LinkedIn
+                  - generic [ref=e346]: https://www.linkedin.com › company › hilti › jobs
+              - button "About this result" [ref=e352] [cursor=pointer]
+            - generic [ref=e358]:
+              - generic [ref=e359]:
+                - emphasis [ref=e360]: Jobs
+                - text: at
+                - emphasis [ref=e361]: Hilti
+                - text: Group · Managementnachwuchs mit Einstieg im Vertrieb im Raum Esslingen, Plochingen, Waiblingen (m/w/d) · Tool Service Technician · Regional Manager.
+              - link "Read more" [ref=e362] [cursor=pointer]:
+                - /url: /goto?url=CAESvAIB6zswFZeKFuSzCzravVnALVZ8qDkpKlfhJWrMX6LxH_GWxey5KcBrwYbLuu0iJ2gA4S39Pr7GNNDciun3JHMsbvdkCN0tk_QbDbL5j6Sv17K9n_q7R8MiIh7KZGsZ7Yj2Yb1KiUfKTv6eToyjwkNBkNpHIX6Xr-66mgtpKu5vhLwDHg3-XvquRUyLlkOtnRA4fJTwQ08Ge1m0v9idlr9do02KLT7MoYMlmRX-GlJJTQaEGAsEowFFglo80yxLdtGswsNqyKfdXXd55CJDXdkE297f2wqXdAi-PbFpxVo16X0DqcoyTEwwGBCWrZQBl2Ftuh295ninZ20kZCiUIADOHMoImS73IBfZ2dDakNhWUGXx91r_SXYKIBK6kicnB8ni35vyJnpS3-FtATTXcVKBzImGvI0J7MNFZMiR
+            - generic [ref=e364]:
+              - text: "Missing: Initiativbewerbung ‎| Show results with:"
+              - link "Initiativbewerbung" [ref=e365] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&q=Hilti+Karriere+%22Initiativbewerbung%22&sa=X&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ5t4CegQISRAB
+          - generic [ref=e369]:
+            - generic [ref=e372]:
+              - link "Jobs | Hilti Careers Hilti Group https://hilti.to › ..." [ref=e374] [cursor=pointer]:
+                - /url: /goto?url=CAESUgHrOzAV14lmQ590B4FpknGclCgRD3DTojYVjqUC5wiSyZ0y6TusWTq-8U3H8WTfkfo-I4C7k6rLnN11NTGru24IMfNX1SBiELTuz5_ZA682DIA
+                - heading "Jobs | Hilti Careers" [level=3] [ref=e375]
+                - generic [ref=e381]:
+                  - generic [ref=e382]: Hilti Group
+                  - generic [ref=e384]: https://hilti.to › ...
+              - button "About this result" [ref=e390] [cursor=pointer]
+            - generic [ref=e396]:
+              - generic [ref=e397]:
+                - emphasis [ref=e398]: Jobs
+                - text: · Søg hjælp · Set For Nylig · Product Manager, Anchors · Product Manager and Application Business Developer · Tool Service Technician · Structural Sales Engineer.
+              - link "Read more" [ref=e399] [cursor=pointer]:
+                - /url: /goto?url=CAESxAIB6zswFWQFaU77qjkTkowt32GeFDGqrrudelNDb5OpgCjtnG1Bc8n964rtOU1Wgt07-M1PB5-PXK-ICaZrY6EbfVfHVBwg8exhsAkagT8B4dOd76hMXRaNo95GnAjuVpHdondvDDMnESu5S7Tn4JQcEbKAaBQMBG3OpeHfOGubPLlp3EBlrMcdyJkSZ3iqAceO1BC0EHDnev83hjzXKXUpeh2kkfDnikbQj-mnbIXgUofMwKrSMW-lVfaeelxYj2CMMHdQZH5-4cE5g7QcmITGo2TsCTqokcdUfXE1hKtte2d2wnAJ7uYl6Uopa26vhEW8Hme7_XTX_rdosC_6BtClCRfFNt_QX794PLv7gZBHcqyrCJw1D5r11ephoGDv3d31ua0gn_sDs55JIK0O14SCheoB_Cc4A8bwo0stqxq1uzILapE
+            - generic [ref=e401]:
+              - text: "Missing: Initiativbewerbung ‎| Show results with:"
+              - link "Initiativbewerbung" [ref=e402] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&q=Hilti+Karriere+%22Initiativbewerbung%22&sa=X&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ5t4CegQIRRAB
+          - generic [ref=e406]:
+            - generic [ref=e409]:
+              - link "61 Aktuelle Jobs bei Hilti Deutschland AG www.stepstone.de https://www.stepstone.de › cmp › jo..." [ref=e411] [cursor=pointer]:
+                - /url: /goto?url=CAESegHrOzAVQaXT1d47PP1XJwq6ar9WWgpgeYbCd6N-lyefaJlLwXkcatjUPWT_VbflIC87dEbnToDaMxCOeF5ZvFELBYwwm1joEmZt-sFHHu9iGQN3DFNEYx4NQLdD7A7pjapOR-C3BYmw8vwNnCn7QbL-qU1riP6hRJ_1
+                - heading "61 Aktuelle Jobs bei Hilti Deutschland AG" [level=3] [ref=e412]
+                - generic [ref=e418]:
+                  - generic [ref=e419]: www.stepstone.de
+                  - generic [ref=e421]: https://www.stepstone.de › cmp › jo...
+              - generic [ref=e423]:
+                - generic [ref=e424]: ·
+                - link "Translate this page" [ref=e425] [cursor=pointer]:
+                  - /url: /goto?url=CAESxAEB6zswFWBkiLECgd6CAgzMFjRU6e0xQtLIBcBglZvxbsCE27YvU5f-qtCobRWCqZ86afd2q6v4Lpcs8Va7ZWvPaeLb5x3R36xiDqB0k_0WFc926tDJlRUaLRs2jLFAgOfMAn9nbV1lvT4grLslG1BRXPehqUh--1BJBy5LwH0bWFRNLT_UkkUsStyKi24e6L9wvkff9u5CkLAqWGM6XqQSF9P3i_E8c3-t4ion93IvuG8ti1gfsVINL3WQ2DDmVd1KG96X
+              - button "About this result" [ref=e430] [cursor=pointer]
+            - generic [ref=e436]:
+              - generic [ref=e437]:
+                - text: Gesucht wird ein
+                - emphasis [ref=e438]: Hilti
+                - text: Store Leiter (m/w/d) für Kundenberatung, Beziehungsaufbau und Produktvorführungen im Store Darmstadt. Eine abgeschlossene kaufmännische, ...
+              - link "Read more" [ref=e439] [cursor=pointer]:
+                - /url: /goto?url=CAESkgEB6zswFbx1cY5YgMCjSKk8WrGg_MdAsTD3chHWReiMd6_RqzcZkdXT3FQsNQhbZRQv6xzggjfxBiyp7Usqsx8Y53uzXDhb6icHA9L20c3ILLm3DyXoLnGFC9zQ97R27KUCuXcjodjNdBhy7UiiYxPFZt5wqqX7rap7YICsClNroTe7HpSElptet0jsF89Yeh0-lg
+          - generic [ref=e443]:
+            - generic [ref=e446]:
+              - link "Hilti Careers Hilti Group https://careers.hilti.group › de-at" [ref=e448] [cursor=pointer]:
+                - /url: /goto?url=CAESXQHrOzAVaGqkFkhGZqbZ6o3vcW1MsrYGuaaDqL1yTkO9-SslKOFPitPrH_gAYGYLjkCE6IvWvlxMOqiWUDgvCJFHUxYEsYBXgHYOotB-eTQKRAsHSEM89ivr-9PLGg
+                - heading "Hilti Careers" [level=3] [ref=e449]
+                - generic [ref=e455]:
+                  - generic [ref=e456]: Hilti Group
+                  - generic [ref=e458]: https://careers.hilti.group › de-at
+              - generic [ref=e460]:
+                - generic [ref=e461]: ·
+                - link "Translate this page" [ref=e462] [cursor=pointer]:
+                  - /url: /goto?url=CAESpgEB6zswFbx96qOiJkRfgPj6BgW2aHQaZjncwymPqGdbNGFq2YwwN7Gnp25Sk8JkAm_cV9hSe4Rg7CHk3J5k6Rqc__ZAL1WXZBTEAmsTw9DFkC8IIZhovvRAEF959dNbZWIBai1RXuxIxIrf-eyDHxW6zlc6tm-dzXtlYSFKZTE8SbWuY32IrRLJ3dNpBPuRjQCSU9pCbO3_igmGG7ko-z_tUpd3pdgo
+              - button "About this result" [ref=e467] [cursor=pointer]
+            - generic [ref=e473]:
+              - generic [ref=e474]:
+                - text: Entdecke die Vielfalt an
+                - emphasis [ref=e475]: Karrierechancen
+                - text: bei
+                - emphasis [ref=e476]: Hilti
+                - text: und erfahre, was es bedeutet, Teil unseres marktführenden Unternehmens zu sein und wie du zum Erfolg ...
+              - link "Read more" [ref=e477] [cursor=pointer]:
+                - /url: /goto?url=CAESvwEB6zswFVnoxVEp4dqinkEj4JQsqAiOLeG9BIIdEptqNTjWCYKmnb00SkSl3w4qgJk3gvRKBcEnAW13swAiDZ5y5XuhD5lRFkEkm23fWT8-NMpJBHoI_YDmmw-zjd5cDxrlJaiXn3EoV3y_TRXybATIuAZhprDP1aNbq2seX5GrRTLYR4x24pZ5xldOLO3LAhAKt2C6DhpCszzHLSBgnkY9IAtUc35D9XxXBr7pdOPFr1Xt2dXTSYeGRLM3phNI8Q
+          - generic [ref=e481]:
+            - generic [ref=e484]:
+              - link "Stellenangebote Hilti Careers https://careers.hilti.group › de-li › stellenangebote" [ref=e486] [cursor=pointer]:
+                - /url: /goto?url=CAESbQHrOzAVQ1CrHyP2g92pTkbLpksBC-0dJ7VCoxFXl8607GQv-cHME4Z9J9ggJ1Ler15kPlWnKp-a-c6qvSnj8UIrf11X__R-0ouDFjgnhER70X5dXo5P1OsibyaOWs1k1x4pR_wnwpbIPLhnpGM
+                - heading "Stellenangebote" [level=3] [ref=e487]
+                - generic [ref=e493]:
+                  - generic [ref=e494]: Hilti Careers
+                  - generic [ref=e496]: https://careers.hilti.group › de-li › stellenangebote
+              - button "About this result" [ref=e502] [cursor=pointer]
+            - generic [ref=e508]:
+              - generic [ref=e509]:
+                - text: Stellenangebote ;
+                - emphasis [ref=e510]: Hilti
+                - text: Indonesia Internship Program · Jakarta, Greater Jakarta, Indonesia; Marketing ; Operations Assistant · Uddingston, Scotland, United Kingdom ...
+              - link "Read more" [ref=e511] [cursor=pointer]:
+                - /url: /goto?url=CAESwQIB6zswFVYCLBT3XVAYb7m1IZ9OZMzL99t19qLH0qHELwVieUmDcf5yZeL6xeKMO84D25iLmLMkDjaJqMrgS0M3pBbMK0aL3bIp0Z7L0OyYdvq2-zHTizF2KfmDcm9hpSw6D3i3jYvm-FKufSEoPXkEmyYZUMdE86NXN6dDLAjOllajp1MX3Jh2qXWCsUNl1u4Z0yem3wHHx1QuWeRzFtZT1VImEemQzappLqOvMZWUK_94pSR07usytOArTFRyWvn5wHrNL1HDw2-3PHryFYwFOobguIRWcII2oniKuaJNmQVf-Xj1o0WCbFL5vTk6gFhhXLLokIGGDw_ghy8Gv40F4uacUVQCJdWcZ3iXMT4piuitsUyQOVFIeJ8jzlurn1GU542WRBCLkeCLDMEViCDWnkQXttcQwIcX0T8QTTTbLhM
+          - generic [ref=e516]:
+            - heading "People also ask" [level=2] [ref=e518]
+            - generic [ref=e519]:
+              - button "Wie kann ich mich bei Hilti initiativ bewerben?" [ref=e525] [cursor=pointer]
+              - button "Wie viel verdient man bei Hilti?" [ref=e539] [cursor=pointer]
+              - button "Ist Hilti ein guter Arbeitgeber?" [ref=e553] [cursor=pointer]
+              - button "Was verdient man bei Hilti als Sales Manager?" [ref=e567] [cursor=pointer]
+          - generic [ref=e577]:
+            - heading "Webergebnisse" [level=2] [ref=e578]
+            - generic [ref=e579]:
+              - generic [ref=e582]:
+                - link "Hilti Jobs | aktuell 3 offen Karriere.at https://www.karriere.at › jobs › hilti" [ref=e584] [cursor=pointer]:
+                  - /url: /goto?url=CAESXQHrOzAVvJpt79YeBuLLIo24oCQuviwN8_CHne6ypwDeBfCW3qGeQIISzFNZwOkcB16yuXZYYKqulrDDgGM73l1zDE6bD8cDCMwxpxZIX5nG0O8LY_j6zcBKe1mojg
+                  - heading "Hilti Jobs | aktuell 3 offen" [level=3] [ref=e585]
+                  - generic [ref=e591]:
+                    - generic [ref=e592]: Karriere.at
+                    - generic [ref=e594]: https://www.karriere.at › jobs › hilti
+                - generic [ref=e596]:
+                  - generic [ref=e597]: ·
+                  - link "Translate this page" [ref=e598] [cursor=pointer]:
+                    - /url: /goto?url=CAESpgEB6zswFapUe9llBf_3cMSIY0yXNnKURMtoxvr5fq4ibHgqTeyyA-yjAYNn_LpNzKQ1rGOX8KI1OQ9cRLP4egwnkAHOefyYi5hb29BwENN_Jxq9qalA9jbPQ7ERXw8LmBJ6tPYYFRaOBbGZm6AJTyhAhFwu-J5MGAcJ8umo0J-BnNlulQvHJw_qBUjaqsC4Fc0raXuxzG_0hWggPGI-9-Oq__p8yV9M
+                - button "About this result" [ref=e603] [cursor=pointer]
+              - generic [ref=e610]:
+                - text: Aktuell 3
+                - emphasis [ref=e611]: Hilti Jobs
+                - text: "☆ Freie Stellen wie zB: ☛ Account Manager mit Entwicklungsperspektive für die Automotive Branche (w/m/d) bei Hilti Austria ✉ Jetzt ..."
+        - generic [ref=e613]:
+          - generic [ref=e618]:
+            - heading "People also search for" [level=2] [ref=e620]
+            - generic [ref=e622]:
+              - generic [ref=e623]:
+                - link "Hilti karriere initiativbewerbung login" [ref=e627] [cursor=pointer]:
+                  - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&q=Hilti+karriere+initiativbewerbung+login&sa=X&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ1QJ6BAhVEAE
+                - link "Hilti Jobs quereinsteiger" [ref=e641] [cursor=pointer]:
+                  - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&q=Hilti+Jobs+quereinsteiger&sa=X&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ1QJ6BAhbEAE
+                - link "Hilti Stellenangebote Außendienst" [ref=e655] [cursor=pointer]:
+                  - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&q=Hilti+Stellenangebote+Au%C3%9Fendienst&sa=X&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ1QJ6BAhZEAE
+                - link "Hilti careers Login" [ref=e669] [cursor=pointer]:
+                  - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&q=Hilti+careers+Login&sa=X&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ1QJ6BAhaEAE
+              - generic [ref=e680]:
+                - link "Hilti job Application" [ref=e684] [cursor=pointer]:
+                  - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&q=Hilti+job+Application&sa=X&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ1QJ6BAhYEAE
+                - link "Jobs at Hilti careers" [ref=e698] [cursor=pointer]:
+                  - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&q=Jobs+at+Hilti+careers&sa=X&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ1QJ6BAhUEAE
+                - link "Hilti de Karriere" [ref=e712] [cursor=pointer]:
+                  - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&q=Hilti+de+Karriere&sa=X&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ1QJ6BAhXEAE
+                - link "Hilti München Jobs" [ref=e726] [cursor=pointer]:
+                  - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&q=Hilti+M%C3%BCnchen+Jobs&sa=X&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ1QJ6BAhWEAE
+          - navigation [ref=e737]:
+            - heading "Page navigation" [level=1] [ref=e738]
+            - text: "1"
+            - link "Page 2" [ref=e741] [cursor=pointer]:
+              - /url: /search?q=Hilti+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&ei=WZndarLhMPOXnesP5Z3fgAE&start=10&sa=N&sstk=AS6-VmIi0hjupilJQAmxyAMKyzOHui3oSNR0AK4npgBlmnQ3cC_j6PJCHEizKqBqCKCPehr5SCOzOjtfOnmG_oNmAj76JRPxoz9eTQ&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ8tMDegQIShAE
+              - text: "2"
+            - link "Page 3" [ref=e743] [cursor=pointer]:
+              - /url: /search?q=Hilti+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&ei=WZndarLhMPOXnesP5Z3fgAE&start=20&sa=N&sstk=AS6-VmIi0hjupilJQAmxyAMKyzOHui3oSNR0AK4npgBlmnQ3cC_j6PJCHEizKqBqCKCPehr5SCOzOjtfOnmG_oNmAj76JRPxoz9eTQ&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ8tMDegQIShAG
+              - text: "3"
+            - link "Page 4" [ref=e745] [cursor=pointer]:
+              - /url: /search?q=Hilti+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&ei=WZndarLhMPOXnesP5Z3fgAE&start=30&sa=N&sstk=AS6-VmIi0hjupilJQAmxyAMKyzOHui3oSNR0AK4npgBlmnQ3cC_j6PJCHEizKqBqCKCPehr5SCOzOjtfOnmG_oNmAj76JRPxoz9eTQ&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ8tMDegQIShAI
+              - text: "4"
+            - link "Page 5" [ref=e747] [cursor=pointer]:
+              - /url: /search?q=Hilti+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&ei=WZndarLhMPOXnesP5Z3fgAE&start=40&sa=N&sstk=AS6-VmIi0hjupilJQAmxyAMKyzOHui3oSNR0AK4npgBlmnQ3cC_j6PJCHEizKqBqCKCPehr5SCOzOjtfOnmG_oNmAj76JRPxoz9eTQ&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ8tMDegQIShAK
+              - text: "5"
+            - link "Page 6" [ref=e749] [cursor=pointer]:
+              - /url: /search?q=Hilti+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&ei=WZndarLhMPOXnesP5Z3fgAE&start=50&sa=N&sstk=AS6-VmIi0hjupilJQAmxyAMKyzOHui3oSNR0AK4npgBlmnQ3cC_j6PJCHEizKqBqCKCPehr5SCOzOjtfOnmG_oNmAj76JRPxoz9eTQ&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ8tMDegQIShAM
+              - text: "6"
+            - link "Page 7" [ref=e751] [cursor=pointer]:
+              - /url: /search?q=Hilti+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&ei=WZndarLhMPOXnesP5Z3fgAE&start=60&sa=N&sstk=AS6-VmIi0hjupilJQAmxyAMKyzOHui3oSNR0AK4npgBlmnQ3cC_j6PJCHEizKqBqCKCPehr5SCOzOjtfOnmG_oNmAj76JRPxoz9eTQ&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ8tMDegQIShAO
+              - text: "7"
+            - link "Page 8" [ref=e753] [cursor=pointer]:
+              - /url: /search?q=Hilti+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&ei=WZndarLhMPOXnesP5Z3fgAE&start=70&sa=N&sstk=AS6-VmIi0hjupilJQAmxyAMKyzOHui3oSNR0AK4npgBlmnQ3cC_j6PJCHEizKqBqCKCPehr5SCOzOjtfOnmG_oNmAj76JRPxoz9eTQ&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ8tMDegQIShAQ
+              - text: "8"
+            - link "Page 9" [ref=e755] [cursor=pointer]:
+              - /url: /search?q=Hilti+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&ei=WZndarLhMPOXnesP5Z3fgAE&start=80&sa=N&sstk=AS6-VmIi0hjupilJQAmxyAMKyzOHui3oSNR0AK4npgBlmnQ3cC_j6PJCHEizKqBqCKCPehr5SCOzOjtfOnmG_oNmAj76JRPxoz9eTQ&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ8tMDegQIShAS
+              - text: "9"
+            - heading [level=2] [ref=e757]:
+              - link "Next" [ref=e758] [cursor=pointer]:
+                - /url: /search?q=Hilti+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntREy5OniQbNP_n5jE1Ux5r7Q9ljA:1792907609806&ei=WZndarLhMPOXnesP5Z3fgAE&start=10&sa=N&sstk=AS6-VmIi0hjupilJQAmxyAMKyzOHui3oSNR0AK4npgBlmnQ3cC_j6PJCHEizKqBqCKCPehr5SCOzOjtfOnmG_oNmAj76JRPxoz9eTQ&ved=2ahUKEwjy8cmpvdSXAxXzS2cHHeXOFxAQ8NMDegQIShAU
+        - navigation
+    - contentinfo [ref=e761]:
+      - heading "Footer links" [level=1] [ref=e762]
+      - generic [ref=e766]:
+        - generic [ref=e768]:
+          - text: India
+          - generic [ref=e770]:
+            - button "Konappana Agrahara, Karnataka - Based on your past activity" [ref=e772] [cursor=pointer]:
+              - generic [ref=e773]: Konappana Agrahara, Karnataka
+              - generic [ref=e775]:
+                - text: "-"
+                - generic [ref=e776]: Based on your past activity
+            - text: "-"
+            - button "Update location" [ref=e778] [cursor=pointer]
+        - generic [ref=e781]:
+          - link "Help" [ref=e782] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1
+          - link "Send feedback" [ref=e783] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy" [ref=e784] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+          - link "Terms" [ref=e785] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en-IN&fg=1

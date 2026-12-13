@@ -1,0 +1,961 @@
+- generic [ref=f6e1]:
+  - generic [active]:
+    - dialog [ref=f6e2]:
+      - document [ref=f6e3]:
+        - generic [ref=f6e4]:
+          - generic [ref=f6e5]:
+            - heading "Consent to Cookies & Data processing" [level=1] [ref=f6e6]
+            - generic [ref=f6e7]:
+              - text: On this website we use cookies and similar functions to process end device information and personal data (e.g. such as IP-addresses or browser information). The processing is used for purposes such as to integrate content, external services and elements from third parties, statistical analysis/measurement, personalized advertising and the integration of social media. Depending on the function, data is passed on to up to
+              - link "14 third parties" [ref=f6e8] [cursor=pointer]:
+                - /url: "#"
+              - text: and processed by them. This consent is voluntary, not required for the use of our website and can be revoked at any time using the icon on the bottom left.
+          - form "Purpose" [ref=f6e9]:
+            - generic [ref=f6e10]:
+              - img "Function" [ref=f6e13]
+              - generic [ref=f6e17]: Function
+            - generic [ref=f6e20]:
+              - 'checkbox "Purpose: Measurement" [ref=f6e22] [cursor=pointer]':
+                - img "Measurement" [ref=f6e24]
+              - generic [ref=f6e27] [cursor=pointer]: Measurement
+            - generic [ref=f6e35]:
+              - 'checkbox "Purpose: Marketing" [ref=f6e37] [cursor=pointer]':
+                - img "Marketing" [ref=f6e39]
+              - generic [ref=f6e42] [cursor=pointer]: Marketing
+        - form [ref=f6e50]:
+          - button "Reject all" [ref=f6e52] [cursor=pointer]
+          - button "Accept all" [ref=f6e56] [cursor=pointer]
+          - generic [ref=f6e59]:
+            - link "Customize your choice" [ref=f6e60] [cursor=pointer]:
+              - /url: "#"
+            - text: "|"
+            - link "Cookies" [ref=f6e61] [cursor=pointer]:
+              - /url: "#"
+            - text: "|"
+            - link "Privacy notice" [ref=f6e62] [cursor=pointer]:
+              - /url: https://www.hansa-flex.de/en/data-protection
+            - text: "|"
+            - link "T&C" [ref=f6e63] [cursor=pointer]:
+              - /url: https://www.hansa-flex.de/en/gtc
+            - text: "|"
+            - link "Legal notice" [ref=f6e64] [cursor=pointer]:
+              - /url: https://www.hansa-flex.de/en/imprint
+      - generic [ref=f6e67]:
+        - text: Cookie Banner powered by
+        - link [ref=f6e68] [cursor=pointer]:
+          - /url: https://www.consentmanager.net/en/cookie-banner/?utm_source=cmplogo2A&utm_medium=banner&utm_campaign=cmplogo2A&utm_term=52440&utm_content=hansa-flex.de
+          - img "consentmanager.net" [ref=f6e69]
+      - 'button "Language: en" [ref=f6e70] [cursor=pointer]'
+    - button [ref=f6e74] [cursor=pointer]:
+      - img "Privacy settings" [ref=f6e75]
+  - banner [ref=f6e76]:
+    - generic [ref=f6e77]:
+      - text: 
+      - link [ref=f6e78] [cursor=pointer]:
+        - /url: /
+        - img "Logo" [ref=f6e79]
+      - generic:   
+      - navigation [ref=f6e81]:
+        - list [ref=f6e82]:
+          - listitem [ref=f6e83]:
+            - link "Land" [ref=f6e84] [cursor=pointer]:
+              - /url: "#"
+              - generic [aria-hidden] [ref=f6e85]: 
+          - listitem [ref=f6e87]:
+            - link "Deutsch" [ref=f6e88] [cursor=pointer]:
+              - /url: "#"
+              - generic [aria-hidden] [ref=f6e89]: 
+          - listitem [ref=f6e91]:
+            - link "Niederlassungssuche" [ref=f6e92] [cursor=pointer]:
+              - /url: /niederlassungssuche/
+              - generic [aria-hidden] [ref=f6e93]: 
+          - listitem [ref=f6e95]:
+            - link "Hilfe und Kontakt" [ref=f6e96] [cursor=pointer]:
+              - /url: "#"
+              - generic [aria-hidden] [ref=f6e97]: 
+          - listitem [ref=f6e99]:
+            - link "X-CODE Manager" [ref=f6e100] [cursor=pointer]:
+              - /url: /x-code-manager/
+              - generic [aria-hidden] [ref=f6e101]: 
+  - generic [aria-hidden] [ref=f6e103]:
+    - banner [ref=f6e105]:
+      - generic [ref=f6e106]:
+        - link [ref=f6e107] [cursor=pointer]:
+          - /url: /
+        - button [ref=f6e109] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f6e110]: 
+          - generic [ref=f6e111]: Esc
+    - generic [ref=f6e113]:
+      - tablist [ref=f6e115]:
+        - tab [ref=f6e116] [cursor=pointer]: Unternehmen
+        - tab [ref=f6e117] [cursor=pointer]: Produkte
+        - tab [ref=f6e118] [cursor=pointer]: Services
+        - tab [ref=f6e119] [cursor=pointer]: Karriere
+        - tab [ref=f6e120] [cursor=pointer]: Magazin
+        - tab [ref=f6e121] [cursor=pointer]: Online-Shop
+      - text:                      
+  - generic [ref=f6e125]:
+    - navigation [ref=f6e127]:
+      - list [ref=f6e128]:
+        - listitem [ref=f6e129]:
+          - button "Unternehmen" [ref=f6e130] [cursor=pointer]
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - paragraph: Das Unternehmen HANSA-FLEX - von der Geschichte über Leitbilder bishin zu Referenzen und Zertifizierungen - HANSA-FLEX im Überblick.
+                    - generic:
+                      - link "Mehr über Hansa-Flex erfahren":
+                        - /url: /unternehmen/
+                - list:
+                  - text: 
+                  - listitem:
+                    - link "Management":
+                      - /url: /unternehmen/management/
+                  - listitem:
+                    - link "Geschäftsbericht":
+                      - /url: /unternehmen/geschaeftsbericht/
+                  - listitem:
+                    - link "Aktuelles":
+                      - /url: /unternehmen/aktuelles/
+                  - listitem:
+                    - link "Geschichte":
+                      - /url: /unternehmen/geschichte/
+                  - listitem:
+                    - link "Niederlassungssuche":
+                      - /url: /niederlassungssuche/
+                  - listitem:
+                    - link "Leitbild und Werte":
+                      - /url: /unternehmen/leitbild-und-werte/
+                  - listitem:
+                    - button " Verantwortung und Soziales Engagement"
+                    - list:
+                      - text: 
+                      - listitem:
+                        - link "Verantwortung und Soziales Engagement":
+                          - /url: /unternehmen/verantwortung-und-soziales-engagement/
+                      - listitem:
+                        - link "Spenden statt schenken":
+                          - /url: /spenden-statt-schenken/
+                      - listitem:
+                        - link "Vereinssponsoring":
+                          - /url: /unternehmen/verantwortung-und-soziales-engagement/vereinssponsoring/
+                      - listitem:
+                        - link "Vielfalt":
+                          - /url: /unternehmen/verantwortung-und-soziales-engagement/vielfalt/
+                  - listitem:
+                    - button " Referenzen"
+                    - list:
+                      - text: 
+                      - listitem:
+                        - link "Referenzen":
+                          - /url: /unternehmen/referenzen/
+                      - listitem:
+                        - link "Baugewerbe":
+                          - /url: /unternehmen/referenzen/baugewerbe/
+                      - listitem:
+                        - link "Chemie, Pharmazie und Lebensmittel":
+                          - /url: /unternehmen/referenzen/chemie-pharmazie-und-lebensmittel/
+                      - listitem:
+                        - link "Energie":
+                          - /url: /unternehmen/referenzen/energie/
+                      - listitem:
+                        - link "Entsorgung und Recycling":
+                          - /url: /unternehmen/referenzen/entsorgung-und-recycling/
+                      - listitem:
+                        - link "Land- und Forstwirtschaft":
+                          - /url: /unternehmen/referenzen/land-und-forstwirtschaft/
+                      - listitem:
+                        - link "Maritime Wirtschaft":
+                          - /url: /unternehmen/referenzen/maritime-wirtschaft/
+                      - listitem:
+                        - link "Maschinen- und Anlagenbau":
+                          - /url: /unternehmen/referenzen/maschinen-und-anlagenbau/
+                      - listitem:
+                        - link "Metall, Kunststoff, Glas und Papier":
+                          - /url: /unternehmen/referenzen/metall-kunststoff-glas-und-papier/
+                      - listitem:
+                        - link "Mining und Tunnelbau":
+                          - /url: /unternehmen/referenzen/mining-und-tunnelbau/
+                      - listitem:
+                        - link "Schiene":
+                          - /url: /unternehmen/referenzen/schiene/
+                      - listitem:
+                        - link "Transport und Logistik":
+                          - /url: /unternehmen/referenzen/transport-und-logistik/
+                  - listitem:
+                    - link "Zertifikate":
+                      - /url: /unternehmen/zertifikate/
+                  - listitem:
+                    - link "Verbände":
+                      - /url: /unternehmen/verbaende/
+                  - listitem:
+                    - link "Messen":
+                      - /url: /unternehmen/messen/
+                  - listitem:
+                    - link "60 Jahre HANSA-FLEX":
+                      - /url: /unternehmen/60-jahre-hansa-flex/
+                - generic [aria-hidden]:
+                  - generic: Unternehmen
+                  - generic:
+                    - button:
+                      - generic [aria-hidden]: 
+                      - generic: Esc
+        - listitem [ref=f6e131]:
+          - button "Produkte" [ref=f6e132] [cursor=pointer]
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - paragraph: "Erleben Sie unsere Produktvielfalt: Von der standardisierten Hydraulik-Schlauchleitung über Sonderanfertigungen für alle Branchen und Projekte. Bei uns finden Sie das passende Produkt."
+                    - generic:
+                      - link "Mehr erfahren":
+                        - /url: /produkte/
+                - list:
+                  - text: 
+                  - listitem:
+                    - button " Schläuche und Schlauchleitungen"
+                    - list:
+                      - text: 
+                      - listitem:
+                        - link "Schläuche und Schlauchleitungen":
+                          - /url: /produkte/schlaeuche-und-schlauchleitungen/
+                      - listitem:
+                        - link "Schlauchleitungskonfigurator":
+                          - /url: /produkte/schlaeuche-und-schlauchleitungen/schlauchleitungskonfigurator/
+                      - listitem:
+                        - link "Hydraulikschläuche":
+                          - /url: /produkte/schlaeuche-und-schlauchleitungen/hydraulikschlaeuche/
+                      - listitem:
+                        - link "Metallschläuche":
+                          - /url: /produkte/schlaeuche-und-schlauchleitungen/metallschlaeuche/
+                      - listitem:
+                        - link "Industrieschläuche":
+                          - /url: /produkte/schlaeuche-und-schlauchleitungen/industrieschlaeuche/
+                      - listitem:
+                        - link "Formschläuche":
+                          - /url: /produkte/schlaeuche-und-schlauchleitungen/formschlaeuche/
+                      - listitem:
+                        - link "Höchstdruckschläuche":
+                          - /url: /produkte/schlaeuche-und-schlauchleitungen/hoechstdruckschlaeuche/
+                      - listitem:
+                        - link "PTFE-Schläuche":
+                          - /url: /produkte/schlaeuche-und-schlauchleitungen/ptfe-schlaeuche/
+                      - listitem:
+                        - link "Zubehör":
+                          - /url: /produkte/schlaeuche-und-schlauchleitungen/zubehoer/
+                  - listitem:
+                    - button " Rohrleitungen"
+                    - list:
+                      - text: 
+                      - listitem:
+                        - link "Rohrleitungen":
+                          - /url: /produkte/rohrleitungen/
+                      - listitem:
+                        - link "Rohrbögen":
+                          - /url: /produkte/rohrleitungen/rohrboegen/
+                      - listitem:
+                        - button " Rohrendenbearbeitung"
+                        - list:
+                          - text: 
+                          - listitem:
+                            - link "Rohrendenbearbeitung":
+                              - /url: /produkte/rohrleitungen/rohrendenbearbeitung/
+                          - listitem:
+                            - link "Umformsystem":
+                              - /url: /produkte/rohrleitungen/rohrendenbearbeitung/umformsystem/
+                      - listitem:
+                        - link "Kompensatoren":
+                          - /url: /produkte/rohrleitungen/kompensatoren/
+                  - listitem:
+                    - button " Hydraulische Verbindungstechnik"
+                    - list:
+                      - text: 
+                      - listitem:
+                        - link "Hydraulische Verbindungstechnik":
+                          - /url: /produkte/hydraulische-verbindungstechnik/
+                      - listitem:
+                        - link "Schlaucharmaturen":
+                          - /url: /produkte/hydraulische-verbindungstechnik/schlaucharmaturen/
+                      - listitem:
+                        - link "Rohrverschraubungen":
+                          - /url: /produkte/hydraulische-verbindungstechnik/rohrverschraubungen/
+                      - listitem:
+                        - link "Adapter":
+                          - /url: /produkte/hydraulische-verbindungstechnik/adapter/
+                      - listitem:
+                        - link "Kupplungen":
+                          - /url: /produkte/hydraulische-verbindungstechnik/kupplungen/
+                      - listitem:
+                        - link "Kugelhähne":
+                          - /url: /produkte/hydraulische-verbindungstechnik/kugelhaehne/
+                      - listitem:
+                        - link "Flansche":
+                          - /url: /produkte/hydraulische-verbindungstechnik/flansche/
+                  - listitem:
+                    - button " Antriebs- und Steuerungstechnik"
+                    - list:
+                      - text: 
+                      - listitem:
+                        - link "Antriebs- und Steuerungstechnik":
+                          - /url: /produkte/antriebs-und-steuerungstechnik/
+                      - listitem:
+                        - link "Pumpen":
+                          - /url: /produkte/antriebs-und-steuerungstechnik/pumpen/
+                      - listitem:
+                        - link "Hydraulikmotoren":
+                          - /url: /produkte/antriebs-und-steuerungstechnik/hydraulikmotoren/
+                      - listitem:
+                        - link "Zylinder":
+                          - /url: /produkte/antriebs-und-steuerungstechnik/zylinder/
+                      - listitem:
+                        - link "Schalter und Sensoren":
+                          - /url: /produkte/antriebs-und-steuerungstechnik/schalter-und-sensoren/
+                      - listitem:
+                        - button " Ventiltechnik"
+                        - list:
+                          - text: 
+                          - listitem:
+                            - link "Ventiltechnik":
+                              - /url: /produkte/antriebs-und-steuerungstechnik/ventiltechnik/
+                          - listitem:
+                            - link "Rohrleitungseinbauventile":
+                              - /url: /produkte/antriebs-und-steuerungstechnik/ventiltechnik/rohrleitungseinbauventile/
+                          - listitem:
+                            - link "Cartridgeventile":
+                              - /url: /produkte/antriebs-und-steuerungstechnik/ventiltechnik/cartridgeventile/
+                          - listitem:
+                            - link "CETOP Ventile":
+                              - /url: /produkte/antriebs-und-steuerungstechnik/ventiltechnik/cetop-ventile/
+                      - listitem:
+                        - link "Messtechnik":
+                          - /url: /produkte/antriebs-und-steuerungstechnik/messtechnik/
+                      - listitem:
+                        - link "700 bar Schwerlasthydraulik":
+                          - /url: /produkte/antriebs-und-steuerungstechnik/700-bar-schwerlasthydraulik/
+                      - listitem:
+                        - link "Druckspeicher":
+                          - /url: /produkte/antriebs-und-steuerungstechnik/druckspeicher/
+                  - listitem:
+                    - link "Dichtungstechnik":
+                      - /url: /produkte/dichtungstechnik/
+                  - listitem:
+                    - link "Filtration":
+                      - /url: /produkte/filtration/
+                  - listitem:
+                    - link "Pneumatik":
+                      - /url: /produkte/pneumatik/
+                  - listitem:
+                    - link "Technische Informationen":
+                      - /url: /produkte/technische-informationen/
+                  - listitem:
+                    - link "Zulassungen":
+                      - /url: /produkte/zulassungen/
+                  - listitem:
+                    - link "Kataloge":
+                      - /url: /produkte/kataloge/
+                - generic [aria-hidden]:
+                  - generic: Produkte
+                  - generic:
+                    - button:
+                      - generic [aria-hidden]: 
+                      - generic: Esc
+        - listitem [ref=f6e133]:
+          - button "Services" [ref=f6e134] [cursor=pointer]
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - paragraph: Von Sonderanfertigung bis Großprojekt - wir unterstützen Sie mit maßgeschneiderten Dienstleistungen rund um die Hydraulik. Lassen Sie sich unverbindlich von unseren Experten beraten.
+                    - generic:
+                      - link "Service bei Hansa-Flex":
+                        - /url: /services/
+                - list:
+                  - text: 
+                  - listitem:
+                    - link "Mobiler Hydraulik-Sofortservice":
+                      - /url: /services/mobiler-hydraulik-sofortservice/
+                  - listitem:
+                    - button " Fluidmanagement"
+                    - list:
+                      - text: 
+                      - listitem:
+                        - link "Fluidmanagement":
+                          - /url: /services/fluidmanagement/
+                      - listitem:
+                        - link "Öl Analyse":
+                          - /url: /services/fluidmanagement/oel-analyse/
+                      - listitem:
+                        - link "Ölfilterung und -reinigung":
+                          - /url: /services/fluidmanagement/oelfilterung-und-reinigung/
+                  - listitem:
+                    - button " Montage und Installation"
+                    - list:
+                      - text: 
+                      - listitem:
+                        - link "Montage und Installation":
+                          - /url: /services/montage-und-installation/
+                      - listitem:
+                        - link "Modernisierung und Optimierung":
+                          - /url: /services/montage-und-installation/modernisierung-und-optimierung/
+                      - listitem:
+                        - link "Anlagenprojektierung":
+                          - /url: /services/montage-und-installation/anlagenprojektierung/
+                      - listitem:
+                        - link "Verrohrung und Verschlauchung":
+                          - /url: /services/montage-und-installation/verrohrung-und-verschlauchung/
+                  - listitem:
+                    - button " Vorbeugende Instandhaltung"
+                    - list:
+                      - text: 
+                      - listitem:
+                        - link "Vorbeugende Instandhaltung":
+                          - /url: /services/vorbeugende-instandhaltung/
+                      - listitem:
+                        - button " Schlauchmanagement"
+                        - list:
+                          - text: 
+                          - listitem:
+                            - link "Schlauchmanagement":
+                              - /url: /services/vorbeugende-instandhaltung/schlauchmanagement/
+                          - listitem:
+                            - link "X-CODE Schlauchkennzeichnung":
+                              - /url: /services/vorbeugende-instandhaltung/schlauchmanagement/x-code-schlauchkennzeichnung/
+                          - listitem:
+                            - button " X-CODE Manager"
+                            - list:
+                              - text: 
+                              - listitem:
+                                - link "X-CODE Manager":
+                                  - /url: /services/vorbeugende-instandhaltung/schlauchmanagement/x-code-manager/
+                              - listitem:
+                                - link "Lizenzen":
+                                  - /url: /services/vorbeugende-instandhaltung/schlauchmanagement/x-code-manager/lizenzen/
+                          - listitem:
+                            - link "Service Pakete":
+                              - /url: /services/vorbeugende-instandhaltung/schlauchmanagement/service-pakete/
+                      - listitem:
+                        - button " Prüfungen"
+                        - list:
+                          - text: 
+                          - listitem:
+                            - link "Prüfungen":
+                              - /url: /services/vorbeugende-instandhaltung/pruefungen/
+                          - listitem:
+                            - link "DGUV-Prüfung":
+                              - /url: /services/vorbeugende-instandhaltung/pruefungen/dguv-pruefung/
+                          - listitem:
+                            - link "Industrieschlauchprüfung":
+                              - /url: /services/vorbeugende-instandhaltung/pruefungen/industrieschlauchpruefung/
+                          - listitem:
+                            - link "Hebebühnen und Ladebrücken":
+                              - /url: /services/vorbeugende-instandhaltung/pruefungen/hebebuehnen-und-ladebruecken/
+                          - listitem:
+                            - link "Druckspeicherprüfung":
+                              - /url: /services/vorbeugende-instandhaltung/pruefungen/druckspeicherpruefung/
+                  - listitem:
+                    - button " Reparatur und Überholung"
+                    - list:
+                      - text: 
+                      - listitem:
+                        - link "Reparatur und Überholung":
+                          - /url: /services/reparatur-und-ueberholung/
+                      - listitem:
+                        - link "Hydraulikzylinder-Reparatur":
+                          - /url: /services/reparatur-und-ueberholung/hydraulikzylinder-reparatur/
+                      - listitem:
+                        - link "Druckspeicher und Druckspeicheranlagen":
+                          - /url: /services/reparatur-und-ueberholung/druckspeicher-und-druckspeicheranlagen/
+                  - listitem:
+                    - button " Logistiklösungen"
+                    - list:
+                      - text: 
+                      - listitem:
+                        - link "Logistiklösungen":
+                          - /url: /services/logistikloesungen/
+                      - listitem:
+                        - link "Lagermanagement":
+                          - /url: /services/logistikloesungen/lagermanagement/
+                      - listitem:
+                        - link "Kanban-Belieferung":
+                          - /url: /services/logistikloesungen/kanban-belieferung/
+                      - listitem:
+                        - link "Kitting":
+                          - /url: /services/logistikloesungen/kitting/
+                      - listitem:
+                        - link "Hydraulik-Werkstatt-Container":
+                          - /url: /services/logistikloesungen/hydraulik-werkstatt-container/
+                      - listitem:
+                        - link "Werk-in-Werk":
+                          - /url: /services/logistikloesungen/werk-in-werk/
+                  - listitem:
+                    - button " Engineering"
+                    - list:
+                      - text: 
+                      - listitem:
+                        - link "Engineering":
+                          - /url: /services/engineering/
+                      - listitem:
+                        - link "Engineered by HANSA-FLEX":
+                          - /url: /services/engineering/engineered-by-hansa-flex/
+                      - listitem:
+                        - link "Aggregatebau":
+                          - /url: /services/engineering/aggregatebau/
+                      - listitem:
+                        - link "Prototypenbau":
+                          - /url: /services/engineering/prototypenbau/
+                  - listitem:
+                    - button " Produktion"
+                    - list:
+                      - text: 
+                      - listitem:
+                        - link "Produktion":
+                          - /url: /services/produktion/
+                      - listitem:
+                        - link "Serienfertigung":
+                          - /url: /services/produktion/serienfertigung/
+                      - listitem:
+                        - link "Konfektionierung":
+                          - /url: /services/produktion/konfektionierung/
+                  - listitem:
+                    - button " Digitale Services"
+                    - list:
+                      - text: 
+                      - listitem:
+                        - link "Digitale Services":
+                          - /url: /services/digitale-services/
+                      - listitem:
+                        - link "Scannerlösungen":
+                          - /url: /services/digitale-services/scannerloesungen/
+                      - listitem:
+                        - link "EDI und BMEcat":
+                          - /url: /services/digitale-services/edi-und-bmecat/
+                      - listitem:
+                        - link "OCI-Schnittstelle":
+                          - /url: /services/digitale-services/oci-schnittstelle/
+                  - listitem:
+                    - link "Schulungen":
+                      - /url: /services/schulungen/
+                - generic [aria-hidden]:
+                  - generic: Services
+                  - generic:
+                    - button:
+                      - generic [aria-hidden]: 
+                      - generic: Esc
+        - listitem [ref=f6e135]:
+          - button "Karriere" [ref=f6e136] [cursor=pointer]
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - paragraph: Ihre beruflichen Möglichkeiten bei HANSA-FLEX.
+                    - generic:
+                      - link "Jetzt informieren":
+                        - /url: /karriere/
+                - list:
+                  - text: 
+                  - listitem:
+                    - link "Stellenangebote":
+                      - /url: /karriere/stellenangebote/
+                  - listitem:
+                    - link "Arbeiten bei HANSA-FLEX":
+                      - /url: /karriere/arbeiten-bei-hansa-flex/
+                  - listitem:
+                    - button " Arbeitsbereiche entdecken"
+                    - list:
+                      - text: 
+                      - listitem:
+                        - link "Arbeitsbereiche entdecken":
+                          - /url: /karriere/arbeitsbereiche-entdecken/
+                      - listitem:
+                        - link "Wartung und Service":
+                          - /url: /karriere/arbeitsbereiche-entdecken/wartung-und-service/
+                      - listitem:
+                        - link "Technik und Produktion":
+                          - /url: /karriere/arbeitsbereiche-entdecken/technik-und-produktion/
+                      - listitem:
+                        - link "Lager und Logistik":
+                          - /url: /karriere/arbeitsbereiche-entdecken/lager-und-logistik/
+                      - listitem:
+                        - link "Marketing und Vertrieb":
+                          - /url: /karriere/arbeitsbereiche-entdecken/marketing-und-vertrieb/
+                      - listitem:
+                        - link "IT und Digitales":
+                          - /url: /karriere/arbeitsbereiche-entdecken/it-und-digitales/
+                      - listitem:
+                        - link "Verwaltung und Controlling":
+                          - /url: /karriere/arbeitsbereiche-entdecken/verwaltung-und-controlling/
+                  - listitem:
+                    - link "Initiativbewerbungen":
+                      - /url: /karriere/initiativbewerbungen/
+                  - listitem:
+                    - link "Bewerbungstipps":
+                      - /url: /karriere/bewerbungstipps/
+                  - listitem:
+                    - button " Ausbildung und duales Studium"
+                    - list:
+                      - text: 
+                      - listitem:
+                        - link "Ausbildung und duales Studium":
+                          - /url: /karriere/ausbildung-und-duales-studium/
+                      - listitem:
+                        - link "Informatik":
+                          - /url: /karriere/ausbildung-und-duales-studium/informatik/
+                      - listitem:
+                        - link "Kaufmännische Ausbildung":
+                          - /url: /karriere/ausbildung-und-duales-studium/kaufmaennische-ausbildung/
+                      - listitem:
+                        - link "Mechanik und Werkstatt":
+                          - /url: /karriere/ausbildung-und-duales-studium/mechanik-und-werkstatt/
+                      - listitem:
+                        - link "Lagerlogistik":
+                          - /url: /karriere/ausbildung-und-duales-studium/lagerlogistik/
+                      - listitem:
+                        - link "Duales Studium":
+                          - /url: /karriere/ausbildung-und-duales-studium/duales-studium/
+                      - listitem:
+                        - link "Bewerbungstipps":
+                          - /url: /karriere/ausbildung-und-duales-studium/bewerbungstipps/
+                - generic [aria-hidden]:
+                  - generic: Karriere
+                  - generic:
+                    - button:
+                      - generic [aria-hidden]: 
+                      - generic: Esc
+        - listitem [ref=f6e137]:
+          - button "Magazin" [ref=f6e138] [cursor=pointer]
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - paragraph: Die HYDRAULIKPRESSE ist unser beliebtes Magazin für Kunden, Partner und Mitarbeitende. Hier finden Sie spannende Referenzen, wichtige technische Inhalte und vieles mehr.
+                    - generic:
+                      - link "Alle Ausgaben sehen":
+                        - /url: /magazin/
+                - list:
+                  - text: 
+                  - listitem:
+                    - link "Aktuelle Ausgabe":
+                      - /url: /magazin/archiv/september-2026/
+                  - listitem:
+                    - button " Archiv"
+                    - list:
+                      - text: 
+                      - listitem:
+                        - link "Archiv":
+                          - /url: /magazin/archiv/
+                      - listitem:
+                        - link "September 2026":
+                          - /url: /magazin/archiv/september-2026/
+                      - listitem:
+                        - link "Juni 2026":
+                          - /url: /magazin/archiv/juni-2026/
+                      - listitem:
+                        - link "März 2026":
+                          - /url: /magazin/archiv/maerz-2026/
+                      - listitem:
+                        - link "Dezember 2025":
+                          - /url: /magazin/archiv/dezember-2025/
+                      - listitem:
+                        - link "September 2025":
+                          - /url: /magazin/archiv/september-2025/
+                      - listitem:
+                        - link "Juni 2025":
+                          - /url: /magazin/archiv/juni-2025/
+                      - listitem:
+                        - link "März 2025":
+                          - /url: /magazin/archiv/maerz-2025/
+                      - listitem:
+                        - link "Dezember 2024":
+                          - /url: /magazin/archiv/dezember-2024/
+                      - listitem:
+                        - link "September 2024":
+                          - /url: /magazin/archiv/september-2024/
+                      - listitem:
+                        - link "Juni 2024":
+                          - /url: /magazin/archiv/juni-2024/
+                      - listitem:
+                        - link "März 2024":
+                          - /url: /magazin/archiv/maerz-2024/
+                - generic [aria-hidden]:
+                  - generic: Magazin
+                  - generic:
+                    - button:
+                      - generic [aria-hidden]: 
+                      - generic: Esc
+        - listitem [ref=f6e139]:
+          - link "Online-Shop" [ref=f6e140] [cursor=pointer]:
+            - /url: https://shop.hansa-flex.de/
+        - listitem [ref=f6e141]:
+          - button [aria-hidden] [ref=f6e142] [cursor=pointer]:
+            - generic [ref=f6e143]:
+              - generic [aria-hidden] [ref=f6e144]: 
+              - text: Land
+        - listitem [ref=f6e145]:
+          - button [aria-hidden] [ref=f6e146] [cursor=pointer]:
+            - generic [ref=f6e147]:
+              - generic [aria-hidden] [ref=f6e148]: 
+              - text: Deutsch
+        - listitem [ref=f6e149]:
+          - link "Niederlassungssuche" [ref=f6e150] [cursor=pointer]:
+            - /url: /niederlassungssuche/
+            - generic [aria-hidden] [ref=f6e151]: 
+            - text: Niederlassungssuche
+        - listitem [ref=f6e152]:
+          - button [aria-hidden] [ref=f6e153] [cursor=pointer]:
+            - generic [ref=f6e154]:
+              - generic [aria-hidden] [ref=f6e155]: 
+              - text: Hilfe und Kontakt
+        - listitem [ref=f6e156]:
+          - link "X-CODE Manager" [ref=f6e157] [cursor=pointer]:
+            - /url: /x-code-manager/
+            - generic [aria-hidden] [ref=f6e158]: 
+            - text: X-CODE Manager
+        - listitem [ref=f6e159]:
+          - link "info@hansa-flex.com" [ref=f6e160] [cursor=pointer]:
+            - /url: mailto:info@hansa-flex.com
+            - generic [aria-hidden] [ref=f6e161]: 
+            - text: info@hansa-flex.com
+        - listitem [ref=f6e162]:
+          - link "0421 / 48 90 70" [ref=f6e163] [cursor=pointer]:
+            - /url: tel:0421489070
+            - generic [aria-hidden] [ref=f6e164]: 
+            - text: 0421 / 48 90 70
+        - listitem [ref=f6e165]:
+          - link "+49 800 77 12345":
+            - /url: ""
+            - generic [aria-hidden] [ref=f6e166] [cursor=pointer]: 
+            - text: +49 800 77 12345
+    - generic [ref=f6e168]:
+      - searchbox "Suchbegriff eingeben" [ref=f6e169]
+      - text: 
+      - button "Suchen" [ref=f6e170] [cursor=pointer]:
+        - generic [aria-hidden] [ref=f6e171]: 
+  - text:           
+  - navigation [ref=f6e172]:
+    - list [ref=f6e173]:
+      - listitem [ref=f6e174]:
+        - link "Home " [ref=f6e175] [cursor=pointer]:
+          - /url: /
+      - listitem [ref=f6e176]:
+        - link "Karriere " [ref=f6e177] [cursor=pointer]:
+          - /url: /karriere/
+      - listitem [ref=f6e178]:
+        - generic [ref=f6e179]: Initiativbewerbungen
+  - main [ref=f6e180]:
+    - generic [ref=f6e185]:
+      - 'heading "Initiativbewerbung bei HANSA-FLEX: Machen Sie den ersten Schritt!" [level=1] [ref=f6e186]'
+      - paragraph [ref=f6e188]: Unsere Herzen schlagen für Maschinen. Ihres auch, aber die passende Stelle ist nicht ausgeschrieben? Dann bewerben Sie sich initiativ bei uns! Wir stellen uns täglich verschiedenen Herausforderungen und sorgen mit Leidenschaft dafür, dass alles wie geschmiert läuft. Dazu suchen wir stets engagierte Talente aus unterschiedlichen Fachrichtungen.Sie möchten sich bewerben? Nutzen Sie dazu einfach unser Onlineformular. Wir freuen uns auf Sie!
+    - generic [ref=f6e189]:
+      - heading "Initiativbewerbungen" [level=2] [ref=f6e192]
+      - iframe [ref=f6e194]:
+        - generic [ref=f10e1]:
+          - link "Zum Hauptinhalt springen" [ref=f10e3] [cursor=pointer]:
+            - /url: "#maincontent"
+          - generic [ref=f10e4]:
+            - generic [ref=f10e7]:
+              - generic [ref=f10e8]:
+                - heading "Initiativbewerbung - Registrierung" [level=1] [ref=f10e9]
+                - generic [ref=f10e10]: Bitte erfassen Sie hier Ihre persönlichen Daten. Klicken Sie auf "Jetzt bewerben", wenn Sie Ihre Angaben gemacht haben.
+              - generic [ref=f10e13]:
+                - generic [ref=f10e17]: Persönliche Daten
+                - generic [ref=f10e23]:
+                  - generic [ref=f10e24]: "Anrede*:"
+                  - generic [ref=f10e27]:
+                    - generic [ref=f10e29]:
+                      - radio " Frau"
+                      - generic [ref=f10e30] [cursor=pointer]:  Frau
+                    - generic [ref=f10e33]:
+                      - radio " Herr"
+                      - generic [ref=f10e34] [cursor=pointer]:  Herr
+                    - generic [ref=f10e37]:
+                      - radio " Divers"
+                      - generic [ref=f10e38] [cursor=pointer]:  Divers
+                - generic [ref=f10e40]:
+                  - generic [ref=f10e41]: "Vorname*:"
+                  - textbox "Vorname" [ref=f10e45]
+                - generic [ref=f10e46]:
+                  - generic [ref=f10e47]: "Nachname*:"
+                  - textbox "Nachname" [ref=f10e51]
+                - generic [ref=f10e58]:
+                  - generic [ref=f10e59]: "PLZ:"
+                  - textbox "PLZ" [ref=f10e63]
+                - generic [ref=f10e64]:
+                  - generic [ref=f10e65]: "Wohnort*:"
+                  - textbox "Wohnort" [ref=f10e69]
+                - generic [ref=f10e70]:
+                  - generic [ref=f10e71]: "E-Mail-Adresse*:"
+                  - generic [ref=f10e74]:
+                    - textbox "E-Mail-Adresse" [ref=f10e75]
+                    - generic [ref=f10e76]: Die hier angegebene E-Mail-Adresse wird als Korrespondenz-E-Mail verwendet. Bitte stellen Sie sicher, dass die E-Mail-Adresse korrekt geschrieben ist.
+                - generic [ref=f10e78]:
+                  - generic [ref=f10e79]: "Telefon/Mobiltelefon:"
+                  - textbox "Telefon/Mobiltelefon" [ref=f10e83]
+                - generic [ref=f10e84]:
+                  - generic [ref=f10e85]: "Gehaltsvorstellung*:"
+                  - generic [ref=f10e88]:
+                    - textbox "Gehaltsvorstellung" [ref=f10e89]
+                    - generic [ref=f10e90]: Bitte geben Sie das gewünschte Bruttojahreseinkommen an. Bei Ausbildung oder Praktikum geben Sie -- ein.
+                - generic [ref=f10e98]:
+                  - generic [ref=f10e99]: "Wunscharbeitsort*:"
+                  - textbox "Wunscharbeitsort" [ref=f10e103]
+                - generic [ref=f10e110]:
+                  - generic [ref=f10e111]: "Bewerbungsanschreiben*:"
+                  - generic [ref=f10e114]:
+                    - button "Bewerbungsanschreiben" [ref=f10e116]
+                    - generic [ref=f10e117]: Maximal 50 MB
+                - generic [ref=f10e119]:
+                  - generic [ref=f10e120]: "Lebenslauf*:"
+                  - generic [ref=f10e123]:
+                    - button "Lebenslauf" [ref=f10e125]
+                    - generic [ref=f10e126]: Maximal 50 MB
+                - generic [ref=f10e143]: Datenfreigabe
+                - generic [ref=f10e149]:
+                  - generic [ref=f10e150]: "Datenfreigabe*:"
+                  - generic [ref=f10e153]:
+                    - generic [ref=f10e154]:
+                      - radio "Ich bin damit einverstanden, dass meine Daten auch über eine konkrete Stellenbesetzung hinaus gespeichert werden."
+                      - text: Ich bin damit einverstanden, dass meine Daten auch über eine konkrete Stellenbesetzung hinaus gespeichert werden.
+                    - generic [ref=f10e155]:
+                      - radio "Ich möchte, dass meine Daten nach dem aktuellen Bewerbungsverfahren gelöscht werden."
+                      - text: Ich möchte, dass meine Daten nach dem aktuellen Bewerbungsverfahren gelöscht werden.
+                - generic [ref=f10e156]: Datenschutzerklärung
+                - link "Zur Datenschutzerklärung" [ref=f10e166] [cursor=pointer]:
+                  - /url: /Vacancies/DataProtection?CompanyID=
+                - generic [ref=f10e167]:
+                  - generic [ref=f10e168]: "Bitte bestätigen*:"
+                  - generic [ref=f10e171]:
+                    - checkbox "Ich bin mit der Datenschutzerklärung einverstanden"
+                    - generic [ref=f10e172] [cursor=pointer]: Ich bin mit der Datenschutzerklärung einverstanden
+                - generic [ref=f10e188]:
+                  - button "Jetzt bewerben" [ref=f10e190] [cursor=pointer]
+                  - link "Abbrechen" [ref=f10e192] [cursor=pointer]:
+                    - /url: /Jobs?CustomFunction=CheckMarket
+            - generic "recruitingapp stable | 2026.32.0 (stable)" [ref=f10e193]:
+              - generic [ref=f10e195]:
+                - text: Umantis
+                - link "" [ref=f10e197] [cursor=pointer]:
+                  - /url: "#top"
+  - link [aria-hidden] [ref=f6e195] [cursor=pointer]:
+    - /url: "#"
+    - text: 
+  - contentinfo [ref=f6e196]:
+    - generic [ref=f6e197]:
+      - navigation [ref=f6e199]:
+        - generic [ref=f6e201]:
+          - heading "So erreichen Sie uns" [level=3] [ref=f6e202]
+          - text: 
+          - list [ref=f6e203]:
+            - listitem [ref=f6e204]:
+              - generic [aria-hidden] [ref=f6e205]: 
+              - link "0421 / 48 90 70" [ref=f6e206] [cursor=pointer]:
+                - /url: tel:0421489070
+            - listitem [ref=f6e207]:
+              - generic [aria-hidden] [ref=f6e208]: 
+              - text: +49 800 77 12345
+            - listitem [ref=f6e209]:
+              - generic [aria-hidden] [ref=f6e210]: 
+              - link "info@hansa-flex.com" [ref=f6e211] [cursor=pointer]:
+                - /url: mailto:info@hansa-flex.com
+            - listitem [ref=f6e212]:
+              - generic [aria-hidden] [ref=f6e213]: 
+              - link "Niederlassungssuche" [ref=f6e214] [cursor=pointer]:
+                - /url: /niederlassungssuche/
+            - listitem [ref=f6e215]:
+              - generic [aria-hidden] [ref=f6e216]: 
+              - link "X-CODE Manager" [ref=f6e217] [cursor=pointer]:
+                - /url: /x-code-manager/
+        - generic [ref=f6e219]:
+          - heading "Über HANSA-FLEX" [level=3] [ref=f6e220]
+          - text: 
+          - list [ref=f6e221]:
+            - listitem [ref=f6e222]:
+              - link "Unternehmen" [ref=f6e223] [cursor=pointer]:
+                - /url: /unternehmen/
+            - listitem [ref=f6e224]:
+              - link "Management" [ref=f6e225] [cursor=pointer]:
+                - /url: /unternehmen/management/
+            - listitem [ref=f6e226]:
+              - link "Zertifikate" [ref=f6e227] [cursor=pointer]:
+                - /url: /unternehmen/zertifikate/
+            - listitem [ref=f6e228]:
+              - link "Karriere" [ref=f6e229] [cursor=pointer]:
+                - /url: /karriere/
+        - generic [ref=f6e231]:
+          - heading "Service" [level=3] [ref=f6e232]
+          - text: 
+          - list [ref=f6e233]:
+            - listitem [ref=f6e234]:
+              - link "Mobiler Hydraulik-Sofortservice" [ref=f6e235] [cursor=pointer]:
+                - /url: /services/mobiler-hydraulik-sofortservice/
+            - listitem [ref=f6e236]:
+              - link "Fluidmanagement" [ref=f6e237] [cursor=pointer]:
+                - /url: /services/fluidmanagement/
+            - listitem [ref=f6e238]:
+              - link "Montage und Installation" [ref=f6e239] [cursor=pointer]:
+                - /url: /services/montage-und-installation/
+            - listitem [ref=f6e240]:
+              - link "Hydraulikzylinder-Reparatur" [ref=f6e241] [cursor=pointer]:
+                - /url: /services/reparatur-und-ueberholung/hydraulikzylinder-reparatur/
+            - listitem [ref=f6e242]:
+              - link "Vorbeugende Instandhaltung" [ref=f6e243] [cursor=pointer]:
+                - /url: /services/vorbeugende-instandhaltung/
+        - generic [ref=f6e245]:
+          - heading "Beliebte Kategorien" [level=3] [ref=f6e246]
+          - text: 
+          - list [ref=f6e247]:
+            - listitem [ref=f6e248]:
+              - link "Stellenangebote" [ref=f6e249] [cursor=pointer]:
+                - /url: /karriere/stellenangebote/
+            - listitem [ref=f6e250]:
+              - link "Produkte" [ref=f6e251] [cursor=pointer]:
+                - /url: /produkte/
+            - listitem [ref=f6e252]:
+              - link "Magazin" [ref=f6e253] [cursor=pointer]:
+                - /url: /magazin/
+      - generic [ref=f6e254]:
+        - heading "Folgen Sie uns" [level=3] [ref=f6e255]
+        - navigation [ref=f6e256]:
+          - list [ref=f6e257]:
+            - listitem [ref=f6e258]:
+              - link "Facebook" [ref=f6e259] [cursor=pointer]:
+                - /url: https://de-de.facebook.com/hansaflexag
+            - listitem [ref=f6e264]:
+              - link "Instagram" [ref=f6e265] [cursor=pointer]:
+                - /url: https://www.instagram.com/hansaflex_ag
+            - listitem [ref=f6e269]:
+              - link "LinkedIn" [ref=f6e270] [cursor=pointer]:
+                - /url: https://de.linkedin.com/company/hansa-flex-ag
+            - listitem [ref=f6e274]:
+              - link "Youtube" [ref=f6e275] [cursor=pointer]:
+                - /url: https://www.youtube.com/@HANSAFLEXAG
+      - navigation [ref=f6e281]:
+        - list [ref=f6e282]:
+          - listitem [ref=f6e283]:
+            - link "Impressum" [ref=f6e284] [cursor=pointer]:
+              - /url: /impressum/
+            - text: "|"
+          - listitem [ref=f6e285]:
+            - link "AGB" [ref=f6e286] [cursor=pointer]:
+              - /url: /agb/
+            - text: "|"
+          - listitem [ref=f6e287]:
+            - link "Einkauf und Logistik" [ref=f6e288] [cursor=pointer]:
+              - /url: /einkauf-und-logistik/
+            - text: "|"
+          - listitem [ref=f6e289]:
+            - link "PPWR" [ref=f6e290] [cursor=pointer]:
+              - /url: /einkauf-und-logistik/ppwr/
+            - text: "|"
+          - listitem [ref=f6e291]:
+            - link "Beschwerdeverfahren (§8 LkSG)" [ref=f6e292] [cursor=pointer]:
+              - /url: /beschwerdeverfahren-8-lksg/
+            - text: "|"
+          - listitem [ref=f6e293]:
+            - link "Datenschutz" [ref=f6e294] [cursor=pointer]:
+              - /url: /datenschutz/

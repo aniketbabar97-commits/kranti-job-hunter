@@ -1,0 +1,159 @@
+- generic [ref=f55e1]:
+  - generic [ref=f55e4]:
+    - link "Zum Hauptinhalt springen" [ref=f55e5] [cursor=pointer]:
+      - /url: ""
+    - banner [ref=f55e8]:
+      - generic [ref=f55e10]:
+        - link [ref=f55e13] [cursor=pointer]:
+          - /url: https://www.cgm.com/corp_en
+          - img "Karriere - Home" [ref=f55e14]
+        - heading "CGM Career" [level=1] [ref=f55e16]
+        - generic [ref=f55e18]:
+          - generic [ref=f55e19]:
+            - button "Deutsch (‏Deutschland)" [ref=f55e21] [cursor=pointer]
+            - button "Anmelden" [ref=f55e27] [cursor=pointer]
+          - navigation [ref=f55e33]:
+            - button "Homepage" [ref=f55e34] [cursor=pointer]
+            - button "Stellen suchen" [ref=f55e35] [cursor=pointer]
+            - button "Initiativbewerbung" [ref=f55e36] [cursor=pointer]
+    - main [ref=f55e70]:
+      - generic [ref=f55e71]:
+        - generic [ref=f55e72]:
+          - link "Zurück zur Stellenausschreibung" [ref=f55e74] [cursor=pointer]
+          - heading "Product Owner – SAP Commerce Cloud (m/w/d)" [level=2] [ref=f55e79]
+        - generic "Application Progress" [ref=f55e80]:
+          - list [ref=f55e81]:
+            - listitem [ref=f55e82]:
+              - generic: current step 1 of 6
+              - generic [ref=f55e88]: Meine Daten
+            - listitem [ref=f55e89]:
+              - generic: step 2 of 6
+              - generic [ref=f55e95]: Meine Erfahrung
+            - listitem [ref=f55e96]:
+              - generic: step 3 of 6
+              - generic [ref=f55e102]: Bewerbungsfragen 1 von 2
+            - listitem [ref=f55e103]:
+              - generic: step 4 of 6
+              - generic [ref=f55e109]: Bewerbungsfragen 2 von 2
+            - listitem [ref=f55e110]:
+              - generic: step 5 of 6
+              - generic [ref=f55e116]: Freiwillige Angaben
+            - listitem [ref=f55e117]:
+              - generic: step 6 of 6
+              - generic [ref=f55e123]: Prüfen
+        - generic [ref=f55e124]:
+          - generic [ref=f55e125]:
+            - heading "Meine Daten" [level=3] [ref=f55e126]
+            - generic [ref=f55e127]: "* Erforderliches Feld"
+            - generic [ref=f55e132]:
+              - group [ref=f55e133]:
+                - generic [ref=f55e135]:
+                  - generic [ref=f55e136]: Wie haben Sie von uns erfahren?*
+                  - generic [ref=f55e142]:
+                    - generic [ref=f55e143]:
+                      - textbox "Wie haben Sie von uns erfahren?" [ref=f55e144]:
+                        - /placeholder: Suchen
+                      - generic [aria-hidden] [ref=f55e145]: Eingeblendet
+                    - generic [ref=f55e146] [cursor=pointer]
+              - group [ref=f55e149]:
+                - generic [ref=f55e151]:
+                  - generic [ref=f55e152]: Land*
+                  - button "Land Indien Erforderlich" [ref=f55e157]: Indien
+              - group "Name" [ref=f55e159]:
+                - heading "Name" [level=4] [ref=f55e160]
+                - generic [ref=f55e161]:
+                  - generic [ref=f55e162]:
+                    - generic [ref=f55e163]: Vorname(n)*
+                    - textbox "Vorname(n)" [ref=f55e167]
+                  - generic [ref=f55e168]:
+                    - generic [ref=f55e169]: Familienname*
+                    - textbox "Familienname" [ref=f55e173]
+                  - generic [ref=f55e174]:
+                    - generic [ref=f55e175]: Vorname(n) - Lokale Schriftzeichen
+                    - textbox "Vorname(n) - Lokale Schriftzeichen" [ref=f55e178]
+                  - generic [ref=f55e179]:
+                    - generic [ref=f55e180]: Familienname - Lokale Schriftzeichen
+                    - textbox "Familienname - Lokale Schriftzeichen" [ref=f55e183]
+              - group "Adresse" [ref=f55e185]:
+                - heading "Adresse" [level=4] [ref=f55e186]
+                - generic [ref=f55e187]:
+                  - generic [ref=f55e188]:
+                    - generic [ref=f55e189]: Ort
+                    - textbox "Ort" [ref=f55e192]
+                  - generic [ref=f55e193]:
+                    - generic [ref=f55e194]: Postleitzahl
+                    - textbox "Postleitzahl" [ref=f55e197]
+                  - generic [ref=f55e198]:
+                    - generic [ref=f55e199]: Adresszeile 1
+                    - textbox "Adresszeile 1" [ref=f55e202]
+              - group "E-Mail-Adresse" [ref=f55e204]:
+                - heading "E-Mail-Adresse" [level=4] [ref=f55e205]
+                - generic [ref=f55e207]:
+                  - generic [ref=f55e208]: E-Mail*
+                  - textbox "E-Mail" [ref=f55e212]
+              - group "Telefon" [ref=f55e214]:
+                - heading "Telefon" [level=4] [ref=f55e215]
+                - generic [ref=f55e216]:
+                  - generic [ref=f55e217]:
+                    - generic [ref=f55e218]: Art des Telefongeräts*
+                    - button "Art des Telefongeräts Mobil Erforderlich" [ref=f55e223]: Mobil
+                  - generic [ref=f55e224]:
+                    - generic [ref=f55e225]: Ländervorwahl*
+                    - generic [ref=f55e231] [cursor=pointer]:
+                      - generic:
+                        - textbox "Ländervorwahl" [ref=f55e232]:
+                          - /placeholder: Suchen
+                        - generic [aria-hidden] [ref=f55e233]: 1 item selected, Indien (+91)
+                      - listbox "items selected" [ref=f55e235]:
+                        - option "Indien (+91), press delete to clear value." [ref=f55e236]:
+                          - paragraph [ref=f55e241]: Indien (+91)
+                  - generic [ref=f55e245]:
+                    - generic [ref=f55e246]: Telefonnummer*
+                    - textbox "Telefonnummer" [ref=f55e250]
+                  - generic [ref=f55e251]:
+                    - generic [ref=f55e252]: Durchwahl
+                    - textbox "Durchwahl" [ref=f55e255]
+          - button "Weiter" [ref=f55e131] [cursor=pointer]
+    - generic [ref=f55e42]:
+      - link "CGM Datenschutzerklärung" [ref=f55e44] [cursor=pointer]:
+        - /url: https://www.cgm.com/corp_en/career/data-protection-declaration-cgm-applicant-portal-wd.html
+      - generic [ref=f55e45]: © 2026 Workday, Inc. Alle Rechte vorbehalten.
+  - generic [ref=f55e835]:
+    - generic [aria-hidden] [ref=f55e841] [cursor=pointer]: Job Boards
+    - listbox "Options Expanded" [active] [ref=f55e844]:
+      - option "Appcast not checked" [selected] [ref=f55e845]:
+        - generic [ref=f55e846] [cursor=pointer]:
+          - radio [ref=f55e851]
+          - generic [ref=f55e852]: Appcast
+      - option "AUBI not checked" [ref=f55e853]:
+        - generic [ref=f55e854] [cursor=pointer]:
+          - radio [ref=f55e859]
+          - generic [ref=f55e860]: AUBI
+      - option "Consulting.de not checked" [ref=f55e861]:
+        - generic [ref=f55e862] [cursor=pointer]:
+          - radio [ref=f55e867]
+          - generic [ref=f55e868]: Consulting.de
+      - option "Fachinformatiker.de not checked" [ref=f55e869]:
+        - generic [ref=f55e870] [cursor=pointer]:
+          - radio [ref=f55e875]
+          - generic [ref=f55e876]: Fachinformatiker.de
+      - option "GastroJobs not checked" [ref=f55e877]:
+        - generic [ref=f55e878] [cursor=pointer]:
+          - radio [ref=f55e883]
+          - generic [ref=f55e884]: GastroJobs
+      - option "get-in-IT not checked" [ref=f55e885]:
+        - generic [ref=f55e886] [cursor=pointer]:
+          - radio [ref=f55e891]
+          - generic [ref=f55e892]: get-in-IT
+      - option "Indeed not checked" [ref=f55e893]:
+        - generic [ref=f55e894] [cursor=pointer]:
+          - radio [ref=f55e899]
+          - generic [ref=f55e900]: Indeed
+      - option "IT-Jobs not checked" [ref=f55e901]:
+        - generic [ref=f55e902] [cursor=pointer]:
+          - radio [ref=f55e907]
+          - generic [ref=f55e908]: IT-Jobs
+      - option "ITSteps not checked" [ref=f55e909]:
+        - generic [ref=f55e910] [cursor=pointer]:
+          - radio [ref=f55e915]
+          - generic [ref=f55e916]: ITSteps

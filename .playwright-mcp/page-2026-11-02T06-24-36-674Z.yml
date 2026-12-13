@@ -1,0 +1,212 @@
+- generic [ref=e1]:
+  - dialog "Willkommen bei Festo Einverständnis-Verwaltung" [ref=e4]:
+    - document [active] [ref=e5]:
+      - generic [ref=e8]:
+        - paragraph [ref=e9]: Festo verwendet Cookies
+        - text: Wir verwenden Cookies, um die Inhalte unserer Webseite nutzerfreundlicher zu gestalten und Ihnen auf Basis Ihrer Interessen angepasste Inhalte und Werbeanzeigen darzustellen. Sie können auswählen und zustimmen, welche Einstellungen für Sie optimal sind. Weitere Informationen finden Sie in unserer
+        - link "Datenschutzerklärung" [ref=e10] [cursor=pointer]:
+          - /url: https://www.festo.com/de/de/e/privacy-statement-id_3749
+        - text: .
+      - generic [ref=e11]:
+        - button "Einstellungen" [ref=e12] [cursor=pointer]
+        - button "Nur notwendige Cookies" [ref=e14] [cursor=pointer]
+        - button "Alle Cookies akzeptieren" [ref=e16] [cursor=pointer]
+  - banner [ref=e18]:
+    - navigation [ref=e19]:
+      - img [ref=e21] [cursor=pointer]
+      - generic [ref=e25]:
+        - list [ref=e27]:
+          - listitem [ref=e28]:
+            - button [ref=e33] [cursor=pointer]
+          - listitem [ref=e37]:
+            - link [ref=e39] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/cart
+          - listitem [ref=e44]:
+            - generic [ref=e46]:
+              - link [ref=e49] [cursor=pointer]:
+                - /url: https://www.festo.com/locale
+              - generic [ref=e55]: DE
+        - link [ref=e56] [cursor=pointer]:
+          - /url: https://www.festo.com/de/de
+          - img "#" [ref=e57]
+    - generic [ref=e64]:
+      - button [ref=e65] [cursor=pointer]
+      - searchbox "Search" [ref=e71]
+      - button [ref=e72] [cursor=pointer]
+  - list [ref=e79]:
+    - listitem [ref=e80]:
+      - paragraph [ref=e81]:
+        - link "Home" [ref=e82] [cursor=pointer]:
+          - /url: https://www.festo.com/de/de
+  - heading "Fehler 404 - Seite nicht vorhanden" [level=1] [ref=e86]
+  - generic [ref=e87]:
+    - generic [ref=e89]:
+      - generic [ref=e92]:
+        - heading "Sie haben einen Bug gefunden" [level=2] [ref=e93]
+        - paragraph [ref=e94]: Wir konnten die gewünschte Seite leider nicht bereitstellen.
+        - paragraph [ref=e95]:
+          - strong [ref=e96]: "Sie haben nun folgende Möglichkeiten:"
+        - list [ref=e97]:
+          - listitem [ref=e98]: Starten Sie eine Suche über die Suchleiste oben.
+          - listitem [ref=e99]:
+            - text: Gehen Sie
+            - link "zurück zur Startseite." [ref=e100] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/
+          - listitem [ref=e101]:
+            - text: Melden Sie uns den fehlerhaften Link über unser
+            - link "Kontaktformular" [ref=e102] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/kontakt-id_59297
+            - text: .
+      - complementary [ref=e103]:
+        - img "Bionische Ameise" [ref=e107]
+    - generic [ref=e111]:
+      - img "Ein Mann betrachtet zufrieden die die Informationen auf seinem Smartphone. Er hat im Festo Virtual Assistant nach den technischen Daten für seinen Zylinder gesucht und diese schnell gefunden." [ref=e114]
+      - generic [ref=e115]:
+        - heading [level=2] [ref=e116]:
+          - strong [ref=e117]: Finden Sie den richtigen Weg
+        - paragraph [ref=e118]: "Es tut uns leid, dass Sie nicht weiterkommen. Wir zeigen Ihnen den Weg: Der Virtual Assistant ist rund um die Uhr verfügbar und findet die benötigten Informationen im Handumdrehen."
+        - link "Stellen Sie Ihre Frage" [ref=e119] [cursor=pointer]:
+          - /url: https://www.festo.com/de/de/e/support/virtual-assistant-id_4052154
+    - generic [ref=e121]:
+      - heading "Andere interessante Themen" [level=2] [ref=e122]
+      - generic [ref=e127]:
+        - link [ref=e130] [cursor=pointer]:
+          - /url: https://www.festo.com/de/de/e/blog/in-practice/fluidik-verteilerblock-architektur-id_4158953
+          - article [ref=e131]:
+            - img "Bonded-Manifold-Baugruppe mit integrierten Ventilen, dargestellt neben CAD-Konstruktionsdaten und einer technischen Zeichnung" [ref=e133]
+            - heading "Wählen Sie den richtigen Verteilerblock-Ansatz" [level=3] [ref=e135]
+            - paragraph [ref=e136]: Die richtige Fluid-Verteilerblock-Architektur kann die Auslegung kompakter Life-Science-Geräte vereinfachen, bevor mit detaillierten Layoutarbeiten begonnen wird. Nutzen Sie diesen Leitfaden, um Auslegungskriterien, Materialien, Kostentreiber und Maßnahmen zur Projektvorbereitung zu vergleichen, damit das Projekt startklar wird.
+            - list [ref=e137]:
+              - button "Mehr lesen" [ref=e138]
+            - generic [ref=e139]:
+              - img "Porträt von Nils Hunger, Entwicklung Fluidik-Manifolds, in die Kamera lächelnd" [ref=e140]
+              - generic [ref=e141]:
+                - paragraph [ref=e142]: Nils Hunger
+                - paragraph [ref=e152]: 7 min
+        - link [ref=e155] [cursor=pointer]:
+          - /url: https://www.festo.com/de/de/e/blog/in-practice/fluid-verteilerbloecke-vs-verschlauchung-id_4158841
+          - article [ref=e156]:
+            - img "Vergleich eines schlauchlastigen Fluidik-Geräts mit einem kompakten Bonded Manifold mit integrierten Ventilkomponenten" [ref=e158]
+            - heading "Wenn die Verschlauchung zur Einschränkung wird" [level=3] [ref=e160]
+            - paragraph [ref=e161]: Es lohnt sich, über einen Fluid-Verteilerblock nachzudenken, wenn die Verschlauchung den Montageaufwand und das Totvolumen erhöht oder die Skalierung erschwert. Erfahren Sie, wo Schläuche noch funktionieren und wann Sie eine Verteilerblock-Option in Betracht ziehen sollten.
+            - list [ref=e162]:
+              - button "Mehr lesen" [ref=e163]
+            - generic [ref=e164]:
+              - img "Porträt von Nils Hunger, Entwicklung Fluidik-Manifolds, in die Kamera lächelnd" [ref=e165]
+              - generic [ref=e166]:
+                - paragraph [ref=e167]: Nils Hunger
+                - paragraph [ref=e177]: 5 min
+        - link [ref=e180] [cursor=pointer]:
+          - /url: https://www.festo.com/de/de/e/blog/in-practice/risiken-beim-fluid-routing-mit-bonded-manifolds-id_4157404
+          - article [ref=e181]:
+            - img "Diffusion Bonded Manifold mit Verschlauchung, Verschraubungen und Elektronik wird anhand von Fluidik-Konstruktionszeichnungen einer Inspektion unterzogen." [ref=e183]
+            - heading "Wenn die Leitungsführung die Skalierung verhindert" [level=3] [ref=e185]
+            - paragraph [ref=e186]: Verschlauchung, Verschraubungen und manuelle Montagen können das Design kompakter Geräte einschränken, wenn diese hochskaliert werden. Erkennen Sie Symptome wie Leckage, Totvolumen und komplexe Leitungsführung, und prüfen Sie anschließend den nächsten Schritt.
+            - list [ref=e187]:
+              - button "Mehr lesen" [ref=e188]
+            - generic [ref=e189]:
+              - img "Porträtfoto von Manuel Rausch, Business Development Life Science, der in die Kamera lächelt" [ref=e190]
+              - generic [ref=e191]:
+                - paragraph [ref=e192]: Manuel Rausch
+                - paragraph [ref=e202]: 5 min
+      - link "Übersicht" [ref=e204] [cursor=pointer]:
+        - /url: https://www.festo.com/de/de/e/blog-id_177025
+  - generic [ref=e212]:
+    - button [ref=e213] [cursor=pointer]
+    - button [ref=e216] [cursor=pointer]
+  - contentinfo [ref=e224]:
+    - generic [ref=e225]:
+      - generic [ref=e226]:
+        - link [ref=e227] [cursor=pointer]:
+          - /url: https://www.festo.com/facebook
+        - link [ref=e230] [cursor=pointer]:
+          - /url: https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Ffesto%2F&data=05%7C02%7Ccarmen.schmohl%40festo.com%7C039ac874f59a45e60b3c08dd34808241%7Ca1ae89fb21b940bf9d82a10ae85a2407%7C0%7C0%7C638724448722114535%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=2ojPYrF6PGCedr3Dg8s0mnLC0DKt3rnpHOkxmrfd0wg%3D&reserved=0
+        - link [ref=e234] [cursor=pointer]:
+          - /url: https://www.youtube.com/user/FestoHQ
+        - link [ref=e237] [cursor=pointer]:
+          - /url: https://www.instagram.com/festo_global/
+        - link [ref=e240] [cursor=pointer]:
+          - /url: https://www.xing.com/pages/festovertriebgmbh-co-kg
+      - generic [ref=e244]:
+        - generic [ref=e245]:
+          - paragraph [ref=e246]: Mein Konto
+          - generic [ref=e247]:
+            - paragraph [ref=e249]: Jetzt auf Services und Informationen von Festo zugreifen. Gleich einloggen oder einfach und schnell neu registrieren!
+            - link "Anmeldung" [ref=e250] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/login/
+        - generic [ref=e251]:
+          - paragraph [ref=e252]: Highlights
+          - generic [ref=e253]:
+            - link "Online Shop" [ref=e255] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/support/weitere-services/beschaffung-und-lieferung-id_21549
+            - link "Registrierung" [ref=e257] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/login
+            - link "Mein Konto" [ref=e259] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/login
+            - link "Virtual Assistant" [ref=e261] [cursor=pointer]:
+              - /url: https://virtual-assistant.festo.com/
+            - link "Engineering Tools" [ref=e263] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/loesungen/digitale-transformation/digitale-engineering-tools-id_253334
+            - link "Elektrische Automatisierung" [ref=e265] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/loesungen/automatisierungstechnologien-id_4158
+            - link "Produkte" [ref=e267] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/c/produkte-id_pim1
+            - link "Highlights" [ref=e269] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/produkte/neuheiten-id_651422
+            - link "Vertriebspartner" [ref=e271] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/support/finden-sie-ihren-vertriebspartner-id_35195
+            - link "Über Festo" [ref=e273] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/ueber-festo-id_3847
+        - generic [ref=e274]:
+          - paragraph [ref=e275]: Kontakt
+          - generic [ref=e276]:
+            - link "Kontakt aufnehmen" [ref=e278] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/kontakt-id_59297
+            - link "Newsletter" [ref=e280] [cursor=pointer]:
+              - /url: https://www2.festo.com/Newsletter-anmelden?source=foxfooter
+            - link "Technischer Support" [ref=e282] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/technischer-support-id_646900
+            - link "Festo Online Services" [ref=e284] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/support/support-erhalten/online-service-experiences-id_2020809
+            - link "Technische Bildung" [ref=e286] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/technische-bildung-id_3776
+            - link "Presseportal" [ref=e288] [cursor=pointer]:
+              - /url: https://press.festo.com
+            - link "Jobs und Karriere" [ref=e290] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/karriere-id_3685/
+        - generic [ref=e291]:
+          - paragraph [ref=e292]: Lösungen
+          - generic [ref=e293]:
+            - link "Service und Support" [ref=e295] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/support-id_21695
+            - link "Ersatzteilkatalog" [ref=e297] [cursor=pointer]:
+              - /url: https://www.festo.com/spc/de_de/SparePartsCatalogue/
+            - link "Branchen" [ref=e299] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/loesungen/branchen-id_3834
+            - link "Digitalisierung" [ref=e301] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/loesungen/digitale-transformation-id_253122
+            - link "Energieeffizienz" [ref=e303] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/loesungen/sicherheit-und-nachhaltigkeit-id_5159
+            - link "Industrie 4.0" [ref=e305] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/industrie-4-0-technologien-id_14811
+            - link "Lieferantenportal (SIS)" [ref=e307] [cursor=pointer]:
+              - /url: https://sis.festo.com/de/de/festo-lieferanten-portal/index.html
+      - generic [ref=e308]:
+        - paragraph [ref=e310]: © 2026 Festo. Gewerblicher Online Shop.
+        - list [ref=e311]:
+          - listitem [ref=e312]:
+            - link "Impressum" [ref=e313] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/rechtliche-hinweise/-id_3741
+          - listitem [ref=e314]:
+            - link "Datenschutz" [ref=e315] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/datenschutz-id_3749
+          - listitem [ref=e316]: Cookie-Einstellungen
+          - listitem [ref=e317]:
+            - link "AGB" [ref=e318] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/rechtliche-hinweise/agb-id_3747
+          - listitem [ref=e319]:
+            - link "Tracking-Informationen" [ref=e320] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/e/datenschutz/web-tools-id_36410
+          - listitem [ref=e321]:
+            - link "Home" [ref=e322] [cursor=pointer]:
+              - /url: https://www.festo.com/de/de/

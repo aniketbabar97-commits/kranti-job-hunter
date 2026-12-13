@@ -1,0 +1,309 @@
+- generic [ref=f140e1]:
+  - alert [ref=f140e283]: Drücken Sie Alt+1 für den Bildschirmlesemodus, Alt+0 zum Abbrechen
+  - button "Use this website in a Screen-Reader mode" [ref=f140e284]
+  - link "Leitfaden für barrierefreie Bildschirmlesegeräte, Feedback und Fehlerberichte | Neues Fenster" [ref=f140e285] [cursor=pointer]:
+    - /url: https://accessibe.com/blog/knowledgebase/screen-reader-guide
+  - generic:
+    - generic:
+      - region "Saltar enlaces":
+        - generic:
+          - link "Zum Inhalt springen":
+            - /url: "#acsbContent"
+            - text: Zum Inhalt springen
+            - generic [aria-hidden]:
+              - generic: ↵
+              - text: ENTER
+  - dialog [aria-hidden] [ref=f140e286]:
+    - generic [ref=f140e287]: Text vereinfachen
+    - button [ref=f140e290] [cursor=pointer]
+  - button "Öffnen Sie Eingabehilfen, Anweisungen und Hilfe" [ref=f140e294] [cursor=pointer]
+  - generic [ref=f140e3]:
+    - banner [ref=f140e5]:
+      - link "Zum Hauptinhalt springen" [ref=f140e6] [cursor=pointer]:
+        - /url: "#cr-main-content"
+      - generic [ref=f140e10]:
+        - generic [ref=f140e11]:
+          - link [ref=f140e12] [cursor=pointer]:
+            - /url: https://jobs.thalia.de/?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+            - img "Zur Startseite" [ref=f140e13]
+          - navigation "Hauptnavigation" [ref=f140e14]:
+            - list [ref=f140e15]:
+              - listitem [ref=f140e16]:
+                - navigation "Jobs in unseren Buchhandlungen" [ref=f140e17]:
+                  - button "Jobs in unseren Buchhandlungen" [ref=f140e18] [cursor=pointer]
+              - listitem [ref=f140e21]:
+                - navigation "Jobs in unseren Zentralen" [ref=f140e22]:
+                  - button "Jobs in unseren Zentralen" [ref=f140e23] [cursor=pointer]
+              - listitem [ref=f140e26]:
+                - link "Jobs in unserer Logistik" [ref=f140e27] [cursor=pointer]:
+                  - /url: https://jobs.thalia.de/logistik-thalia?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+              - listitem [ref=f140e28]:
+                - navigation "Dein Einstieg" [ref=f140e29]:
+                  - button "Dein Einstieg" [ref=f140e30] [cursor=pointer]
+              - listitem [ref=f140e33]:
+                - link "FAQ" [ref=f140e34] [cursor=pointer]:
+                  - /url: https://jobs.thalia.de/faq?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+        - link "Passenden Einstieg finden" [ref=f140e36] [cursor=pointer]:
+          - /url: https://jobs.thalia.de/search?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+    - main [ref=f140e38]:
+      - alert [ref=f140e301]: Suche
+      - generic [ref=f140e304]:
+        - generic [ref=f140e305]:
+          - search [ref=f140e310]:
+            - searchbox "Search" [ref=f140e311]
+            - button "Clear the search query" [ref=f140e312] [cursor=pointer]
+          - generic [ref=f140e315]:
+            - button "Unternehmen" [ref=f140e317]
+            - button "Bereich" [ref=f140e322]
+            - button "Einsatzort" [ref=f140e327]
+            - button "Arbeitszeit" [ref=f140e332]
+        - generic [ref=f140e336]:
+          - generic [ref=f140e337]:
+            - generic [ref=f140e338]:
+              - tablist "Suchansicht-Umschalttasten" [ref=f140e339]:
+                - tab "Auf Listenansicht umschalten" [selected] [ref=f140e340] [cursor=pointer]
+                - tab "Auf Kartenansicht umschalten" [ref=f140e343] [cursor=pointer]
+              - paragraph [ref=f140e347]: 436 / 436 Jobs
+            - button "Alle Filter löschen" [disabled] [ref=f140e350] [cursor=pointer]
+          - tabpanel "Auf Listenansicht umschalten" [ref=f140e353]:
+            - list [ref=f140e355]:
+              - listitem [ref=f140e356]:
+                - link "Abiturientenprogramm Handelsfachwirt (m/w/d) Grimmaische Straße 10, 04109 Leipzig Thalia Bücher GmbH Ausbildung & Studium" [ref=f140e358] [cursor=pointer]:
+                  - /url: https://jobs.thalia.de/offer-redirect/?offerApiId=NDg4YzIyOTAtNTJiMy00Y2VkLThhNzktMGM4MzY2NmVhYzU3&showApplicationForm=false
+                  - generic [ref=f140e359]:
+                    - heading "Abiturientenprogramm Handelsfachwirt (m/w/d)" [level=3] [ref=f140e360]
+                    - generic [ref=f140e361]: Grimmaische Straße 10, 04109 Leipzig
+                    - generic [ref=f140e363]:
+                      - generic [ref=f140e364]: Thalia Bücher GmbH
+                      - list [ref=f140e368]:
+                        - listitem [ref=f140e369]: Ausbildung & Studium
+              - listitem [ref=f140e374]:
+                - link "Abiturientenprogramm Handelsfachwirt (m/w/d) Kerststraße 9, 67655 Kaiserslautern Thalia Bücher GmbH Ausbildung & Studium" [ref=f140e376] [cursor=pointer]:
+                  - /url: https://jobs.thalia.de/offer-redirect/?offerApiId=NzIwODIxMTktNmRlYS00NjM1LWIwMWMtZGJhYTA3OTFmNmI4&showApplicationForm=false
+                  - generic [ref=f140e377]:
+                    - heading "Abiturientenprogramm Handelsfachwirt (m/w/d)" [level=3] [ref=f140e378]
+                    - generic [ref=f140e379]: Kerststraße 9, 67655 Kaiserslautern
+                    - generic [ref=f140e381]:
+                      - generic [ref=f140e382]: Thalia Bücher GmbH
+                      - list [ref=f140e386]:
+                        - listitem [ref=f140e387]: Ausbildung & Studium
+              - listitem [ref=f140e392]:
+                - link "Abiturientenprogramm Handelsfachwirt (m/w/d) Karl-Marx-Straße 66, 12043 Berlin Thalia Bücher GmbH Ausbildung & Studium" [ref=f140e394] [cursor=pointer]:
+                  - /url: https://jobs.thalia.de/offer-redirect/?offerApiId=NDIwNjUyNmItM2RhZi00NTNjLWE5M2UtYjNmNTUzNWQ1Yzg1&showApplicationForm=false
+                  - generic [ref=f140e395]:
+                    - heading "Abiturientenprogramm Handelsfachwirt (m/w/d)" [level=3] [ref=f140e396]
+                    - generic [ref=f140e397]: Karl-Marx-Straße 66, 12043 Berlin
+                    - generic [ref=f140e399]:
+                      - generic [ref=f140e400]: Thalia Bücher GmbH
+                      - list [ref=f140e404]:
+                        - listitem [ref=f140e405]: Ausbildung & Studium
+              - listitem [ref=f140e410]:
+                - link "Abiturientenprogramm Handelsfachwirt (m/w/d) Berliner Platz 2, 46395 Bocholt Thalia Bücher GmbH Ausbildung & Studium" [ref=f140e412] [cursor=pointer]:
+                  - /url: https://jobs.thalia.de/offer-redirect/?offerApiId=MzFlMDc3ZDgtODMyZC00N2VjLTg2NzMtZjNmMWJiYmM1NDI3&showApplicationForm=false
+                  - generic [ref=f140e413]:
+                    - heading "Abiturientenprogramm Handelsfachwirt (m/w/d)" [level=3] [ref=f140e414]
+                    - generic [ref=f140e415]: Berliner Platz 2, 46395 Bocholt
+                    - generic [ref=f140e417]:
+                      - generic [ref=f140e418]: Thalia Bücher GmbH
+                      - list [ref=f140e422]:
+                        - listitem [ref=f140e423]: Ausbildung & Studium
+              - listitem [ref=f140e428]:
+                - link "Abiturientenprogramm Handelsfachwirt (m/w/d) Marktplatz 3, 06108 Halle (Saale) Thalia Bücher GmbH Ausbildung & Studium" [ref=f140e430] [cursor=pointer]:
+                  - /url: https://jobs.thalia.de/offer-redirect/?offerApiId=YzU5NGNjNzMtMjVmYi00NmE3LThjY2MtOWNiNTQ1ZTUzNWY0&showApplicationForm=false
+                  - generic [ref=f140e431]:
+                    - heading "Abiturientenprogramm Handelsfachwirt (m/w/d)" [level=3] [ref=f140e432]
+                    - generic [ref=f140e433]: Marktplatz 3, 06108 Halle (Saale)
+                    - generic [ref=f140e435]:
+                      - generic [ref=f140e436]: Thalia Bücher GmbH
+                      - list [ref=f140e440]:
+                        - listitem [ref=f140e441]: Ausbildung & Studium
+              - listitem [ref=f140e446]:
+                - link "Abiturientenprogramm Handelsfachwirt (m/w/d) Obere Königsstraße 30, 34117 Kassel Thalia Bücher GmbH Ausbildung & Studium" [ref=f140e448] [cursor=pointer]:
+                  - /url: https://jobs.thalia.de/offer-redirect/?offerApiId=MGY4NzRhNGEtZTlhMy00MTA4LTg0ZjQtZDMzYjkxYTc2ZjFj&showApplicationForm=false
+                  - generic [ref=f140e449]:
+                    - heading "Abiturientenprogramm Handelsfachwirt (m/w/d)" [level=3] [ref=f140e450]
+                    - generic [ref=f140e451]: Obere Königsstraße 30, 34117 Kassel
+                    - generic [ref=f140e453]:
+                      - generic [ref=f140e454]: Thalia Bücher GmbH
+                      - list [ref=f140e458]:
+                        - listitem [ref=f140e459]: Ausbildung & Studium
+              - listitem [ref=f140e464]:
+                - link "Abiturientenprogramm Handelsfachwirt (m/w/d) Annastraße 21-23, 86150 Augsburg Thalia Bücher GmbH Ausbildung & Studium" [ref=f140e466] [cursor=pointer]:
+                  - /url: https://jobs.thalia.de/offer-redirect/?offerApiId=Mjk0MzQwZDEtMzdhNC00YzlmLWFlZjUtZTk4YzZiOTAyZjcw&showApplicationForm=false
+                  - generic [ref=f140e467]:
+                    - heading "Abiturientenprogramm Handelsfachwirt (m/w/d)" [level=3] [ref=f140e468]
+                    - generic [ref=f140e469]: Annastraße 21-23, 86150 Augsburg
+                    - generic [ref=f140e471]:
+                      - generic [ref=f140e472]: Thalia Bücher GmbH
+                      - list [ref=f140e476]:
+                        - listitem [ref=f140e477]: Ausbildung & Studium
+              - listitem [ref=f140e482]:
+                - link "Abiturientenprogramm Handelsfachwirt (m/w/d) Limbecker Platz 1a, 45127 Essen Thalia Bücher GmbH Ausbildung & Studium" [ref=f140e484] [cursor=pointer]:
+                  - /url: https://jobs.thalia.de/offer-redirect/?offerApiId=M2QxMTE3NTctMjIzMi00ZTgwLTg4MjgtODVkYTMwZDhkMWNi&showApplicationForm=false
+                  - generic [ref=f140e485]:
+                    - heading "Abiturientenprogramm Handelsfachwirt (m/w/d)" [level=3] [ref=f140e486]
+                    - generic [ref=f140e487]: Limbecker Platz 1a, 45127 Essen
+                    - generic [ref=f140e489]:
+                      - generic [ref=f140e490]: Thalia Bücher GmbH
+                      - list [ref=f140e494]:
+                        - listitem [ref=f140e495]: Ausbildung & Studium
+              - listitem [ref=f140e500]:
+                - link "Abiturientenprogramm Handelsfachwirt (m/w/d) Königstraße 30, 70173 Stuttgart Thalia Bücher GmbH Ausbildung & Studium" [ref=f140e502] [cursor=pointer]:
+                  - /url: https://jobs.thalia.de/offer-redirect/?offerApiId=ZmIzMjcxYTctMGZiZS00NzY5LWE4NmYtN2ZkZDFlOWM4YjIx&showApplicationForm=false
+                  - generic [ref=f140e503]:
+                    - heading "Abiturientenprogramm Handelsfachwirt (m/w/d)" [level=3] [ref=f140e504]
+                    - generic [ref=f140e505]: Königstraße 30, 70173 Stuttgart
+                    - generic [ref=f140e507]:
+                      - generic [ref=f140e508]: Thalia Bücher GmbH
+                      - list [ref=f140e512]:
+                        - listitem [ref=f140e513]: Ausbildung & Studium
+              - listitem [ref=f140e518]:
+                - link "Abiturientenprogramm Handelsfachwirt (m/w/d) Markt 4-6, 29221 Celle Thalia Bücher GmbH Ausbildung & Studium" [ref=f140e520] [cursor=pointer]:
+                  - /url: https://jobs.thalia.de/offer-redirect/?offerApiId=MDNkMjZmZDMtYjA0NS00YmM0LThlNzMtMzlhZWM3ZThiMzI3&showApplicationForm=false
+                  - generic [ref=f140e521]:
+                    - heading "Abiturientenprogramm Handelsfachwirt (m/w/d)" [level=3] [ref=f140e522]
+                    - generic [ref=f140e523]: Markt 4-6, 29221 Celle
+                    - generic [ref=f140e525]:
+                      - generic [ref=f140e526]: Thalia Bücher GmbH
+                      - list [ref=f140e530]:
+                        - listitem [ref=f140e531]: Ausbildung & Studium
+    - contentinfo [ref=f140e198]:
+      - generic [ref=f140e199]:
+        - generic [ref=f140e200]:
+          - generic [ref=f140e201]:
+            - link "Logo mit Link zur Startseite":
+              - /url: https://jobs.thalia.de/?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+              - img "Logo mit Link zur Startseite"
+            - generic [ref=f140e202]:
+              - link "instagram" [ref=f140e203] [cursor=pointer]:
+                - /url: https://www.instagram.com/thalia_buchhandlungen/?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+              - link "linkedin" [ref=f140e209] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/thalia-b%C3%BCcher-gmbh/mycompany/?viewAsMember=true&utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+              - link "facebook" [ref=f140e213] [cursor=pointer]:
+                - /url: https://www.facebook.com/thalia.de?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+          - generic [ref=f140e218]:
+            - generic [ref=f140e219]:
+              - generic [ref=f140e220]: Jobs in unseren Buchhandlungen
+              - list [ref=f140e221]:
+                - listitem [ref=f140e222]:
+                  - link "Fach- & Verkaufspersonal" [ref=f140e223] [cursor=pointer]:
+                    - /url: https://jobs.thalia.de/cluster/fach-verkaufspersonal/590e9795-e69c-43b2-bfa9-eb75c1a29129?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f140e224]:
+                  - link "Leitung & Stellvertretung" [ref=f140e225] [cursor=pointer]:
+                    - /url: https://jobs.thalia.de/cluster/leitung-und-stellvertretung/590e9795-e69c-43b2-bfa9-eb75c1a29129?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f140e226]:
+                  - link "Unsere Neueröffnungen" [ref=f140e227] [cursor=pointer]:
+                    - /url: https://jobs.thalia.de/neueroeffnungen?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f140e228]:
+                  - link "Quereinstieg" [ref=f140e229] [cursor=pointer]:
+                    - /url: https://jobs.thalia.de/quereinstieg?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f140e230]:
+                  - link "Minijobs" [ref=f140e231] [cursor=pointer]:
+                    - /url: https://jobs.thalia.de/minijobs?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+            - generic [ref=f140e232]:
+              - generic [ref=f140e233]: Jobs in unseren Zentralen
+              - list [ref=f140e234]:
+                - listitem [ref=f140e235]:
+                  - link "Alle Jobs im Überblick" [ref=f140e236] [cursor=pointer]:
+                    - /url: https://jobs.thalia.de/search?department=Accounting%2C+Controlling+%26+Finance&department=Bau-+%26+Immobilienmanagement&department=Communications&department=Einkauf+%26+Beschaffung&department=IT+%26+Digitalisierung&department=Verwaltung+%26+Assistenz&department=Vertriebs-+%26+Kundenservice&department=Strategie+%26+Unternehmensentwicklung&department=Sales+%26+eCommerce&department=Recht+%26+Compliance&department=Logistik+%26+Supply+Chain&utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f140e237]:
+                  - link "Accounting, Finance & Controlling" [ref=f140e238] [cursor=pointer]:
+                    - /url: https://jobs.thalia.de/finance?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f140e239]:
+                  - link "Communications" [ref=f140e240] [cursor=pointer]:
+                    - /url: https://jobs.thalia.de/communications?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f140e241]:
+                  - link "Einkauf & Beschaffung" [ref=f140e242] [cursor=pointer]:
+                    - /url: https://jobs.thalia.de/einkauf-beschaffung?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f140e243]:
+                  - link "Human Resources" [ref=f140e244] [cursor=pointer]:
+                    - /url: https://jobs.thalia.de/hr?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f140e245]:
+                  - link "IT & Digitalisierung" [ref=f140e246] [cursor=pointer]:
+                    - /url: https://jobs.thalia.de/it-digitalisierung?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f140e247]:
+                  - link "Marketing" [ref=f140e248] [cursor=pointer]:
+                    - /url: https://jobs.thalia.de/marketing?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f140e249]:
+                  - link "Recht & Compliance" [ref=f140e250] [cursor=pointer]:
+                    - /url: https://jobs.thalia.de/recht-compliance?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+            - list [ref=f140e537]:
+              - listitem [ref=f140e538]:
+                - link "Sales & eCommerce" [ref=f140e539] [cursor=pointer]:
+                  - /url: https://jobs.thalia.de/sales-ecom?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+              - listitem [ref=f140e540]:
+                - link "Bau-& Immobilienmanagement" [ref=f140e541] [cursor=pointer]:
+                  - /url: https://jobs.thalia.de/bauabteilung?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+              - listitem [ref=f140e542]:
+                - link "Strategie- & Unternehmensentwicklung" [ref=f140e543] [cursor=pointer]:
+                  - /url: https://jobs.thalia.de/unternehmensentwicklung?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+              - listitem [ref=f140e544]:
+                - link "Vertriebs- & Kundenservice" [ref=f140e545] [cursor=pointer]:
+                  - /url: https://jobs.thalia.de/kundenservice?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+              - listitem [ref=f140e546]:
+                - link "Verwaltung & Assistenz" [ref=f140e547] [cursor=pointer]:
+                  - /url: https://jobs.thalia.de/verwaltung?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+            - link "Jobs in unserer Logistik" [ref=f140e549] [cursor=pointer]:
+              - /url: https://jobs.thalia.de/logistik-thalia?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+            - generic [ref=f140e550]:
+              - generic [ref=f140e551]: Dein Einstieg
+              - list [ref=f140e552]:
+                - listitem [ref=f140e553]:
+                  - link "Ausbildung & Studium" [ref=f140e554] [cursor=pointer]:
+                    - /url: https://jobs.thalia.de/ausbildung?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f140e555]:
+                  - link "In unseren Buchhandlungen" [ref=f140e556] [cursor=pointer]:
+                    - /url: https://jobs.thalia.de/cluster/buchhandlungen/67fc0503-f9d5-4444-a883-b060038aaca4?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f140e557]:
+                  - link "In unseren Zentralen" [ref=f140e558] [cursor=pointer]:
+                    - /url: https://jobs.thalia.de/cluster/zentrale/67fc0503-f9d5-4444-a883-b060038aaca4?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+            - link "FAQ" [ref=f140e560] [cursor=pointer]:
+              - /url: https://jobs.thalia.de/faq?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+        - generic [ref=f140e274]:
+          - generic [ref=f140e276]:
+            - generic [ref=f140e277]:
+              - link "Impressum" [ref=f140e278] [cursor=pointer]:
+                - /url: https://unternehmen.thalia.de/impressum/?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+              - link "Datenschutz" [ref=f140e279] [cursor=pointer]:
+                - /url: https://unternehmen.thalia.de/datenschutz/?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+            - button "Cookie Einstellungen" [ref=f140e281] [cursor=pointer]
+          - generic [ref=f140e282] [cursor=pointer]: In der Welt der Bücher ist Platz für jede Geschichte und jede Perspektive. Bei Thalia sind wir fest davon überzeugt, dass Vielfalt und eine Kultur der Wertschätzung entscheidende Antriebskräfte für Kreativität und Innovation sind. Daher begrüßen wir ausdrücklich Bewerbungen von Menschen jeglicher Herkunft, Religion, Geschlechtsidentität, sexuellen Orientierung, Alter und Fähigkeiten. Auch Teilzeit-Anstellungen sind bei uns herzlich willkommen.
+  - dialog [ref=f140e561]:
+    - generic [ref=f140e562]:
+      - generic [ref=f140e563]:
+        - document [active] [ref=f140e565]:
+          - heading "Diese Website wird von der talentsconnect AG als verantwortliche Stelle angeboten." [level=1] [ref=f140e566]
+          - paragraph [ref=f140e568]:
+            - text: Diese Website nutzt Cookies und vergleichbare Technologien zur Verarbeitung von Endgeräteinformationen und personenbezogenen Daten. Die Verarbeitung dient der technischen Bereitstellung, der Einbindung von Inhalten, externen Diensten und Elementen Dritter, der statistischen Analyse/Messung, der personalisierten Werbung sowie der Einbindung sozialer Medien. Die Verwendung setzt bis auf die essentiell notwendigen Cookies Ihre Einwilligung voraus. Die Einwilligung ist stets freiwillig, für die Nutzung unserer Website nicht erforderlich und kann jederzeit widerrufen werden. Sie erteilen Ihre Einwilligung für alle Websites von
+            - link "talentsconnect AG" [ref=f140e569] [cursor=pointer]:
+              - /url: https://www.talentsconnect.com/privacy
+            - text: .
+        - list [ref=f140e570]:
+          - listitem [ref=f140e571]:
+            - checkbox "Technisch notwendig" [checked] [disabled]
+            - generic: Technisch notwendig
+            - text: (1)
+            - button "?" [ref=f140e572] [cursor=pointer]
+          - listitem [ref=f140e573]:
+            - checkbox "Analyse"
+            - generic [ref=f140e574] [cursor=pointer]: Analyse
+            - text: (1)
+            - button "?" [ref=f140e575] [cursor=pointer]
+          - listitem [ref=f140e576]:
+            - checkbox "Personalisierung"
+            - generic [ref=f140e577] [cursor=pointer]: Personalisierung
+            - text: (1)
+            - button "?" [ref=f140e578] [cursor=pointer]
+        - group [ref=f140e579]:
+          - button "Alles akzeptieren" [ref=f140e580] [cursor=pointer]
+          - button "Einstellungen speichern" [ref=f140e581] [cursor=pointer]
+          - button "Ablehnen" [ref=f140e582] [cursor=pointer]
+      - group [ref=f140e583]:
+        - generic [ref=f140e584]:
+          - link "Impressum" [ref=f140e585] [cursor=pointer]:
+            - /url: https://www.talentsconnect-ag.de/imprint
+          - link "Datenschutzhinweis" [ref=f140e586] [cursor=pointer]:
+            - /url: https://www.talentsconnect-ag.de/datenschutzerklaerung
+          - button "Mehr Informationen" [ref=f140e587] [cursor=pointer]
+        - link:
+          - /url: https://www.ccm19.de/

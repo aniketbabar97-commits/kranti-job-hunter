@@ -1,0 +1,359 @@
+- generic [active] [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - list [ref=f1e3]:
+      - listitem [ref=f1e4]:
+        - link "Medienportal" [ref=f1e5] [cursor=pointer]:
+          - /url: /de/medienportal/
+      - listitem [ref=f1e6]:
+        - link "Tourismus" [ref=f1e7] [cursor=pointer]:
+          - /url: /de/tourismus/
+      - listitem [ref=f1e8]:
+        - button "Newsletter" [ref=f1e9] [cursor=pointer]
+        - generic [ref=f1e10]:
+          - paragraph [ref=f1e11]: Fashion Newsletter
+          - paragraph [ref=f1e12]: Jetzt anmelden und Breuninger Gutschein sichern!
+          - link "Zum Newsletter " [ref=f1e13] [cursor=pointer]:
+            - /url: https://www.breuninger.com/de/newsletter?form_source=cw&form_type=emm&form_position=news-metanavi&btp_cpid=837&btp_ctry=DE&btp_cred=CW
+            - text: Zum Newsletter
+            - generic [ref=f1e14]: 
+      - listitem [ref=f1e15]:
+        - 'button "Sprache: de " [ref=f1e16] [cursor=pointer]':
+          - 'img "Sprache: de" [ref=f1e17]'
+          - generic [ref=f1e18]: 
+        - list [ref=f1e19]:
+          - listitem [ref=f1e20]:
+            - link [ref=f1e21] [cursor=pointer]:
+              - /url: /de/karriere/stellenangebote/
+              - text: Deutsch
+              - 'img "Sprache: de" [ref=f1e22]'
+          - listitem
+          - listitem
+          - listitem
+          - listitem
+          - listitem
+      - listitem [ref=f1e23]:
+        - link "Online-Shop" [ref=f1e24] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/?btp_cpid=837&btp_ctry=DE&btp_cred=CW
+    - link [ref=f1e26] [cursor=pointer]:
+      - /url: /de/
+      - img "E:Breuninger" [ref=f1e27]
+    - navigation [ref=f1e28]:
+      - list [ref=f1e29]:
+        - listitem [ref=f1e30]:
+          - link "Aktuelles" [ref=f1e31] [cursor=pointer]:
+            - /url: /de/news/
+        - listitem [ref=f1e32]:
+          - button "Häuser" [ref=f1e33] [cursor=pointer]: 
+        - listitem [ref=f1e35]:
+          - link "Events" [ref=f1e36] [cursor=pointer]:
+            - /url: /de/events/
+        - listitem [ref=f1e37]:
+          - link "Breuninger Card" [ref=f1e38] [cursor=pointer]:
+            - /url: /de/breuninger-card/card/
+        - listitem [ref=f1e39]:
+          - link "Geschenkkarte" [ref=f1e40] [cursor=pointer]:
+            - /url: /de/geschenkkarte/geschenkkarte/
+        - listitem [ref=f1e41]:
+          - button "Gastronomie" [ref=f1e42] [cursor=pointer]: 
+        - listitem [ref=f1e44]:
+          - link "Unternehmen" [ref=f1e45] [cursor=pointer]:
+            - /url: /de/unternehmen/breuninger/
+        - listitem [ref=f1e46]:
+          - link "Breuninger Park" [ref=f1e47] [cursor=pointer]:
+            - /url: /de/breuningerpark/
+        - listitem [ref=f1e48]:
+          - link "ESG" [ref=f1e49] [cursor=pointer]:
+            - /url: /de/esg-bei-breuninger/esg-bei-breuninger/
+        - listitem [ref=f1e50]:
+          - button "Karriere" [ref=f1e51] [cursor=pointer]: 
+  - main [ref=f1e54]:
+    - generic [ref=f1e56]:
+      - generic [ref=f1e58]:
+        - generic [ref=f1e59]:
+          - text: Suchbegriff eingeben
+          - textbox "Suchbegriff eingeben" [ref=f1e60]
+          - generic [ref=f1e61] [cursor=pointer]: 
+        - generic [ref=f1e62]:
+          - button " Geschäftsbereich" [ref=f1e64] [cursor=pointer]
+          - button " Einstiegsart" [ref=f1e66] [cursor=pointer]
+          - button " Standort" [ref=f1e68] [cursor=pointer]
+      - generic [ref=f1e69]:
+        - generic [ref=f1e70]: 150 Stellen gefunden
+        - generic [ref=f1e73]:
+          - generic [ref=f1e74]:
+            - generic [ref=f1e75]: Position
+            - generic [ref=f1e79]: Geschäftsbereich
+            - generic [ref=f1e83]: Einstiegsart
+            - link "Standort" [ref=f1e88] [cursor=pointer]:
+              - /url: "#"
+          - link "AI Stylist (m/w/d) – Digital Fashion Styling Foto / Text / Styling / Video Berufserfahrung Sachsenheim" [ref=f1e91] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000157165299/
+            - generic [ref=f1e92]: AI Stylist (m/w/d) – Digital Fashion Styling
+            - generic [ref=f1e93]: Foto / Text / Styling / Video
+            - generic [ref=f1e94]: Berufserfahrung
+            - generic [ref=f1e95]: Sachsenheim
+          - link "Abiturient:innen Programm Sales Verkauf / Kasse Ausbildung / Studium Düsseldorf" [ref=f1e96] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000152114989/
+            - generic [ref=f1e97]: Abiturient:innen Programm Sales
+            - generic [ref=f1e98]: Verkauf / Kasse
+            - generic [ref=f1e99]: Ausbildung / Studium
+            - generic [ref=f1e100]: Düsseldorf
+          - link "Abiturient:innen Programm Sales Verkauf / Kasse Ausbildung / Studium Freiburg im Breisgau" [ref=f1e101] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000157499699/
+            - generic [ref=f1e102]: Abiturient:innen Programm Sales
+            - generic [ref=f1e103]: Verkauf / Kasse
+            - generic [ref=f1e104]: Ausbildung / Studium
+            - generic [ref=f1e105]: Freiburg im Breisgau
+          - link "Abiturient:innenprogramm Sales inkl. Handelsfachwirt:in Verkauf / Kasse Ausbildung / Studium Stuttgart" [ref=f1e106] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000153175539/
+            - generic [ref=f1e107]: Abiturient:innenprogramm Sales inkl. Handelsfachwirt:in
+            - generic [ref=f1e108]: Verkauf / Kasse
+            - generic [ref=f1e109]: Ausbildung / Studium
+            - generic [ref=f1e110]: Stuttgart
+          - link "Abiturient:innenprogramm Sales inkl. Handelsfachwirt:in Verkauf / Kasse Ausbildung / Studium München" [ref=f1e111] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000157499419/
+            - generic [ref=f1e112]: Abiturient:innenprogramm Sales inkl. Handelsfachwirt:in
+            - generic [ref=f1e113]: Verkauf / Kasse
+            - generic [ref=f1e114]: Ausbildung / Studium
+            - generic [ref=f1e115]: München
+          - link "Abteilungsleiter:in Customer Service Operations // hybrid Kundenservice Berufserfahrung Stuttgart" [ref=f1e116] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000156526734/
+            - generic [ref=f1e117]: Abteilungsleiter:in Customer Service Operations // hybrid
+            - generic [ref=f1e118]: Kundenservice
+            - generic [ref=f1e119]: Berufserfahrung
+            - generic [ref=f1e120]: Stuttgart
+          - link "Abteilungsleiter:in Damen Exquisit, Schuhe/Lederwaren Verkauf / Kasse Berufserfahrung Karlsruhe" [ref=f1e121] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000158699506/
+            - generic [ref=f1e122]: Abteilungsleiter:in Damen Exquisit, Schuhe/Lederwaren
+            - generic [ref=f1e123]: Verkauf / Kasse
+            - generic [ref=f1e124]: Berufserfahrung
+            - generic [ref=f1e125]: Karlsruhe
+          - link "Abteilungsleiter:in Verkauf Verkauf / Kasse Berufserfahrung Sindelfingen" [ref=f1e126] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000157167289/
+            - generic [ref=f1e127]: Abteilungsleiter:in Verkauf
+            - generic [ref=f1e128]: Verkauf / Kasse
+            - generic [ref=f1e129]: Berufserfahrung
+            - generic [ref=f1e130]: Sindelfingen
+          - link "Assistant Corporate Procurement Corporate Procurement Berufserfahrung Stuttgart" [ref=f1e131] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000155458099/
+            - generic [ref=f1e132]: Assistant Corporate Procurement
+            - generic [ref=f1e133]: Corporate Procurement
+            - generic [ref=f1e134]: Berufserfahrung
+            - generic [ref=f1e135]: Stuttgart
+          - link "Assistent:in Kassenleitung (mit 25-30Std.) Verkauf / Kasse Berufserfahrung Düsseldorf" [ref=f1e136] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000127940089/
+            - generic [ref=f1e137]: Assistent:in Kassenleitung (mit 25-30Std.)
+            - generic [ref=f1e138]: Verkauf / Kasse
+            - generic [ref=f1e139]: Berufserfahrung
+            - generic [ref=f1e140]: Düsseldorf
+          - link "Ausbildung Fachfrau:Fachmann für Restaurants und Veranstaltungsgastronomie Gastronomie Ausbildung / Studium Stuttgart" [ref=f1e141] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000153698669/
+            - generic [ref=f1e142]: Ausbildung Fachfrau:Fachmann für Restaurants und Veranstaltungsgastronomie
+            - generic [ref=f1e143]: Gastronomie
+            - generic [ref=f1e144]: Ausbildung / Studium
+            - generic [ref=f1e145]: Stuttgart
+          - link "Ausbildung Friseur:in Friseure Ausbildung / Studium Ludwigsburg" [ref=f1e146] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000152131492/
+            - generic [ref=f1e147]: Ausbildung Friseur:in
+            - generic [ref=f1e148]: Friseure
+            - generic [ref=f1e149]: Ausbildung / Studium
+            - generic [ref=f1e150]: Ludwigsburg
+          - link "Ausbildung Friseur:in Friseure Ausbildung / Studium Sindelfingen" [ref=f1e151] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000152133139/
+            - generic [ref=f1e152]: Ausbildung Friseur:in
+            - generic [ref=f1e153]: Friseure
+            - generic [ref=f1e154]: Ausbildung / Studium
+            - generic [ref=f1e155]: Sindelfingen
+          - link "Ausbildung Friseur:in Friseure Ausbildung / Studium Stuttgart" [ref=f1e156] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000155679261/
+            - generic [ref=f1e157]: Ausbildung Friseur:in
+            - generic [ref=f1e158]: Friseure
+            - generic [ref=f1e159]: Ausbildung / Studium
+            - generic [ref=f1e160]: Stuttgart
+          - link "Ausbildung Kauffrau:Kaufmann für Büromanagement mit Schwerpunkt Logistik Logistik / Warensupport Ausbildung / Studium Sachsenheim" [ref=f1e161] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000157164362/
+            - generic [ref=f1e162]: Ausbildung Kauffrau:Kaufmann für Büromanagement mit Schwerpunkt Logistik
+            - generic [ref=f1e163]: Logistik / Warensupport
+            - generic [ref=f1e164]: Ausbildung / Studium
+            - generic [ref=f1e165]: Sachsenheim
+          - link "Ausbildung Kauffrau:Kaufmann im Einzelhandel Verkauf / Kasse Ausbildung / Studium Stuttgart" [ref=f1e166] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000152108995/
+            - generic [ref=f1e167]: Ausbildung Kauffrau:Kaufmann im Einzelhandel
+            - generic [ref=f1e168]: Verkauf / Kasse
+            - generic [ref=f1e169]: Ausbildung / Studium
+            - generic [ref=f1e170]: Stuttgart
+          - link "Ausbildung Kauffrau:Kaufmann im Einzelhandel Verkauf / Kasse Ausbildung / Studium Leipzig" [ref=f1e171] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000157498157/
+            - generic [ref=f1e172]: Ausbildung Kauffrau:Kaufmann im Einzelhandel
+            - generic [ref=f1e173]: Verkauf / Kasse
+            - generic [ref=f1e174]: Ausbildung / Studium
+            - generic [ref=f1e175]: Leipzig
+          - link "Ausbildung Kauffrau:Kaufmann im Einzelhandel Verkauf / Kasse Ausbildung / Studium München" [ref=f1e176] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000157499099/
+            - generic [ref=f1e177]: Ausbildung Kauffrau:Kaufmann im Einzelhandel
+            - generic [ref=f1e178]: Verkauf / Kasse
+            - generic [ref=f1e179]: Ausbildung / Studium
+            - generic [ref=f1e180]: München
+          - link "Ausbildung Kauffrau:Kaufmann im Einzelhandel mit dem Schwerpunkt Parfümerie Verkauf / Kasse Ausbildung / Studium Leipzig" [ref=f1e181] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000157500489/
+            - generic [ref=f1e182]: Ausbildung Kauffrau:Kaufmann im Einzelhandel mit dem Schwerpunkt Parfümerie
+            - generic [ref=f1e183]: Verkauf / Kasse
+            - generic [ref=f1e184]: Ausbildung / Studium
+            - generic [ref=f1e185]: Leipzig
+          - link "Ausbildung Kauffrau:Kaufmann im Einzelhandel mit dem Schwerpunkt Parfümerie Verkauf / Kasse Ausbildung / Studium Stuttgart" [ref=f1e186] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000152120719/
+            - generic [ref=f1e187]: Ausbildung Kauffrau:Kaufmann im Einzelhandel mit dem Schwerpunkt Parfümerie
+            - generic [ref=f1e188]: Verkauf / Kasse
+            - generic [ref=f1e189]: Ausbildung / Studium
+            - generic [ref=f1e190]: Stuttgart
+          - link "Ausbildung Kauffrau:Kaufmann im Einzelhandel mit dem Schwerpunkt Parfümerie Verkauf / Kasse Ausbildung / Studium Düsseldorf" [ref=f1e191] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000152390579/
+            - generic [ref=f1e192]: Ausbildung Kauffrau:Kaufmann im Einzelhandel mit dem Schwerpunkt Parfümerie
+            - generic [ref=f1e193]: Verkauf / Kasse
+            - generic [ref=f1e194]: Ausbildung / Studium
+            - generic [ref=f1e195]: Düsseldorf
+          - link "Ausbildung Kauffrau:Kaufmann im Einzelhandel mit dem Schwerpunkt Parfümerie Verkauf / Kasse Ausbildung / Studium Freiburg im Breisgau" [ref=f1e196] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000157499929/
+            - generic [ref=f1e197]: Ausbildung Kauffrau:Kaufmann im Einzelhandel mit dem Schwerpunkt Parfümerie
+            - generic [ref=f1e198]: Verkauf / Kasse
+            - generic [ref=f1e199]: Ausbildung / Studium
+            - generic [ref=f1e200]: Freiburg im Breisgau
+          - link "Ausbildung Kauffrau:Kaufmann im Einzelhandel mit dem Schwerpunkt Parfümerie Verkauf / Kasse Ausbildung / Studium München" [ref=f1e201] [cursor=pointer]:
+            - /url: https://www.e-breuninger.de/de/stellenangebot/744000157496587/
+            - generic [ref=f1e202]: Ausbildung Kauffrau:Kaufmann im Einzelhandel mit dem Schwerpunkt Parfümerie
+            - generic [ref=f1e203]: Verkauf / Kasse
+            - generic [ref=f1e204]: Ausbildung / Studium
+            - generic [ref=f1e205]: München
+        - list [ref=f1e207]:
+          - listitem [ref=f1e208]:
+            - link [ref=f1e209]:
+              - /url: "#"
+              - generic [aria-hidden] [ref=f1e210]: 
+          - listitem [ref=f1e211]:
+            - link "1" [ref=f1e212] [cursor=pointer]:
+              - /url: "#"
+          - listitem
+          - listitem [ref=f1e213]:
+            - link "2" [ref=f1e214] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f1e215]:
+            - link "3" [ref=f1e216] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f1e217]:
+            - generic [ref=f1e218]: ...
+          - listitem
+          - listitem
+          - listitem
+          - listitem [ref=f1e219]:
+            - link "7" [ref=f1e220] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f1e221]:
+            - link [ref=f1e222] [cursor=pointer]:
+              - /url: "#"
+              - generic [aria-hidden] [ref=f1e223]: 
+    - generic [ref=f1e225]:
+      - button [ref=f1e226] [cursor=pointer]:
+        - img "Schließen" [ref=f1e227]
+      - generic [ref=f1e228]:
+        - paragraph [ref=f1e229]: Gutschein und kostenlose Fashion Inspiration
+        - link "Zum Newsletter " [ref=f1e230] [cursor=pointer]:
+          - /url: https://www.breuninger.com/de/newsletter?form_source=cw&form_type=emm&form_position=news-layer&btp_cpid=837&btp_ctry=DE&btp_cred=CW
+          - text: Zum Newsletter
+          - generic [ref=f1e231]: 
+  - contentinfo [ref=f1e232]:
+    - generic [ref=f1e233]:
+      - link " Zum Seitenanfang" [ref=f1e234] [cursor=pointer]:
+        - /url: "#top"
+      - generic [ref=f1e235]:
+        - list [ref=f1e236]:
+          - listitem [ref=f1e237]:
+            - link "News" [ref=f1e238] [cursor=pointer]:
+              - /url: /de/news/
+          - listitem [ref=f1e239]:
+            - link "Häuser" [ref=f1e240] [cursor=pointer]:
+              - /url: /de/haeuser-breuninger/
+          - listitem [ref=f1e241]:
+            - link "Kundenkarte" [ref=f1e242] [cursor=pointer]:
+              - /url: /de/breuninger-card/card/
+          - listitem [ref=f1e243]:
+            - link "Gastronomie" [ref=f1e244] [cursor=pointer]:
+              - /url: /de/uebersicht/
+          - listitem [ref=f1e245]:
+            - link "Unternehmen" [ref=f1e246] [cursor=pointer]:
+              - /url: /de/unternehmen/breuninger/
+          - listitem [ref=f1e247]:
+            - link "Nachhaltigkeit" [ref=f1e248] [cursor=pointer]:
+              - /url: /de/esg-bei-breuninger/esg-bei-breuninger/
+          - listitem [ref=f1e249]:
+            - link "Karriere" [ref=f1e250] [cursor=pointer]:
+              - /url: /de/karriere/
+          - listitem [ref=f1e251]:
+            - link "Medienportal" [ref=f1e252] [cursor=pointer]:
+              - /url: /de/medienportal/
+          - listitem [ref=f1e253]:
+            - link "Tourismus" [ref=f1e254] [cursor=pointer]:
+              - /url: /de/tourismus/
+          - listitem [ref=f1e255]:
+            - link "DIE FRISEURE" [ref=f1e256] [cursor=pointer]:
+              - /url: /de/diefriseure/
+        - generic [ref=f1e257]:
+          - generic [ref=f1e258]:
+            - list [ref=f1e259]:
+              - listitem [ref=f1e260]:
+                - link " Online-Shop" [ref=f1e261] [cursor=pointer]:
+                  - /url: https://www.breuninger.com/de/?btp_cpid=837&btp_ctry=DE&btp_cred=CW
+              - listitem [ref=f1e262]:
+                - link " Breuninger App" [ref=f1e263] [cursor=pointer]:
+                  - /url: https://www.breuninger.com/de/service/app/?btp_cpid=837&btp_ctry=DE&btp_cred=CW
+              - listitem [ref=f1e264]:
+                - link " Facebook" [ref=f1e265] [cursor=pointer]:
+                  - /url: https://www.facebook.com/breuninger.de
+              - listitem [ref=f1e266]:
+                - link " Breuninger TV" [ref=f1e267] [cursor=pointer]:
+                  - /url: https://www.youtube.com/user/BreuningerFashionTV
+              - listitem [ref=f1e268]:
+                - link " Instagram" [ref=f1e269] [cursor=pointer]:
+                  - /url: https://www.instagram.com/breuninger/
+              - listitem [ref=f1e270]:
+                - link " LinkedIn" [ref=f1e271] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/breuninger/
+            - generic [ref=f1e272]:
+              - list [ref=f1e273]:
+                - listitem [ref=f1e274]:
+                  - link "Kontaktformular" [ref=f1e275] [cursor=pointer]:
+                    - /url: https://hilfe.breuninger.com/hc/de/requests/new?btp_cpid=837&btp_ctry=HC&btp_cred=CW
+                - listitem [ref=f1e276]:
+                  - link "Kundenservice" [ref=f1e277] [cursor=pointer]:
+                    - /url: /de/kontakt/kundenservice/
+              - list [ref=f1e278]:
+                - listitem [ref=f1e279]:
+                  - link "Tax-Free-Shopping" [ref=f1e280] [cursor=pointer]:
+                    - /url: /de/tax-free/
+                - listitem [ref=f1e281]:
+                  - link "Impressum" [ref=f1e282] [cursor=pointer]:
+                    - /url: /de/legal/impressum/
+                - listitem [ref=f1e283]:
+                  - link "Datenschutz" [ref=f1e284] [cursor=pointer]:
+                    - /url: https://www.breuninger.com/de/service/data-protection-regulation/?btp_cpid=837&btp_ctry=DE&btp_cred=CW
+                - listitem [ref=f1e285]:
+                  - link "Datenschutzeinstellungen" [ref=f1e286] [cursor=pointer]:
+                    - /url: /de/datenschutzeinstellungen/
+                - listitem [ref=f1e287]:
+                  - link "Hinweisgeberformular" [ref=f1e288] [cursor=pointer]:
+                    - /url: https://compliance-meldungen.e-breuninger.de/
+                - listitem [ref=f1e289]:
+                  - link "AGB" [ref=f1e290] [cursor=pointer]:
+                    - /url: /de/legal/agb/agb-uebersicht/
+                - listitem [ref=f1e291]:
+                  - link "Barrierefreiheitserklärung" [ref=f1e292] [cursor=pointer]:
+                    - /url: /de/barrierefreiheitserklaerung/
+                - listitem [ref=f1e293]:
+                  - link "Vertrag widerrufen" [ref=f1e294] [cursor=pointer]:
+                    - /url: /de/vertrag-widerrufen/
+          - generic [ref=f1e295]:
+            - heading "Newsletter" [level=4] [ref=f1e296]
+            - link "Zum Newsletter " [ref=f1e297] [cursor=pointer]:
+              - /url: https://www.breuninger.com/de/newsletter?form_source=cw&form_type=emm&form_position=news-footer&btp_cpid=837&btp_ctry=DE&btp_cred=CW
+              - text: Zum Newsletter
+              - generic [ref=f1e298]: 
+  - button "Cookies verwalten" [ref=f1e299] [cursor=pointer]

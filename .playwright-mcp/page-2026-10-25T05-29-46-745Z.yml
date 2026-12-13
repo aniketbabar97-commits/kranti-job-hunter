@@ -1,0 +1,305 @@
+- generic [active] [ref=f6e1]:
+  - button [ref=f6e3] [cursor=pointer]:
+    - img "Privacy settings" [ref=f6e4]
+  - generic [ref=f6e6]:
+    - banner [ref=f6e7]:
+      - generic [ref=f6e14]:
+        - link [ref=f6e19] [cursor=pointer]:
+          - /url: /de
+          - img "Melitta Group" [ref=f6e20]
+        - generic [ref=f6e22]:
+          - link "Karriere" [ref=f6e24] [cursor=pointer]:
+            - /url: /de/karriere
+          - button "de" [ref=f6e29] [cursor=pointer]
+          - search [ref=f6e32]:
+            - generic [ref=f6e34] [cursor=pointer]:
+              - generic [ref=f6e35]: 
+              - combobox "Suche"
+              - text: 
+          - text:  
+          - button [ref=f6e37] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e38]: 
+        - generic:
+          - generic:
+            - generic:
+              - navigation:
+                - list:
+                  - listitem:
+                    - generic: Über uns
+                    - generic: 
+                  - listitem:
+                    - generic: Nachhaltigkeit
+                    - generic: 
+                  - listitem:
+                    - link "Engagement":
+                      - /url: /de/engagement
+                  - listitem:
+                    - link "Innovation":
+                      - /url: /de/innovation
+                  - listitem:
+                    - generic: Karriere
+                    - generic: 
+                  - listitem:
+                    - generic: Stories
+                    - generic: 
+                  - listitem:
+                    - link "Jahresbericht":
+                      - /url: https://report.melitta-group.com/annual-report-2025/
+                    - generic: 
+                - list:
+                  - listitem:
+                    - link "Übersicht":
+                      - /url: /de/karriere
+                  - listitem:
+                    - generic: Wir sind Melitta
+                    - generic: 
+                  - listitem:
+                    - generic: Einstiegsmöglichkeiten
+                    - generic: 
+                  - listitem:
+                    - generic: Rund um die Bewerbung
+                    - generic: 
+                  - listitem:
+                    - link "Unsere Jobs":
+                      - /url: /de/karriere/melittajobportal
+                  - text:   
+                - list
+            - generic:
+              - navigation:
+                - list:
+                  - listitem:
+                    - link "Presse":
+                      - /url: /de/presse
+                  - listitem:
+                    - link "Downloads":
+                      - /url: /de/downloads
+                  - listitem:
+                    - link "Suche":
+                      - /url: /de/suche
+                  - listitem:
+                    - link "Kontakt":
+                      - /url: /de/kontakt
+    - generic [ref=f6e41]:
+      - generic [ref=f6e44]:
+        - generic [ref=f6e45]:
+          - generic [ref=f6e47]:
+            - generic [ref=f6e48]: Suche
+            - generic [ref=f6e49]:
+              - generic [ref=f6e50] [cursor=pointer]: 
+              - textbox "Keyword eingeben" [ref=f6e51]
+              - text: 
+          - group [ref=f6e54]:
+            - generic [ref=f6e55]: Land
+            - combobox [ref=f6e56]:
+              - option "Alle Länder" [selected]
+              - option "Australien"
+              - option "Deutschland"
+              - option "Polen"
+              - option "Belgien"
+          - group [ref=f6e59]:
+            - generic [ref=f6e60]: Standort
+            - combobox [ref=f6e61]:
+              - option "Alle Standorte" [selected]
+              - option "Alexandria"
+              - option "Minden"
+              - option "Brodnica"
+              - option "Bremen"
+              - option "Lokeren"
+              - option "Nürnberg"
+              - option "Ulm"
+              - option "Witten"
+              - option "München"
+              - option "Leverkusen"
+              - option "Hamm"
+              - option "Mainz"
+              - option "Offenburg"
+          - group [ref=f6e64]:
+            - generic [ref=f6e65]: Abteilung
+            - combobox [ref=f6e66]:
+              - option "Alle Abteilungen" [selected]
+              - option "Customer Service & Contact Center Operations"
+              - option "Production & Skilled Trades"
+              - option "Administration, Facilities & Secretarial"
+              - option "Finance"
+              - option "IT, Telecom & Internet"
+              - option "Engineering & Science"
+              - option "Sales, Marketing & Product Management"
+              - option "Legal, Compliance & Audit"
+          - group [ref=f6e69]:
+            - generic [ref=f6e70]: Einstiegslevel
+            - combobox [ref=f6e71]:
+              - option "Alle Einstiegslevels" [selected]
+              - option "Professionals"
+              - option "Studenten & Absolventen"
+              - option "Schüler"
+              - option "Studenten & Absolventen und Professionals"
+        - generic [ref=f6e72]:
+          - list [ref=f6e73]:
+            - listitem [ref=f6e74]:
+              - link "Sales / Business Development Representative (m/w/d) im Vertrieb Sales, Marketing & Product Management / Deutschland / Witten / Hybrid " [ref=f6e75] [cursor=pointer]:
+                - /url: /de/karriere/job/R100694
+                - generic [ref=f6e76]: Sales / Business Development Representative (m/w/d) im Vertrieb
+                - generic [ref=f6e77]: Sales, Marketing & Product Management / Deutschland / Witten / Hybrid
+                - generic: 
+            - listitem [ref=f6e78]:
+              - link "Mitarbeiter im technischen Kundendienst (m/w/d) für den Raum Bremen - auch Quereinsteiger willkommen! Customer Service & Contact Center Operations / Deutschland / Bremen " [ref=f6e79] [cursor=pointer]:
+                - /url: /de/karriere/job/R100655
+                - generic [ref=f6e80]: Mitarbeiter im technischen Kundendienst (m/w/d) für den Raum Bremen - auch Quereinsteiger willkommen!
+                - generic [ref=f6e81]: Customer Service & Contact Center Operations / Deutschland / Bremen
+                - generic: 
+            - listitem [ref=f6e82]:
+              - link "Manager Corporate Taxes und Transfer Pricing (m/w/d) Finance / Deutschland / Minden / Hybrid " [ref=f6e83] [cursor=pointer]:
+                - /url: /de/karriere/job/R100609
+                - generic [ref=f6e84]: Manager Corporate Taxes und Transfer Pricing (m/w/d)
+                - generic [ref=f6e85]: Finance / Deutschland / Minden / Hybrid
+                - generic: 
+            - listitem [ref=f6e86]:
+              - link "Mitarbeiter im technischen Kundendienst (m/w/d) für den Raum Leverkusen - auch Quereinsteiger willkommen! Customer Service & Contact Center Operations / Deutschland / Leverkusen " [ref=f6e87] [cursor=pointer]:
+                - /url: /de/karriere/job/R100665
+                - generic [ref=f6e88]: Mitarbeiter im technischen Kundendienst (m/w/d) für den Raum Leverkusen - auch Quereinsteiger willkommen!
+                - generic [ref=f6e89]: Customer Service & Contact Center Operations / Deutschland / Leverkusen
+                - generic: 
+            - listitem [ref=f6e90]:
+              - link "Servicetechniker/Mitarbeiter im technischen Kundendienst (m/w/d) für den Raum Hamm - auch Quereinsteiger willkommen! Customer Service & Contact Center Operations / Deutschland / Hamm " [ref=f6e91] [cursor=pointer]:
+                - /url: /de/karriere/job/R100728
+                - generic [ref=f6e92]: Servicetechniker/Mitarbeiter im technischen Kundendienst (m/w/d) für den Raum Hamm - auch Quereinsteiger willkommen!
+                - generic [ref=f6e93]: Customer Service & Contact Center Operations / Deutschland / Hamm
+                - generic: 
+            - listitem [ref=f6e94]:
+              - link "Servicetechniker/Mitarbeiter im technischen Kundendienst (m/w/d) für den Raum Mainz - auch Quereinsteiger willkommen! Customer Service & Contact Center Operations / Deutschland / Mainz " [ref=f6e95] [cursor=pointer]:
+                - /url: /de/karriere/job/R100729
+                - generic [ref=f6e96]: Servicetechniker/Mitarbeiter im technischen Kundendienst (m/w/d) für den Raum Mainz - auch Quereinsteiger willkommen!
+                - generic [ref=f6e97]: Customer Service & Contact Center Operations / Deutschland / Mainz
+                - generic: 
+            - listitem [ref=f6e98]:
+              - link "Senior Expert Treasury Processes & Digitalization (m/w/d) Finance / Deutschland / Minden / Hybrid " [ref=f6e99] [cursor=pointer]:
+                - /url: /de/karriere/job/R100669
+                - generic [ref=f6e100]: Senior Expert Treasury Processes & Digitalization (m/w/d)
+                - generic [ref=f6e101]: Finance / Deutschland / Minden / Hybrid
+                - generic: 
+            - listitem [ref=f6e102]:
+              - link "Servicetechniker / Mitarbeiter im technischen Kundendienst (m/w/d) für den Raum Offenburg/Freiburg- auch Quereinsteiger willkommen! Customer Service & Contact Center Operations / Deutschland / Offenburg " [ref=f6e103] [cursor=pointer]:
+                - /url: /de/karriere/job/R100731
+                - generic [ref=f6e104]: Servicetechniker / Mitarbeiter im technischen Kundendienst (m/w/d) für den Raum Offenburg/Freiburg- auch Quereinsteiger willkommen!
+                - generic [ref=f6e105]: Customer Service & Contact Center Operations / Deutschland / Offenburg
+                - generic: 
+            - listitem [ref=f6e106]:
+              - link "Category & Shopper Insights Manager (m/w/d) Sales, Marketing & Product Management / Deutschland / Bremen " [ref=f6e107] [cursor=pointer]:
+                - /url: /de/karriere/job/R100730
+                - generic [ref=f6e108]: Category & Shopper Insights Manager (m/w/d)
+                - generic [ref=f6e109]: Sales, Marketing & Product Management / Deutschland / Bremen
+                - generic: 
+            - listitem [ref=f6e110]:
+              - link "Head of Compliance (m/w/d) Legal, Compliance & Audit / Deutschland / Minden " [ref=f6e111] [cursor=pointer]:
+                - /url: /de/karriere/job/R100618
+                - generic [ref=f6e112]: Head of Compliance (m/w/d)
+                - generic [ref=f6e113]: Legal, Compliance & Audit / Deutschland / Minden
+                - generic: 
+            - listitem [ref=f6e114]:
+              - link "eCommerce Data Analyst (m/w/d) Sales, Marketing & Product Management / Deutschland / Bremen " [ref=f6e115] [cursor=pointer]:
+                - /url: /de/karriere/job/R100708
+                - generic [ref=f6e116]: eCommerce Data Analyst (m/w/d)
+                - generic [ref=f6e117]: Sales, Marketing & Product Management / Deutschland / Bremen
+                - generic: 
+            - listitem [ref=f6e118]:
+              - link "eCommerce Platform Manager (m/w/d) Sales, Marketing & Product Management / Deutschland / Bremen " [ref=f6e119] [cursor=pointer]:
+                - /url: /de/karriere/job/R100710
+                - generic [ref=f6e120]: eCommerce Platform Manager (m/w/d)
+                - generic [ref=f6e121]: Sales, Marketing & Product Management / Deutschland / Bremen
+                - generic: 
+            - listitem [ref=f6e122]:
+              - link "(Senior) eCommerce Business Development Manager (m/w/d) Sales, Marketing & Product Management / Deutschland / Bremen " [ref=f6e123] [cursor=pointer]:
+                - /url: /de/karriere/job/R100706
+                - generic [ref=f6e124]: (Senior) eCommerce Business Development Manager (m/w/d)
+                - generic [ref=f6e125]: Sales, Marketing & Product Management / Deutschland / Bremen
+                - generic: 
+            - listitem [ref=f6e126]:
+              - link "Teamlead Performance Marketing (m/w/d) Sales, Marketing & Product Management / Deutschland / Bremen " [ref=f6e127] [cursor=pointer]:
+                - /url: /de/karriere/job/R100721
+                - generic [ref=f6e128]: Teamlead Performance Marketing (m/w/d)
+                - generic [ref=f6e129]: Sales, Marketing & Product Management / Deutschland / Bremen
+                - generic: 
+            - listitem [ref=f6e130]:
+              - link "Senior Digital CRM Manager (m/w/d) - Newsletter & CRM Sales, Marketing & Product Management / Deutschland / Bremen " [ref=f6e131] [cursor=pointer]:
+                - /url: /de/karriere/job/R100716
+                - generic [ref=f6e132]: Senior Digital CRM Manager (m/w/d) - Newsletter & CRM
+                - generic [ref=f6e133]: Sales, Marketing & Product Management / Deutschland / Bremen
+                - generic: 
+          - button "Mehr anzeigen" [ref=f6e136] [cursor=pointer]
+      - generic [ref=f6e140]:
+        - heading "Keine Passende Stelle Dabei?" [level=2] [ref=f6e143]
+        - paragraph [ref=f6e146]: Du findest aktuell keine passende Stelle bei uns, bist aber dennoch interessiert daran, Teil der Melitta Unternehmensgruppe zu werden? In dem Dropdown findest du alle Länder, die aktuell Inititiativbewerbungen annehmen. Wähle zunächst das Land aus, in dem du dich bewerben möchten - du gelangst anschließend direkt zum Bewerbungsformular und kannst uns dort alle wichtigen Informationen mitteilen. Danke für dein Interesse, wir freuen uns auf deine Bewerbung!
+        - group [ref=f6e149]:
+          - generic [ref=f6e150]: Initiativbewerbung
+          - listbox "Initiativbewerbung" [ref=f6e151] [cursor=pointer]:
+            - text: 
+            - generic [ref=f6e152]:
+              - combobox "Initiativbewerbung":
+                - option "Land wählen" [selected]
+                - option "Deutschland"
+                - option "Belgien/Niederlande"
+                - option "Australien"
+              - option "Land wählen" [selected] [ref=f6e154]
+      - separator [ref=f6e157]
+    - contentinfo [ref=f6e158]:
+      - generic [ref=f6e165]:
+        - generic [ref=f6e167]:
+          - heading "GeMeinsam Wirken" [level=4] [ref=f6e170]
+          - generic [ref=f6e172]:
+            - paragraph [ref=f6e173]: Wir haben uns viel vorgenommen. Wollen wir uns gemeinsam auf den Weg in die Zukunft machen?
+            - paragraph [ref=f6e174]: Let’s create impact.
+          - link "Karriere" [ref=f6e176] [cursor=pointer]:
+            - /url: /de/karriere
+        - generic [ref=f6e179]:
+          - heading "Zusammen VERNETZt" [level=4] [ref=f6e182]
+          - generic [ref=f6e184]:
+            - paragraph [ref=f6e185]: Wir freuen uns, wenn wir uns verlinken, austauschen und zusammen wirken. Denn gemeinsam erreichen wir mehr.
+            - paragraph [ref=f6e186]
+          - generic [ref=f6e196]:
+            - link [ref=f6e198] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCaLd01eqDfw0B57Ur0HQuWA
+              - generic [aria-hidden] [ref=f6e199]: 
+            - link [ref=f6e201] [cursor=pointer]:
+              - /url: https://www.instagram.com/melittagroup/
+              - generic [aria-hidden] [ref=f6e202]: 
+            - link [ref=f6e204] [cursor=pointer]:
+              - /url: https://facebook.com/melittagroup
+              - generic [aria-hidden] [ref=f6e205]: 
+            - link [ref=f6e207] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/melittagroup/
+              - generic [aria-hidden] [ref=f6e208]: 
+        - generic [ref=f6e210]:
+          - heading "Im Dialog" [level=4] [ref=f6e213]
+          - paragraph [ref=f6e216]: Wir freuen uns über Fragen und Anregungen. Für den Erstkontakt haben wir unser Kontaktformular freigeschaltet.
+          - link "Kontakt" [ref=f6e218] [cursor=pointer]:
+            - /url: /de/kontakt
+        - generic [ref=f6e221]:
+          - separator [ref=f6e224]
+          - generic [ref=f6e225]:
+            - navigation [ref=f6e227]:
+              - list [ref=f6e228]:
+                - listitem [ref=f6e229]:
+                  - link "Impressum" [ref=f6e230] [cursor=pointer]:
+                    - /url: /de/impressum
+                - listitem [ref=f6e231]:
+                  - link "Rechtliche Hinweise" [ref=f6e232] [cursor=pointer]:
+                    - /url: /de/rechtliche-hinweise
+                - listitem [ref=f6e233]:
+                  - link "Datenschutzerklärung" [ref=f6e234] [cursor=pointer]:
+                    - /url: /de/datenschutzerklaerung
+                - listitem [ref=f6e235]:
+                  - link "Hinweisgebersystem" [ref=f6e236] [cursor=pointer]:
+                    - /url: /de/hinweisgebersystem
+                - listitem [ref=f6e237]:
+                  - link "Datenschutzerklärung Recruiting" [ref=f6e238] [cursor=pointer]:
+                    - /url: /de/datenschutzerklaerung-recruiting
+                - listitem [ref=f6e239]:
+                  - link "Interne Bewerbung" [ref=f6e240] [cursor=pointer]:
+                    - /url: https://wd3.myworkday.com/melittagroup/d/task/1422$713.htmld
+                - listitem [ref=f6e241]:
+                  - link "Barrierefreiheitserklärung" [ref=f6e242] [cursor=pointer]:
+                    - /url: /de/Barrierefreiheitserklaerung
+                - listitem [ref=f6e243]:
+                  - link "Cookie-Liste" [ref=f6e244] [cursor=pointer]:
+                    - /url: /de/Cookie-Liste
+            - paragraph [ref=f6e247]: © Melitta Group 2024

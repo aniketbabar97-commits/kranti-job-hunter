@@ -1,0 +1,130 @@
+- generic [active] [ref=f44e1]:
+  - generic [ref=f44e4]:
+    - img "Konecranes Logo" [ref=f44e6]
+    - generic [ref=f44e7]:
+      - paragraph [ref=f44e8]: AI Engineer, SAP Commerce
+      - paragraph [ref=f44e9]:
+        - generic "Location" [ref=f44e10]
+        - text: Flexible, Poland
+  - generic [ref=f44e16]:
+    - generic:
+      - generic:
+        - generic [ref=f44e20]:
+          - banner:
+            - heading "AI Engineer, SAP Commerce" [level=1] [ref=f44e21]
+          - main [ref=f44e22]:
+            - generic [ref=f44e23]:
+              - generic [ref=f44e24]:
+                - generic [ref=f44e26]:
+                  - heading "Easy Apply" [level=3] [ref=f44e28]
+                  - paragraph [ref=f44e30]:
+                    - generic: Choose an option to autocomplete your application. You can still fill your profile manually.
+                  - generic [ref=f44e31]:
+                    - generic [ref=f44e35]:
+                      - generic [ref=f44e37]:
+                        - generic [ref=f44e38]:
+                          - generic [ref=f44e39]: Choose a file
+                          - generic [ref=f44e40]: or drop it here
+                        - button "Choose a file or drop it here" [ref=f44e41] [cursor=pointer]
+                        - generic [ref=f44e42]: 10MB size limit
+                      - generic:
+                        - paragraph
+                    - generic [ref=f44e43]:
+                      - separator [ref=f44e45]
+                      - paragraph [ref=f44e47]:
+                        - generic: or
+                      - separator [ref=f44e49]
+                    - generic [ref=f44e52]:
+                      - iframe [ref=f44e254]:
+                        - main [ref=f47e2]:
+                          - button "Apply With LinkedIn" [ref=f47e3] [cursor=pointer]
+                      - button "Apply With Indeed" [ref=f44e57] [cursor=pointer]
+                - generic [ref=f44e59]:
+                  - heading "Personal information" [level=3] [ref=f44e61]
+                  - paragraph [ref=f44e63]:
+                    - generic: Fields marked with * are required.
+                  - generic [ref=f44e64]:
+                    - generic [ref=f44e69]:
+                      - generic: First name*
+                      - textbox "First name" [ref=f44e77]:
+                        - /placeholder: ""
+                      - generic [ref=f44e78]:
+                        - paragraph
+                    - generic [ref=f44e83]:
+                      - generic: Last name*
+                      - textbox "Last name" [ref=f44e91]:
+                        - /placeholder: ""
+                      - generic [ref=f44e92]:
+                        - paragraph
+                  - generic [ref=f44e93]:
+                    - generic [ref=f44e98]:
+                      - generic: Email*
+                      - textbox "Email" [ref=f44e106]:
+                        - /placeholder: ""
+                      - generic [ref=f44e107]:
+                        - paragraph
+                    - generic [ref=f44e112]:
+                      - generic: Confirm your email*
+                      - textbox "Confirm your email" [ref=f44e120]:
+                        - /placeholder: ""
+                      - generic [ref=f44e121]:
+                        - paragraph
+                  - generic [ref=f44e122]:
+                    - generic [ref=f44e129]:
+                      - generic:
+                        - status [ref=f44e130]
+                        - generic [ref=f44e132]:
+                          - generic [ref=f44e137]:
+                            - generic: City*
+                            - combobox "City" [ref=f44e145]
+                          - status [ref=f44e152]
+                      - generic [ref=f44e153]:
+                        - paragraph
+                    - generic [ref=f44e160]:
+                      - generic: Phone number*
+                      - group "Phone number" [ref=f44e166]:
+                        - generic [ref=f44e174]:
+                          - combobox "Country code" [ref=f44e176] [cursor=pointer]:
+                            - generic [ref=f44e179]:
+                              - img "Poland" [ref=f44e181]
+                              - paragraph [ref=f44e183]:
+                                - generic: "+48"
+                          - status [ref=f44e187]
+                        - textbox "Phone number" [ref=f44e197]:
+                          - /placeholder: ""
+                      - generic [ref=f44e199]:
+                        - paragraph
+                - generic [ref=f44e201]:
+                  - heading "Resume" [level=3] [ref=f44e203]
+                  - generic [ref=f44e206]:
+                    - generic [ref=f44e207]:
+                      - generic [ref=f44e208]:
+                        - generic [ref=f44e209]:
+                          - generic [ref=f44e210]: Choose a file
+                          - generic [ref=f44e211]: or drop it here
+                        - button "Choose a file or drop it here" [ref=f44e212] [cursor=pointer]
+                        - generic [ref=f44e213]: 10MB size limit
+                      - list
+                    - generic:
+                      - paragraph
+                - generic [ref=f44e215]:
+                  - heading "Message to the Hiring Team" [level=3] [ref=f44e217]
+                  - generic [ref=f44e222]:
+                    - generic: Let the company know about your interest working there
+                    - textbox "Let the company know about your interest working there" [ref=f44e229]:
+                      - /placeholder: ""
+                    - generic [ref=f44e230]:
+                      - paragraph
+              - button "Next" [ref=f44e237] [cursor=pointer]
+              - link "Privacy Notice, opens in new tab" [ref=f44e242] [cursor=pointer]:
+                - /url: https://www.konecranes.com/data-protection-employee-candidate
+                - text: Privacy Notice
+          - generic [ref=f44e245]:
+            - generic [ref=f44e247]:
+              - paragraph [ref=f44e248]: powered by
+              - img "SmartRecruiters - Logo" [ref=f44e249]
+            - button "Cookie Settings" [ref=f44e251] [cursor=pointer]
+        - generic:
+          - generic:
+            - status
+            - alert

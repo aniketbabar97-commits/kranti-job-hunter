@@ -1,0 +1,116 @@
+- generic [active] [ref=f25e1]:
+  - generic:
+    - alert
+    - alert
+  - generic [ref=f25e4]:
+    - banner [ref=f25e5]:
+      - generic:
+        - link "Skip to main content":
+          - /url: "#pageTitle_"
+      - text: 
+      - navigation "Header" [ref=f25e6]:
+        - generic [ref=f25e12]:
+          - generic:
+            - list:
+              - listitem
+        - img "C & A" [ref=f25e21]
+        - list [ref=f25e30]:
+          - listitem [ref=f25e31]:
+            - link "ABOUT C&A" [ref=f25e32] [cursor=pointer]:
+              - /url: https://www.c-and-a.com/uk/en/corporate/company/about-ca/
+          - listitem [ref=f25e33]:
+            - link "SUSTAINABILITY" [ref=f25e34] [cursor=pointer]:
+              - /url: https://www.c-and-a.com/uk/en/corporate/company/sustainability/
+          - listitem [ref=f25e35]:
+            - link "NEWSROOM" [ref=f25e36] [cursor=pointer]:
+              - /url: https://www.c-and-a.com/uk/en/corporate/company/newsroom/
+          - listitem [ref=f25e37]:
+            - link "CAREERS" [ref=f25e38] [cursor=pointer]:
+              - /url: https://www.c-and-a.com/uk/en/corporate/company/careers/start/
+          - listitem [ref=f25e39]:
+            - link "CONTACT" [ref=f25e40] [cursor=pointer]:
+              - /url: https://www.c-and-a.com/uk/en/corporate/company/contact/
+    - main [ref=f25e42]:
+      - generic [ref=f25e43]:
+        - region "Skip to Main Content"
+        - generic [ref=f25e60]:
+          - list [ref=f25e61]:
+            - listitem [ref=f25e62]:
+              - link "Sign Out" [ref=f25e63] [cursor=pointer]:
+                - /url: javascript:logoutUrl('/portalcareer?company=CAProduction&site=&lang=en_US&login_ns=logout&loginFlowRequired=true&_s.crb=6NaENwXvrdHnmSI8%252brd%252bVpechPTqQaraxBm%252fqfmmrZY%253d&showLogOutMsg=true&brandUrl=','https://jobs.canda.com/services/security/logoutp?callback=callback&locale=en_US');
+            - listitem [ref=f25e64]:
+              - button "Options" [ref=f25e66] [cursor=pointer]:
+                - text: Options
+                - button ""
+            - listitem [ref=f25e67]:
+              - combobox "Language" [ref=f25e68] [cursor=pointer]:
+                - text: English US ‎(English US)‎
+                - button ""
+          - heading "Candidate Profile" [level=1] [ref=f25e70]
+          - note [ref=f25e72]:
+            - paragraph [ref=f25e73]: Hi! We are happy that you are considering joining C&A. On this page you have the opportunity to upload your application documents, tell more about yourself and apply for your dream job. We look forward to getting to know you! The C&A Talent Acquisition Team
+            - blockquote [ref=f25e74]:
+              - blockquote [ref=f25e75]:
+                - blockquote [ref=f25e76]:
+                  - blockquote [ref=f25e77]:
+                    - blockquote [ref=f25e78]:
+                      - blockquote [ref=f25e79]:
+                        - blockquote [ref=f25e80]:
+                          - blockquote [ref=f25e81]:
+                            - blockquote [ref=f25e82]:
+                              - blockquote [ref=f25e83]:
+                                - blockquote [ref=f25e84]:
+                                  - blockquote [ref=f25e85]:
+                                    - blockquote [ref=f25e86]:
+                                      - blockquote [ref=f25e87]:
+                                        - blockquote [ref=f25e88]:
+                                          - blockquote [ref=f25e89]:
+                                            - blockquote [ref=f25e90]:
+                                              - blockquote [ref=f25e91]:
+                                                - blockquote [ref=f25e92]:
+                                                  - blockquote [ref=f25e93]
+          - generic [ref=f25e94]:
+            - button "Expand all sections" [ref=f25e95] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f25e96]: +
+              - text: Expand all sections
+            - button "Collapse all sections" [ref=f25e97] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f25e98]: −
+              - text: Collapse all sections
+          - alert
+          - status [ref=f25e100]
+          - generic [ref=f25e101]:
+            - heading "My Documents" [level=2]:
+              - button "My Documents" [ref=f25e102] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f25e103]: 
+                - text: My Documents  
+          - generic [ref=f25e105]:
+            - heading "Profile Information" [level=2]:
+              - button "Profile Information" [ref=f25e106] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f25e107]: 
+                - text: Profile Information  
+          - generic [ref=f25e109]:
+            - heading "Search Options and Privacy" [level=2]:
+              - button "Search Options and Privacy" [ref=f25e110] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f25e111]: 
+                - text: Search Options and Privacy  
+          - generic [ref=f25e113]:
+            - heading "Jobs Applied (1)" [level=2]:
+              - button "Jobs Applied (1)" [ref=f25e114] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f25e115]: 
+                - text: Jobs Applied (1)  
+            - text: 
+          - generic [ref=f25e117]:
+            - heading "Saved Applications" [level=2]:
+              - button "Saved Applications" [ref=f25e118] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f25e119]: 
+                - text: Saved Applications  
+          - note
+          - button "Save" [ref=f25e122] [cursor=pointer]
+    - contentinfo [ref=f25e45]:
+      - list [ref=f25e49]:
+        - listitem [ref=f25e50]:
+          - link "Imprint" [ref=f25e51] [cursor=pointer]:
+            - /url: https://www.c-and-a.com/uk/en/corporate/imprint/
+        - listitem [ref=f25e52]:
+          - link "Data Protection" [ref=f25e53] [cursor=pointer]:
+            - /url: https://www.c-and-a.com/uk/en/corporate/data-protection/

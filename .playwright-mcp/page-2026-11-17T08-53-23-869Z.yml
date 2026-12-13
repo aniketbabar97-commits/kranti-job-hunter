@@ -1,0 +1,281 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - dialog "Datenschutz" [ref=e5]:
+        - generic [ref=e7]:
+          - generic [ref=e10]:
+            - text: Wir verwenden Cookies, um Inhalte und Anzeigen zu personalisieren, den Traffic zu analysieren sowie um unsere Dienstleistungen zu verbessern. Darüber hinaus verwenden wir notwendige Cookies, um Arbeitgeber darüber zu informieren, wie viele Klicks ihre Stellenanzeigen erhalten haben. Sie erkennen an, dass Ihre Nutzung von Indeed unseren
+            - link "Richtlinien zur Verwendung von Cookies" [ref=e11] [cursor=pointer]:
+              - /url: https://hrtechprivacy.com/de/brands/about-indeed
+            - text: unterliegt und empfehlen Ihnen, diese zu lesen.
+          - generic [ref=e13]:
+            - button "Cookie-Einstellungen, Öffnet das Einstellungscenter-Dialogfeld" [ref=e14] [cursor=pointer]: Cookie-Einstellungen
+            - button "Alle ablehnen" [ref=e15] [cursor=pointer]
+            - button "Alle Cookies akzeptieren" [ref=e16] [cursor=pointer]
+      - navigation "Primär" [ref=e17]:
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - generic [ref=e21]:
+              - link "Indeed-Startseite" [ref=e22] [cursor=pointer]:
+                - /url: /?from=gnav-viewjob
+              - list [ref=e26]:
+                - listitem [ref=e27]:
+                  - link "Startseite" [ref=e29] [cursor=pointer]:
+                    - /url: https://de.indeed.com/
+                - listitem [ref=e30]:
+                  - link "Unternehmensbewertungen" [ref=e32] [cursor=pointer]:
+                    - /url: https://de.indeed.com/companies
+                - listitem [ref=e33]:
+                  - link "Gehälter finden" [ref=e35] [cursor=pointer]:
+                    - /url: https://de.indeed.com/career/salaries
+            - generic [ref=e36]:
+              - list [ref=e37]:
+                - listitem [ref=e38]:
+                  - link "Anmelden" [ref=e41] [cursor=pointer]:
+                    - /url: https://secure.indeed.com/auth?hl=de_DE&co=DE&continue=https%3A%2F%2Fde.indeed.com%2Fviewjob%3Fjk%3D49dadeba6d34cea5&tmpl=desktop&from=gnav-util-viewjob&jsContinue=https%3A%2F%2Fde.indeed.com%2Fonboarding%3Fhl%3Dde_DE%26co%3DDE%26from%3Dgnav-viewjob&empContinue=https%3A%2F%2Faccount.indeed.com%2Fmyaccess
+                - listitem [ref=e42]:
+                  - link "Deutschland (Deutsch)" [ref=e46] [cursor=pointer]:
+                    - /url: https://de.indeed.com/countries
+                    - generic [aria-hidden] [ref=e47]: 🇩🇪
+                    - text: Land und Sprache
+              - link "Arbeitgeber/Jobschaltung" [ref=e52] [cursor=pointer]:
+                - /url: https://de.indeed.com/hire?co=DE&hl=de
+          - generic [ref=e53]: Beginn des Hauptinhalts
+    - generic [ref=e55]:
+      - generic [ref=e59]:
+        - textbox "Was" [ref=e63]:
+          - /placeholder: Jobtitel, Keywords oder Unternehmen
+        - textbox "Wo" [ref=e68]:
+          - /placeholder: Ort, Bundesland, PLZ oder „Homeoffice“
+        - button "Suchen" [ref=e70] [cursor=pointer]
+      - generic [ref=e77]:
+        - alert [ref=e78]:
+          - 'generic "Diese Stellenanzeige ist auf Indeed abgelaufen Mögliche Gründe: Der Arbeitgeber akzeptiert keine Bewerbungen, ist nicht aktiv auf der Suche nach neuen Mitarbeitern oder prüft derzeit die eingegangen Bewerbungen" [ref=e81]':
+            - heading "Diese Stellenanzeige ist auf Indeed abgelaufen" [level=3] [ref=e82]
+            - generic [ref=e83]: "Mögliche Gründe: Der Arbeitgeber akzeptiert keine Bewerbungen, ist nicht aktiv auf der Suche nach neuen Mitarbeitern oder prüft derzeit die eingegangen Bewerbungen"
+        - heading "Frontend Software Engineer / Lounge by Zalando (all genders)" [level=5] [ref=e85]
+        - generic [ref=e87]:
+          - generic [ref=e88]:
+            - link "Zalando (Wird in einem neuen Tab geöffnet)" [ref=e89] [cursor=pointer]:
+              - /url: https://de.indeed.com/cmp/Zalando?campaignid=mobvjcmp&from=mobviewjob&tk=1k7kbbtv9hmv4801&fromjk=49dadeba6d34cea5
+              - text: Zalando
+            - generic [ref=e93]:
+              - generic [ref=e94]: ·
+              - generic "3.1 von 5 Sternen" [ref=e97]: "3.1"
+          - generic [ref=e101]: Berlin
+        - generic [ref=e102]: Vollzeit
+        - generic [ref=e105]:
+          - button "Job speichern" [ref=e107] [cursor=pointer]
+          - button "Job teilen" [ref=e110] [cursor=pointer]
+      - tablist [ref=e113]:
+        - generic: Job details navigation
+        - tab "Job" [selected] [ref=e114] [cursor=pointer]:
+          - generic [ref=e115]:
+            - generic [aria-hidden] [ref=e116]: Job
+            - generic [ref=e117]: Job
+        - generic: 1 of 2
+        - tab "Company" [ref=e118] [cursor=pointer]:
+          - generic [ref=e119]:
+            - generic [aria-hidden] [ref=e120]: Company
+            - generic [ref=e121]: Company
+        - generic: 2 of 2
+      - generic [ref=e122]:
+        - generic [ref=e123]:
+          - heading "Stellenbeschreibung" [level=4] [ref=e124]
+          - generic [ref=e130]:
+            - generic [ref=e131]: Keine Gehaltsinformationen angegeben
+            - generic [ref=e133]: Umzugskostenzuschuss
+          - generic [ref=e135]: Vollzeit
+          - generic [ref=e143]: Berlin
+        - generic [ref=e153]:
+          - heading "Vollständige Stellenbeschreibung" [level=4] [ref=e154]
+          - generic [ref=e155]:
+            - generic [ref=e156]:
+              - generic [ref=e157]: Ort
+              - generic [ref=e158]: Germany - Berlin
+              - generic [ref=e159]: Vertrag
+              - generic [ref=e160]: Full time
+              - generic [ref=e161]: Job-Kategorie
+              - generic [ref=e162]: Software Engineering - Frontend
+            - generic [ref=e163]:
+              - generic [ref=e164]:
+                - paragraph [ref=e165]: THE ROLE & THE TEAM
+                - paragraph [ref=e166]: You will join Lounge Sourcing Platform as a Frontend Software Engineer, working alongside a collaborative, creative team passionate about solving what matters for the business, modern software architectures, rich user experience, design excellence, and having fun along the way.
+                - paragraph [ref=e167]: The Lounge Sourcing Platform mission provides the digital backbone that enables buyers and operational teams to manage partner relationships, make optimal purchasing decisions, and execute purchase orders at scale with speed and high data integrity. By bringing operational workflows and commercial insights together, we enable Lounge to secure the right assortment at the right economics.
+                - paragraph [ref=e168]: You will join a team responsible for developing intuitive tooling and rich web applications to get the best assortments for our campaigns on the best terms. We build user-centric frontend applications alongside backend services to support our business users on their journey, striving to automate processes and deliver exceptional user experiences.
+                - paragraph [ref=e169]: INCLUSIVE BY DESIGN
+                - paragraph [ref=e170]: If you think you have what it takes, we encourage you to apply even if you don't meet every single requirement. You may just be the right candidate for this or other roles!
+                - paragraph [ref=e171]: At Zalando, our vision is to be the leading pan-European ecosystem for fashion and lifestyle e-commerce – one that thrives on diversity and is truly inclusive by design. We believe that diverse teams fuel innovation and creativity, and we actively seek out talent from all backgrounds.We actively seek to reduce bias in our hiring and employment processes, focusing on your qualifications, skills, and contributions. To support this, we kindly ask that you refrain from including personal details such as your photo, age, or marital status in your CV, ensuring a fair and equitable evaluation based solely on your abilities and potential.
+                - paragraph [ref=e172]: We are committed to providing an exceptional and accessible candidate experience for everyone. If you require any accommodations to support you throughout the hiring process, please let us know – we are here to assist you.
+                - paragraph [ref=e173]: "Discover more about our commitment to creating a diverse and inclusive workplace:"
+                - paragraph [ref=e174]: https://jobs.zalando.com/en/our-culture/diversity-and-inclusion
+                - paragraph [ref=e175]: WHAT WE’D LOVE YOU TO DO (AND LOVE DOING)
+                - list [ref=e176]:
+                  - listitem [ref=e177]: You’ll design and build scalable frontend web applications using primarily React that help our Lounge by Zalando department execute their work efficiently.
+                  - listitem [ref=e178]: You’ll collaborate closely with Product Managers, Product Designers, and Backend Engineers across Zalando to create seamless digital experiences and positive customer impact together.
+                  - listitem [ref=e179]: You’ll write code that is clean, performant and maintainable, leveraging AI-assisted programming tools to enhance productivity.
+                  - listitem [ref=e180]: You’ll champion technical quality, testing standards, and operational excellence across our frontend systems to ensure high reliability and seamless user experience.
+                - paragraph [ref=e181]: WE’D LOVE TO MEET YOU IF
+                - list [ref=e182]:
+                  - listitem [ref=e183]: You have at least 3 years of recent industry experience as a Frontend Software Engineer.
+                  - listitem [ref=e184]: You bring excellent web engineering skills with React as your primary stack, and strong problem-solving abilities.
+                  - listitem [ref=e185]: You have very good design awareness and a passion for creating polished, high-quality user experiences.
+                  - listitem [ref=e186]: You have experience working with AWS and cloud-native application deployment pipelines.
+                  - listitem [ref=e187]: You have a strong affinity for AI-assisted programming and exploring AI tools to boost your productivity.
+                  - listitem [ref=e188]: You are experienced with microservices architecture, distributed systems, and preferably event-driven architecture.
+                  - listitem [ref=e189]: You are an avid advocate of operational excellence and product engineering mindset.
+                  - listitem [ref=e190]: You demonstrate very good communication and collaboration skills across functions and teams.
+                - paragraph [ref=e191]: OUR OFFER
+                - paragraph [ref=e192]: Zalando provides a range of benefits, here’s an overview of what you can expect. Ask your Talent Acquisition Partner to learn more about what we offer.
+                - list [ref=e193]:
+                  - listitem [ref=e194]: 27 days of holiday a year to start for full-time employees (+1 day for every calendar year up to 30 days)
+                  - listitem [ref=e195]: 2 paid volunteering days a year
+                  - listitem [ref=e196]: Employee shares program
+                  - listitem [ref=e197]: 40% off fashion and beauty products sold and shipped by Zalando, 30% off Lounge by Zalando, discounts from external partners
+                  - listitem [ref=e198]: Relocation assistance available (subject to prior agreement)
+                  - listitem [ref=e199]: Family services, including counseling and support
+                  - listitem [ref=e200]: Health and wellbeing options (including Wellhub, formerly Gympass)
+                  - listitem [ref=e201]: Mental health support and coaching available
+                  - listitem [ref=e202]: Drive your development through our training platform and biannual peer-to-peer review
+                - paragraph [ref=e203]: ABOUT LOUNGE BY ZALANDO
+                - paragraph [ref=e204]: "Lounge by Zalando is an online shopping club for fashion and lifestyle products in 20+ European countries. We offer our members daily, time-limited sale campaigns with discounts of up to 75% off the recommended retail price. However, Zalando Lounge is so much more than discounts. Our strength lies in our focus on fashion: from sought-after labels to niche brands, from famous international names to trendy luxury brands, we make sure to meet the fashion taste of all our customers, who are always on the hunt for the best products at the best prices. Working with our brand partners, we're pioneering innovative supply-chain and production processes and offer them an impactful and smart solution, creating a new way to shop for fashion - and a new way to sell it."
+                - paragraph [ref=e205]: https://www.zalando-lounge.de
+              - generic [ref=e206]:
+                - paragraph [ref=e207]: Nach der Prüfung werden unsere Recruiter*innen über eine offizielle Zalando E-Mail-Adresse (@zalando.de) Kontakt aufnehmen.
+                - paragraph [ref=e208]: In einigen Fällen arbeiten wir auch mit einer Auswahl von Headhunter*innen und Agenturen zusammen, um bestimmte Positionen zu besetzen. Bitte beachte, dass weder Zalando noch unsere Rekrutierungspartner*innen irgendeine Art von Bezahlung verlangen, um sich für eine Stelle zu bewerben oder an einem Vorstellungsgespräch teilzunehmen.
+            - paragraph
+            - generic [ref=e211]:
+              - heading "Über Zalando" [level=2] [ref=e212]
+              - paragraph [ref=e213]: Es ist die perfekte Zeit, sich Zalando auf unserer Reise anzuschließen, das führende E-Commerce-Ökosystem für den europäischen Mode- und Lifestyle-Markt aufzubauen. Hilf uns, rund 50 Millionen aktiven Kund*innen in 25 Märkten ein inspirierendes und qualitätsorientiertes Einkaufserlebnis für Mode- und Lifestyle-Produkte zahlreicher Marken aus einer Hand zu bieten. Oder sei Teil unserer Zalando Logistik-, Software- und Service-Infrastruktur, um Marken und Einzelhändler bei ihren E-Commerce-Transaktionen in ganz Europa zu unterstützen – sowohl auf als auch außerhalb der Zalando Plattform. Komm zu uns, um mit diesem Ökosystem einen positiven Wandel in der Mode- und Lifestylebranche zu bewirken.
+      - generic [ref=e216]:
+        - generic [ref=e218]:
+          - button [ref=e219] [cursor=pointer]:
+            - heading "Fügen Sie Gehaltsangaben hinzu" [level=3] [ref=e220]
+          - generic [ref=e225]:
+            - link [ref=e227] [cursor=pointer]:
+              - /url: /cmp/Zalando/salaries
+              - text: Gehaltslink für Zalando
+            - link [ref=e229] [cursor=pointer]:
+              - /url: /cmp/Zalando/salaries?location=DE%2FBE%2FBerlin
+              - text: Salaries for Zalando, Berlin, BE
+            - link [ref=e231] [cursor=pointer]:
+              - /url: /cmp/Zalando/salaries/Front+End+Developer
+              - text: Salaries for Front End Developer at Zalando
+            - link [ref=e233] [cursor=pointer]:
+              - /url: /cmp/Zalando/salaries/Front+End+Developer/Berlin%2C+BE
+              - text: Salaries for Front End Developer at Zalando, Berlin, BE
+            - link [ref=e235] [cursor=pointer]:
+              - /url: /career/front-end-developer/salaries
+              - text: Gehaltslink für Front End Developer
+            - link [ref=e237] [cursor=pointer]:
+              - /url: /career/front-end-developer/salaries/Berlin--BE
+              - text: Salaries for Front End Developer, Berlin, BE
+        - generic [ref=e239]:
+          - button [ref=e240] [cursor=pointer]:
+            - heading "Ähnliche Jobkategorien" [level=3] [ref=e241]
+          - generic [ref=e246]:
+            - link [ref=e248] [cursor=pointer]:
+              - /url: /karrierechancen/hohes-gehalt-therapie-und-rehabilitation-berlin,-be
+              - text: Gut Bezahlte Jobs Im Therapie Und Rehabilitation In Berlin, BE jobs
+            - link [ref=e250] [cursor=pointer]:
+              - /url: /karrierechancen/hohes-gehalt-maschinenbau-berlin,-be
+              - text: Gut Bezahlte Jobs Im Maschinenbau In Berlin, BE jobs
+        - generic [ref=e252]:
+          - button [ref=e253] [cursor=pointer]:
+            - heading "Karriere-Guide-Artikel" [level=3] [ref=e254]
+          - generic [ref=e259]:
+            - link [ref=e261] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/berufe-mit-musik?from=viewjob
+              - text: 5 interessante Berufe mit Musik
+            - link [ref=e263] [cursor=pointer]:
+              - /url: /career-advice/karriereplanung/arbeitszeiten-grundschullehrer?from=viewjob
+              - text: "Arbeitszeiten: Grundschullehrer (m/w/d)"
+            - link [ref=e265] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/bwl-berufe-mit-zukunft?from=viewjob
+              - text: "BWL-Berufe mit Zukunft: Aussichten und Jobs"
+            - link [ref=e267] [cursor=pointer]:
+              - /url: /career-advice/gehalt/head-of-communications-gehalt?from=viewjob
+              - text: "Gehalt als Head of Communications (m/w/d): Einflussfaktoren"
+            - link [ref=e269] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/paedagogische-berufe-ohne-studium?from=viewjob
+              - text: Pädagogische Berufe ohne Studium in der Übersicht
+            - link [ref=e271] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/sonderpaedagogik-berufsmoeglichkeiten?from=viewjob
+              - text: "Sonderpädagogik Berufsmöglichkeiten: Joboptionen"
+            - link [ref=e273] [cursor=pointer]:
+              - /url: /career-advice/vorstellungsgespraech/vorstellungsgespraech-einkaeufer?from=viewjob
+              - text: "Vorstellungsgespräch als Einkäufer (m/w/d): Fragen und Antworten"
+            - link [ref=e275] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/was-gibt-es-fuer-berufe-mit-kindern?from=viewjob
+              - text: Was gibt es für Berufe mit Kindern?
+            - link [ref=e277] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/was-ist-referendariat-im-lehramt?from=viewjob
+              - text: Was ist das Referendariat im Lehramt?
+            - link [ref=e279] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/was-macht-erzieher-grundschule?from=viewjob
+              - text: Was macht ein Erzieher (m/w/d) in der Grundschule?
+        - generic [ref=e281]:
+          - button [ref=e282] [cursor=pointer]:
+            - heading "Ähnliche Jobs in der Nähe" [level=3] [ref=e283]
+          - link [ref=e290] [cursor=pointer]:
+            - /url: /q-front-end-developer-l-berlin-jobs.html
+            - text: Front End Developer Jobs in Berlin
+      - button "Diesen Job melden" [ref=e295] [cursor=pointer]
+  - contentinfo [ref=e303]:
+    - generic [ref=e304]:
+      - list [ref=e305]:
+        - listitem [ref=e306]:
+          - link "Hiring Lab" [ref=e308] [cursor=pointer]:
+            - /url: https://www.hiringlab.org/de/
+        - listitem [ref=e309]:
+          - link "Karriere-Guide" [ref=e311] [cursor=pointer]:
+            - /url: https://de.indeed.com/karriere-guide
+        - listitem [ref=e312]:
+          - link "Jobs finden" [ref=e314] [cursor=pointer]:
+            - /url: https://de.indeed.com/browsejobs
+        - listitem [ref=e315]:
+          - link "Unternehmen suchen" [ref=e317] [cursor=pointer]:
+            - /url: https://de.indeed.com/companies/browse-companies
+        - listitem [ref=e318]:
+          - link "Gehalt" [ref=e320] [cursor=pointer]:
+            - /url: https://de.indeed.com/career/salaries
+        - listitem [ref=e321]:
+          - link "Indeed Events" [ref=e323] [cursor=pointer]:
+            - /url: https://www.indeedevents.com/de-de/
+        - listitem [ref=e324]:
+          - link "Karriere bei Indeed" [ref=e326] [cursor=pointer]:
+            - /url: https://de.indeed.com/cmp/Indeed/about
+        - listitem [ref=e327]:
+          - link "Länder" [ref=e329] [cursor=pointer]:
+            - /url: https://de.indeed.com/countries
+        - listitem [ref=e330]:
+          - link "Über uns" [ref=e332] [cursor=pointer]:
+            - /url: https://de.indeed.com/about
+        - listitem [ref=e333]:
+          - link "Hilfe" [ref=e335] [cursor=pointer]:
+            - /url: https://de.indeed.com/help/job-seekers?hl=de&co=de
+      - list [ref=e336]:
+        - listitem [ref=e337]: © 2026 Indeed
+        - listitem [ref=e338]:
+          - link "Impressum" [ref=e340] [cursor=pointer]:
+            - /url: https://de.indeed.com/about/our-company
+        - listitem [ref=e341]:
+          - link "Barrierefreiheit bei Indeed" [ref=e343] [cursor=pointer]:
+            - /url: https://de.indeed.com/esg/accessibility?hl=de
+        - listitem [ref=e344]:
+          - link "Datenschutzzentrum und Ad Choices" [ref=e346] [cursor=pointer]:
+            - /url: https://hrtechprivacy.com/de/brands/about-indeed#privacypolicy
+        - listitem [ref=e347]:
+          - link "Meldung gemäß dem Gesetz über digitale Dienste" [ref=e349] [cursor=pointer]:
+            - /url: https://dsa-reporting-and-appeals.indeed.com/
+        - listitem [ref=e350]:
+          - link "Seite zur Online-Sicherheit" [ref=e352] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal/online-safety-page
+        - listitem [ref=e353]:
+          - link "Cookies" [ref=e355] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal/cookies?hl=de&showOneTrustModal=true
+        - listitem [ref=e356]:
+          - link "Nutzungsbedingungen" [ref=e358] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal?hl=de
+      - list:
+        - listitem

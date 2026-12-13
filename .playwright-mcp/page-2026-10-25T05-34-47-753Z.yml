@@ -1,0 +1,118 @@
+- generic [ref=f20e1]:
+  - generic [ref=f20e2]:
+    - link "Zum Hauptinhalt springen" [ref=f20e3] [cursor=pointer]:
+      - /url: "#main-content"
+    - generic [ref=f20e4]:
+      - banner [ref=f20e6]:
+        - link "Lemundo" [ref=f20e9] [cursor=pointer]:
+          - /url: https://lemundo.jobs.personio.de
+          - img "Lemundo" [ref=f20e10]
+      - main [ref=f20e11]:
+        - link "Zurück zur Stelle" [ref=f20e15] [cursor=pointer]:
+          - /url: /job/714658?display=de
+        - generic [ref=f20e20]:
+          - generic [ref=f20e21]:
+            - heading "Zur Zeit nicht das Richtige dabei? Dann bewirb dich doch einfach initiativ!" [level=1] [ref=f20e22]
+            - generic [ref=f20e23]:
+              - generic [ref=f20e24]: Verschiedene Standorte
+              - generic [ref=f20e29]: Voll- oder Teilzeit
+              - generic [ref=f20e33]: Festanstellung
+          - generic [ref=f20e37]:
+            - heading "Wir freuen uns auf Dich!" [level=2] [ref=f20e38]
+            - generic [ref=f20e39]: Wir freuen uns über Dein Interesse an der Lemundo GmbH. Bitte fülle das folgende kurze Formular aus.
+            - group [ref=f20e42]:
+              - generic [ref=f20e43]:
+                - group "Name (erforderlich)" [ref=f20e44]:
+                  - generic [ref=f20e45]:
+                    - text: Name*
+                    - generic [ref=f20e46]: (erforderlich)
+                  - generic [ref=f20e47]:
+                    - generic [ref=f20e48]:
+                      - generic [ref=f20e49]: Vorname
+                      - textbox "Vorname" [ref=f20e50]: Kranti
+                    - generic [ref=f20e52]:
+                      - generic [ref=f20e53]: Nachname
+                      - textbox "Nachname" [ref=f20e54]: Chavan
+                - generic [ref=f20e57]:
+                  - generic [ref=f20e58]:
+                    - text: E-Mail*
+                    - generic [ref=f20e59]: (erforderlich)
+                  - textbox "E-Mail (erforderlich)" [ref=f20e61]:
+                    - /placeholder: yourmail@domain.com
+                    - text: krantichavan198@gmail.com
+                - generic [ref=f20e64]:
+                  - generic [ref=f20e65]:
+                    - text: Telefon*
+                    - generic [ref=f20e66]: (erforderlich)
+                  - textbox "Telefon (erforderlich)" [ref=f20e68]:
+                    - /placeholder: +49 176 123 4455
+                    - text: "+4915750174177"
+                - generic [ref=f20e71]:
+                  - generic [ref=f20e72]:
+                    - text: Verfügbar ab*
+                    - generic [ref=f20e73]: (erforderlich)
+                  - textbox "Verfügbar ab (erforderlich)" [ref=f20e75]:
+                    - /placeholder: Verfügbar ab
+                    - text: 16.12.2026
+                - generic [ref=f20e78]:
+                  - generic [ref=f20e79]:
+                    - text: Gewünschte Arbeitsstunden pro Woche*
+                    - generic [ref=f20e80]: (erforderlich)
+                  - textbox "Gewünschte Arbeitsstunden pro Woche (erforderlich)" [ref=f20e82]:
+                    - /placeholder: Gewünschte Arbeitsstunden pro Woche
+                    - text: "40"
+                - generic [ref=f20e85]:
+                  - generic [ref=f20e86]:
+                    - text: Gehaltsvorstellung (Vollzeit, brutto/Jahr)*
+                    - generic [ref=f20e87]: (erforderlich)
+                  - textbox "Gehaltsvorstellung (Vollzeit, brutto/Jahr) (erforderlich)" [ref=f20e89]:
+                    - /placeholder: Gehaltsvorstellung (Vollzeit, brutto/Jahr)
+                    - text: "60000"
+                - generic [ref=f20e92]:
+                  - generic [ref=f20e93]: Persönliches Vorstellungsvideo (max. 2 Minuten)
+                  - textbox "Persönliches Vorstellungsvideo (max. 2 Minuten)" [ref=f20e95]
+              - generic [ref=f20e97]:
+                - generic [ref=f20e98]:
+                  - heading "Dokumente" [level=3] [ref=f20e99]
+                  - generic [ref=f20e100]: Bitte lade uns Deinen Lebenslauf und gerne auch ein persönliches Vorstellungsvideo (ca. 1-2 Min.) hoch!
+                - group "Lebenslauf (erforderlich)" [ref=f20e101]:
+                  - generic [ref=f20e102]:
+                    - text: Lebenslauf*
+                    - generic [ref=f20e103]: (erforderlich)
+                  - generic [ref=f20e104]:
+                    - list "Uploaded files for Lebenslauf" [ref=f20e144]:
+                      - listitem [ref=f20e145]:
+                        - generic [ref=f20e146]: Kranti_Chavan_Lebenslauf_Lemundo_Initiativbewerbung-SAP-Commerce-Cloud-Developer.pdf
+                        - button "Remove Kranti_Chavan_Lebenslauf_Lemundo_Initiativbewerbung-SAP-Commerce-Cloud-Developer.pdf" [ref=f20e147] [cursor=pointer]: ×
+                    - button "Datei hinzufügen" [active] [ref=f20e105] [cursor=pointer]
+                - group "Anschreiben (Optional)" [ref=f20e108]:
+                  - generic [ref=f20e109]:
+                    - text: Anschreiben
+                    - generic [ref=f20e110]: (Optional)
+                  - button "Datei hinzufügen" [ref=f20e112] [cursor=pointer]
+                - group "Arbeitszeugnis (Optional)" [ref=f20e115]:
+                  - generic [ref=f20e116]:
+                    - text: Arbeitszeugnis
+                    - generic [ref=f20e117]: (Optional)
+                  - button "Datei hinzufügen" [ref=f20e119] [cursor=pointer]
+                - group "Andere (Optional)" [ref=f20e122]:
+                  - generic [ref=f20e123]:
+                    - text: Andere
+                    - generic [ref=f20e124]: (Optional)
+                  - button "Datei hinzufügen" [ref=f20e126] [cursor=pointer]
+              - button "Bewerbung senden" [ref=f20e130] [cursor=pointer]
+      - contentinfo [ref=f20e131]:
+        - generic [ref=f20e132]:
+          - generic [ref=f20e135]:
+            - img "Powered by Personio" [ref=f20e136]
+            - generic [ref=f20e137]:
+              - text: Powered by
+              - link [ref=f20e138] [cursor=pointer]:
+                - /url: https://www.personio.com
+                - strong [ref=f20e139]: Personio
+          - generic [ref=f20e140]:
+            - link "Datenschutzerklärung" [ref=f20e141] [cursor=pointer]:
+              - /url: /privacy-policy?language=de
+            - link "Impressum" [ref=f20e142] [cursor=pointer]:
+              - /url: https://www.lemundo.de/impressum/
+  - alert [ref=f20e143]

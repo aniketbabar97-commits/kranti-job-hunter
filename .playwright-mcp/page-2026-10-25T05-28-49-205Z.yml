@@ -1,0 +1,335 @@
+- generic [ref=f7e1]:
+  - alert [ref=f7e308]: Drücken Sie Alt+1 für den Bildschirmlesemodus, Alt+0 zum Abbrechen
+  - button "Use this website in a Screen-Reader mode" [ref=f7e309]
+  - link "Leitfaden für barrierefreie Bildschirmlesegeräte, Feedback und Fehlerberichte | Neues Fenster" [ref=f7e310] [cursor=pointer]:
+    - /url: https://accessibe.com/blog/knowledgebase/screen-reader-guide
+  - generic:
+    - generic:
+      - region "Saltar enlaces":
+        - generic:
+          - link "Zum Inhalt springen":
+            - /url: "#acsbContent"
+            - text: Zum Inhalt springen
+            - generic [aria-hidden]:
+              - generic: ↵
+              - text: ENTER
+  - dialog [aria-hidden] [ref=f7e311]:
+    - generic [ref=f7e312]: Text vereinfachen
+    - button [ref=f7e315] [cursor=pointer]
+  - button "Öffnen Sie Eingabehilfen, Anweisungen und Hilfe" [ref=f7e319] [cursor=pointer]
+  - link "logo" [ref=f7e2] [cursor=pointer]:
+    - /url: https://karriere.miele.de/
+  - generic [ref=f7e12]:
+    - banner [ref=f7e13]:
+      - link "Zum Hauptinhalt springen" [ref=f7e14] [cursor=pointer]:
+        - /url: "#cr-main-content"
+      - generic [ref=f7e18]:
+        - generic [ref=f7e19]:
+          - link [ref=f7e20] [cursor=pointer]:
+            - /url: https://karriere.miele.de/?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+            - img "Zur Startseite" [ref=f7e21]
+          - navigation "Hauptnavigation" [ref=f7e22]:
+            - list [ref=f7e23]:
+              - listitem [ref=f7e24]:
+                - navigation "International" [ref=f7e25]:
+                  - button "International" [ref=f7e26] [cursor=pointer]
+              - listitem [ref=f7e29]:
+                - navigation "Unsere Standorte" [ref=f7e30]:
+                  - button "Unsere Standorte" [ref=f7e31] [cursor=pointer]
+              - listitem [ref=f7e34]:
+                - navigation "Young Talents" [ref=f7e35]:
+                  - button "Young Talents" [ref=f7e36] [cursor=pointer]
+              - listitem [ref=f7e39]:
+                - navigation "Professionals" [ref=f7e40]:
+                  - button "Professionals" [ref=f7e41] [cursor=pointer]
+              - listitem [ref=f7e44]:
+                - link "Leadership" [ref=f7e45] [cursor=pointer]:
+                  - /url: https://karriere.miele.de/leadership?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+        - generic [ref=f7e46]:
+          - navigation "Deutsch" [ref=f7e48]:
+            - button "Deutsch" [ref=f7e49] [cursor=pointer]
+          - link "Alle Jobs" [ref=f7e52] [cursor=pointer]:
+            - /url: https://karriere.miele.de/search?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+    - main [ref=f7e54]:
+      - alert [ref=f7e328]: Suche
+      - generic [ref=f7e331]:
+        - generic [ref=f7e332]:
+          - search [ref=f7e337]:
+            - searchbox "Search" [ref=f7e338]
+            - button "Clear the search query" [ref=f7e339] [cursor=pointer]
+          - generic [ref=f7e342]:
+            - button "Unternehmen" [ref=f7e344]
+            - button "Bereich" [ref=f7e349]
+            - button "Einsatzort" [ref=f7e354]
+            - button "Arbeitszeit" [ref=f7e359]
+            - button "Remote-Option" [ref=f7e364]
+            - button "Einstiegslevel" [ref=f7e369]
+            - button "Startjahr" [ref=f7e374]
+        - generic [ref=f7e378]:
+          - generic [ref=f7e379]:
+            - generic [ref=f7e380]:
+              - tablist "Suchansicht-Umschalttasten" [ref=f7e381]:
+                - tab "Auf Listenansicht umschalten" [selected] [ref=f7e382] [cursor=pointer]
+                - tab "Auf Kartenansicht umschalten" [ref=f7e385] [cursor=pointer]
+              - paragraph [ref=f7e389]: 137 / 137 Jobs
+            - button "Alle Filter löschen" [disabled] [ref=f7e392] [cursor=pointer]
+          - tabpanel "Auf Listenansicht umschalten" [ref=f7e395]:
+            - list [ref=f7e397]:
+              - listitem [ref=f7e398]:
+                - link "Assistenz der Geschäftsleitung Resort Marketing & Sales (m/w/d) Gütersloh Miele & Cie. KG Administration" [ref=f7e400] [cursor=pointer]:
+                  - /url: https://karriere.miele.de/offer-redirect/?offerApiId=UjQyMTk=&showApplicationForm=false
+                  - generic [ref=f7e401]:
+                    - heading "Assistenz der Geschäftsleitung Resort Marketing & Sales (m/w/d)" [level=3] [ref=f7e402]
+                    - generic [ref=f7e403]: Gütersloh
+                    - generic [ref=f7e405]:
+                      - generic [ref=f7e406]: Miele & Cie. KG
+                      - list [ref=f7e410]:
+                        - listitem [ref=f7e411]: Administration
+              - listitem [ref=f7e416]:
+                - link "Ausbildung als Elektroniker für Betriebstechnik in Kundendienstregion Düsseldorf (m/w/d) 2027 Düsseldorf Miele Germany Young Talents" [ref=f7e418] [cursor=pointer]:
+                  - /url: https://karriere.miele.de/offer-redirect/?offerApiId=UjQ5NTU=&showApplicationForm=false
+                  - generic [ref=f7e419]:
+                    - heading "Ausbildung als Elektroniker für Betriebstechnik in Kundendienstregion Düsseldorf (m/w/d) 2027" [level=3] [ref=f7e420]
+                    - generic [ref=f7e421]: Düsseldorf
+                    - generic [ref=f7e423]:
+                      - generic [ref=f7e424]: Miele Germany
+                      - list [ref=f7e428]:
+                        - listitem [ref=f7e429]: Young Talents
+              - listitem [ref=f7e434]:
+                - link "Ausbildung als Elektroniker für Betriebstechnik in Kundendienstregion Frankfurt (m/w/d) 2027 bundesweit Miele Germany Young Talents" [ref=f7e436] [cursor=pointer]:
+                  - /url: https://karriere.miele.de/offer-redirect/?offerApiId=UjQ5NTI=&showApplicationForm=false
+                  - generic [ref=f7e437]:
+                    - heading "Ausbildung als Elektroniker für Betriebstechnik in Kundendienstregion Frankfurt (m/w/d) 2027" [level=3] [ref=f7e438]
+                    - generic [ref=f7e439]: bundesweit
+                    - generic [ref=f7e441]:
+                      - generic [ref=f7e442]: Miele Germany
+                      - list [ref=f7e446]:
+                        - listitem [ref=f7e447]: Young Talents
+              - listitem [ref=f7e452]:
+                - link "Ausbildung als Elektroniker für Betriebstechnik in Kundendienstregion München (m/w/d) 2027 Gerolzhofen Miele Germany Young Talents" [ref=f7e454] [cursor=pointer]:
+                  - /url: https://karriere.miele.de/offer-redirect/?offerApiId=UjQ5MzI=&showApplicationForm=false
+                  - generic [ref=f7e455]:
+                    - heading "Ausbildung als Elektroniker für Betriebstechnik in Kundendienstregion München (m/w/d) 2027" [level=3] [ref=f7e456]
+                    - generic [ref=f7e457]: Gerolzhofen
+                    - generic [ref=f7e459]:
+                      - generic [ref=f7e460]: Miele Germany
+                      - list [ref=f7e464]:
+                        - listitem [ref=f7e465]: Young Talents
+              - listitem [ref=f7e470]:
+                - link "Ausbildung als Elektroniker für Betriebstechnik in Kundendienstregion Stuttgart (m/w/d) 2027 Mannheim Miele Germany Young Talents" [ref=f7e472] [cursor=pointer]:
+                  - /url: https://karriere.miele.de/offer-redirect/?offerApiId=UjQ5NTE=&showApplicationForm=false
+                  - generic [ref=f7e473]:
+                    - heading "Ausbildung als Elektroniker für Betriebstechnik in Kundendienstregion Stuttgart (m/w/d) 2027" [level=3] [ref=f7e474]
+                    - generic [ref=f7e475]: Mannheim
+                    - generic [ref=f7e477]:
+                      - generic [ref=f7e478]: Miele Germany
+                      - list [ref=f7e482]:
+                        - listitem [ref=f7e483]: Young Talents
+              - listitem [ref=f7e488]:
+                - link "Ausbildung als Elektroniker für Betriebstechnik (m/w/d) 2027 Gütersloh Miele Germany Young Talents" [ref=f7e490] [cursor=pointer]:
+                  - /url: https://karriere.miele.de/offer-redirect/?offerApiId=UjQzODU=&showApplicationForm=false
+                  - generic [ref=f7e491]:
+                    - heading "Ausbildung als Elektroniker für Betriebstechnik (m/w/d) 2027" [level=3] [ref=f7e492]
+                    - generic [ref=f7e493]: Gütersloh
+                    - generic [ref=f7e495]:
+                      - generic [ref=f7e496]: Miele Germany
+                      - list [ref=f7e500]:
+                        - listitem [ref=f7e501]: Young Talents
+              - listitem [ref=f7e506]:
+                - link "Ausbildung als Elektroniker für Betriebstechnik (m/w/d) 2027 Lehrte Miele & Cie. KG Young Talents" [ref=f7e508] [cursor=pointer]:
+                  - /url: https://karriere.miele.de/offer-redirect/?offerApiId=UjQwNDE=&showApplicationForm=false
+                  - generic [ref=f7e509]:
+                    - heading "Ausbildung als Elektroniker für Betriebstechnik (m/w/d) 2027" [level=3] [ref=f7e510]
+                    - generic [ref=f7e511]: Lehrte
+                    - generic [ref=f7e513]:
+                      - generic [ref=f7e514]: Miele & Cie. KG
+                      - list [ref=f7e518]:
+                        - listitem [ref=f7e519]: Young Talents
+              - listitem [ref=f7e524]:
+                - link "Ausbildung als Elektroniker für Betriebstechnik (m/w/d) 2027 Bielefeld Miele & Cie. KG Young Talents" [ref=f7e526] [cursor=pointer]:
+                  - /url: https://karriere.miele.de/offer-redirect/?offerApiId=UjQxMjk=&showApplicationForm=false
+                  - generic [ref=f7e527]:
+                    - heading "Ausbildung als Elektroniker für Betriebstechnik (m/w/d) 2027" [level=3] [ref=f7e528]
+                    - generic [ref=f7e529]: Bielefeld
+                    - generic [ref=f7e531]:
+                      - generic [ref=f7e532]: Miele & Cie. KG
+                      - list [ref=f7e536]:
+                        - listitem [ref=f7e537]: Young Talents
+              - listitem [ref=f7e542]:
+                - link "Ausbildung als Elektroniker für Betriebstechnik (m/w/d) 2027 Gütersloh Miele & Cie. KG Young Talents" [ref=f7e544] [cursor=pointer]:
+                  - /url: https://karriere.miele.de/offer-redirect/?offerApiId=UjM5ODM=&showApplicationForm=false
+                  - generic [ref=f7e545]:
+                    - heading "Ausbildung als Elektroniker für Betriebstechnik (m/w/d) 2027" [level=3] [ref=f7e546]
+                    - generic [ref=f7e547]: Gütersloh
+                    - generic [ref=f7e549]:
+                      - generic [ref=f7e550]: Miele & Cie. KG
+                      - list [ref=f7e554]:
+                        - listitem [ref=f7e555]: Young Talents
+              - listitem [ref=f7e560]:
+                - link "Ausbildung als Elektroniker für Betriebstechnik (m/w/d) 2027 Oelde Miele & Cie. KG Young Talents" [ref=f7e562] [cursor=pointer]:
+                  - /url: https://karriere.miele.de/offer-redirect/?offerApiId=UjQwNjk=&showApplicationForm=false
+                  - generic [ref=f7e563]:
+                    - heading "Ausbildung als Elektroniker für Betriebstechnik (m/w/d) 2027" [level=3] [ref=f7e564]
+                    - generic [ref=f7e565]: Oelde
+                    - generic [ref=f7e567]:
+                      - generic [ref=f7e568]: Miele & Cie. KG
+                      - list [ref=f7e572]:
+                        - listitem [ref=f7e573]: Young Talents
+    - contentinfo [ref=f7e214]:
+      - generic [ref=f7e215]:
+        - generic [ref=f7e216]:
+          - generic [ref=f7e217]:
+            - link "Logo mit Link zur Startseite":
+              - /url: https://karriere.miele.de/?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+              - img "Logo mit Link zur Startseite"
+            - generic [ref=f7e218]:
+              - link "linkedin" [ref=f7e219] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/miele/?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+              - link "xing" [ref=f7e223] [cursor=pointer]:
+                - /url: https://www.xing.com/pages/mieledeutschland?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+              - link "youtube" [ref=f7e227] [cursor=pointer]:
+                - /url: https://www.youtube.com/playlist?list=PLnOINKoeKN5q4bqn9igcSeucgN6NyCuE4&utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+          - generic [ref=f7e231]:
+            - generic [ref=f7e232]:
+              - generic [ref=f7e233]: International
+              - list [ref=f7e234]:
+                - listitem [ref=f7e235]:
+                  - link "International Page" [ref=f7e236] [cursor=pointer]:
+                    - /url: https://career.miele.com/?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e237]:
+                  - link "Americas" [ref=f7e238] [cursor=pointer]:
+                    - /url: https://career.miele.com/americas?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e239]:
+                  - link "Asia" [ref=f7e240] [cursor=pointer]:
+                    - /url: https://career.miele.com/asia?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e241]:
+                  - link "Australia & New Zealand" [ref=f7e242] [cursor=pointer]:
+                    - /url: https://career.miele.com/anz?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e243]:
+                  - link "DACH" [ref=f7e244] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e245]:
+                  - link "Eastern Europe" [ref=f7e246] [cursor=pointer]:
+                    - /url: https://career.miele.com/eastern-europe?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e247]:
+                  - link "Nordics" [ref=f7e248] [cursor=pointer]:
+                    - /url: https://career.miele.com/nordics?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e249]:
+                  - link "Western Europe" [ref=f7e250] [cursor=pointer]:
+                    - /url: https://career.miele.com/western-europe?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+            - list [ref=f7e579]:
+              - listitem [ref=f7e580]:
+                - link "Southern Europe" [ref=f7e581] [cursor=pointer]:
+                  - /url: https://career.miele.com/southern-europe?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+              - listitem [ref=f7e582]:
+                - link "South Africa" [ref=f7e583] [cursor=pointer]:
+                  - /url: https://career.miele.com/south-africa?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+            - generic [ref=f7e584]:
+              - generic [ref=f7e585]: Unsere Standorte
+              - list [ref=f7e586]:
+                - listitem [ref=f7e587]:
+                  - link "Jobs in Deutschland" [ref=f7e588] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/deutschland?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e589]:
+                  - link "Jobs in der Schweiz" [ref=f7e590] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/schweiz?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e591]:
+                  - link "Emplois en Suisse" [ref=f7e592] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/suisse?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e593]:
+                  - link "Jobs in der VG Österreich" [ref=f7e594] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/vg-oesterreich?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e595]:
+                  - link "Jobs im Werk Bürmoos" [ref=f7e596] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/buermoos?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+            - generic [ref=f7e597]:
+              - generic [ref=f7e598]: Young Talents
+              - list [ref=f7e599]:
+                - listitem [ref=f7e600]:
+                  - link "Young Talents Startseite" [ref=f7e601] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/young-talents?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e602]:
+                  - link "Ausbildung" [ref=f7e603] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/young-talents/ausbildung?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e604]:
+                  - link "Im Studium" [ref=f7e605] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/young-talents/abschlussarbeit-praktikum-werkstudierendenjob?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e606]:
+                  - link "Duales Studium" [ref=f7e607] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/young-talents/duales-studium?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e608]:
+                  - link "Schulpraktikum" [ref=f7e609] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/young-talents/schuelerpraktikum?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+            - generic [ref=f7e610]:
+              - generic [ref=f7e611]: Professionals
+              - list [ref=f7e612]:
+                - listitem [ref=f7e613]:
+                  - link "Professionals Startseite" [ref=f7e614] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/professionals?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e615]:
+                  - link "Administration" [ref=f7e616] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/professionals/administration?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e617]:
+                  - link "Digital Talents" [ref=f7e618] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/professionals/digital-talents?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e619]:
+                  - link "Engineering" [ref=f7e620] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/professionals/engineering?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e621]:
+                  - link "Kundenservice" [ref=f7e622] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/professionals/kundenservice?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e623]:
+                  - link "Marketing, Sales & Communication" [ref=f7e624] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/professionals/marketing-sales-communications?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+                - listitem [ref=f7e625]:
+                  - link "Produktion & Logistik" [ref=f7e626] [cursor=pointer]:
+                    - /url: https://karriere.miele.de/professionals/produktion-logistik?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+            - link "Leadership" [ref=f7e628] [cursor=pointer]:
+              - /url: https://karriere.miele.de/leadership?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+        - generic [ref=f7e302]:
+          - generic [ref=f7e303]:
+            - link "Impressum" [ref=f7e304] [cursor=pointer]:
+              - /url: https://www.miele.de/p/impressum-2237.htm?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+            - link "Datenschutz" [ref=f7e305] [cursor=pointer]:
+              - /url: https://www.miele.com/de/com/datenschutz-bewerber-7467.htm?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+          - button "Cookie Einstellungen" [ref=f7e307] [cursor=pointer]
+  - dialog [ref=f7e629]:
+    - generic [ref=f7e630]:
+      - generic [ref=f7e631]:
+        - document [active] [ref=f7e633]:
+          - heading "Diese Website wird von der talentsconnect AG als verantwortliche Stelle angeboten." [level=1] [ref=f7e634]
+          - paragraph [ref=f7e636]: Diese Website nutzt Cookies und vergleichbare Technologien zur Verarbeitung von Endgeräteinformationen und personenbezogenen Daten. Die Verarbeitung dient der technischen Bereitstellung, der Einbindung von Inhalten, externen Diensten und Elementen Dritter, der statistischen Analyse/Messung, der personalisierten Werbung sowie der Einbindung sozialer Medien. Die Verwendung setzt bis auf die essentiell notwendigen Cookies Ihre Einwilligung voraus. Die Einwilligung ist stets freiwillig, für die Nutzung unserer Website nicht erforderlich und kann jederzeit widerrufen werden.
+        - list [ref=f7e637]:
+          - listitem [ref=f7e638]:
+            - checkbox "Technisch notwendig" [checked] [disabled]
+            - generic: Technisch notwendig
+            - text: (1)
+            - button "?" [ref=f7e639] [cursor=pointer]
+          - listitem [ref=f7e640]:
+            - checkbox "Analyse"
+            - generic [ref=f7e641] [cursor=pointer]: Analyse
+            - text: (2)
+            - button "?" [ref=f7e642] [cursor=pointer]
+          - listitem [ref=f7e643]:
+            - checkbox "Anzeigen / Ads"
+            - generic [ref=f7e644] [cursor=pointer]: Anzeigen / Ads
+            - text: (1)
+            - button "?" [ref=f7e645] [cursor=pointer]
+          - listitem [ref=f7e646]:
+            - checkbox "Personalisierung"
+            - generic [ref=f7e647] [cursor=pointer]: Personalisierung
+            - text: (1)
+            - button "?" [ref=f7e648] [cursor=pointer]
+        - group [ref=f7e649]:
+          - button "Alles akzeptieren" [ref=f7e650] [cursor=pointer]
+          - button "Einstellungen speichern" [ref=f7e651] [cursor=pointer]
+          - button "Ablehnen" [ref=f7e652] [cursor=pointer]
+      - group [ref=f7e653]:
+        - generic [ref=f7e654]:
+          - link "Impressum" [ref=f7e655] [cursor=pointer]:
+            - /url: https://www.miele.de/c/impressum-12.htm?utm_source=talents-connect&utm_medium=organic&utm_campaign=talents-connect
+          - link "Datenschutzhinweis" [ref=f7e656] [cursor=pointer]:
+            - /url: https://www.talentsconnect-ag.de/datenschutzerklaerung
+          - button "Mehr Informationen" [ref=f7e657] [cursor=pointer]
+        - link:
+          - /url: https://www.ccm19.de/

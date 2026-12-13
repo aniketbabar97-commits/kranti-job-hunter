@@ -1,0 +1,380 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e5]:
+    - link "Abbrechen" [ref=e7] [cursor=pointer]:
+      - /url: ""
+    - link "OK" [ref=e9] [cursor=pointer]:
+      - /url: ""
+  - generic [ref=e14]:
+    - generic [ref=e23]:
+      - banner [ref=e24]:
+        - link [ref=e26] [cursor=pointer]:
+          - /url: /de.html
+          - img "Zurück zur Homepage" [ref=e27]
+        - button "In My B. Braun anmelden" [ref=e30] [cursor=pointer]:
+          - generic [ref=e31]: person
+        - button "Search" [ref=e33] [cursor=pointer]:
+          - generic [aria-hidden] [ref=e34]: search
+        - button "menu" [ref=e35] [cursor=pointer]
+      - navigation "Breadcrumb" [ref=e38]:
+        - list:
+          - listitem [ref=e39]:
+            - generic [ref=e40]: Home
+            - generic [ref=e41]: B. Braun Sharing Expertise
+    - generic [ref=e45]:
+      - img "Zu definierender ALT-Text" [ref=e48]
+      - generic [ref=e49]:
+        - heading "Was uns antreibt" [level=1] [ref=e50]
+        - paragraph [ref=e52]: Wir schützen und verbessern die Gesundheit von Menschen auf der ganzen Welt.
+        - link "Erfahren Sie mehr über B. Braun" [ref=e54] [cursor=pointer]:
+          - /url: /content/brands/bbraun/de/website-6/de/ueber-uns/unternehmen/vision-und-werte.html
+    - generic [ref=e56]:
+      - generic [ref=e58]:
+        - generic [ref=e59]:
+          - searchbox "Suche..." [ref=e60]
+          - button "Search" [ref=e61] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e62]: search
+        - generic [ref=e63]:
+          - generic [ref=e64]:
+            - list
+          - generic [ref=e65]:
+            - list
+      - generic [ref=e68]:
+        - group [ref=e70]:
+          - generic [ref=e71]:
+            - generic [ref=e72]: Unsere Fokusthemen
+            - generic [ref=e73]: Wir beschleunigen den Fortschritt im Gesundheitswesen
+          - listbox [ref=e76]:
+            - option "Folie 1" [ref=e77]:
+              - article [ref=e78]:
+                - link [ref=e79] [cursor=pointer]:
+                  - /url: /de/ueber-uns/unternehmen/zahlen-und-fakten/geschaeftsbericht.html
+                  - heading "Geschäftsbericht 2025" [level=3] [ref=e82]
+                  - paragraph [ref=e84]: B. Braun hat seinen langfristigen Wachstumskurs auch im Geschäftsjahr 2025 fortgesetzt. Konzernumsatz steigt währungsbereinigt um 5,1 Prozent auf 9,4 Milliarden Euro.
+            - option [aria-hidden] [ref=e85]:
+              - article [ref=e86]:
+                - link [ref=e87] [cursor=pointer]:
+                  - /url: https://www.bbraun.de/de/produkte-und-loesungen/loesungen/agile-op-versorgung.html
+                  - heading [level=3] [ref=e90]: Agile OP-Versorgung
+                  - generic [ref=e91]:
+                    - paragraph [ref=e92]
+                    - paragraph [ref=e93]: Die Agile OP-Versorgung von B. Braun. Eine innovative Lösung, um die Effizienz und die Qualität Ihrer OP-Versorgung zu verbessern.
+                    - paragraph [ref=e94]
+            - option [aria-hidden] [ref=e95]:
+              - article [ref=e96]:
+                - link [ref=e97] [cursor=pointer]:
+                  - /url: https://www.bbraun.de/de/produkte-und-loesungen/loesungen/ambulantes-operieren.html
+                  - heading [level=3] [ref=e100]: Effiziente Prozesse für Ambulante OP-Zentren
+                  - paragraph [ref=e102]: B. Braun Ambulantes Operieren bietet maßgeschneiderte Dienstleistungen und verbesserte Prozesse, damit Sie sich auf das Wesentliche konzentrieren können.
+            - option [aria-hidden] [ref=e103]:
+              - article [ref=e104]:
+                - link [ref=e105] [cursor=pointer]:
+                  - /url: /de/produkte-und-loesungen/therapien/infusionstherapie/automated-infusion-systems/spaceplus-onlinesuiteplus.html
+                  - heading [level=3] [ref=e108]:
+                    - text: Space
+                    - superscript [ref=e109]: plus
+                    - text: ® – Erweitert. Erstklassig. Digital.
+                  - paragraph [ref=e111]: Mit diesem Infusionssystem beginnt Ihre Reise in eine neue Ära des modernen digitalen Medikationsmanagements.
+            - option [aria-hidden] [ref=e112]:
+              - article [ref=e113]:
+                - link [ref=e114] [cursor=pointer]:
+                  - /url: https://www.bbraun.de/de/ueber-uns/unternehmen/stories/die-zukunft-praezise-im-blick.html
+                  - heading [level=3] [ref=e117]: Die Zukunft präzise im Blick
+                  - paragraph [ref=e119]: Neue digitale Mikroskoptechnik für die Neurochirurgie ermöglichen eine hochaufgelöste Sicht in den menschlichen Körper und sind damit die Voraussetzung für eine noch präzisere Chirurgie.
+          - navigation "Pagination" [ref=e120]:
+            - button "Previous Slide" [disabled]:
+              - generic [aria-hidden]: chevron_left
+            - generic [ref=e121]: 1 / 5
+            - button "Next Slide" [ref=e122] [cursor=pointer]:
+              - generic [aria-hidden] [ref=e123]: chevron_right
+        - generic [ref=e128]:
+          - heading "Your time to join us" [level=2] [ref=e129]
+          - paragraph [ref=e131]: Entdecken Sie unsere Karrieremöglichkeiten und werden Sie ein wichtiger Teil unserer Zukunft.
+          - link "Jetzt bewerben" [ref=e132] [cursor=pointer]:
+            - /url: /de/karriere/karrieremoeglichkeiten/jobs-und-karriere.html
+        - list [ref=e139]:
+          - listitem [ref=e140]:
+            - article [ref=e141]:
+              - link [ref=e142] [cursor=pointer]:
+                - /url: /de/ueber-uns/unternehmen/innovation-hub.html
+                - heading "Innovation" [level=3] [ref=e145]
+                - paragraph [ref=e147]: Wir beschleunigen Fortschritt. Wir treiben die Entwicklung von Spitzentechnologien voran. Auf diese Weise verbessern wir deutlich klinische Ergebnisse, Versorgungskosten und den Patientennutzen.
+          - listitem [ref=e148]:
+            - article [ref=e149]:
+              - link [ref=e150] [cursor=pointer]:
+                - /url: /de/produkte-und-loesungen/loesungen.html
+                - heading "Effizienz" [level=3] [ref=e153]
+                - paragraph [ref=e155]: Wir bündeln unsere Kräfte. Wir verstehen die Bedürfnisse unserer Kunden und entwickeln Lösungen für sie.
+          - listitem [ref=e156]:
+            - article [ref=e157]:
+              - link [ref=e158] [cursor=pointer]:
+                - /url: /de/ueber-uns/verantwortung/nachhaltigkeit.html
+                - heading "Nachhaltigkeit" [level=3] [ref=e161]
+                - paragraph [ref=e163]: Wir handeln nachhaltig. Wir treffen unternehmerische Entscheidungen mit dem Blick auf nachfolgende Generationen.
+    - contentinfo [ref=e173]:
+      - navigation [ref=e175]:
+        - list [ref=e176]:
+          - listitem [ref=e177]:
+            - link "Produkte & Lösungen":
+              - /url: /de/produkte-und-loesungen.html
+            - list [ref=e178]:
+              - listitem [ref=e179]:
+                - link "Lösungen" [ref=e180] [cursor=pointer]:
+                  - /url: /de/produkte-und-loesungen/loesungen.html
+                - list [ref=e181]:
+                  - listitem [ref=e182]:
+                    - link "Aesculap Academy" [ref=e183] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/loesungen/aesculap-academy.html
+                  - listitem [ref=e184]:
+                    - link "Agile OP-Versorgung" [ref=e185] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/loesungen/agile-op-versorgung.html
+                  - listitem [ref=e186]:
+                    - link "Ambulantes Operieren" [ref=e187] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/loesungen/ambulantes-operieren.html
+                  - listitem [ref=e188]:
+                    - link "Arzneimitteltherapiemanagement in der Onkologie" [ref=e189] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/loesungen/digitale-arzneimitteltherapie-in-der-haemato-onkologie.html
+                  - listitem [ref=e190]:
+                    - link "B2B & Industriepartner" [ref=e191] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/loesungen/b2b-und-industrie-partner.html
+                  - listitem [ref=e192]:
+                    - link "Customized Kits" [ref=e193] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/loesungen/customized-kits.html
+                  - listitem [ref=e194]:
+                    - link "HomeCare" [ref=e195] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/loesungen/homecare.html
+                  - listitem [ref=e196]:
+                    - link "Intelligentes Infusionsmanagement" [ref=e197] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/loesungen/intelligentes-infusionsmanagement.html
+                  - listitem [ref=e198]:
+                    - link "Onkologisches Versorgungskonzept" [ref=e199] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/loesungen/b-braun-onkologie.html
+                  - listitem [ref=e200]:
+                    - link "Partner des Fachhandels" [ref=e201] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/loesungen/partner-des-fachhandels.html
+                  - listitem [ref=e202]:
+                    - link "Technischer Service" [ref=e203] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/loesungen/technical-service.html
+              - listitem [ref=e204]:
+                - link "Therapien" [ref=e205] [cursor=pointer]:
+                  - /url: /de/produkte-und-loesungen/therapien.html
+                - list [ref=e206]:
+                  - listitem [ref=e207]:
+                    - link "Chirurgische Motorensysteme" [ref=e208] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/therapien/chirurgische-motorensysteme.html
+                  - listitem [ref=e209]:
+                    - link "Chirurgische Instrumente & Sterilcontainersysteme" [ref=e210] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/therapien/chirurgische-instrumente-und-sterilcontainersysteme.html
+                  - listitem [ref=e211]:
+                    - link "Klinische Ernährungstherapie" [ref=e212] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/therapien/ernaehrungstherapie.html
+                  - listitem [ref=e213]:
+                    - link "Extrakorporale Blutbehandlung" [ref=e214] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/therapien/extrakorporale-blutbehandlung.html
+                  - listitem [ref=e215]:
+                    - link "Hygienemanagement" [ref=e216] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/therapien/hygienemanagement.html
+                  - listitem [ref=e217]:
+                    - link "Infusionstherapie" [ref=e218] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/therapien/infusionstherapie.html
+                  - listitem [ref=e219]:
+                    - link "Interventionelle Gefäßdiagnostik & -therapien" [ref=e220] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/therapien/interventionelle-gefaesstherapie.html
+                  - listitem [ref=e221]:
+                    - link "Kontinenzversorgung & Urologie" [ref=e222] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/therapien/kontinenzversorgung-und-urologie.html
+                  - listitem [ref=e223]:
+                    - link "Minimalinvasive Chirurgie" [ref=e224] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/therapien/minimalinvasive-chirurgie.html
+                  - listitem [ref=e225]:
+                    - link "Nahtmaterial & Chirurgische Spezialitäten" [ref=e226] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/therapien/nahtmaterial-und-chirurgische-spezialitaeten.html
+                  - listitem [ref=e227]:
+                    - link "Neurochirurgie" [ref=e228] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/therapien/neurochirurgie.html
+                  - listitem [ref=e229]:
+                    - link "Orthopädischer Gelenkersatz" [ref=e230] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/therapien/orthopaedischer-gelenkersatz-und-regenerative-therapien.html
+                  - listitem [ref=e231]:
+                    - link "Schmerztherapie" [ref=e232] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/therapien/schmerztherapie.html
+                  - listitem [ref=e233]:
+                    - link "Stomaversorgung" [ref=e234] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/therapien/stomaversorgung.html
+                  - listitem [ref=e235]:
+                    - link "Wirbelsäulenchirurgie" [ref=e236] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/therapien/wirbelsaeulenchirurgie.html
+                  - listitem [ref=e237]:
+                    - link "Wundmanagement" [ref=e238] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/therapien/wundversorgung.html
+                  - listitem [ref=e239]:
+                    - link "Zahnmedizin" [ref=e240] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/therapien/zahnmedizin.html
+                  - listitem [ref=e241]:
+                    - link "Robotische Chirurgie" [ref=e242] [cursor=pointer]:
+                      - /url: /de/produkte-und-loesungen/therapien/robotic-surgery.html
+          - listitem [ref=e243]:
+            - link "Patienten":
+              - /url: /de/patienten.html
+            - list [ref=e244]:
+              - listitem [ref=e245]:
+                - link "Versorgungsbereiche" [ref=e246] [cursor=pointer]:
+                  - /url: /de/patienten/versorgungsbereiche.html
+                - list [ref=e247]:
+                  - listitem [ref=e248]:
+                    - link "Chronische Nierenerkrankung" [ref=e249] [cursor=pointer]:
+                      - /url: /de/patienten/versorgungsbereiche/chronische-nierenerkrankung.html
+                  - listitem [ref=e250]:
+                    - link "Hydrocephalus" [ref=e251] [cursor=pointer]:
+                      - /url: /de/patienten/versorgungsbereiche/hydrocephalus.html
+                  - listitem [ref=e252]:
+                    - link "Mangelernährung" [ref=e253] [cursor=pointer]:
+                      - /url: /de/patienten/versorgungsbereiche/mangelernaehrung.html
+                  - listitem [ref=e254]:
+                    - link "Stoma" [ref=e255] [cursor=pointer]:
+                      - /url: /de/patienten/versorgungsbereiche/stoma.html
+                  - listitem [ref=e256]:
+                    - link "Inkontinenz" [ref=e257] [cursor=pointer]:
+                      - /url: /de/patienten/versorgungsbereiche/inkontinenz.html
+              - listitem [ref=e258]:
+                - link "Services" [ref=e259] [cursor=pointer]:
+                  - /url: /de/patienten/services.html
+                - list [ref=e260]:
+                  - listitem [ref=e261]:
+                    - link "Versorgung mit B. Braun HomeCare" [ref=e262] [cursor=pointer]:
+                      - /url: /de/patienten/services/b-braun-homecare-leistungen-fuer-betroffene.html
+                  - listitem [ref=e263]:
+                    - link "Operationen an Knie, Hüfte & Wirbelsäule" [ref=e264] [cursor=pointer]:
+                      - /url: /de/patienten/services/operationen-an-knie-hueftgelenken-wirbelsaeule.html
+                  - listitem [ref=e265]:
+                    - link "B. Braun Gesundheitszentren" [ref=e266] [cursor=pointer]:
+                      - /url: /de/patienten/services/b-braun-gesundheitszentren.html
+                  - listitem [ref=e267]:
+                    - link "Wundinfektion nach Operation" [ref=e268] [cursor=pointer]:
+                      - /url: /de/patienten/services/wundinfektion-nach-operation.html
+                  - listitem [ref=e269]:
+                    - link "B. Braun Daheim" [ref=e270] [cursor=pointer]:
+                      - /url: /de/patienten/services/b-braun-daheim.html
+          - listitem [ref=e271]:
+            - link "Karriere":
+              - /url: /de/karriere.html
+            - list [ref=e272]:
+              - listitem [ref=e273]:
+                - link "Unsere Kultur" [ref=e274] [cursor=pointer]:
+                  - /url: /de/karriere/unsere-kultur.html
+                - list [ref=e275]:
+                  - listitem [ref=e276]:
+                    - link "Arbeiten bei B. Braun" [ref=e277] [cursor=pointer]:
+                      - /url: /de/karriere/unsere-kultur/arbeiten-bei-bbraun.html
+              - listitem [ref=e278]:
+                - link "Karrieremöglichkeiten" [ref=e279] [cursor=pointer]:
+                  - /url: /de/karriere/karrieremoeglichkeiten.html
+                - list [ref=e280]:
+                  - listitem [ref=e281]:
+                    - link "Benefits" [ref=e282] [cursor=pointer]:
+                      - /url: /de/karriere/karrieremoeglichkeiten/benefits.html
+                  - listitem [ref=e283]:
+                    - link "Jobs & Karriere" [ref=e284] [cursor=pointer]:
+                      - /url: /de/karriere/karrieremoeglichkeiten/jobs-und-karriere.html
+          - listitem [ref=e285]:
+            - link "Über uns":
+              - /url: /de/ueber-uns.html
+            - list [ref=e286]:
+              - listitem [ref=e287]:
+                - link "Unternehmen" [ref=e288] [cursor=pointer]:
+                  - /url: /de/ueber-uns/unternehmen.html
+                - list [ref=e289]:
+                  - listitem [ref=e290]:
+                    - link "Zahlen & Fakten" [ref=e291] [cursor=pointer]:
+                      - /url: /de/ueber-uns/unternehmen/zahlen-und-fakten.html
+                  - listitem [ref=e292]:
+                    - link "Stories" [ref=e293] [cursor=pointer]:
+                      - /url: /de/ueber-uns/unternehmen/stories.html
+                  - listitem [ref=e294]:
+                    - link "Vision & Werte" [ref=e295] [cursor=pointer]:
+                      - /url: /de/ueber-uns/unternehmen/vision-und-werte.html
+                  - listitem [ref=e296]:
+                    - link "Marke" [ref=e297] [cursor=pointer]:
+                      - /url: /de/ueber-uns/unternehmen/marke.html
+                  - listitem [ref=e298]:
+                    - link "Innovation Hub" [ref=e299] [cursor=pointer]:
+                      - /url: /de/ueber-uns/unternehmen/innovation-hub.html
+                  - listitem [ref=e300]:
+                    - link "B. Braun in Deutschland" [ref=e301] [cursor=pointer]:
+                      - /url: /de/ueber-uns/unternehmen/b-braun-deutschland.html
+              - listitem [ref=e302]:
+                - link "Verantwortung" [ref=e303] [cursor=pointer]:
+                  - /url: /de/ueber-uns/verantwortung.html
+                - list [ref=e304]:
+                  - listitem [ref=e305]:
+                    - link "Nachhaltigkeit" [ref=e306] [cursor=pointer]:
+                      - /url: /de/ueber-uns/verantwortung/nachhaltigkeit.html
+                  - listitem [ref=e307]:
+                    - link "Vielfalt" [ref=e308] [cursor=pointer]:
+                      - /url: /de/ueber-uns/verantwortung/vielfalt.html
+                  - listitem [ref=e309]:
+                    - link "Compliance" [ref=e310] [cursor=pointer]:
+                      - /url: /de/ueber-uns/verantwortung/compliance.html
+                  - listitem [ref=e311]:
+                    - link "Zugang zur Gesundheitsversorgung" [ref=e312] [cursor=pointer]:
+                      - /url: /de/ueber-uns/verantwortung/zugang-zur-gesundheitsversorgung.html
+                  - listitem [ref=e313]:
+                    - link "Spenden & Sponsoring" [ref=e314] [cursor=pointer]:
+                      - /url: /de/ueber-uns/verantwortung/spenden-und-sponsoring.html
+              - listitem [ref=e315]:
+                - link "Medien" [ref=e316] [cursor=pointer]:
+                  - /url: /de/ueber-uns/medien.html
+                - list [ref=e317]:
+                  - listitem [ref=e318]:
+                    - link "Pressemitteilungen" [ref=e319] [cursor=pointer]:
+                      - /url: /de/ueber-uns/medien/pressemitteilungen.html
+                  - listitem [ref=e320]:
+                    - link "Fotos & Videos" [ref=e321] [cursor=pointer]:
+                      - /url: /de/ueber-uns/medien/fotos-und-videos.html
+                  - listitem [ref=e322]:
+                    - link "Publikationen" [ref=e323] [cursor=pointer]:
+                      - /url: /de/ueber-uns/medien/publikationen.html
+              - listitem [ref=e324]:
+                - link "Kontakt" [ref=e325] [cursor=pointer]:
+                  - /url: /de/ueber-uns/kontakt.html
+                - list [ref=e326]:
+                  - listitem [ref=e327]:
+                    - link "Lieferanteninformation" [ref=e328] [cursor=pointer]:
+                      - /url: /de/ueber-uns/kontakt/lieferanteninformation.html
+                  - listitem [ref=e329]:
+                    - link "Ihre Ideen" [ref=e330] [cursor=pointer]:
+                      - /url: /de/ueber-uns/kontakt/ihre-ideen.html
+                  - listitem [ref=e331]:
+                    - link "Kontaktbereich" [ref=e332] [cursor=pointer]:
+                      - /url: /de/ueber-uns/kontakt/kontaktbereich.html
+      - link [ref=e336] [cursor=pointer]:
+        - /url: /de/laenderauswahl.html
+        - img "Deutschland" [ref=e337]
+        - text: Deutschland
+      - list [ref=e341]:
+        - listitem [ref=e342]:
+          - link "Facebook" [ref=e343] [cursor=pointer]:
+            - /url: https://www.facebook.com/bbraundeutschland
+        - listitem [ref=e345]:
+          - link "LinkedIn" [ref=e346] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/6773
+        - listitem [ref=e348]:
+          - link "Instagram" [ref=e349] [cursor=pointer]:
+            - /url: https://www.instagram.com/bbraun_de/
+      - navigation [ref=e352]:
+        - list [ref=e353]:
+          - listitem [ref=e354]:
+            - link "Impressum" [ref=e355] [cursor=pointer]:
+              - /url: /de/impressum.html
+          - listitem [ref=e356]:
+            - link "AGB" [ref=e357] [cursor=pointer]:
+              - /url: /de/agb.html
+          - listitem [ref=e358]:
+            - link "Nutzungsbedingungen" [ref=e359] [cursor=pointer]:
+              - /url: /de/nutzungsbedingungen.html
+          - listitem [ref=e360]:
+            - link "Datenschutz" [ref=e361] [cursor=pointer]:
+              - /url: /de/datenschutz.html
+          - listitem [ref=e362]:
+            - link "Cookie Einstellungen" [ref=e363] [cursor=pointer]:
+              - /url: javascript:UC_UI.showSecondLayer();
+      - generic [ref=e365]: Copyright © B. Braun SE

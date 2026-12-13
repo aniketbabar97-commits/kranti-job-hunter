@@ -1,0 +1,299 @@
+- generic [active] [ref=f32e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=f32e2] [cursor=pointer]
+      - link "Accessibility help" [ref=f32e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+  - generic [ref=f32e8]:
+    - search [ref=f32e9]:
+      - generic [ref=f32e11]:
+        - link "Go to Google Home" [ref=f32e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwjCm5KqxY6YAxWJs1YBHcDdPHQQPHoECAYQBA
+        - generic [ref=f32e22]:
+          - combobox "Search" [ref=f32e24]: Maify GmbH Karriere SAP Commerce Stellen Maify GmbH Karriere SAP Commerce Stellen
+          - generic [ref=f32e25]:
+            - button "Clear" [ref=f32e29] [cursor=pointer]
+            - generic [ref=f32e34]:
+              - button "Search by voice" [ref=f32e37] [cursor=pointer]
+              - button "Search by image" [ref=f32e42] [cursor=pointer]
+    - generic [ref=f32e45]:
+      - button "Settings" [ref=f32e47] [cursor=pointer]
+      - button "Share" [ref=f32e52] [cursor=pointer]
+      - generic [ref=f32e58]:
+        - button "Google apps" [ref=f32e60] [cursor=pointer]
+        - link "Sign in" [ref=f32e65] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3DMaify%2BGmbH%2BKarriere%2BSAP%2BCommerce%2BStellen&ec=futura_srp_og_si_72236_p
+  - generic [ref=f32e67]:
+    - navigation [ref=f32e73]:
+      - generic [ref=f32e79]:
+        - list [ref=f32e80]:
+          - listitem [ref=f32e81]:
+            - link "AI Mode" [ref=f32e84] [cursor=pointer]:
+              - /url: /search?q=Maify+GmbH+Karriere+SAP+Commerce+Stellen&sca_esv=c64beba00955b78c&sxsrf=AKL5yDhqM6IhomdvdmiJzwk4ZB2OKE0ycQ:1794902623304&udm=50&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_kthDCX9Dky5lnTf1rfnnaDtx_7Qj-cPGMF1qt153xnOg-T9DUCIN8ERO3NQQioluKjonc36L45YLaSLPaTRXUlTJXPGtsJj3yV1_9plLBp5lGVaVU0lMfL_RwL2cO7JsyqEtATcboZbhSR9Uzz0srID30Jv-qJvlFX3-0PUG5TQTD97Dkkf8X9upWJ2XGmuIhUwuPIQ&vsint=&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwjCm5KqxY6YAxWJs1YBHcDdPHQQ2J8OegQIEhAD
+          - listitem [ref=f32e88]:
+            - link "All" [disabled] [ref=f32e89]
+          - listitem [ref=f32e92]:
+            - link "Jobs" [ref=f32e93] [cursor=pointer]:
+              - /url: /search?sca_esv=c64beba00955b78c&sxsrf=AKL5yDhqM6IhomdvdmiJzwk4ZB2OKE0ycQ:1794902623304&udm=jobs&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_kthDCX9Dky5lnTf1rfnnaDtx_7Qj-cPGMF1qt153xnOg-T9DUCIN8ERO3NQQioluKjonc36L45YLaSLPaTRXUlTJXPGtsJj3yV1_9plLBp5lGVaVU0lMfL_RwL2cO7JsyqEtATcboZbhSR9Uzz0srID30Jv-qJvlFX3-0PUG5TQTD97Dkkf8X9upWJ2XGmuIhUwuPIQ&q=Maify+GmbH+Karriere+SAP+Commerce+Stellen&sa=X&ved=2ahUKEwjCm5KqxY6YAxWJs1YBHcDdPHQQs6gLegQIExAB
+          - listitem [ref=f32e96]:
+            - link "News" [ref=f32e97] [cursor=pointer]:
+              - /url: /search?sca_esv=c64beba00955b78c&sxsrf=AKL5yDhqM6IhomdvdmiJzwk4ZB2OKE0ycQ:1794902623304&q=Maify+GmbH+Karriere+SAP+Commerce+Stellen&tbm=nws&source=lnms&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_kthDCX9Dky5lnTf1rfnnaDtx_7Qj-cPGMF1qt153xnOg-T9DUCIN8ERO3NQQioluKjonc36L45YLaSLPaTRXUlTJXPGtsJj3yV1_9plLBp5lGVaVU0lMfL_RwL2cO7JsyqEtATcboZbhSR9Uzz0srID30Jv-qJvlFX3-0PUG5TQTD97Dkkf8X9upWJ2XGmuIhUwuPIQ&sa=X&ved=2ahUKEwjCm5KqxY6YAxWJs1YBHcDdPHQQ0pQJegQIFBAB
+          - listitem [ref=f32e100]:
+            - link "Forums" [ref=f32e101] [cursor=pointer]:
+              - /url: /search?sca_esv=c64beba00955b78c&sxsrf=AKL5yDhqM6IhomdvdmiJzwk4ZB2OKE0ycQ:1794902623304&udm=forums&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_kthDCX9Dky5lnTf1rfnnaDtx_7Qj-cPGMF1qt153xnOg-T9DUCIN8ERO3NQQioluKjonc36L45YLaSLPaTRXUlTJXPGtsJj3yV1_9plLBp5lGVaVU0lMfL_RwL2cO7JsyqEtATcboZbhSR9Uzz0srID30Jv-qJvlFX3-0PUG5TQTD97Dkkf8X9upWJ2XGmuIhUwuPIQ&q=Maify+GmbH+Karriere+SAP+Commerce+Stellen&sa=X&ved=2ahUKEwjCm5KqxY6YAxWJs1YBHcDdPHQQs6gLegQIFhAB
+          - listitem [ref=f32e104]:
+            - link "Images" [ref=f32e105] [cursor=pointer]:
+              - /url: /search?sca_esv=c64beba00955b78c&sxsrf=AKL5yDhqM6IhomdvdmiJzwk4ZB2OKE0ycQ:1794902623304&udm=2&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_kthDCX9Dky5lnTf1rfnnaDtx_7Qj-cPGMF1qt153xnOg-T9DUCIN8ERO3NQQioluKjonc36L45YLaSLPaTRXUlTJXPGtsJj3yV1_9plLBp5lGVaVU0lMfL_RwL2cO7JsyqEtATcboZbhSR9Uzz0srID30Jv-qJvlFX3-0PUG5TQTD97Dkkf8X9upWJ2XGmuIhUwuPIQ&q=Maify+GmbH+Karriere+SAP+Commerce+Stellen&sa=X&ved=2ahUKEwjCm5KqxY6YAxWJs1YBHcDdPHQQtKgLegQIGBAB
+          - listitem [ref=f32e108]:
+            - link "Videos" [ref=f32e109] [cursor=pointer]:
+              - /url: /search?sca_esv=c64beba00955b78c&sxsrf=AKL5yDhqM6IhomdvdmiJzwk4ZB2OKE0ycQ:1794902623304&udm=vids&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_kthDCX9Dky5lnTf1rfnnaDtx_7Qj-cPGMF1qt153xnOg-T9DUCIN8ERO3NQQioluKjonc36L45YLaSLPaTRXUlTJXPGtsJj3yV1_9plLBp5lGVaVU0lMfL_RwL2cO7JsyqEtATcboZbhSR9Uzz0srID30Jv-qJvlFX3-0PUG5TQTD97Dkkf8X9upWJ2XGmuIhUwuPIQ&q=Maify+GmbH+Karriere+SAP+Commerce+Stellen&sa=X&ved=2ahUKEwjCm5KqxY6YAxWJs1YBHcDdPHQQtKgLegQIFxAB
+          - listitem [ref=f32e112]:
+            - button [ref=f32e113] [cursor=pointer]:
+              - generic "More filters" [ref=f32e114]: More
+        - button "Tools" [ref=f32e121] [cursor=pointer]
+    - heading "Search Results" [level=1] [ref=f32e128]
+    - main [ref=f32e134]:
+      - generic [ref=f32e151]:
+        - heading "Thinking" [level=2] [ref=f32e155]
+        - progressbar "Generating" [ref=f32e158]
+      - generic [ref=f32e160]:
+        - generic [ref=f32e164]:
+          - generic [ref=f32e167]:
+            - heading "Webergebnisse" [level=2] [ref=f32e168]
+            - generic [ref=f32e169]:
+              - generic [ref=f32e172]:
+                - link "Maify GmbH | Karriere Maify GmbH https://www.maify.io › karriere" [ref=f32e174] [cursor=pointer]:
+                  - /url: /goto?url=CAESWgHEIkXXUYkze37xM0gUQ9Dxz_pBW17GjTaqgClRe9hbDxe7C1eBK_G7k6V_GHvvI2uPzLNTnpNL8AkmmEb-rC9GIJjpXE_fsB9Wi-WalE1UGhCO30KzYBzjtA&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+                  - heading "Maify GmbH | Karriere" [level=3] [ref=f32e175]
+                  - generic [ref=f32e181]:
+                    - generic [ref=f32e182]: Maify GmbH
+                    - generic [ref=f32e184]: https://www.maify.io › karriere
+                - generic [ref=f32e186]:
+                  - generic [ref=f32e187]: ·
+                  - link "Translate this page" [ref=f32e188] [cursor=pointer]:
+                    - /url: /goto?url=CAESowEBxCJF14VWKtckMDs-WH5fXxi86ytsQbQBYe2wxTfRR1dOxRwbl0LnY1TIYwfb4I98UcWK2n1156S66-vd1VyXNi44scBvvdjbZIaCEafB6DWiy8qnEz1yzhjepqK_Oq_0Ee4_vEG0IvhraKGlf-_ym004ZWxcpzSkAVM-H4HW1sez0NWdzoPp6v3gNp-n8eYJov_Z5hl2h9z6Ne2pJl2ZMkaZ&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+                - button "About this result" [ref=f32e193] [cursor=pointer]
+              - generic [ref=f32e199]:
+                - generic [ref=f32e200]:
+                  - text: Entdecken Sie unsere aktuellen Stellenangebote und finden Sie einen Job der genau zu Ihnen passt! ...
+                  - emphasis [ref=f32e201]: Junior SAP Commerce Cloud/Hybris Developer
+                  - text: (all genders).
+                - link "Read more" [ref=f32e202] [cursor=pointer]:
+                  - /url: /goto?url=CAEShgIBxCJF1yQKEI3bBO6vLJ85afNUKsguevSw8Vb1L8pI-Dg7lTi5ZodWBaShXmVriR8LwbD2yjdQ0WrV7g2Z10VCqwxCq0aPZ6hM2FNZRcHB4u12lTKsj_Fs2S0PWlfCUNCoBHQxRurDLnjRZHawcRHLYE8qjF-dtCjb01NWpKVQ6XircZo1junt47HDNiVt1KcduqFZX9pHgSeKBn6zsHZbV4yA2rmWBSP1rs31bi8B_OiFy2DneLZqgBdMfBEa4XM77NEhX7UZGm_3eIaZ8KvPQdVbnOMppQfgET_3KYwsSU86CAL-yac1Yj4Grq8Kefvz_wbhtAsenuEOAayrypN-1i51Ssys&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+          - generic [ref=f32e206]:
+            - generic [ref=f32e209]:
+              - link "Senior SAP Commerce Cloud/Hybris Developer DEVjobs.de https://en.devjobs.de › job" [ref=f32e211] [cursor=pointer]:
+                - /url: /goto?url=CAESdwHEIkXXR_qKoJ-shqYgFsHV_dO6F2yoI4S4UJ4xac-2YP9xlNSYk61xFsm9xQQz7mqHraRJPB414831jCBmCJCBidSpwAwz7grf2Mg7UxJPTfqBtibJxtkiHBgsUdxdbmkXT6VruewAOEH7DVdHdtgY-wwAQdLv&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+                - heading "Senior SAP Commerce Cloud/Hybris Developer" [level=3] [ref=f32e212]
+                - generic [ref=f32e218]:
+                  - generic [ref=f32e219]: DEVjobs.de
+                  - generic [ref=f32e221]: https://en.devjobs.de › job
+              - button "About this result" [ref=f32e227] [cursor=pointer]
+            - generic [ref=f32e234]:
+              - emphasis [ref=f32e235]: Maify GmbH
+              - text: in Sauldorf is looking for a Senior
+              - emphasis [ref=f32e236]: SAP Commerce
+              - text: Cloud/Hybris Developer with Java, Spring and Angular. Apply on DEVjobs.de.
+          - generic [ref=f32e240]:
+            - generic [ref=f32e243]:
+              - link "Senior SAP Commerce Cloud/Hybris Developer (all genders) Bundesagentur für Arbeit https://www.arbeitsagentur.de › jo..." [ref=f32e245] [cursor=pointer]:
+                - /url: /goto?url=CAESgAEBxCJF1wDAKn17v3VIVgwmXh0X0wr3rvhD__-9L0LdXXpG8K8sJY068Gm8wE_YfzUq_CwUGnsPImJ1YHy6lc19DRTwc9CyE0GyA966naSoxcnL3MgbDhsShYFVO8A8Ys8DGZDPqWoSld-ZRqCyRq1QoQR1FPezYWHTtG1h0khX8A&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+                - heading "Senior SAP Commerce Cloud/Hybris Developer (all genders)" [level=3] [ref=f32e246]
+                - generic [ref=f32e252]:
+                  - generic [ref=f32e253]: Bundesagentur für Arbeit
+                  - generic [ref=f32e255]: https://www.arbeitsagentur.de › jo...
+              - generic [ref=f32e257]:
+                - generic [ref=f32e258]: ·
+                - link "Translate this page" [ref=f32e259] [cursor=pointer]:
+                  - /url: /goto?url=CAESygEBxCJF1_8HyWlN6gAoud6Ri2sIgAVXajdJen4G_7CBA-Tc5t1PXLm9yvQgXTO63B8fC9GR_eo6hGFuNc49Ef9nBnuzOzPTr6t-7qez0hox-Pfm-NuzRe8QwBJYp98T4fXDSf5gMwcMIta2F558NvKZmcqLDKEBUIrC3iq68C4EpSjx5rJYD0N-zr827eeX86lQlSmjANWwB08iffCLoE1WimSEdb44pqR8svs0MVguZ4ufVQFZ7ogSa4mUL7zLbrvGE1r2wKV1Pk9U&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+              - button "About this result" [ref=f32e264] [cursor=pointer]
+            - generic [ref=f32e270]:
+              - generic [ref=f32e271]:
+                - emphasis [ref=f32e272]: Senior SAP Commerce Cloud/Hybris Developer (all genders
+                - text: ) bei Maify GmbH. Das Wichtigste im Überblick. Besondere Merkmale. 70.000 € – 100.000 €/Jahr; Homeoffice ...
+              - link "Read more" [ref=f32e273] [cursor=pointer]:
+                - /url: /goto?url=CAES4gEBxCJF1_XTCymLYDd6nF3j-AESFipfUIKLaJHfNrKDWHgAGdZzEGVJujBMr_G0lK4NQUUCe6UIYJSkXcsqMGDax_-L8rNJV9GdnZXgO4mfbeyW31xzVNRFmm8CsQq4wKCsv7pm61k4yp0nHivrw-RfWe86vCm_wv6FyV_NptKN9aHU81jwTNeHnnOJfoYqBrVqNlIJcGl1x6BjuDFuYOM5Oyq27QHi-qBLrvN9cYMP634bgQEcFQRgQs85tbiUhbLAbTjbWBJLcuRnlg26PBzHtS81ha6YTol9CJuR624PVpKv&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+          - generic [ref=f32e277]:
+            - generic [ref=f32e280]:
+              - link "Senior SAP Commerce Cloud/Hybris Developer (all genders) Maify GmbH https://www.maify.io › karriere › s..." [ref=f32e282] [cursor=pointer]:
+                - /url: /goto?url=CAESfwHEIkXXYc1OWe223AiaHaBETOt1nhwufuV-3jC8LgkltKY-116x3WNigKwfzy1Pjt_E286URucyqPp3RUk3Xv1h59BD9g5S6svnKRHEZzdVg75dZb6_Hzb5hIcVglo-SresaqC5yIpebYwPLBpoqtAl8j2C9y0v9uqsg-6W3tA&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+                - heading "Senior SAP Commerce Cloud/Hybris Developer (all genders)" [level=3] [ref=f32e283]
+                - generic [ref=f32e289]:
+                  - generic [ref=f32e290]: Maify GmbH
+                  - generic [ref=f32e292]: https://www.maify.io › karriere › s...
+              - generic [ref=f32e294]:
+                - generic [ref=f32e295]: ·
+                - link "Translate this page" [ref=f32e296] [cursor=pointer]:
+                  - /url: /goto?url=CAESyQEBxCJF13UrTNhmfZhGyUTU9L8UTcnJKVcav_aqtlXUVMXSgCfxXnKpceHdtMkaggZAPFfO-8aAGqdD7fjNzbhQm6_BtoEPqkcocDoGXbTDr0yLfxNTLZ3Y583eJg44fE3maI0UWXE3GNZ4LeFZM9BTGMln6kMyddayiq4S44hCfPUSqOY822UxLgOQCQm0GHZY2J37fBEyY_HgCtZ764p5ViGjxm2rEM8H2pbidov_UVRIQtyywHHIb_tcbgX3iU8MWGIPulOf5m8&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+              - button "About this result" [ref=f32e301] [cursor=pointer]
+            - generic [ref=f32e307]:
+              - generic [ref=f32e308]: 9 Oct 2026 —
+              - generic [ref=f32e309]:
+                - text: Wir wachsen und suchen erfahrene Software Developer mit
+                - emphasis [ref=f32e310]: SAP Commerce
+                - text: "-Hintergrund. Auch starke Frontend-/Backend-Profile mit"
+                - emphasis [ref=f32e311]: Commerce
+                - text: "-Erfahrung, ..."
+              - link "Read more" [ref=f32e312] [cursor=pointer]:
+                - /url: /goto?url=CAES8QEBxCJF16eNImAct-xpDjQ2SB6dqCxpWGFGOTNJSHjdcPrasxuohXbBAPuIR6b2tu7Lgr58PUnflzMFCWt_cj8lo64x4reTo8-HY5iMoZkcFMh9qhXYrILk9GuDa523xz5BswVQ92cPnowquyLt6M8krHLxqASsCjYVEjcgIsMWepdIgaYRcHRCNB1qbV_lVa_h_BfS7Bytg6XFljhAzfdnRY7Y_N-jY5F8EieT4k9df2ncTqTu5WYpJQqruxM5noKUtGix_r0FDX1d8sInjSlJpfyhL7Ggq0FbGp1J_HfP7zqEsfv7TqDHErbvtkP1CO8I&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+          - generic [ref=f32e316]:
+            - generic [ref=f32e319]:
+              - link "Senior SAP Commerce Cloud/Hybris Developer (all genders) www.stepstone.de https://www.stepstone.de › stellenan..." [ref=f32e321] [cursor=pointer]:
+                - /url: /goto?url=CAESyAEBxCJF16j84IjTSuquCD5g-Opad7gDVd3kPFKV_ysQPqsZ2gosr1oryEskhUQZpy9WVYXJUdbdcAvU9qyDWTv9XCGLCcDaGxIey8DH-OQSteHV93p4fR-XXQYpxup07g3anz4yL4lQb5NfoiVtIdV-QyApYoKf4SStuBFrLL9zKS_jjXTEHlegLfGP-LaAMX6DQP4BlQTwDpzeRqtDdgJ2-xNVOUxsXG-HT0vQR5-Yr6lfBk2hv3Q5EMOb_ZjidH2j7Q7GNLoABw&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+                - heading "Senior SAP Commerce Cloud/Hybris Developer (all genders)" [level=3] [ref=f32e322]
+                - generic [ref=f32e328]:
+                  - generic [ref=f32e329]: www.stepstone.de
+                  - generic [ref=f32e331]: https://www.stepstone.de › stellenan...
+              - generic [ref=f32e333]:
+                - generic [ref=f32e334]: ·
+                - link "Translate this page" [ref=f32e335] [cursor=pointer]:
+                  - /url: /goto?url=CAESkQIBxCJF14t8qmtEJqkgRgo941QQ_5xpyhmJqYQ6ZHh--PfmxxLaC3d-d1AwULYFNV52nM8JeyMkDQP0MDRwxPPrSJO9PKe-919jKkSsQC3ock8MTK0dePYCRqMKvi6Dlc8-eTCucl_UQvkJMJbZPb8NELnxSKJVK5cXqJiEY-oGsyBwgzb0ezE7ryzouMJG55qBJKmsJZcEQQzO4WbxIDzKqvT1VINgJNkF_nPIzdu4uCDZxTwUrrETalKzSEyE33c8VeK5O2C0hXM9KpOnOz7ry97hYcC8GiFxjjaW3HnPLDUJxa1BJAUZm7GKPU5c5dG30OPI3pF116zoDBmNYXzcnKRvfY671jzofCCeN3GwmIg&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+              - button "About this result" [ref=f32e340] [cursor=pointer]
+            - generic [ref=f32e347]:
+              - emphasis [ref=f32e348]: Stellenangebot
+              - text: als Senior
+              - emphasis [ref=f32e349]: SAP Commerce
+              - text: Cloud/Hybris Developer (all genders) in Sauldorf bei der Firma
+              - emphasis [ref=f32e350]: Maify GmbH
+              - text: . 100 % remote innerhalb Deutschlands. Remote- ...
+          - generic [ref=f32e354]:
+            - generic [ref=f32e357]:
+              - 'link "Maify GmbH Jobs & Careers: 1 Open Role (November 2026) Metaintro https://www.metaintro.com › Companies" [ref=f32e359] [cursor=pointer]':
+                - /url: /goto?url=CAESaQHEIkXXDAcNqdW5MbCto7SAkFJSkHNvexSJlHpEr-IVSN3cvKEMcmRKBFa4y6V8QCMQ5zEiQHpvWnrjjV-BhXBWKU30JfGhMOk7etaDnVAvqiiHS2Ipt1-Ka1Me4kad1OLluJvo90g-Kg&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+                - 'heading "Maify GmbH Jobs & Careers: 1 Open Role (November 2026)" [level=3] [ref=f32e360]'
+                - generic [ref=f32e366]:
+                  - generic [ref=f32e367]: Metaintro
+                  - generic [ref=f32e369]: https://www.metaintro.com › Companies
+              - button "About this result" [ref=f32e375] [cursor=pointer]
+            - generic [ref=f32e382]:
+              - text: As of November 7, 2026, Maify GmbH has 1 open role on Metaintro.
+              - emphasis [ref=f32e383]: Senior SAP Commerce Cloud/Hybris Developer
+              - text: (all genders)DeveloperSauldorf, €70K – €100K/ ...
+          - generic [ref=f32e387]:
+            - generic [ref=f32e390]:
+              - link "Senior SAP Commerce Cloud/Hybris Developer Remotive https://remotive.com › remote › jobs" [ref=f32e392] [cursor=pointer]:
+                - /url: /goto?url=CAESpQEBxCJF12ZrACuKsQpB2_Tipu42EUQK6dKmclGNLU9DI-DFowHIs7kyCn2mXIhDgKx6pK4l_b43tXrO28XldLxD94VKhwAa-CYPaX0UQnW-3sceS_er5FjPw1BAudEx7YwjbqZD43tEY9qZYMdXLGhxAEBqvG8C6Dnw79u7qKBzSJ43hQfH-kXM_zLOzd3BNpXo0Hkg0oAGdL6A2RiWRVzC8iVlOVs&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+                - heading "Senior SAP Commerce Cloud/Hybris Developer" [level=3] [ref=f32e393]
+                - generic [ref=f32e399]:
+                  - generic [ref=f32e400]: Remotive
+                  - generic [ref=f32e402]: https://remotive.com › remote › jobs
+              - generic [ref=f32e404]:
+                - generic [ref=f32e405]: ·
+                - link "Translate this page" [ref=f32e406] [cursor=pointer]:
+                  - /url: /goto?url=CAES7wEBxCJF14yIYVGCvDMte8lNLZEwnUucwnyB3DG_H-ZVDPykdSnGw4WkZOfBZlZdrKrBy92PXpDxpKREK9_HSKCyYDAuK6dgNIySdzMkfiALYLv-2caD93worcoSDkJJgr9HskLQAUbYV1z_1EPykYnP0nflVkFA-Bk927y3N7C8GQyPADD24j09D3xsGoDrWzZmlOYboM54KNw3y0niGjAcoqB6AkAG1UYuVzSaiiEcGtywvTxybNmPRE0wmK4ngM6DLAmOIggrlOMMPAvEkZqVbUihI8LWANHFvuicK9NPL3brSyuqa2gicTXKGgzuTA&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+              - button "About this result" [ref=f32e411] [cursor=pointer]
+            - generic [ref=f32e417]:
+              - generic [ref=f32e418]:
+                - text: Bei
+                - emphasis [ref=f32e419]: Maify
+                - text: entwickelst du als Senior
+                - emphasis [ref=f32e420]: SAP Commerce
+                - text: Cloud/Hybris Developer komplexe
+                - emphasis [ref=f32e421]: SAP Commerce
+                - text: Cloud-Lösungen, gestaltest Architektur mit und übernimmst ...
+              - link "Read more" [ref=f32e422] [cursor=pointer]:
+                - /url: /goto?url=CAESggIBxCJF11Ub76We_Dzcw8qoRNpryK6W_yAihxnaVCNAEgKGElMEFW-u2qWpPlVVaU8T08M1WqXrEQFd8rNOeDJzHhwyiHFMPiDGA5f_JOnsOO7G_Z5Iyzan10NRk-vArWtqo6B2DPTXsJbSFE8vyeI-gMxI4XPU699-GSOWXHdT89b5TRxmRzvyf1ab3zSqwfkPmPIX9v88HkGvlpjcwXKZzNAWgOvUlomtyYHI-uJ_QzEbH87H315BEUSX-g80UYW1nceg42U-8y77MI3SewaOdCbTwNL4zBMKHSItMm0AOgRxpDuEvCfJTKWkmFAAQrhKVQoVgSwpe-haPh8nZzAASfc&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+            - generic [ref=f32e424]:
+              - text: "Missing: GmbH ‎| Show results with:"
+              - link "GmbH" [ref=f32e425] [cursor=pointer]:
+                - /url: /search?sca_esv=c64beba00955b78c&sxsrf=AKL5yDhqM6IhomdvdmiJzwk4ZB2OKE0ycQ:1794902623304&q=Maify+%22GmbH%22+Karriere+SAP+Commerce+Stellen&sa=X&ved=2ahUKEwjCm5KqxY6YAxWJs1YBHcDdPHQQ5t4CegQIRRAB
+          - generic [ref=f32e429]:
+            - generic [ref=f32e432]:
+              - link "Senior SAP Commerce Cloud/Hybris Developer (all genders) remotely.de https://www.remotely.de › job › m..." [ref=f32e434] [cursor=pointer]:
+                - /url: /goto?url=CAESmQEBxCJF16QwnBgyF5GxH7S-sP5DJnhWmv6PPOva0Jfd4kOi8fXXT1nTYqWuF0pXwDRp42pu8eV0yEPmxxQa8B3AjHM2g--BCdX9Mh7Wq0O3LxyY8_rekkXmxt3Ft12gm9lGxfyVNnmLx0MRE8XzowvLbe7tOlqjeBdgbl95qps5Z9vUbjBg0CP2pLMGsnEF4I1KSn_I7cDM2GA&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+                - heading "Senior SAP Commerce Cloud/Hybris Developer (all genders)" [level=3] [ref=f32e435]
+                - generic [ref=f32e441]:
+                  - generic [ref=f32e442]: remotely.de
+                  - generic [ref=f32e444]: https://www.remotely.de › job › m...
+              - generic [ref=f32e446]:
+                - generic [ref=f32e447]: ·
+                - link "Translate this page" [ref=f32e448] [cursor=pointer]:
+                  - /url: /goto?url=CAES4wEBxCJF1xEebZXKTzIpduWj6N-WXTh6hG_Wbi6DHNd4pr1Ab51SDmxrKNyFOj2y-BaOyaf2A-mcfCKk9TCHTeWnocLDBEO_KwkCACrvshKx72yTq6J7KtbndSBuxvTjFRElAtXUZYNxMjAbDUmNZT65wMP4KZsBkyadoK6DDWRXsRc5wr46vsghROwgwIQ7bQYQPp2WzNNHLnOGFNIhlYJB6PIppaNm-XmFIHKSaSBGsXfcSfrPCfikzwF2fHnzn8_nuJ0n9s0aHKkceM2ZSsRWvWFiXWQ4dwvdFhFjVNb3LnZWzg&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+              - button "About this result" [ref=f32e453] [cursor=pointer]
+            - generic [ref=f32e460]:
+              - emphasis [ref=f32e461]: Werde Senior SAP Commerce Cloud/Hybris Developer (m/w/d) bei Maify
+              - text: . Gestalte Architekturen, entwickle komplexe Lösungen und arbeite 100% remote in…
+          - generic [ref=f32e465]:
+            - generic [ref=f32e468]:
+              - link "Maify GmbH | SAP Partners SAP https://www.sap.com › profile › m..." [ref=f32e470] [cursor=pointer]:
+                - /url: /goto?url=CAESbAHEIkXX9iS0C48bqhzJly3aDKwf5B541w_hBsSOgtjxe1A3jJyb4E_V5mm1JKN62pvGiLLUSSS5V_MEcFcSfQpt51IPIYrH4CV7joPafdX1j3SSll2BRrwkdeS3W5v43bjS_lUKfu72Z-Kqdg&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+                - heading "Maify GmbH | SAP Partners" [level=3] [ref=f32e471]
+                - generic [ref=f32e477]:
+                  - generic [ref=f32e478]: SAP
+                  - generic [ref=f32e480]: https://www.sap.com › profile › m...
+              - generic [ref=f32e482]:
+                - generic [ref=f32e483]: ·
+                - link "Translate this page" [ref=f32e484] [cursor=pointer]:
+                  - /url: /goto?url=CAEStQEBxCJF1xAQVOFKqhHi-IUIgm0wyEvsBe0sBA0z6xFtkN5reaJOgSxtAPFmSjH0-3gM8wbRriyEzo-_4g_VRMV3HWeUURAkStqmGTjx04arBRF5BhnhANb2Jr9rWYZD3xvRdEFQ25H7uwm-Y9CbvaZP1obvwFXp6pM7mP_DbuU_YN-nOi0LJqB095qvsfwM_Z4iFZcSgDbvspjn5Ih_dl_gmP5ML_7T84SuW86KM-fsDtU1y3__&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+              - button "About this result" [ref=f32e489] [cursor=pointer]
+            - generic [ref=f32e495]:
+              - generic [ref=f32e496]:
+                - text: Unsere zertifizierten Berater und Entwickler verfügen über langjährige Erfahrung in der
+                - emphasis [ref=f32e497]: SAP Commerce
+                - text: Cloud (ehemals Hybris) und decken sämtliche Disziplinen in ...
+              - link "Read more" [ref=f32e498] [cursor=pointer]:
+                - /url: /goto?url=CAES4QEBxCJF1_wNJhivEKVty_KbGAJZW9DrAg6c_sVv-qrNs6I1gFp8RBZw1QC_oRp7p8kTblGo0Kh1lMA_SpH9LthiQ4jXUptkWeH2IdDPGrGx8fBlC7UEy181QnxPR5MoQ9Ugx0a38oeYmmJjoaQBv_tS_80x9YyTBBO_1dX-CPitiVORFv4XAJHtheoKZzWZUxxrWAwKJBg4CN9VCZysiz-FAziFaEWN2DPibRsfv1t0hL1dOpkXvv6oEHobmpORawjxVGNpWXwCkdty_aOc1cKLYYjLVaim-dNrdsHC1o_wBlk&gsessionid=TNK7tri_g021VMPOQS-SGXXQjFegFA1kWaD3YlPvshYmojr3Nrhq6A
+            - generic [ref=f32e499]: "Missing: Karriere ‎Stellen"
+        - generic [ref=f32e502]:
+          - generic [ref=f32e507]:
+            - heading "People also search for" [level=2] [ref=f32e509]
+            - generic [ref=f32e511]:
+              - link "Maify gmbh karriere sap commerce stellen salary" [ref=f32e516] [cursor=pointer]:
+                - /url: /search?sca_esv=c64beba00955b78c&sxsrf=AKL5yDhqM6IhomdvdmiJzwk4ZB2OKE0ycQ:1794902623304&q=Maify+gmbh+karriere+sap+commerce+stellen+salary&sa=X&ved=2ahUKEwjCm5KqxY6YAxWJs1YBHcDdPHQQ1QJ6BAgtEAE
+              - link "Maify gmbh karriere sap commerce stellen reviews" [ref=f32e531] [cursor=pointer]:
+                - /url: /search?sca_esv=c64beba00955b78c&sxsrf=AKL5yDhqM6IhomdvdmiJzwk4ZB2OKE0ycQ:1794902623304&q=Maify+gmbh+karriere+sap+commerce+stellen+reviews&sa=X&ved=2ahUKEwjCm5KqxY6YAxWJs1YBHcDdPHQQ1QJ6BAguEAE
+          - navigation [ref=f32e542]:
+            - heading "Page navigation" [level=1] [ref=f32e543]
+            - text: "1"
+            - link "Page 2" [ref=f32e546] [cursor=pointer]:
+              - /url: /search?q=Maify+GmbH+Karriere+SAP+Commerce+Stellen&sca_esv=c64beba00955b78c&sxsrf=AKL5yDhqM6IhomdvdmiJzwk4ZB2OKE0ycQ:1794902623304&ei=Xwr8aoLwEYnn2roPwLvzoQc&start=10&sa=N&sstk=AYl2yk9CTh8PzZ0PAiM3sbSnwikP4qzSWF13Zpeur2uLvgpyDPfKzSb34u8U_qzi-fBEuBMHvF3daPmpMwm3_pL15-g7jozYIZFifw&ved=2ahUKEwjCm5KqxY6YAxWJs1YBHcDdPHQQ8tMDegQITBAE
+              - text: "2"
+            - link "Page 3" [ref=f32e548] [cursor=pointer]:
+              - /url: /search?q=Maify+GmbH+Karriere+SAP+Commerce+Stellen&sca_esv=c64beba00955b78c&sxsrf=AKL5yDhqM6IhomdvdmiJzwk4ZB2OKE0ycQ:1794902623304&ei=Xwr8aoLwEYnn2roPwLvzoQc&start=20&sa=N&sstk=AYl2yk9CTh8PzZ0PAiM3sbSnwikP4qzSWF13Zpeur2uLvgpyDPfKzSb34u8U_qzi-fBEuBMHvF3daPmpMwm3_pL15-g7jozYIZFifw&ved=2ahUKEwjCm5KqxY6YAxWJs1YBHcDdPHQQ8tMDegQITBAG
+              - text: "3"
+            - link "Page 4" [ref=f32e550] [cursor=pointer]:
+              - /url: /search?q=Maify+GmbH+Karriere+SAP+Commerce+Stellen&sca_esv=c64beba00955b78c&sxsrf=AKL5yDhqM6IhomdvdmiJzwk4ZB2OKE0ycQ:1794902623304&ei=Xwr8aoLwEYnn2roPwLvzoQc&start=30&sa=N&sstk=AYl2yk9CTh8PzZ0PAiM3sbSnwikP4qzSWF13Zpeur2uLvgpyDPfKzSb34u8U_qzi-fBEuBMHvF3daPmpMwm3_pL15-g7jozYIZFifw&ved=2ahUKEwjCm5KqxY6YAxWJs1YBHcDdPHQQ8tMDegQITBAI
+              - text: "4"
+            - link "Page 5" [ref=f32e552] [cursor=pointer]:
+              - /url: /search?q=Maify+GmbH+Karriere+SAP+Commerce+Stellen&sca_esv=c64beba00955b78c&sxsrf=AKL5yDhqM6IhomdvdmiJzwk4ZB2OKE0ycQ:1794902623304&ei=Xwr8aoLwEYnn2roPwLvzoQc&start=40&sa=N&sstk=AYl2yk9CTh8PzZ0PAiM3sbSnwikP4qzSWF13Zpeur2uLvgpyDPfKzSb34u8U_qzi-fBEuBMHvF3daPmpMwm3_pL15-g7jozYIZFifw&ved=2ahUKEwjCm5KqxY6YAxWJs1YBHcDdPHQQ8tMDegQITBAK
+              - text: "5"
+            - link "Page 6" [ref=f32e554] [cursor=pointer]:
+              - /url: /search?q=Maify+GmbH+Karriere+SAP+Commerce+Stellen&sca_esv=c64beba00955b78c&sxsrf=AKL5yDhqM6IhomdvdmiJzwk4ZB2OKE0ycQ:1794902623304&ei=Xwr8aoLwEYnn2roPwLvzoQc&start=50&sa=N&sstk=AYl2yk9CTh8PzZ0PAiM3sbSnwikP4qzSWF13Zpeur2uLvgpyDPfKzSb34u8U_qzi-fBEuBMHvF3daPmpMwm3_pL15-g7jozYIZFifw&ved=2ahUKEwjCm5KqxY6YAxWJs1YBHcDdPHQQ8tMDegQITBAM
+              - text: "6"
+            - link "Page 7" [ref=f32e556] [cursor=pointer]:
+              - /url: /search?q=Maify+GmbH+Karriere+SAP+Commerce+Stellen&sca_esv=c64beba00955b78c&sxsrf=AKL5yDhqM6IhomdvdmiJzwk4ZB2OKE0ycQ:1794902623304&ei=Xwr8aoLwEYnn2roPwLvzoQc&start=60&sa=N&sstk=AYl2yk9CTh8PzZ0PAiM3sbSnwikP4qzSWF13Zpeur2uLvgpyDPfKzSb34u8U_qzi-fBEuBMHvF3daPmpMwm3_pL15-g7jozYIZFifw&ved=2ahUKEwjCm5KqxY6YAxWJs1YBHcDdPHQQ8tMDegQITBAO
+              - text: "7"
+            - link "Page 8" [ref=f32e558] [cursor=pointer]:
+              - /url: /search?q=Maify+GmbH+Karriere+SAP+Commerce+Stellen&sca_esv=c64beba00955b78c&sxsrf=AKL5yDhqM6IhomdvdmiJzwk4ZB2OKE0ycQ:1794902623304&ei=Xwr8aoLwEYnn2roPwLvzoQc&start=70&sa=N&sstk=AYl2yk9CTh8PzZ0PAiM3sbSnwikP4qzSWF13Zpeur2uLvgpyDPfKzSb34u8U_qzi-fBEuBMHvF3daPmpMwm3_pL15-g7jozYIZFifw&ved=2ahUKEwjCm5KqxY6YAxWJs1YBHcDdPHQQ8tMDegQITBAQ
+              - text: "8"
+            - link "Page 9" [ref=f32e560] [cursor=pointer]:
+              - /url: /search?q=Maify+GmbH+Karriere+SAP+Commerce+Stellen&sca_esv=c64beba00955b78c&sxsrf=AKL5yDhqM6IhomdvdmiJzwk4ZB2OKE0ycQ:1794902623304&ei=Xwr8aoLwEYnn2roPwLvzoQc&start=80&sa=N&sstk=AYl2yk9CTh8PzZ0PAiM3sbSnwikP4qzSWF13Zpeur2uLvgpyDPfKzSb34u8U_qzi-fBEuBMHvF3daPmpMwm3_pL15-g7jozYIZFifw&ved=2ahUKEwjCm5KqxY6YAxWJs1YBHcDdPHQQ8tMDegQITBAS
+              - text: "9"
+            - link "Page 10" [ref=f32e562] [cursor=pointer]:
+              - /url: /search?q=Maify+GmbH+Karriere+SAP+Commerce+Stellen&sca_esv=c64beba00955b78c&sxsrf=AKL5yDhqM6IhomdvdmiJzwk4ZB2OKE0ycQ:1794902623304&ei=Xwr8aoLwEYnn2roPwLvzoQc&start=90&sa=N&sstk=AYl2yk9CTh8PzZ0PAiM3sbSnwikP4qzSWF13Zpeur2uLvgpyDPfKzSb34u8U_qzi-fBEuBMHvF3daPmpMwm3_pL15-g7jozYIZFifw&ved=2ahUKEwjCm5KqxY6YAxWJs1YBHcDdPHQQ8tMDegQITBAU
+              - text: "10"
+            - heading [level=2] [ref=f32e564]:
+              - link "Next" [ref=f32e565] [cursor=pointer]:
+                - /url: /search?q=Maify+GmbH+Karriere+SAP+Commerce+Stellen&sca_esv=c64beba00955b78c&sxsrf=AKL5yDhqM6IhomdvdmiJzwk4ZB2OKE0ycQ:1794902623304&ei=Xwr8aoLwEYnn2roPwLvzoQc&start=10&sa=N&sstk=AYl2yk9CTh8PzZ0PAiM3sbSnwikP4qzSWF13Zpeur2uLvgpyDPfKzSb34u8U_qzi-fBEuBMHvF3daPmpMwm3_pL15-g7jozYIZFifw&ved=2ahUKEwjCm5KqxY6YAxWJs1YBHcDdPHQQ8NMDegQITBAW
+        - navigation
+    - contentinfo [ref=f32e568]:
+      - heading "Footer links" [level=1] [ref=f32e569]
+      - generic [ref=f32e573]:
+        - generic [ref=f32e575]:
+          - text: India
+          - generic [ref=f32e577]:
+            - button "Chinchwad, Pimpri-Chinchwad, Maharashtra - From your IP address" [ref=f32e579] [cursor=pointer]:
+              - generic [ref=f32e580]: Chinchwad, Pimpri-Chinchwad, Maharashtra
+              - generic [ref=f32e582]:
+                - text: "-"
+                - generic [ref=f32e583]: From your IP address
+            - text: "-"
+            - button "Update location" [ref=f32e585] [cursor=pointer]
+        - generic [ref=f32e588]:
+          - link "Help" [ref=f32e589] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1
+          - button "Send feedback" [ref=f32e591] [cursor=pointer]
+          - link "Privacy" [ref=f32e593] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+          - link "Terms" [ref=f32e594] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en-IN&fg=1

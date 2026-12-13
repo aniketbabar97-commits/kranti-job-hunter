@@ -1,0 +1,294 @@
+- generic [ref=e1]:
+  - generic:
+    - status
+    - status
+    - dialog "Verfügbare Werte" [ref=e1605]:
+      - listbox [ref=e1612]:
+        - option "AE - Dubai" [ref=e1613] [cursor=pointer]
+        - option "AT - Außendienst" [ref=e1614] [cursor=pointer]
+        - option "AT - Matrei" [ref=e1615] [cursor=pointer]
+        - option "AT - Pottenbrunn" [ref=e1616] [cursor=pointer]
+        - option "AU - Sydney" [ref=e1617] [cursor=pointer]
+        - option "BA - Sarajevo" [ref=e1618] [cursor=pointer]
+        - option "BE - Meise" [ref=e1619] [cursor=pointer]
+        - option "CH - Aussendienst" [ref=e1620] [cursor=pointer]
+        - option "CH - Givisiez" [ref=e1621] [cursor=pointer]
+        - option "DE - Ibbenbüren" [ref=e1622] [cursor=pointer]
+        - option "CH - Manno" [ref=e1623] [cursor=pointer]
+        - option "CH - Rapperswil-Jona" [ref=e1624] [cursor=pointer]
+        - option "CN - Beijing" [ref=e1625] [cursor=pointer]
+        - option "CN - Chengdu" [ref=e1626] [cursor=pointer]
+        - option "CN - Guangzhou" [ref=e1627] [cursor=pointer]
+        - option "CN - Hongkong" [ref=e1628] [cursor=pointer]
+        - option "CN - Nanjing" [ref=e1629] [cursor=pointer]
+        - option "CN - Seoul" [ref=e1630] [cursor=pointer]
+        - option "CN - Shanghai" [ref=e1631] [cursor=pointer]
+        - option "GB - Stoke" [ref=e1632] [cursor=pointer]
+        - option "CN - Shenzhen" [ref=e1633] [cursor=pointer]
+        - option "CN - Zhongshan" [ref=e1634] [cursor=pointer]
+        - option "CZ - Prague" [ref=e1635] [cursor=pointer]
+        - option "DE - Außendienst" [ref=e1636] [cursor=pointer]
+        - option "DE - Haldensleben" [ref=e1637] [cursor=pointer]
+        - option "DE - Höhr-Grenzhausen" [ref=e1638] [cursor=pointer]
+        - option "DE - Langenfeld" [ref=e1639] [cursor=pointer]
+        - option "DE - Lichtenstein" [ref=e1640] [cursor=pointer]
+        - option "DE - Pfullendorf" [ref=e1641] [cursor=pointer]
+        - option "QA - Doha" [ref=e1642] [cursor=pointer]
+        - option "DE - Ratingen Lintorf" [ref=e1643] [cursor=pointer]
+        - option "DE - Wesel" [ref=e1644] [cursor=pointer]
+        - option "DK - Aarhus-Lystrup" [ref=e1645] [cursor=pointer]
+        - option "DK - Albertslund" [ref=e1646] [cursor=pointer]
+        - option "DK - Copenhagen" [ref=e1647] [cursor=pointer]
+        - option "EE - Tallinn" [ref=e1648] [cursor=pointer]
+        - option "EG - Cairo" [ref=e1649] [cursor=pointer]
+        - option "ES - Barcelona" [ref=e1650] [cursor=pointer]
+        - option "VN - Ho-Chi-Minh-Stadt" [ref=e1651] [cursor=pointer]
+        - option "FI - Ekenäs" [ref=e1652] [cursor=pointer]
+        - option "FI - Vantaa" [ref=e1653] [cursor=pointer]
+        - option "FR - Digoin" [ref=e1654] [cursor=pointer]
+        - option "FR - Limoges" [ref=e1655] [cursor=pointer]
+        - option "FR - Samoreau" [ref=e1656] [cursor=pointer]
+        - option "FR - Selles-sur-Cher" [ref=e1657] [cursor=pointer]
+        - option "GB - Alsager" [ref=e1658] [cursor=pointer]
+        - option "GB - Warwick" [ref=e1659] [cursor=pointer]
+        - option "GR - Athens" [ref=e1660] [cursor=pointer]
+        - option "HR - Zagreb" [ref=e1661] [cursor=pointer]
+        - option "HU - Budapest" [ref=e1662] [cursor=pointer]
+        - option "ID - Jakarta" [ref=e1663] [cursor=pointer]
+        - option "IL - Caesarea" [ref=e1664] [cursor=pointer]
+        - option "IN - Ahmedabad" [ref=e1665] [cursor=pointer]
+        - option "IN - Bangalore" [ref=e1666] [cursor=pointer]
+        - option "IN - Chennai" [ref=e1667] [cursor=pointer]
+        - option "IN - Delhi" [ref=e1668] [cursor=pointer]
+        - option "IN - Hyderabad" [ref=e1669] [cursor=pointer]
+        - option "IN - Mumbai" [ref=e1670] [cursor=pointer]
+        - option "IN - Pune" [ref=e1671] [cursor=pointer]
+        - option "IT - Gaeta" [ref=e1672] [cursor=pointer]
+        - option "IT - Milano" [ref=e1673] [cursor=pointer]
+        - option "IT - Spilimbergo" [ref=e1674] [cursor=pointer]
+        - option "IT - Villadose" [ref=e1675] [cursor=pointer]
+        - option "KE - Nairobi" [ref=e1676] [cursor=pointer]
+        - option "KR - Seoul" [ref=e1677] [cursor=pointer]
+        - option "LT - Vilnius" [ref=e1678] [cursor=pointer]
+        - option "LU - Belval" [ref=e1679] [cursor=pointer]
+        - option "LV - Riga" [ref=e1680] [cursor=pointer]
+        - option "MA - Casablanca" [ref=e1681] [cursor=pointer]
+        - option "MY - Kuala Lumpur" [ref=e1682] [cursor=pointer]
+        - option "NG - Lagos" [ref=e1683] [cursor=pointer]
+        - option "NL - Nieuwegein" [ref=e1684] [cursor=pointer]
+        - option "NO - Lørenskog" [ref=e1685] [cursor=pointer]
+        - option "NO - Porsgrunn" [ref=e1686] [cursor=pointer]
+        - option "PH - Manila" [ref=e1687] [cursor=pointer]
+        - option "PL - Kolo" [ref=e1688] [cursor=pointer]
+        - option "PL - Krakow" [ref=e1689] [cursor=pointer]
+        - option "PL - Lodz" [ref=e1690] [cursor=pointer]
+        - option "PL - Ozorkow" [ref=e1691] [cursor=pointer]
+        - option "PL - Sprzedaż" [ref=e1692] [cursor=pointer]
+        - option "PL - Strykow" [ref=e1693] [cursor=pointer]
+        - option "PL - Warsaw" [ref=e1694] [cursor=pointer]
+        - option "PL - Wloclawek" [ref=e1695] [cursor=pointer]
+        - option "PT - Carregado" [ref=e1696] [cursor=pointer]
+        - option "PT - Lisboa" [ref=e1697] [cursor=pointer]
+        - option "RO - Bucharest" [ref=e1698] [cursor=pointer]
+        - option "RS - Belgrad" [ref=e1699] [cursor=pointer]
+        - option "RU - Moscow" [ref=e1700] [cursor=pointer]
+        - option "SA - Jeddah" [ref=e1701] [cursor=pointer]
+        - option "SA - Riyadh" [ref=e1702] [cursor=pointer]
+        - option "SE - Bromölla" [ref=e1703] [cursor=pointer]
+        - option "SE - Extern försäljning" [ref=e1704] [cursor=pointer]
+        - option "SE - Göteborg" [ref=e1705] [cursor=pointer]
+        - option "SE - Malmö" [ref=e1706] [cursor=pointer]
+        - option "SE - Mörrum" [ref=e1707] [cursor=pointer]
+        - option "SE - Stockholm" [ref=e1708] [cursor=pointer]
+        - option "SG - Singapore" [ref=e1709] [cursor=pointer]
+        - option "SI - Ljubljana" [ref=e1710] [cursor=pointer]
+        - option "SI - Ruse" [ref=e1711] [cursor=pointer]
+        - option "SI - Zagreb" [ref=e1712] [cursor=pointer]
+        - option "SK - Bratislava" [ref=e1713] [cursor=pointer]
+        - option "TH - Bangkok" [ref=e1714] [cursor=pointer]
+        - option "TR - Ankara" [ref=e1715] [cursor=pointer]
+        - option "TR - Istanbul" [ref=e1716] [cursor=pointer]
+        - option "UA - Kiev" [ref=e1717] [cursor=pointer]
+        - option "UA - Slavuta" [ref=e1718] [cursor=pointer]
+        - option "US - Chicago Des Plaines" [ref=e1719] [cursor=pointer]
+        - option "US - Michigan City" [ref=e1720] [cursor=pointer]
+        - option "US - Milwaukee" [ref=e1721] [cursor=pointer]
+        - option "ZA - Cape Town" [ref=e1722] [cursor=pointer]
+        - option "ZA - Durban" [ref=e1723] [cursor=pointer]
+        - option "ZA - Johannesburg" [ref=e1724] [cursor=pointer]
+        - option "ZA - Port Elizabeth" [ref=e1725] [cursor=pointer]
+        - option "BG - Sofia" [ref=e1726] [cursor=pointer]
+        - option "DE - Ibbenbüren Zechenstr." [ref=e1727] [cursor=pointer]
+        - option "TR - Antalya" [ref=e1728] [cursor=pointer]
+        - option "TR - Izmir" [ref=e1729] [cursor=pointer]
+  - generic [ref=e9]:
+    - img "Passion for HR" [ref=e10]
+    - generic [ref=e11]:
+      - heading "Initiativbewerbung" [level=1] [ref=e17]
+      - generic [ref=e21]:
+        - heading "Bereits registriert?" [level=2] [ref=e24]
+        - button "Einloggen" [ref=e26] [cursor=pointer]
+    - generic [ref=e29]:
+      - generic [ref=e33]:
+        - heading "Geberit e-Recruiting" [level=2] [ref=e35]
+        - generic [ref=e37]:
+          - paragraph [ref=e38]: "Schnell und einfach bewerben:"
+          - list [ref=e39]:
+            - listitem [ref=e40]: Lebenslauf, Anschreiben und weitere Dokumente hochladen
+            - listitem [ref=e41]: Persönliche Daten eingeben und überprüfen
+            - listitem [ref=e42]: Bewerbung abschicken, automatisch wird ein Profil für dich erstellt
+          - paragraph [ref=e43]: Wir freuen uns auf deine Bewerbung!
+      - generic [ref=e47]:
+        - generic [ref=e180]:
+          - generic [ref=e181]: "1"
+          - generic [ref=e183]: 1. Dokumente hochladen
+        - generic [ref=e185]:
+          - generic [ref=e186]: "2"
+          - generic [ref=e188]: 2. Überprüfen
+        - generic [ref=e58]:
+          - generic [ref=e59]: "3"
+          - generic [ref=e61]: 3. Versendet
+      - generic [ref=e190]:
+        - form [ref=e191]:
+          - heading [level=2] [ref=e192]:
+            - button "Deine Daten" [expanded] [ref=e193]:
+              - generic [aria-hidden] [ref=e194]: 
+          - generic [ref=e197]:
+            - generic [ref=e198]:
+              - generic [ref=e199]: Bitte überprüfe und vervollständige die Angaben, welche wir aus deinem Lebenslauf gewonnen haben. Mit einem * gekennzeichnete Felder müssen vor dem Versand ausgefüllt werden.
+              - generic [ref=e201]: Persönliche Daten
+            - generic [ref=e203]:
+              - generic [ref=e204]:
+                - generic [ref=e207]:
+                  - generic [ref=e208]: Vorname
+                  - generic [aria-hidden] [ref=e209]: "*"
+                - textbox "Vorname" [ref=e213]:
+                  - /placeholder: Bitte gib deinen Vornamen ein
+                  - text: Kranti
+              - generic [ref=e214]:
+                - generic [ref=e217]:
+                  - generic [ref=e218]: Nachname
+                  - generic [aria-hidden] [ref=e219]: "*"
+                - textbox "Nachname" [ref=e223]:
+                  - /placeholder: Bitte gib deinen Nachnamen ein
+                  - text: Chavan
+            - text: "* *"
+            - generic [ref=e225]:
+              - generic [ref=e228]:
+                - generic [ref=e229]: E-Mail
+                - generic [aria-hidden] [ref=e230]: "*"
+              - textbox "E-Mail" [ref=e234]:
+                - /placeholder: Bitte gib deine E-Mail Adresse ein
+                - text: krantichavan198@gmail.com
+            - generic [ref=e236]:
+              - generic [ref=e239]:
+                - generic [ref=e240]: Mobiltelefon
+                - generic [aria-hidden] [ref=e241]: "*"
+              - textbox "Mobiltelefon" [ref=e245]:
+                - /placeholder: Bitte gib deine Mobilnummer ein
+                - text: +49 15750174177
+            - generic [ref=e246]: Adresse
+            - generic [ref=e248]:
+              - generic [ref=e249]: Strasse
+              - textbox "Strasse" [ref=e1443]:
+                - /placeholder: Bitte gib deine Strasse ein
+                - text: Blücherstraße 6
+            - generic [ref=e257]:
+              - generic [ref=e258]:
+                - generic [ref=e259]: PLZ
+                - textbox "PLZ" [ref=e1446]:
+                  - /placeholder: Bitte gib deine PLZ im Format XXXXX ein
+                  - text: "76185"
+              - generic [ref=e267]:
+                - generic [ref=e268]: Stadt
+                - textbox "Stadt" [ref=e1449]:
+                  - /placeholder: Bitte gib deine Stadt ein
+                  - text: Karlsruhe
+            - generic [ref=e277]:
+              - generic [ref=e280]:
+                - generic [ref=e281]: Wohnsitz (Land)
+                - generic [aria-hidden] [ref=e282]: "*"
+              - generic [ref=e285]:
+                - combobox "Wohnsitz (Land)" [ref=e286]: Deutschland
+                - button [ref=e288] [cursor=pointer]: 
+        - form [ref=e289]:
+          - heading [level=2] [ref=e290]:
+            - button "Zusätzliche Angaben" [expanded] [ref=e291]:
+              - generic [aria-hidden] [ref=e292]: 
+          - list [ref=e298]:
+            - listitem [ref=e299]:
+              - generic [ref=e301]:
+                - generic [ref=e302]: Anrede
+                - generic [ref=e307] [cursor=pointer]:
+                  - combobox "Anrede" [ref=e308]: Frau
+                  - textbox [aria-hidden] [ref=e309]
+                  - generic [aria-hidden] [ref=e310]: Frau
+                  - generic [aria-hidden] [ref=e311]: 
+            - listitem [ref=e312]:
+              - generic [ref=e314]:
+                - generic [ref=e317]:
+                  - generic [ref=e318]: Wie hast du von dieser Stelle erfahren?
+                  - generic [aria-hidden] [ref=e319]: "*"
+                - generic [ref=e321] [cursor=pointer]:
+                  - combobox "Wie hast du von dieser Stelle erfahren?" [ref=e322]: LinkedIn
+                  - textbox [aria-hidden] [ref=e323]
+                  - generic [aria-hidden] [ref=e324]: LinkedIn
+                  - generic [aria-hidden] [ref=e325]: 
+            - listitem [ref=e326]:
+              - generic [ref=e328]:
+                - generic [ref=e331]:
+                  - generic [ref=e332]: Gewünschter Standort 1
+                  - generic [aria-hidden] [ref=e333]: "*"
+                - generic [ref=e335] [cursor=pointer]:
+                  - combobox "Gewünschter Standort 1" [ref=e336]: DE - Pfullendorf
+                  - textbox [aria-hidden] [ref=e337]
+                  - generic [aria-hidden] [ref=e338]: DE - Pfullendorf
+                  - generic [aria-hidden] [ref=e339]: 
+            - listitem [ref=e340]:
+              - generic [ref=e342]:
+                - generic [ref=e343]: Gewünschter Standort 2
+                - generic [ref=e348] [cursor=pointer]:
+                  - combobox "Gewünschter Standort 2" [expanded] [active] [ref=e349]
+                  - textbox [aria-hidden] [ref=e350]
+                  - generic [aria-hidden] [ref=e352]: 
+        - form [ref=e354]:
+          - heading [level=2] [ref=e355]:
+            - button "Weitere Fragen zur Bewerbung" [expanded] [ref=e356]:
+              - generic [aria-hidden] [ref=e357]: 
+          - list [ref=e363]:
+            - listitem [ref=e421]:
+              - generic [ref=e423]:
+                - generic [ref=e424]: Für welchen Unternehmensbereich interessieren Sie sich?
+                - generic [ref=e429]:
+                  - textbox "199 Zeichen verbleibend" [ref=e431]
+                  - generic [ref=e432]: 199 Zeichen verbleibend
+        - form [ref=e372]:
+          - heading [level=2] [ref=e373]:
+            - button "Deine Dokumente" [expanded] [ref=e374]:
+              - generic [aria-hidden] [ref=e375]: 
+          - list [ref=e382]:
+            - listitem [ref=e383]:
+              - generic [ref=e385]:
+                - generic [aria-hidden] [ref=e387]: 
+                - link "CV_Kranti_Chavan.pdf (Ausgewählter Lebenslauf)" [ref=e389] [cursor=pointer]:
+                  - /url: "#"
+            - listitem [ref=e390]:
+              - generic [ref=e392]:
+                - generic [aria-hidden] [ref=e394]: 
+                - link "Anschreiben_Kranti_Chavan.pdf (Ausgewähltes Anschreiben)" [ref=e396] [cursor=pointer]:
+                  - /url: "#"
+        - generic [ref=e398]:
+          - link "Datenschutzhinweise" [ref=e400] [cursor=pointer]:
+            - /url: https://jobs.geberit.com/content/Datenschutz/?locale=de_DE
+          - generic [ref=e402]:
+            - checkbox [ref=e403]
+            - generic [ref=e406]:
+              - text: Ja, ich habe die
+              - link "Datenschutzhinweise" [ref=e407] [cursor=pointer]:
+                - /url: //jobs.geberit.com/content/Datenschutz/?locale=de_DE
+              - text: gelesen.
+              - strong [ref=e408]:
+                - paragraph [ref=e409]: "*"
+        - generic [ref=e410]:
+          - button "Zurück" [ref=e413] [cursor=pointer]
+          - button "Bewerbung absenden" [ref=e418] [cursor=pointer]

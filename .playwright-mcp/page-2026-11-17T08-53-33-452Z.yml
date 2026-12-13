@@ -1,0 +1,364 @@
+- generic [ref=f1e2]:
+  - banner [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - generic [ref=f1e5]: Menu
+      - link [ref=f1e10] [cursor=pointer]:
+        - /url: /en
+        - img "Menu" [ref=f1e11]
+      - link [ref=f1e12] [cursor=pointer]:
+        - /url: /en/jobs
+        - img "Menu" [ref=f1e13]
+    - navigation:
+      - list [ref=f1e14]:
+        - listitem [ref=f1e16]:
+          - link [ref=f1e17] [cursor=pointer]:
+            - /url: /en/jobs
+            - text: All Jobs
+            - img "Menu" [ref=f1e18]
+        - listitem [ref=f1e19]:
+          - link "Careers Home" [ref=f1e21] [cursor=pointer]:
+            - /url: /en
+        - listitem [ref=f1e22]:
+          - generic [ref=f1e23]:
+            - link "Our Culture" [ref=f1e24] [cursor=pointer]:
+              - /url: /en/our-culture
+            - generic [ref=f1e25]:
+              - generic [ref=f1e26]: Toggle accordion
+              - img "Toggle accordion" [ref=f1e27]
+          - list:
+            - listitem:
+              - link "Perks & Benefits":
+                - /url: /en/our-culture/perks-and-benefits
+            - listitem:
+              - link "Diversity & Inclusion":
+                - /url: /en/our-culture/diversity-and-inclusion
+            - listitem:
+              - link "Sustainability":
+                - /url: /en/our-culture/sustainability
+        - listitem [ref=f1e28]:
+          - generic [ref=f1e29]:
+            - link "What We Do" [ref=f1e30] [cursor=pointer]:
+              - /url: /en/what-we-do
+            - generic [ref=f1e31]:
+              - generic [ref=f1e32]: Toggle accordion
+              - img "Toggle accordion" [ref=f1e33]
+          - list:
+            - listitem:
+              - link "Job Categories":
+                - /url: /en/what-we-do#job-categories
+            - listitem:
+              - link "Early Careers":
+                - /url: /en/what-we-do/early-careers
+        - listitem [ref=f1e34]:
+          - link "Where We Work" [ref=f1e36] [cursor=pointer]:
+            - /url: /en/where-we-work
+        - listitem [ref=f1e37]:
+          - link "How We Hire" [ref=f1e39] [cursor=pointer]:
+            - /url: /en/how-we-hire
+        - listitem [ref=f1e40]:
+          - link "Blog" [ref=f1e42] [cursor=pointer]:
+            - /url: /en/blog
+  - main [ref=f1e43]:
+    - generic [ref=f1e44]:
+      - generic [ref=f1e48]:
+        - heading [level=1] [ref=f1e49]:
+          - strong [ref=f1e50]: Find
+          - text: your career
+        - textbox "Search for a role..." [active] [ref=f1e52]
+        - paragraph [ref=f1e54]: All open roles
+      - main [ref=f1e56]:
+        - generic [ref=f1e57]:
+          - button "Previous page button" [disabled] [ref=f1e58]
+          - generic [ref=f1e60]:
+            - button "Page 1 button" [disabled] [ref=f1e61]: "1"
+            - button "Page 2 button" [ref=f1e62] [cursor=pointer]: "2"
+            - text: ...
+            - button "Page 12 button" [ref=f1e63] [cursor=pointer]: "12"
+          - button "Next page button" [ref=f1e64] [cursor=pointer]
+        - link [ref=f1e66] [cursor=pointer]:
+          - /url: /en/jobs/2724985-Principal-Product-Manager---Lounge-Data-Platform-(
+          - article [ref=f1e67]:
+            - generic [ref=f1e68]:
+              - generic [ref=f1e69]:
+                - generic [ref=f1e70]:
+                  - heading "Principal Product Manager - Lounge Data Platform (all genders)" [level=2] [ref=f1e72]
+                  - paragraph [ref=f1e73]: Product Management
+                - generic [ref=f1e74]:
+                  - img "View job" [ref=f1e75]
+                  - paragraph [ref=f1e76]: Berlin
+              - img "View job" [ref=f1e79]
+        - link [ref=f1e80] [cursor=pointer]:
+          - /url: /en/jobs/2725467-Senior-Merchandise-Planner---maternity-cover-(all-
+          - article [ref=f1e81]:
+            - generic [ref=f1e82]:
+              - generic [ref=f1e83]:
+                - generic [ref=f1e84]:
+                  - heading "Senior Merchandise Planner - maternity cover (all genders)" [level=2] [ref=f1e86]
+                  - paragraph [ref=f1e87]: Buying & Merchandising
+                - generic [ref=f1e88]:
+                  - img "View job" [ref=f1e89]
+                  - paragraph [ref=f1e90]: Berlin
+              - img "View job" [ref=f1e93]
+        - link [ref=f1e94] [cursor=pointer]:
+          - /url: /en/jobs/2726002-Sizing-Operations-Specialist-(all-genders)---limit
+          - article [ref=f1e95]:
+            - generic [ref=f1e96]:
+              - generic [ref=f1e97]:
+                - generic [ref=f1e98]:
+                  - heading "Sizing Operations Specialist (all genders) - limited contract" [level=2] [ref=f1e100]
+                  - paragraph [ref=f1e101]: IT Consulting & Operations
+                - generic [ref=f1e102]:
+                  - img "View job" [ref=f1e103]
+                  - paragraph [ref=f1e104]: Berlin
+              - img "View job" [ref=f1e107]
+        - link [ref=f1e108] [cursor=pointer]:
+          - /url: /en/jobs/2723752-Senior-Software-Engineer---ZEOS-Partner-Foundation
+          - article [ref=f1e109]:
+            - generic [ref=f1e110]:
+              - generic [ref=f1e111]:
+                - generic [ref=f1e112]:
+                  - heading "Senior Software Engineer - ZEOS Partner Foundation (all genders)" [level=2] [ref=f1e114]
+                  - paragraph [ref=f1e115]: Full Stack
+                - generic [ref=f1e116]:
+                  - img "View job" [ref=f1e117]
+                  - paragraph [ref=f1e118]: Berlin
+              - img "View job" [ref=f1e121]
+        - link [ref=f1e122] [cursor=pointer]:
+          - /url: /en/jobs/2726454-Principal-Applied-Scientist---Agentic-Systems-(all
+          - article [ref=f1e123]:
+            - generic [ref=f1e124]:
+              - generic [ref=f1e125]:
+                - generic [ref=f1e126]:
+                  - heading "Principal Applied Scientist - Agentic Systems (all genders)" [level=2] [ref=f1e128]
+                  - paragraph [ref=f1e129]: Applied Science & Research
+                - generic [ref=f1e130]:
+                  - img "View job" [ref=f1e131]
+                  - paragraph [ref=f1e132]: Zurich
+              - img "View job" [ref=f1e135]
+        - link [ref=f1e136] [cursor=pointer]:
+          - /url: /en/jobs/2726453-Senior-Applied-Scientist---Agentic-Systems-(all-ge
+          - article [ref=f1e137]:
+            - generic [ref=f1e138]:
+              - generic [ref=f1e139]:
+                - generic [ref=f1e140]:
+                  - heading "Senior Applied Scientist - Agentic Systems (all genders)" [level=2] [ref=f1e142]
+                  - paragraph [ref=f1e143]: Applied Science & Research
+                - generic [ref=f1e144]:
+                  - img "View job" [ref=f1e145]
+                  - paragraph [ref=f1e146]: Zurich
+              - img "View job" [ref=f1e149]
+        - link [ref=f1e150] [cursor=pointer]:
+          - /url: /en/jobs/2720729-Kassierer-(all-genders)-Teilzeit-in-Stuttgart
+          - article [ref=f1e151]:
+            - generic [ref=f1e152]:
+              - generic [ref=f1e153]:
+                - generic [ref=f1e154]:
+                  - heading "Kassierer (all genders) Teilzeit in Stuttgart" [level=2] [ref=f1e156]
+                  - paragraph [ref=f1e157]: Retail
+                - generic [ref=f1e158]:
+                  - img "View job" [ref=f1e159]
+                  - paragraph [ref=f1e160]: Stuttgart
+              - img "View job" [ref=f1e163]
+        - link [ref=f1e164] [cursor=pointer]:
+          - /url: /en/jobs/2725108-Senior-SAP-FI-CO-Consultant---Tax%2C-Document-%26-Repo
+          - article [ref=f1e165]:
+            - generic [ref=f1e166]:
+              - generic [ref=f1e167]:
+                - generic [ref=f1e168]:
+                  - heading "Senior SAP FI-CO Consultant - Tax, Document & Reporting Compliance, Asset Accounting & Real Estate Mgmt" [level=2] [ref=f1e170]
+                  - paragraph [ref=f1e171]: IT Consulting & Operations
+                - generic [ref=f1e172]:
+                  - img "View job" [ref=f1e173]
+                  - paragraph [ref=f1e174]: Bucharest
+              - img "View job" [ref=f1e177]
+        - link [ref=f1e178] [cursor=pointer]:
+          - /url: /en/jobs/2726102-Assistant-Buyer-(all-genders)
+          - article [ref=f1e179]:
+            - generic [ref=f1e180]:
+              - generic [ref=f1e181]:
+                - generic [ref=f1e182]:
+                  - heading "Assistant Buyer (all genders)" [level=2] [ref=f1e184]
+                  - paragraph [ref=f1e185]: Buying & Merchandising
+                - generic [ref=f1e186]:
+                  - img "View job" [ref=f1e187]
+                  - paragraph [ref=f1e188]: Berlin
+              - img "View job" [ref=f1e191]
+        - link [ref=f1e192] [cursor=pointer]:
+          - /url: /en/jobs/2725684-Art-Director-%E2%80%93-Experiential-%26-Live-Activations-%2F-Z
+          - article [ref=f1e193]:
+            - generic [ref=f1e194]:
+              - generic [ref=f1e195]:
+                - generic [ref=f1e196]:
+                  - heading "Art Director – Experiential & Live Activations / Zalando Fashion Studios (all genders)" [level=2] [ref=f1e198]
+                  - paragraph [ref=f1e199]: Creative Production
+                - generic [ref=f1e200]:
+                  - img "View job" [ref=f1e201]
+                  - paragraph [ref=f1e202]: Berlin
+              - img "View job" [ref=f1e205]
+        - link [ref=f1e206] [cursor=pointer]:
+          - /url: /en/jobs/2726270-Senior-Service-Provider-Manager-Contracts-%26-Sustai
+          - article [ref=f1e207]:
+            - generic [ref=f1e208]:
+              - generic [ref=f1e209]:
+                - generic [ref=f1e210]:
+                  - heading "Senior Service Provider Manager Contracts & Sustainability (all genders) - Maternity leave cover" [level=2] [ref=f1e212]
+                  - paragraph [ref=f1e213]: Customer Care
+                - generic [ref=f1e214]:
+                  - img "View job" [ref=f1e215]
+                  - paragraph [ref=f1e216]: Berlin
+              - img "View job" [ref=f1e219]
+        - link [ref=f1e220] [cursor=pointer]:
+          - /url: /en/jobs/2726223-Junior-FullStack-Engineer-(all-genders)
+          - article [ref=f1e221]:
+            - generic [ref=f1e222]:
+              - generic [ref=f1e223]:
+                - generic [ref=f1e224]:
+                  - heading "Junior FullStack Engineer (all genders)" [level=2] [ref=f1e226]
+                  - paragraph [ref=f1e227]: Backend
+                - generic [ref=f1e228]:
+                  - img "View job" [ref=f1e229]
+                  - paragraph [ref=f1e230]: Helsinki
+              - img "View job" [ref=f1e233]
+        - link [ref=f1e234] [cursor=pointer]:
+          - /url: /en/jobs/2725723-Machine-Learning-Engineer-(all-genders)
+          - article [ref=f1e235]:
+            - generic [ref=f1e236]:
+              - generic [ref=f1e237]:
+                - generic [ref=f1e238]:
+                  - heading "Machine Learning Engineer (all genders)" [level=2] [ref=f1e240]
+                  - paragraph [ref=f1e241]: Machine Learning
+                - generic [ref=f1e242]:
+                  - img "View job" [ref=f1e243]
+                  - paragraph [ref=f1e244]: Berlin
+              - img "View job" [ref=f1e247]
+        - link [ref=f1e248] [cursor=pointer]:
+          - /url: /en/jobs/2726430-Junior-Zoll-Export-Manager-(all-genders)
+          - article [ref=f1e249]:
+            - generic [ref=f1e250]:
+              - generic [ref=f1e251]:
+                - generic [ref=f1e252]:
+                  - heading "Junior Zoll Export Manager (all genders)" [level=2] [ref=f1e254]
+                  - paragraph [ref=f1e255]: Logistics & Supply Chain
+                - generic [ref=f1e256]:
+                  - img "View job" [ref=f1e257]
+                  - paragraph [ref=f1e258]: Berlin
+              - img "View job" [ref=f1e261]
+        - link [ref=f1e262] [cursor=pointer]:
+          - /url: /en/jobs/2713686-Verk%C3%A4ufer-(all-genders)-Teilzeit-in-Dresden
+          - article [ref=f1e263]:
+            - generic [ref=f1e264]:
+              - generic [ref=f1e265]:
+                - generic [ref=f1e266]:
+                  - heading "Verkäufer (all genders) Teilzeit in Dresden" [level=2] [ref=f1e268]
+                  - paragraph [ref=f1e269]: Retail
+                - generic [ref=f1e270]:
+                  - img "View job" [ref=f1e271]
+                  - paragraph [ref=f1e272]: Dresden
+              - img "View job" [ref=f1e275]
+        - generic [ref=f1e276]:
+          - button "Previous page button" [disabled] [ref=f1e277]
+          - generic [ref=f1e279]:
+            - button "Page 1 button" [disabled] [ref=f1e280]: "1"
+            - button "Page 2 button" [ref=f1e281] [cursor=pointer]: "2"
+            - text: ...
+            - button "Page 12 button" [ref=f1e282] [cursor=pointer]: "12"
+          - button "Next page button" [ref=f1e283] [cursor=pointer]
+      - button "Filter jobs" [ref=f1e287] [cursor=pointer]
+  - contentinfo [ref=f1e288]:
+    - generic [ref=f1e289]:
+      - generic [ref=f1e290]:
+        - link [ref=f1e291] [cursor=pointer]:
+          - /url: /en
+          - img "Zalando Logo" [ref=f1e292]
+        - generic [ref=f1e293]:
+          - img "Financial Times Leader in Diversity 2025 Award" [ref=f1e294]
+          - img "Social Media - Communicating What Matters Europe 2025 18" [ref=f1e295]
+          - img "Career Website - Communicating What Matters Europe 2025 Ranked" [ref=f1e296]
+      - list [ref=f1e298]:
+        - listitem [ref=f1e299]:
+          - link "Careers Home" [ref=f1e301] [cursor=pointer]:
+            - /url: /en
+        - listitem [ref=f1e302]:
+          - generic [ref=f1e303]:
+            - link "Our Culture" [ref=f1e304] [cursor=pointer]:
+              - /url: /en/our-culture
+            - generic [ref=f1e305]:
+              - generic [ref=f1e306]: Toggle accordion
+              - img "Toggle accordion" [ref=f1e307]
+          - list
+        - listitem [ref=f1e308]:
+          - generic [ref=f1e309]:
+            - link "What We Do" [ref=f1e310] [cursor=pointer]:
+              - /url: /en/what-we-do
+            - generic [ref=f1e311]:
+              - generic [ref=f1e312]: Toggle accordion
+              - img "Toggle accordion" [ref=f1e313]
+          - list
+        - listitem [ref=f1e314]:
+          - link "Where We Work" [ref=f1e316] [cursor=pointer]:
+            - /url: /en/where-we-work
+        - listitem [ref=f1e317]:
+          - link "How We Hire" [ref=f1e319] [cursor=pointer]:
+            - /url: /en/how-we-hire
+        - listitem [ref=f1e320]:
+          - link "Blog" [ref=f1e322] [cursor=pointer]:
+            - /url: /en/blog
+        - listitem [ref=f1e323]:
+          - link "All Jobs" [ref=f1e325] [cursor=pointer]:
+            - /url: /en/jobs
+        - listitem [ref=f1e326]:
+          - link [ref=f1e327] [cursor=pointer]:
+            - /url: https://en.zalando.de
+            - text: Zalando Shop
+            - img "External Link Icon" [ref=f1e328]
+        - listitem [ref=f1e329]:
+          - link [ref=f1e330] [cursor=pointer]:
+            - /url: https://corporate.zalando.com/en
+            - text: Zalando Corporate
+            - img "External Link Icon" [ref=f1e331]
+        - listitem [ref=f1e332]:
+          - link [ref=f1e333] [cursor=pointer]:
+            - /url: https://www.zalando-lounge.com/selectcountry#/
+            - text: Zalando Lounge
+            - img "External Link Icon" [ref=f1e334]
+        - listitem [ref=f1e335]:
+          - link [ref=f1e336] [cursor=pointer]:
+            - /url: https://www.zalando-outlet.de/
+            - text: Zalando Outlet
+            - img "External Link Icon" [ref=f1e337]
+    - generic [ref=f1e339]:
+      - generic [ref=f1e340]:
+        - generic [ref=f1e341]:
+          - text: Follow us on
+          - list [ref=f1e342]:
+            - listitem [ref=f1e343]:
+              - link [ref=f1e344] [cursor=pointer]:
+                - /url: https://zln.do/3UNHmhJ
+                - img "LinkedIn" [ref=f1e346]
+            - listitem [ref=f1e347]:
+              - link [ref=f1e348] [cursor=pointer]:
+                - /url: "https://zln.do/YTNLGEMSS2020-IG "
+                - img "Instagram" [ref=f1e350]
+            - listitem [ref=f1e351]:
+              - link [ref=f1e352] [cursor=pointer]:
+                - /url: https://zln.do/3SMdz6x
+                - img "Twitter" [ref=f1e354]
+            - listitem [ref=f1e355]:
+              - link [ref=f1e356] [cursor=pointer]:
+                - /url: https://zln.do/4bNye2Y
+                - img "YouTube" [ref=f1e358]
+            - listitem [ref=f1e359]:
+              - link [ref=f1e360] [cursor=pointer]:
+                - /url: https://zln.do/3SQEhuM
+                - img "Glassdoor" [ref=f1e362]
+            - listitem [ref=f1e363]:
+              - link [ref=f1e364] [cursor=pointer]:
+                - /url: https://zln.do/3DOT7vv
+                - img "Podcast" [ref=f1e366]
+        - generic [ref=f1e367]:
+          - link "Legal Notice" [ref=f1e368] [cursor=pointer]:
+            - /url: /en/imprint
+          - link "Privacy Information" [ref=f1e369] [cursor=pointer]:
+            - /url: /en/privacy-policy
+          - button "Data Preferences" [ref=f1e370] [cursor=pointer]
+      - generic [ref=f1e371]: © 2025 Zalando SE All rights reserved.

@@ -1,0 +1,270 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Go to qcells homepage" [ref=e5] [cursor=pointer]:
+        - /url: https://www.q-cells.de/1/solaranlage/eigene-solaranlage
+      - generic [ref=e6]:
+        - button "Mobile Navigation ein- / ausblenden " [ref=e7] [cursor=pointer]:
+          - generic [ref=e8]: Mobile Navigation ein- / ausblenden
+          - generic [ref=e9]: 
+        - navigation "Hauptnavigation" [ref=e10]:
+          - menu [ref=e12]:
+            - menuitem "Solaranlage" [ref=e13] [cursor=pointer]:
+              - generic [aria-hidden] [ref=e15]: 
+            - navigation:
+              - menu:
+                - menuitem:
+                  - generic: Module
+                - menuitem:
+                  - generic: Solarspeicher und Wechselrichter
+                - menuitem:
+                  - generic: Wallbox
+                - menuitem:
+                  - generic: Q.HOME CONTROL
+                - menuitem:
+                  - generic: Unterkonstruktionen
+                - menuitem:
+                  - generic: Qcells Apps
+            - link:
+              - /url: https://www.q-cells.de/privatkunden/hardware/solarspeicher/qhome-ess-hyb-g3
+              - paragraph: Mit dem Q.HOME⁺ ESS Solarstrom jederzeit auch ohne Sonne verfügbar machen
+            - button:
+              - generic [aria-hidden]: 
+              - generic: Flyout schließen
+            - menuitem "Service" [ref=e16] [cursor=pointer]:
+              - generic [aria-hidden] [ref=e18]: 
+            - navigation:
+              - menu:
+                - menuitem:
+                  - generic: Übersicht
+                - menuitem:
+                  - generic: Hilfe & Kontakt
+                - menuitem:
+                  - generic: Downloadbereich
+                - menuitem:
+                  - generic: B2B Newsletter
+            - link:
+              - /url: https://www.q-cells.de/privatkunden/hardware/solarspeicher/qhome-ess-hyb-g3
+              - paragraph: Mit dem Q.HOME⁺ ESS Solarstrom jederzeit auch ohne Sonne verfügbar machen
+            - button:
+              - generic [aria-hidden]: 
+              - generic: Flyout schließen
+            - menuitem "Über Qcells" [ref=e19] [cursor=pointer]:
+              - generic [aria-hidden] [ref=e21]: 
+            - navigation:
+              - menu:
+                - menuitem:
+                  - generic: Jobs
+                - menuitem:
+                  - generic: Über Qcells
+            - link:
+              - /url: https://www.q-cells.de/privatkunden/hardware/solarspeicher/qhome-ess-hyb-g3
+              - paragraph: Mit dem Q.HOME⁺ ESS Solarstrom jederzeit auch ohne Sonne verfügbar machen
+            - button:
+              - generic [aria-hidden]: 
+              - generic: Flyout schließen
+            - menuitem "Shop" [ref=e22] [cursor=pointer]
+            - menuitem "Karriere" [ref=e23] [cursor=pointer]
+      - link "Zu unseren Produkten" [ref=e25] [cursor=pointer]:
+        - /url: https://www.q-cells.de/privatkunden/hardware/produkte
+  - main [ref=e26]:
+    - generic [aria-hidden] [ref=e31] [cursor=pointer]
+    - generic [ref=e37]:
+      - heading "Jobs im Bereich erneuerbare Energien" [level=1] [ref=e39]
+      - generic [ref=e40]:
+        - paragraph [ref=e44]: Hanwha Qcells ist einer der größten Solarenergie-Anbieter weltweit. Wir betreiben in Deutschland Standorte in Berlin und Bitterfeld-Wolfen. Mit dem globalen Zentrum für Technologie, Innovation und Qualität bilden wir das technologische Fundament für das weltweite Solargeschäft von Qcells. Rund 200 Experten in der Forschung und Entwicklung sowie im Qualitätsmanagement entwickeln Solarmodule und -systeme „Engineered in Germany“.
+        - generic [ref=e45]:
+          - generic [ref=e49]:
+            - paragraph [ref=e50]:
+              - strong [ref=e51]: Passen Sie zu uns?
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - text: 
+                - generic [ref=e54]: Interessiert an modernen Energielösungen
+              - listitem [ref=e55]:  Motiviert neue Lösungswege zu gehen
+              - listitem [ref=e56]:  Freude am gemeinsamen, erfolgreichen Arbeiten
+              - listitem [ref=e57]:  Bereit für positive Herausforderungen
+          - generic [ref=e61]:
+            - paragraph [ref=e62]:
+              - strong [ref=e63]: Was wir bieten?
+            - list [ref=e64]:
+              - listitem [ref=e65]:  Ein spannendes Arbeitsumfeld
+              - listitem [ref=e66]:
+                - text: 
+                - generic [ref=e67]: attraktive Bezahlung
+              - listitem [ref=e68]:  bAV, VL, betriebliche Unfallversicherung
+    - generic [ref=e72]:
+      - heading "Arbeiten auf der Sonnenseite" [level=2] [ref=e74]
+      - generic [ref=e77]:
+        - paragraph [ref=e78]: "Wir wollen die Zukunft der Solarenergie gestalten. Für diese große Aufgabe suchen wir die verschiedensten Charaktere: qualifizierte Mitarbeiter ganz unterschiedlicher Fachrichtungen und verschiedenen Alters."
+        - paragraph [ref=e79]: "Browse our available positions and read all the information in English language:"
+        - paragraph [ref=e80]:
+          - link "English Version" [ref=e81] [cursor=pointer]:
+            - /url: https://www.q-cells.de/jobs-en
+    - generic [ref=e85]:
+      - heading "Aktuelle Jobausschreibungen auf Deutsch" [level=2] [ref=e87]
+      - paragraph [ref=e89]:
+        - link "Leiter IT (m/w/d)" [ref=e90] [cursor=pointer]:
+          - /url: https://www.q-cells.de/1/ueber-uns/jobs/leiter-it
+      - paragraph [ref=e92]:
+        - link "HQP – QS 200 Technischer Assistent Solarzellenprozessierung, CTA/PTA/Laborant/Chemikant (m/w/d)" [ref=e93] [cursor=pointer]:
+          - /url: https://www.q-cells.de/1/ueber-uns/jobs/hqp-qs-200-technischer-assistent-solarzellenprozessierung-cta/pta/laborant/chemikant-m/w/d
+      - paragraph [ref=e95]:
+        - link "HQP – QS 201 Techniker Solarzellenprozessierung (m/w/d)" [ref=e96] [cursor=pointer]:
+          - /url: https://www.q-cells.de/1/ueber-uns/jobs/hqp-qs-201-techniker-solarzellenprozessierung-m/w/d
+      - paragraph [ref=e98]:
+        - link "HQP – QS 203 Technischer Assistent physikalische Messtechnik, PTA/CTA/Laborant (m/w/d)" [ref=e99] [cursor=pointer]:
+          - /url: https://www.q-cells.de/1/ueber-uns/jobs/hqp-qs-203-technischer-assistent-physikalische-messtechnik-pta/cta/laborant-m/w/d
+      - paragraph [ref=e101]:
+        - link "Expert R&D Global Planning (m/w/d)" [ref=e102] [cursor=pointer]:
+          - /url: https://www.q-cells.de/de/ueber-uns/nachhaltige-jobs/expert-rd-global-planning
+      - paragraph [ref=e104]:
+        - link "Technischer Assistent Solarzellenprozessierung, CTA/PTA/Laborant/Chemikant (m/w/d)" [ref=e105] [cursor=pointer]:
+          - /url: https://www.q-cells.de/de/ueber-uns/nachhaltige-jobs/technischer-assistent-solarzellenprozessierung
+      - paragraph [ref=e107]:
+        - link "Auszubildender Mechatroniker (m/w/d)" [ref=e108] [cursor=pointer]:
+          - /url: https://www.q-cells.de/privatkunden/ueber-uns/nachhaltige-jobs/auszubildender-mechatroniker
+      - heading "Aktuelle Jobausschreibungen auf Englisch" [level=2] [ref=e110]
+      - paragraph [ref=e112]:
+        - link "HQP 103 - Photovoltaics Perovskite-Silicon Tandem IEC certification expert" [ref=e113] [cursor=pointer]:
+          - /url: https://www.q-cells.de/1/ueber-uns/jobs/hqp-103-photovoltaics-perovskite-silicon-tandem-iec-certification-expert
+      - paragraph [ref=e115]:
+        - link "Photovoltaics Perovskite Tandem Solar Cell Chemistry R&D Expert / Scientist / Engineer / Chemist" [ref=e116] [cursor=pointer]:
+          - /url: https://www.q-cells.de/privatkunden/ueber-uns/nachhaltige-jobs/photovoltaics-perovskite-tandem-solar-cell-chemistry-rd-expert-scientist-engineer-chemist
+      - paragraph [ref=e118]:
+        - link "HQP – QS 205 Photovoltaics Perovskite-Silicon Tandem Solar Cell Integration Team Lead / Manager (m/f/d)" [ref=e119] [cursor=pointer]:
+          - /url: https://www.q-cells.de/jobs-en/hqp-qs-205-photovoltaics-perovskite-silicon-tandem-solar-cell-integration-team-lead-/-manager-m/f/d
+      - paragraph [ref=e121]:
+        - link "HQP – QS 206 Photovoltaics Perovskite-Silicon Tandem Solar Cell Integration & Failure Analysis Principal Expert / Scientist / Engineer (m/f/d)" [ref=e122] [cursor=pointer]:
+          - /url: https://www.q-cells.de/jobs-en/hqp-qs-206-photovoltaics-perovskite-silicon-tandem-solar-cell-integration-failure-analysis-principal-expert-/-scientist-/-engineer-m/f/d
+      - paragraph [ref=e124]:
+        - link "HQP – QS 207 Photovoltaics Space Solar Cells (SpacePV) Integration & Failure Analysis Expert / Scientist / Engineer (m/f/d)" [ref=e125] [cursor=pointer]:
+          - /url: https://www.q-cells.de/jobs-en/hqp-qs-207-photovoltaics-space-solar-cells-spacepv-integration-failure-analysis-expert-/-scientist-/-engineer-m/f/d
+      - paragraph [ref=e127]:
+        - link "HQP – QS 208 Photovoltaics Perovskite-Silicon Tandem Solar Cell Simulation & Modelling Expert (m/f/d)" [ref=e128] [cursor=pointer]:
+          - /url: https://www.q-cells.de/jobs-en/hqp-qs-208-photovoltaics-perovskite-silicon-tandem-solar-cell-simulation-modelling-expert-m/f/d
+      - paragraph [ref=e130]:
+        - link "HQP – QS 209 Laser Process Expert for Perovskite Tandem Solar Cells (m/f/d)" [ref=e131] [cursor=pointer]:
+          - /url: https://www.q-cells.de/jobs-en/hqp-qs-209-laser-process-expert-perovskite-tandem-solar-cells-m/f/d
+      - paragraph [ref=e133]:
+        - link "HQP – QE 301 Photovoltaics Metrology / Luminescence Characterization R&D Scientist / Engineer (m/f/d)" [ref=e134] [cursor=pointer]:
+          - /url: https://www.q-cells.de/jobs-en/hqp-qe-301-photovoltaics-metrology-/-luminescence-characterization-rd-scientist-/-engineer-m/f/d
+      - paragraph [ref=e136]:
+        - link "HQP – 103 Photovoltaics Perovskite-Silicon Tandem IEC certification expert" [ref=e137] [cursor=pointer]:
+          - /url: https://www.q-cells.de/1/ueber-uns/jobs/hqp-103-photovoltaics-perovskite-silicon-tandem-iec-certification-expert-1
+      - paragraph [ref=e139]:
+        - link "HQP - 104 Product Development Project Manager with a Focus on CoO and IP (m/f/d)" [ref=e140] [cursor=pointer]:
+          - /url: https://www.q-cells.de/1/ueber-uns/jobs/hqp-104-product-development-project-manager-with-a-focus-on-coo-and-ip-m/f/d
+      - paragraph [ref=e142]:
+        - link "HQP - 105 Data Software Expert / Engineer (m/f/d)" [ref=e143] [cursor=pointer]:
+          - /url: https://www.q-cells.de/1/ueber-uns/jobs/hqp-105-data-software-expert-/-engineer-m/f/d-1
+      - paragraph [ref=e145]:
+        - link "HQ - PR 400 Engineer (m/f/d) Space Applications – Solar Cell Packaging" [ref=e146] [cursor=pointer]:
+          - /url: https://www.q-cells.de/1/ueber-uns/jobs/hq-pr-400-job-description-engineer-m/f/d-solar-cell-packaging-space-applications-m/w/d
+      - paragraph [ref=e148]:
+        - link "HQ - PR 401 Engineer (m/f/d) Space Applications – Solar cell interconnection" [ref=e149] [cursor=pointer]:
+          - /url: https://www.q-cells.de/1/ueber-uns/jobs/hq-pr-401-job-description-interconnection-expert-for-solar-applications-in-space
+      - paragraph [ref=e151]:
+        - link "HQ - PR 402 Thermal Processes – Photovoltaics R&D" [ref=e152] [cursor=pointer]:
+          - /url: https://www.q-cells.de/1/ueber-uns/jobs/hq-pr-402-process-technologist-/-process-engineer-m/f/d
+      - paragraph [ref=e154]:
+        - link "HQP – QT 100 Photovoltaics Perovskite Tandem Solar Cell Chemistry R&D Expert / Scientist / Engineer (m/f/d)" [ref=e155] [cursor=pointer]:
+          - /url: https://www.q-cells.de/jobs-en/hqp-qt-100-photovoltaics-perovskite-tandem-solar-cell-chemistry-rd-expert-/-scientist-/-engineer-m/f/d
+      - paragraph [ref=e157]:
+        - link "HQP – QT 101 Data Analytics & Line Optimization R&D Scientist / Engineer (m/f/d)" [ref=e158] [cursor=pointer]:
+          - /url: https://www.q-cells.de/jobs-en/hqp-qt-101-data-analytics-line-optimization-rd-scientist-/-engineer-m/f/d
+      - paragraph [ref=e160]:
+        - link "HQP – QS 202 Photovoltaics Metrology / Solar Simulation R&D Scientist / Engineer (m/f/d)" [ref=e161] [cursor=pointer]:
+          - /url: https://www.q-cells.de/jobs-en/hqp-qs-202-photovoltaics-metrology-/-solar-simulation-rd-scientist-/-engineer-m/f/d
+      - paragraph [ref=e163]:
+        - link "HQP – QS 204 Photovoltaics Perovskite-Silicon Tandem Solar Cell Integration & Failure Analysis Expert / Scientist / Engineer (m/f/d)" [ref=e164] [cursor=pointer]:
+          - /url: https://www.q-cells.de/jobs-en/hqp-qs-204-photovoltaics-perovskite-silicon-tandem-solar-cell-integration-failure-analysis-expert-/-scientist-/-engineer-m/f/d
+  - contentinfo [ref=e165]:
+    - generic [ref=e166]:
+      - generic [ref=e167]:
+        - heading "Angebot erhalten" [level=3] [ref=e168]
+        - list [ref=e169]:
+          - listitem [ref=e170]:
+            - link "Fachpartner finden" [ref=e171] [cursor=pointer]:
+              - /url: https://www.q-cells.de/fachpartner
+          - listitem [ref=e172]:
+            - link "B2B Newsletter" [ref=e173] [cursor=pointer]:
+              - /url: https://www.q-cells.de/newsletter
+      - list [ref=e175]:
+        - listitem [ref=e176]:
+          - heading "Produkte" [level=3] [ref=e177]
+          - link "Module" [ref=e178] [cursor=pointer]:
+            - /url: https://www.q-cells.de/1/hardware/solarmodule
+          - link "Solarspeicher & Wechselrichter" [ref=e179] [cursor=pointer]:
+            - /url: https://www.q-cells.de/1/hardware/solarspeicher
+          - link "Wallbox" [ref=e180] [cursor=pointer]:
+            - /url: https://www.q-cells.de/produkte/qhome-wallbox
+          - link "Q.HOME CONTROL" [ref=e181] [cursor=pointer]:
+            - /url: https://www.q-cells.de/de/hardware/qhome-control
+          - link "Unterkonstruktionen" [ref=e182] [cursor=pointer]:
+            - /url: https://www.q-cells.de/1/hardware/unterkonstruktionen
+          - link "Qcells Apps" [ref=e183] [cursor=pointer]:
+            - /url: https://www.q-cells.de/1/services/qcells-apps
+      - list [ref=e185]:
+        - listitem [ref=e186]:
+          - heading "Energie" [level=3] [ref=e187]
+          - link "Energieportal" [ref=e188] [cursor=pointer]:
+            - /url: https://kundenportal.q-cells.de/login
+          - link "Marktpartner Downloads" [ref=e189] [cursor=pointer]:
+            - /url: https://www.q-cells.de/marktpartner-downloads
+      - list [ref=e191]:
+        - listitem [ref=e192]:
+          - heading "Über Qcells" [level=3] [ref=e193]
+          - link "Über Qcells" [ref=e194] [cursor=pointer]:
+            - /url: https://www.q-cells.de/1/ueber-uns/ueber-qcells
+          - link "Jobs" [ref=e195] [cursor=pointer]:
+            - /url: https://www.q-cells.de/1/ueber-uns/jobs
+          - link "Presse" [ref=e196] [cursor=pointer]:
+            - /url: https://www.q-cells.de/presseportal/uebersicht
+          - link "Authorized Partner" [ref=e197] [cursor=pointer]:
+            - /url: https://partnerportal.q-cells.eu/
+          - link "Whistleblower-Plattform" [ref=e198] [cursor=pointer]:
+            - /url: https://app.whistle-report.com/report/240ce8f4-7d32-48ad-b28c-fbfce75ce304
+    - generic [ref=e199]:
+      - generic [ref=e200]:
+        - heading "Social Media" [level=3] [ref=e201]
+        - navigation "Social Media Bar" [ref=e202]:
+          - list [ref=e204]:
+            - listitem [ref=e205]:
+              - link "LinkedIn" [ref=e206] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/qcells-europe
+                - generic [aria-hidden] [ref=e207]: 
+            - listitem [ref=e208]:
+              - link "Facebook" [ref=e209] [cursor=pointer]:
+                - /url: https://www.facebook.com/qcells.DE
+                - generic [aria-hidden] [ref=e210]: 
+            - listitem [ref=e211]:
+              - link "Instagram" [ref=e212] [cursor=pointer]:
+                - /url: https://www.instagram.com/qcells.de/
+                - generic [aria-hidden] [ref=e213]: 
+            - listitem [ref=e214]:
+              - link "YouTube" [ref=e215] [cursor=pointer]:
+                - /url: https://www.youtube.com/c/QcellsEurope
+                - generic [aria-hidden] [ref=e216]: 
+      - generic [ref=e217]:
+        - heading "Länder" [level=3] [ref=e218]
+        - button " Qcells Deutschland" [ref=e221] [cursor=pointer]:
+          - text: 
+          - generic [ref=e222]: Qcells Deutschland
+    - generic [ref=e223]:
+      - paragraph [ref=e225]: Copyright © Hanwha Qcells Alle Rechte vorbehalten
+      - navigation "Meta Navigation" [ref=e226]:
+        - list [ref=e228]:
+          - listitem [ref=e229]:
+            - link "Impressum" [ref=e230] [cursor=pointer]:
+              - /url: https://www.q-cells.de/impressum
+          - listitem [ref=e231]:
+            - link "AGB" [ref=e232] [cursor=pointer]:
+              - /url: https://www.q-cells.de/agb
+          - listitem [ref=e233]:
+            - link "Unternehmensdokumente" [ref=e234] [cursor=pointer]:
+              - /url: https://www.q-cells.de/unternehmensdokumente
+          - listitem [ref=e235]:
+            - link "Datenschutz" [ref=e236] [cursor=pointer]:
+              - /url: https://www.q-cells.de/datenschutz
+          - listitem [ref=e237]: Cookie-Einstellungen

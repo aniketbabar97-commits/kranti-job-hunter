@@ -1,0 +1,323 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=e2] [cursor=pointer]
+      - link "Accessibility help" [ref=e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+  - generic [ref=e8]:
+    - search [ref=e9]:
+      - generic [ref=e11]:
+        - link "Go to Google Home" [ref=e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQPHoECAYQBA
+        - generic [ref=e22]:
+          - combobox "Search" [ref=e24]: HANSA-FLEX Karriere Initiativbewerbung HANSA-FLEX Karriere Initiativbewerbung
+          - generic [ref=e25]:
+            - button "Clear" [ref=e29] [cursor=pointer]
+            - generic [ref=e34]:
+              - button "Search by voice" [ref=e37] [cursor=pointer]
+              - button "Search by image" [ref=e42] [cursor=pointer]
+    - generic [ref=e45]:
+      - button "Settings" [ref=e47] [cursor=pointer]
+      - button "Share" [ref=e52] [cursor=pointer]
+      - generic [ref=e58]:
+        - button "Google apps" [ref=e60] [cursor=pointer]
+        - link "Sign in" [ref=e65] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3DHANSA-FLEX%2BKarriere%2BInitiativbewerbung&ec=futura_srp_og_si_72236_p
+  - generic [ref=e67]:
+    - navigation [ref=e73]:
+      - generic [ref=e79]:
+        - list [ref=e80]:
+          - listitem [ref=e81]:
+            - link "AI Mode" [ref=e84] [cursor=pointer]:
+              - /url: /search?q=HANSA-FLEX+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&udm=50&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0gupoLklenT4cyr01c0hOeqQ4dCwRMJNYT9DDnFOkc4EOINv_r2AfiJ7Q3mTgaA5t1cZlFXrFcgepOJBC_K7dMggCxAXwRt0Ee6HT2YXTbh_Wmf3lw&vsint=&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ2J8OegQIFBAD
+          - listitem [ref=e88]:
+            - link "All" [disabled] [ref=e89]
+          - listitem [ref=e92]:
+            - link "Images" [ref=e93] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0gupoLklenT4cyr01c0hOeqQ4dCwRMJNYT9DDnFOkc4EOINv_r2AfiJ7Q3mTgaA5t1cZlFXrFcgepOJBC_K7dMggCxAXwRt0Ee6HT2YXTbh_Wmf3lw&q=HANSA-FLEX+Karriere+Initiativbewerbung&sa=X&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQtKgLegQIGRAB
+          - listitem [ref=e96]:
+            - link "Shopping" [ref=e97] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&udm=28&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0gupoLklenT4cyr01c0hOeqQ4dCwRMJNYT9DDnFOkc4EOINv_r2AfiJ7Q3mTgaA5t1cZlFXrFcgepOJBC_K7dMggCxAXwRt0Ee6HT2YXTbh_Wmf3lw&q=HANSA-FLEX+Karriere+Initiativbewerbung&ved=1t:220175&ictx=111
+          - listitem [ref=e100]:
+            - link "Videos" [ref=e101] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&udm=vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0gupoLklenT4cyr01c0hOeqQ4dCwRMJNYT9DDnFOkc4EOINv_r2AfiJ7Q3mTgaA5t1cZlFXrFcgepOJBC_K7dMggCxAXwRt0Ee6HT2YXTbh_Wmf3lw&q=HANSA-FLEX+Karriere+Initiativbewerbung&sa=X&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQtKgLegQIFhAB
+          - listitem [ref=e104]:
+            - link "Short videos" [ref=e105] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&udm=short_vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0gupoLklenT4cyr01c0hOeqQ4dCwRMJNYT9DDnFOkc4EOINv_r2AfiJ7Q3mTgaA5t1cZlFXrFcgepOJBC_K7dMggCxAXwRt0Ee6HT2YXTbh_Wmf3lw&q=HANSA-FLEX+Karriere+Initiativbewerbung&sa=X&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQs6gLegQIFxAB
+          - listitem [ref=e108]:
+            - link "News" [ref=e109] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&q=HANSA-FLEX+Karriere+Initiativbewerbung&tbm=nws&source=lnms&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0gupoLklenT4cyr01c0hOeqQ4dCwRMJNYT9DDnFOkc4EOINv_r2AfiJ7Q3mTgaA5t1cZlFXrFcgepOJBC_K7dMggCxAXwRt0Ee6HT2YXTbh_Wmf3lw&sa=X&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ0pQJegQIGBAB
+          - listitem [ref=e112]:
+            - button [ref=e113] [cursor=pointer]:
+              - generic "More filters" [ref=e114]: More
+        - button "Tools" [ref=e121] [cursor=pointer]
+    - heading "Search Results" [level=1] [ref=e128]
+    - main [ref=e134]:
+      - generic [ref=e138]:
+        - generic [ref=e141]:
+          - heading "Webergebnisse" [level=2] [ref=e142]
+          - generic [ref=e143]:
+            - generic [ref=e146]:
+              - link "Initiativbewerbungen | Karriere-Chancen bei HANSA-FLEX HANSA-FLEX https://www.hansa-flex.de › karriere" [ref=e148] [cursor=pointer]:
+                - /url: /goto?url=CAEScwHrOzAVBnpyJeH6SNsw3F7P5DzpR021IhjC-swWoGyv95MEhgzKZVY1Cpcw5dNeubZB_YK5ZuTsl55D1aZT0OhAA5VFZjdHMgUDAaHHm2D3wczu3j2xwyh9ftTIEoAy3FNAUTryfM-iJqxETnodb7L8BZ0
+                - heading "Initiativbewerbungen | Karriere-Chancen bei HANSA-FLEX" [level=3] [ref=e149]
+                - generic [ref=e155]:
+                  - generic [ref=e156]: HANSA-FLEX
+                  - generic [ref=e158]: https://www.hansa-flex.de › karriere
+              - generic [ref=e160]:
+                - generic [ref=e161]: ·
+                - link "Translate this page" [ref=e162] [cursor=pointer]:
+                  - /url: /goto?url=CAESvQEB6zswFdCjuGV108pZflTlMQMIhNZEXDfMSD1TvBiOTn9AUl9vIqu2LvON1k2UUGQenfem-ilyB4sK7UxJIRmUCZ3I9FID-1daV_pfR8sE1MqqDFtiEpBM3jyIAHuvotmxsTBr0cN415i9sgBEdW1W6Lm95FU6dMSdysH86_24Mye-0M1bRjCAy-YOhR-IWAo9kTv_u1XU3by4CJHwXUz6mfT8aU28D7SNivw1vJcWAZqngJZ9gzwQpLnWK6E
+              - button "About this result" [ref=e167] [cursor=pointer]
+            - generic [ref=e174]:
+              - text: Unsere Herzen schlagen für Maschinen. Ihres auch, aber die passende Stelle ist nicht ausgeschrieben? Dann
+              - emphasis [ref=e175]: bewerben Sie sich initiativ bei uns
+              - text: "!"
+        - generic [ref=e179]:
+          - generic [ref=e182]:
+            - link "Initiativbewerbungen | - hansa-flex hansa-flex.hr https://hansa-flex.hr › Karriere" [ref=e184] [cursor=pointer]:
+              - /url: /goto?url=CAEScgHrOzAVFnLzimSnTvg5ij88H7b-NqGRsL1EqKUF9e3UqAS1chIW8x-yyxb7xsKMD-iyH5Ugkxl4nSphSEyNK_zcoIDXlQW_LuXkts1O34S-y34Xd2CQEUd9POxemZP1BO_7VizLRMohHglm4_qvAv6D4g
+              - heading "Initiativbewerbungen | - hansa-flex" [level=3] [ref=e185]
+              - generic [ref=e191]:
+                - generic [ref=e192]: hansa-flex.hr
+                - generic [ref=e194]: https://hansa-flex.hr › Karriere
+            - generic [ref=e196]:
+              - generic [ref=e197]: ·
+              - link "Translate this page" [ref=e198] [cursor=pointer]:
+                - /url: /goto?url=CAESvAEB6zswFbRyfNDEbFFSxZUCU47Wf3rvheIM1fzIEGc6DKLGEQcQ20VrBAAYSoyXklBhDQIzI8zz32lnDLyVx9UtNvy3QbXUgIoqUYiYxEpZrnSGRB4iLMfJJ4SpKhbawC9ZTvmQSkJUxSf92H01Jtcpl50D60xFEwkD8XXc01aNpwb8V1O8glWvz6BZEeChj6XfNAlJ-rSCCm8csbH9FDPthlgpGkzxOLLi397wravzJvINFlO2lNDGN0aj-g
+            - button "About this result" [ref=e203] [cursor=pointer]
+          - generic [ref=e210]:
+            - text: Unsere Herzen schlagen für Maschinen. Ihres auch, aber die passende Stelle ist nicht ausgeschrieben? Dann
+            - emphasis [ref=e211]: bewerben Sie sich initiativ bei uns
+            - text: "!"
+        - generic [ref=e222]:
+          - heading "Searching Thinking a little longer" [level=2] [ref=e226]:
+            - generic [ref=e227]:
+              - generic [ref=e228]: Searching
+              - generic [ref=e238]: Thinking a little longer
+          - progressbar "Generating" [ref=e241]
+        - generic [ref=e294]:
+          - heading "Web results" [level=2] [ref=e295]
+          - generic [ref=e296]:
+            - generic [ref=e299]:
+              - link "Career at HANSA-FLEX HANSA-FLEX https://www.hansa-flex.de › careers" [ref=e301] [cursor=pointer]:
+                - /url: /goto?url=CAESYAHrOzAVfjZN4y4lbyDJTrUgBfJpNylh3NLmBn5WCpy_cOvmkbMZJsKKqAVNk0yZO6osToG8fdULiPX3iMx0QofRs-7i_6lfLVAgBtpTYekR1iCaul_BkWj0kio2hxm_uQ
+                - heading "Career at HANSA-FLEX" [level=3] [ref=e302]
+                - generic [ref=e308]:
+                  - generic [ref=e309]: HANSA-FLEX
+                  - generic [ref=e311]: https://www.hansa-flex.de › careers
+              - button "About this result" [ref=e317] [cursor=pointer]
+            - generic [ref=e324]:
+              - emphasis [ref=e325]: Job vacancies, apprenticeships or dual studies at HANSA-FLEX
+              - text: . You can find all the information and application tips here.
+            - generic [ref=e327]:
+              - text: "Missing: Initiativbewerbung ‎| Show results with:"
+              - link "Initiativbewerbung" [ref=e328] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&q=HANSA-FLEX+Karriere+%22Initiativbewerbung%22&sa=X&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ5t4CegQIXhAB
+        - generic [ref=e332]:
+          - generic [ref=e335]:
+            - link "Hansa Flex Ag Jobs in Worldwide (17000+ Open Roles) LinkedIn https://www.linkedin.com › jobs › hansa-flex-ag-jobs-wo..." [ref=e337] [cursor=pointer]:
+              - /url: /goto?url=CAESdQHrOzAV2xl3GOz6eAyAs69ht-A8VWEGmdf5yw8SaYvAgructhDsfttnaFi7MZKCo4dnTMTry1yZ9Od48cEi53kPCIVhiES_38YCA0LFDOg0lA6uTxSviO46u3dTj4MYjjd_GQMUjydo6pKSBpTWGJ9bneH_eQ
+              - heading "Hansa Flex Ag Jobs in Worldwide (17000+ Open Roles)" [level=3] [ref=e338]
+              - generic [ref=e344]:
+                - generic [ref=e345]: LinkedIn
+                - generic [ref=e347]: https://www.linkedin.com › jobs › hansa-flex-ag-jobs-wo...
+            - button "About this result" [ref=e353] [cursor=pointer]
+          - generic [ref=e359]:
+            - generic [ref=e360]:
+              - text: 17,000+
+              - emphasis [ref=e361]: Hansa Flex
+              - text: Ag
+              - emphasis [ref=e362]: Jobs
+              - text: in Worldwide · Anlagenmechaniker (m/w/d) · Technischer Projektleiter (m/w/d) · Anlagenbauer (m/w/d) · Monteur / Mechaniker (w/m/d) ...
+            - link "Read more" [ref=e363] [cursor=pointer]:
+              - /url: /goto?url=CAEShQMB6zswFY1aMCnsTybTEoAPb6fC8ngsGsu2_e6-Qi1B52PlHhFONjs9S-3Driend5A7N17WriK4E5lIvj6Vz__t-yBhIuo7phlWx0BO8fwIkpR61mwmFyeRvomei81i4AhmNVnU8BsoWPJag2qdP961idSFv9EKzgS0afQ7UBgf-MsnLqg8JtqvcV4EqOP5sBrtKCyteF8__E_CdrXPxhjhjW-6dJEm4wtRgND6Ds7Y__ICXraGfNKJa7pSMzYnxG0Shr0nLLVYVnPMNIXzmypP-cQQ-DVTg3uXOcGMb_LelgC2QiIZcaL3tBGUf7Ai4uMSGey8g5NzYZWZvfd-8mpVrSAsufoHmWtZv17HZDxc4eGOt8DWfsg_g9yyQLTMKcPFeYNmMYboaTdZZVRFrV22S_qexBhZ-kZeQXWRapefmz7IjYugQDn-eUptOv4bPZht2VFexxV0lUOZZKdQcXCl4Lolp7zsev4rdI-u_6KAY20IiI5sh8kD3hi7FJo7oInKL2s0_w
+          - generic [ref=e365]:
+            - text: "Missing: Initiativbewerbung ‎| Show results with:"
+            - link "Initiativbewerbung" [ref=e366] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&q=HANSA-FLEX+Karriere+%22Initiativbewerbung%22&sa=X&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ5t4CegQIVxAB
+        - generic [ref=e370]:
+          - generic [ref=e373]:
+            - link "Hansa-flex Jobs & Karriere jobvector https://www.jobvector.de › hansa-..." [ref=e375] [cursor=pointer]:
+              - /url: /goto?url=CAEShAEB6zswFf31TK4J5r37A23A4EOeQDa5m7CMy4CJePZCNGOD0jkiaahuaPfskAPfZ02a6c58vLemhB3AdfnODpZUrBHnCBF3QZz30z1WSgWW081ZDvu6hvcQIW1CDVA5SBelruEY3RWTbg-TKGK4hVO3mTaTxl9x1N7OKZ7GLJbasJPeBCE
+              - heading "Hansa-flex Jobs & Karriere" [level=3] [ref=e376]
+              - generic [ref=e382]:
+                - generic [ref=e383]: jobvector
+                - generic [ref=e385]: https://www.jobvector.de › hansa-...
+            - generic [ref=e387]:
+              - generic [ref=e388]: ·
+              - link "Translate this page" [ref=e389] [cursor=pointer]:
+                - /url: /goto?url=CAESzgEB6zswFf-SfoDmOYarJKMYGJdYtjwOQdpttzfqjCO2QBpQ6bisQwuMqXZOYm6DYWqlMIjjaHQAMMusmxdwDSBID55eYx581meB0d4GrmBJQHzz39uVM46_AD2wooTcSQMbfSHz1iMG6YH-Pwi7fsz6ew3nEVkezXYb5SNtFLQX_VWPvpd1Zuzz0kOVgFfCneaxKEyloVBmgA7TJhaC0iafGdTmUM3LIVwPiVVpk8UtPNtSQD5v3GBKkkM7K9Mgaulz3A4I3_VGSyjmnfzfZg
+            - button "About this result" [ref=e394] [cursor=pointer]
+          - generic [ref=e401]:
+            - emphasis [ref=e402]: Starte deine Karriere bei Hansa-flex
+            - text: als Fachinformatiker, Informatiker oder IT Administrator! Alles zum Unternehmen, Gehalt & Berufseinstieg.
+        - generic [ref=e406]:
+          - generic [ref=e409]:
+            - link "Offene Stellen bei HANSA-FLEX AG XING https://www.xing.com › jobs" [ref=e411] [cursor=pointer]:
+              - /url: /goto?url=CAESZwHrOzAVxbih_JiGlmPtUxW3msm-1zfIa9a9n_73IsmsEowoht-z1XI3XEiiyyyrwPDMi9LMde7R3fMNPD-N1esQwTsLq3q275jfxdtO-WHTI04TlqpQuCCfYPR2C8d-NAmY-SucYrc
+              - heading "Offene Stellen bei HANSA-FLEX AG" [level=3] [ref=e412]
+              - generic [ref=e418]:
+                - generic [ref=e419]: XING
+                - generic [ref=e421]: https://www.xing.com › jobs
+            - generic [ref=e423]:
+              - generic [ref=e424]: ·
+              - link "Translate this page" [ref=e425] [cursor=pointer]:
+                - /url: /goto?url=CAESsAEB6zswFT8F7-ARv66me-EIxcyATBWQj2RtZtR9xjo5tvkLgGP3Vi_Ib8UwaFQPGPIDVWnVmk5jX5ztTvJaPaEiWpJWP3b-4xBqbRoyFzZf-_zu2AQj85nL1J_AaW0opBfV_WWzSgPjJYuM5FDoMVXrbxK2J07EERtTLwxcm6tKZm-BTCZd9Foe8DA6oD8gHSXXvs6ZOWTkYEa59OtFn8M_fHsgSsJRaC2Tl2R8ZQ6nhA
+            - button "About this result" [ref=e430] [cursor=pointer]
+          - generic [ref=e437]:
+            - text: Auf Job-Suche? Hier siehst Du aktuelle Stellenangebote von
+            - emphasis [ref=e438]: HANSA
+            - text: "-"
+            - emphasis [ref=e439]: FLEX
+            - text: AG. Informier Dich auch über Vorteile für Mitarbeitende und bewirb Dich direkt.
+          - generic [ref=e441]:
+            - text: "Missing: Initiativbewerbung ‎| Show results with:"
+            - link "Initiativbewerbung" [ref=e442] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&q=HANSA-FLEX+Karriere+%22Initiativbewerbung%22&sa=X&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ5t4CegQIVBAB
+        - generic [ref=e446]:
+          - generic [ref=e449]:
+            - 'link "HANSA-FLEX AG Stellenangebote: Offene Jobs Bremen karriere-bremen.de https://www.karriere-bremen.de › ..." [ref=e451] [cursor=pointer]':
+              - /url: /goto?url=CAESdAHrOzAVjEmjEDwdBIFmNoVIiR-cVoHBFkBAeIMnx6rHs01i2W3IyC5xvmSi63_NqIs-u3G3eUz-nJk5PvEppuhvjQ2VxAo6ujrbxDoRspEnGeQWbirFLuu0a6riL_GAJaVU7hgNY15l2JxQEy_6E5ZEiiEd
+              - 'heading "HANSA-FLEX AG Stellenangebote: Offene Jobs Bremen" [level=3] [ref=e452]'
+              - generic [ref=e458]:
+                - generic [ref=e459]: karriere-bremen.de
+                - generic [ref=e461]: https://www.karriere-bremen.de › ...
+            - generic [ref=e463]:
+              - generic [ref=e464]: ·
+              - link "Translate this page" [ref=e465] [cursor=pointer]:
+                - /url: /goto?url=CAESvgEB6zswFd_g-Pa_2FdONQJjitKjVp31QJHLRi7H9sxJAnOF69gFCJRcHurOoPFhMBZg72YHXGPDATg7lzy2suTKgQ7H-WAUKcic4BV8JMbODV4G2kJm73aa6EUkTPycwZ5oPeR8egg0jWZ6oBxSXjoa19-XOd0jiphNWdLfuzqi0WIcy1Wf3JwMjjCZrwraV3g-eeeApmf0L2qMcq0h4ARbd9Tv_nUmSqtmwtkKmO0Bn0uc5yg9FgLBZJnycgzu
+            - button "About this result" [ref=e470] [cursor=pointer]
+          - generic [ref=e476]:
+            - generic [ref=e477]:
+              - emphasis [ref=e478]: HANSA-FLEX AG Stellenangebote
+              - text: ": Offene Jobs in Bremen · Servicetechniker / Mechaniker / Schlosser / Monteur (m/w/d) mit eigener mobiler Werkstatt · Techniker/ ..."
+            - link "Read more" [ref=e479] [cursor=pointer]:
+              - /url: /goto?url=CAES2QIB6zswFfjdEebju92GLnMC9SUMEaxl7jA9mmYg1OO1zYUTmuGhcyND4U3E7Hr3VJFDfmVOtRsbGMKehn_9B786AIfafv1ESCtQgnmYy9plUFojZZ6YemH8Fes_q-r-0RcwjGlWUbwu8QQLZLVm6uYGuAuID37a6u4Ml9-9Iiie2qwidwWJEIMfbKoz2zecFR7jXCTdHyxgHnX0XAGMnJQv4nnMT4S1b6FDqz0YdUhLLgsrHxjmEF-rzoqeWDRJNdxn9rYzvj6ObauKFK5DdH-XZMaP0qHF4rbfTixjiI-IH0KB2EqKrr7U2CqahncI2Z9Aezfvp63nQ-Bx8G7T0-bIMcBH6WEgAxV1l21pMvrpI-J2IpDAQbmSWUOVHMnYY8mlGzVqPuh3_exWcjl7krcvOFMjFxPHLp_qEn-XxlEVX47_z51yqH4Y3E5Ld2jMm6sc4pdeCKhcUnk
+          - generic [ref=e481]:
+            - text: "Missing: Initiativbewerbung ‎| Show results with:"
+            - link "Initiativbewerbung" [ref=e482] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&q=HANSA-FLEX+Karriere+%22Initiativbewerbung%22&sa=X&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ5t4CegQIWhAB
+        - generic [ref=e486]:
+          - generic [ref=e489]:
+            - link "Hansa Flex Jobs | Jetzt 200 offene Stellen finden Indeed Deutschland https://de.indeed.com › q-hansa-fl..." [ref=e491] [cursor=pointer]:
+              - /url: /goto?url=CAESZwHrOzAVTw_KIlVh4jJ2fz8naV2QRVnzwOSBnC0OLURA2hppr9klJ_gJjJhbEbPvl5rUraXDqQ73IskqNEY1xxt3LmZw8__ikt9wpLPRubaslearnqWwjG08ujkAI6y3-EtZav-vKJM
+              - heading "Hansa Flex Jobs | Jetzt 200 offene Stellen finden" [level=3] [ref=e492]
+              - generic [ref=e498]:
+                - generic [ref=e499]: Indeed Deutschland
+                - generic [ref=e501]: https://de.indeed.com › q-hansa-fl...
+            - generic [ref=e503]:
+              - generic [ref=e504]: ·
+              - link "Translate this page" [ref=e505] [cursor=pointer]:
+                - /url: /goto?url=CAESsAEB6zswFXGe67HCj5VXF14jJGrke7rDtZe-dHwor9YHiEy_JI1taiLGsZ3QG9bSG2pSF5-4KYvb1ZjBlOQP5y0ABS0675ucdwt7mkXsuCt8Phc6MczsK9UElZqA5qnB7FVi-Sph-tKciQdvSPtx0LC09VlEJQ8oJY8ULSt11yIEjB_ypwJqJsH3NkD1FYRHvrpWDLPUaPXRGooflUpxu3OY9jpKrPFHxRnorqiN0OpYXA
+            - button "About this result" [ref=e510] [cursor=pointer]
+          - generic [ref=e516]:
+            - text: Sie haben eine abgeschlossene Ausbildung im kaufmännischen Bereich - Quereinsteiger sind ebenfalls erwünscht. Ihnen ist der Umgang mit MS-Office Anwendungen ...
+            - link "Read more" [ref=e517] [cursor=pointer]:
+              - /url: /goto?url=CAES2wEB6zswFWilO4KR9LDLvr2r1qQltI72732LlfLhm1Je4TxRcd0DLZcXjm4w-6dUbmsz5j7m6cbZyo1iNBO0V3rGPERiu2rsfSijmywhYp95rFeNDRh-8iZJU1wZKzSTtHr3sBlJOtTPknurhVT64MSIBv91fteU06jiR7ZTedn2gpnmQZsBbtk6gIrKSsbsMaBC-Ad3EclLqcfKB32SIMWEaANaCCS0GjRyJyZjksdvtrSsc2y9EAqzQG0JLiaR-LtLin4nJtpNwSCUNoRUmYqDLmOH82mBC_IlHqk
+          - generic [ref=e519]:
+            - text: "Missing: Initiativbewerbung ‎| Show results with:"
+            - link "Initiativbewerbung" [ref=e520] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&q=HANSA-FLEX+Karriere+%22Initiativbewerbung%22&sa=X&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ5t4CegQIWBAB
+        - generic [ref=e524]:
+          - generic [ref=e527]:
+            - link "HANSA-FLEX Jobs & Careers - 187 Open Positions Glassdoor https://www.glassdoor.com › Jobs" [ref=e529] [cursor=pointer]:
+              - /url: /goto?url=CAESdQHrOzAVCfg3uEjHM6K7h2vpfF7W7q0bBNz7Ltg_pfxeI42wub6xjW8NjOfjJ0kqxeCqVVbkpT2XWvKk1_oIV5cQ9H0KiGTviFmegiQRBJY-hTSHgGkD4_JODn8L5uJqQyh2GyOFInQAnucIc5f7PmEYI0aBBA
+              - heading "HANSA-FLEX Jobs & Careers - 187 Open Positions" [level=3] [ref=e530]
+              - generic [ref=e536]:
+                - generic [ref=e537]: Glassdoor
+                - generic [ref=e539]: https://www.glassdoor.com › Jobs
+            - generic [ref=e541]:
+              - generic [ref=e542]: ·
+              - link "Translate this page" [ref=e543] [cursor=pointer]:
+                - /url: /goto?url=CAESvwEB6zswFbET8tbCdFpnFZa5WanRGKWlJgyXBJJxozj3RgwlFCMoOUCPxiCMjZWmJltfb9DDurDKS6R8_GUZXdyIzdvgzoV7EevYXacckW5MQhUZZtwSEF3PlsYIG3x_294z5Ap_V7Sjfdu9MNgz94pB9AkfNQXSgy7GWgQiXG1HGnmh765phb9NLL-q2CsH-CYvwPwQdwpLXWjweWKL7ShhNxvN48Wl7FOXYX_vA7Pb15hXU0OgoEtFw7NFP1Q6Og
+            - button "About this result" [ref=e548] [cursor=pointer]
+          - generic [ref=e554]:
+            - generic [ref=e555]:
+              - text: Yes, HANSA-FLEX is
+              - emphasis [ref=e556]: currently hiring for 187 open positions in the United States
+              - text: . Use Glassdoor to find and apply for a job that loves you back. Then start ...
+            - link "Read more" [ref=e557] [cursor=pointer]:
+              - /url: /goto?url=CAESoQEB6zswFWpsq8KdLegZXEIczXfS06ndWd-CbEbxk1FIthokHnOBVxpscAEG3w0hgsxStzpdNcItiScCyQ3x9s2CJl14vhq5rMeW5LaA8D6qNMFKZZYI46ojITYuUCQHCJmnOnJYPBB4_FJU1v4EU0hv_sbRZvNqLgV5u5A2_pXyGqCwKPCzoWySFbuF-Wtu_H4hMOAOZjgwpUAYLNdyZXrJfw
+        - generic [ref=e562]:
+          - heading "People also ask" [level=2] [ref=e564]
+          - generic [ref=e565]:
+            - button "Wie viel verdient man bei HANSA-FLEX?" [ref=e571] [cursor=pointer]
+            - button "Wem gehört Hansa Flex?" [ref=e585] [cursor=pointer]
+            - button "Was sind die Ziele von Hansa Flex?" [ref=e599] [cursor=pointer]
+            - button "Wie viele Mitarbeiter hat HANSA-FLEX?" [ref=e613] [cursor=pointer]
+      - generic [ref=e622]:
+        - generic [ref=e627]:
+          - heading "People also search for" [level=2] [ref=e629]
+          - generic [ref=e631]:
+            - generic [ref=e632]:
+              - link "Hansa flex karriere initiativbewerbung hydraulik" [ref=e636] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&q=Hansa+flex+karriere+initiativbewerbung+hydraulik&sa=X&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ1QJ6BAg0EAE
+              - link "Hansa flex karriere initiativbewerbung salary" [ref=e650] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&q=Hansa+flex+karriere+initiativbewerbung+salary&sa=X&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ1QJ6BAhKEAE
+              - link "HANSA-FLEX Produktionsstandorte" [ref=e664] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&q=HANSA-FLEX+Produktionsstandorte&sa=X&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ1QJ6BAhFEAE
+              - link "HANSA-FLEX Shop" [ref=e678] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&q=HANSA-FLEX+Shop&sa=X&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ1QJ6BAhDEAE
+            - generic [ref=e689]:
+              - link "HANSA-FLEX niederlassungen" [ref=e693] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&q=HANSA-FLEX+niederlassungen&sa=X&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ1QJ6BAhCEAE
+              - link "HANSA-FLEX Außendienst" [ref=e707] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&q=HANSA-FLEX+Au%C3%9Fendienst&sa=X&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ1QJ6BAhAEAE
+              - link "HANSA-FLEX Erfahrungen" [ref=e721] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&q=HANSA-FLEX+Erfahrungen&sa=X&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ1QJ6BAg9EAE
+              - link "Hansa FLEX Kotflügel" [ref=e735] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&q=Hansa+FLEX+Kotfl%C3%BCgel&sa=X&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ1QJ6BAg2EAE
+        - navigation [ref=e746]:
+          - heading "Page navigation" [level=1] [ref=e747]
+          - text: "1"
+          - link "Page 2" [ref=e750] [cursor=pointer]:
+            - /url: /search?q=HANSA-FLEX+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&ei=rJndarlQ57XByw-J2ZiBAg&start=10&sa=N&sstk=AS6-VmKYyEp_m5jixm8_CHeN4O0iPgO8V21iHtI4wlTTFkFhazdo6Na-36-sD6INm2REmtqYCEyEOd_PY7hK-7flLQLQeufaBiis9g&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ8tMDegQIXBAE
+            - text: "2"
+          - link "Page 3" [ref=e752] [cursor=pointer]:
+            - /url: /search?q=HANSA-FLEX+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&ei=rJndarlQ57XByw-J2ZiBAg&start=20&sa=N&sstk=AS6-VmKYyEp_m5jixm8_CHeN4O0iPgO8V21iHtI4wlTTFkFhazdo6Na-36-sD6INm2REmtqYCEyEOd_PY7hK-7flLQLQeufaBiis9g&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ8tMDegQIXBAG
+            - text: "3"
+          - link "Page 4" [ref=e754] [cursor=pointer]:
+            - /url: /search?q=HANSA-FLEX+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&ei=rJndarlQ57XByw-J2ZiBAg&start=30&sa=N&sstk=AS6-VmKYyEp_m5jixm8_CHeN4O0iPgO8V21iHtI4wlTTFkFhazdo6Na-36-sD6INm2REmtqYCEyEOd_PY7hK-7flLQLQeufaBiis9g&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ8tMDegQIXBAI
+            - text: "4"
+          - link "Page 5" [ref=e756] [cursor=pointer]:
+            - /url: /search?q=HANSA-FLEX+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&ei=rJndarlQ57XByw-J2ZiBAg&start=40&sa=N&sstk=AS6-VmKYyEp_m5jixm8_CHeN4O0iPgO8V21iHtI4wlTTFkFhazdo6Na-36-sD6INm2REmtqYCEyEOd_PY7hK-7flLQLQeufaBiis9g&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ8tMDegQIXBAK
+            - text: "5"
+          - link "Page 6" [ref=e758] [cursor=pointer]:
+            - /url: /search?q=HANSA-FLEX+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&ei=rJndarlQ57XByw-J2ZiBAg&start=50&sa=N&sstk=AS6-VmKYyEp_m5jixm8_CHeN4O0iPgO8V21iHtI4wlTTFkFhazdo6Na-36-sD6INm2REmtqYCEyEOd_PY7hK-7flLQLQeufaBiis9g&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ8tMDegQIXBAM
+            - text: "6"
+          - link "Page 7" [ref=e760] [cursor=pointer]:
+            - /url: /search?q=HANSA-FLEX+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&ei=rJndarlQ57XByw-J2ZiBAg&start=60&sa=N&sstk=AS6-VmKYyEp_m5jixm8_CHeN4O0iPgO8V21iHtI4wlTTFkFhazdo6Na-36-sD6INm2REmtqYCEyEOd_PY7hK-7flLQLQeufaBiis9g&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ8tMDegQIXBAO
+            - text: "7"
+          - link "Page 8" [ref=e762] [cursor=pointer]:
+            - /url: /search?q=HANSA-FLEX+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&ei=rJndarlQ57XByw-J2ZiBAg&start=70&sa=N&sstk=AS6-VmKYyEp_m5jixm8_CHeN4O0iPgO8V21iHtI4wlTTFkFhazdo6Na-36-sD6INm2REmtqYCEyEOd_PY7hK-7flLQLQeufaBiis9g&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ8tMDegQIXBAQ
+            - text: "8"
+          - link "Page 9" [ref=e764] [cursor=pointer]:
+            - /url: /search?q=HANSA-FLEX+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&ei=rJndarlQ57XByw-J2ZiBAg&start=80&sa=N&sstk=AS6-VmKYyEp_m5jixm8_CHeN4O0iPgO8V21iHtI4wlTTFkFhazdo6Na-36-sD6INm2REmtqYCEyEOd_PY7hK-7flLQLQeufaBiis9g&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ8tMDegQIXBAS
+            - text: "9"
+          - heading [level=2] [ref=e766]:
+            - link "Next" [ref=e767] [cursor=pointer]:
+              - /url: /search?q=HANSA-FLEX+Karriere+Initiativbewerbung&sca_esv=19ec17d16c31503a&sxsrf=APpeQntyiYTnTcmQ-ZEVFH3Lhw9_O8Xxew:1792907692016&ei=rJndarlQ57XByw-J2ZiBAg&start=10&sa=N&sstk=AS6-VmKYyEp_m5jixm8_CHeN4O0iPgO8V21iHtI4wlTTFkFhazdo6Na-36-sD6INm2REmtqYCEyEOd_PY7hK-7flLQLQeufaBiis9g&ved=2ahUKEwi51uPQvdSXAxXnWnADHYksJiAQ8NMDegQIXBAU
+      - navigation
+    - contentinfo [ref=e770]:
+      - heading "Footer links" [level=1] [ref=e771]
+      - generic [ref=e775]:
+        - generic [ref=e777]:
+          - text: India
+          - generic [ref=e779]:
+            - button "Konappana Agrahara, Karnataka - From your IP address" [ref=e781] [cursor=pointer]:
+              - generic [ref=e782]: Konappana Agrahara, Karnataka
+              - generic [ref=e784]:
+                - text: "-"
+                - generic [ref=e785]: From your IP address
+            - text: "-"
+            - button "Update location" [ref=e787] [cursor=pointer]
+        - generic [ref=e790]:
+          - link "Help" [ref=e791] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1
+          - link "Send feedback" [ref=e792] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy" [ref=e793] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+          - link "Terms" [ref=e794] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en-IN&fg=1

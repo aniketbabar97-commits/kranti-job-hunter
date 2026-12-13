@@ -1,0 +1,380 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - banner [ref=e7]:
+        - generic [ref=e8]:
+          - generic:
+            - link "Zum Inhalt springen":
+              - /url: "#main-content"
+          - generic [ref=e9]:
+            - link "Kontakt" [ref=e10] [cursor=pointer]:
+              - /url: /de-de/firmengruppe/disclaimer/kontakt-3704716
+            - link "Startseite Firmengruppe" [ref=e12] [cursor=pointer]:
+              - /url: /de-de/firmengruppe/startseite-3705202
+        - generic [ref=e14]:
+          - generic [ref=e15]:
+            - link [ref=e17] [cursor=pointer]:
+              - /url: https://www.liebherr.com/de-de/karriere/karriere-3364204
+            - generic [ref=e22]:
+              - button "Karriere" [ref=e23] [cursor=pointer]
+              - button "Open flyout" [ref=e24] [cursor=pointer]
+          - generic [ref=e29]:
+            - generic [ref=e30]:
+              - generic [ref=e31]: de
+              - button "Language" [ref=e32] [cursor=pointer]
+            - button "Search" [ref=e37] [cursor=pointer]
+        - tablist [ref=e47]:
+          - tab "Offene Stellen" [ref=e48] [cursor=pointer]
+          - tab "Berufserfahrene" [ref=e50] [cursor=pointer]
+          - tab "Berufseinsteigende" [ref=e52] [cursor=pointer]
+          - tab "Studierende" [ref=e54] [cursor=pointer]
+          - tab "Schüler:innen" [ref=e56] [cursor=pointer]
+          - tab "Wir als Arbeitgeber" [ref=e58] [cursor=pointer]
+          - tab "Kontakt" [ref=e59] [cursor=pointer]
+      - main [ref=e60]:
+        - generic [ref=e61]:
+          - generic:
+            - link "Job finden" [ref=e64] [cursor=pointer]:
+              - /url: /de-de/karriere/offene-stellen-3364212?jobcountry=auto
+              - generic [ref=e65]: 
+            - button "Downloads" [ref=e72]:
+              - generic [ref=e73] [cursor=pointer]: 
+            - link "Kontakt" [ref=e79] [cursor=pointer]:
+              - /url: /de-de/karriere/kontakt-3364337?functionId=HR&productRangeGroupId=HR
+              - generic [ref=e80]: 
+            - button "Social Media" [ref=e87]:
+              - generic [ref=e88] [cursor=pointer]: 
+          - generic "Zum Beginn der Seite" [ref=e93]:
+            - link [ref=e95] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e96]: 
+        - generic [ref=e101]:
+          - generic [ref=e106]:
+            - text: Neue Herausforderung gesucht?
+            - generic [ref=e108]:
+              - generic:
+                - generic: Berufseinsteigende
+                - generic: Berufserfahrene
+                - generic: Führungs-/ Leitungsposition
+                - generic: Initiativ
+                - generic: Schüler:innen
+                - generic: Studierende
+            - generic [ref=e110]:
+              - generic:
+                - generic: Administration / Verwaltung
+                - generic: Berufsausbildung / Studium
+                - generic: Buchhaltung / Finanzen / Controlling
+                - generic: Einkauf
+                - generic: Forschung / Entwicklung
+                - generic: Gastronomie / Service
+                - generic: Informationstechnologie / Software
+                - generic: Ingenieurwesen
+                - generic: Initiativ
+                - generic: Konzern-CR & Compliance
+                - generic: Kundendienst
+                - generic: Logistik
+                - generic: Marketing / PR / Kommunikation
+                - generic: Personal
+                - generic: Produktion
+                - generic: Produktionsplanung /-steuerung
+                - generic: Produktmanagement
+                - generic: Prozessmanagement / Projektmanagement
+                - generic: Qualitätsmanagement
+                - generic: Recht
+                - generic: Sicherheitswesen
+                - generic: Vermietung
+                - generic: Vertrieb
+            - generic [ref=e112]:
+              - generic:
+                - generic: Bad Schussenried
+                - generic: Bentwisch / Rostock
+                - generic: Berlin
+                - generic: Berlin-Kleinmachnow
+                - generic: Biberach
+                - generic: Bremen
+                - generic: Deggendorf
+                - generic: Dettingen
+                - generic: Dortmund
+                - generic: Ehingen/Donau
+                - generic: Ettlingen
+                - generic: Frankfurt
+                - generic: Friedrichshafen
+                - generic: Hamburg
+                - generic: Hannover
+                - generic: Kempten
+                - generic: Kirchdorf an der Iller
+                - generic: Kirchdorf/Oberopfingen
+                - generic: Köln-Marsdorf
+                - generic: Landstuhl
+                - generic: Lindau
+                - generic: Lindenberg im Allgäu
+                - generic: Linthe
+                - generic: Ludwigshafen
+                - generic: Mannheim
+                - generic: München-Hohenlinden
+                - generic: Oberhausen
+                - generic: Ochsenhausen
+                - generic: Rostock
+                - generic: Schüttorf
+                - generic: Schwerin
+                - generic: Stockach
+                - generic: Ulm
+            - generic [ref=e113]:
+              - link "Zu den offenen Stellen (579)" [ref=e114] [cursor=pointer]:
+                - /url: /de-de/karriere/offene-stellen-3364212
+              - status [ref=e117]
+          - generic [ref=e118]:
+            - heading "Ihre Karriere – Möglichkeiten und Chancen" [level=1] [ref=e120]
+            - generic [ref=e121]:
+              - paragraph [ref=e122]: Spitzentalente für Spitzentechnologie! Entdecken Sie Ihre persönlichen Möglichkeiten bei der Firmengruppe Liebherr.
+              - paragraph [ref=e123]: Wie möchten Sie bei Liebherr einsteigen?
+          - generic [ref=e124]:
+            - generic [ref=e126]:
+              - link "Berufserfahrene" [ref=e127] [cursor=pointer]:
+                - /url: /de-de/karriere/berufserfahrene-3364216
+                - button "Berufserfahrene" [ref=e133]
+              - link "Berufseinsteigende" [ref=e137] [cursor=pointer]:
+                - /url: /de-de/karriere/berufseinsteigende-3364236
+                - button "Berufseinsteigende" [ref=e143]
+              - link "Studierende" [ref=e147] [cursor=pointer]:
+                - /url: /de-de/karriere/studierende-3364244
+                - button "Studierende" [ref=e153]
+              - link "Schüler:innen" [ref=e157] [cursor=pointer]:
+                - /url: /de-de/karriere/schueler-9373771
+                - button "Schüler:innen" [ref=e163]
+            - region [ref=e169]:
+              - group "1 von 1" [ref=e171]:
+                - generic [ref=e176]:
+                  - heading "Wir als Arbeitgeber" [level=3] [ref=e178]
+                  - generic [ref=e179]:
+                    - paragraph [ref=e180]: "Der Name Liebherr steht seit mehr als 75 Jahren für innovative Produkte und Dienstleistungen und uns alle verbindet dabei vor allem eins: die Leidenschaft für Technik."
+                    - generic [ref=e184]:
+                      - link "Wir als Arbeitgeber" [ref=e185] [cursor=pointer]:
+                        - /url: /de-de/karriere/wir-als-arbeitgeber-3364262
+                      - status [ref=e186]
+            - region [ref=e189]:
+              - group "1 von 1" [ref=e191]:
+                - generic [ref=e196]:
+                  - heading "Mitarbeitergeschichten" [level=3] [ref=e198]
+                  - generic [ref=e199]:
+                    - paragraph [ref=e200]: "Keiner weiß es besser: Mitarbeitende berichten, was das Arbeiten bei Liebherr ausmacht."
+                    - generic [ref=e204]:
+                      - link "Einblicke erhalten" [ref=e205] [cursor=pointer]:
+                        - /url: /de-de/karriere/wir-als-arbeitgeber/mitarbeitergeschichten-3364266
+                      - status [ref=e206]
+            - generic [ref=e217]:
+              - generic [ref=e218]: Externer Inhalt (Drittanbieter-Dienst)YouTube-Videos
+              - generic [ref=e226]:
+                - text: Dieses Video wird von Google* bereitgestellt. Wenn Sie dieses Video laden, werden Ihre Daten, darunter Ihre IP-Adresse, an Google übermittelt und können von Google, auch zu eigenen Zwecken, außerhalb der EU bzw. des EWR und damit in einem Drittland, insbesondere in den USA**, gespeichert und verarbeitet werden. Auf die weitere Datenverarbeitung durch Google haben wir keinen Einfluss.
+                - paragraph [ref=e227]: Indem Sie auf „AKZEPTIEREN“ klicken, willigen Sie für dieses Video gemäß Art. 6 Abs. 1 lit. a DSGVO in die Datenübermittlung an Google ein. Wenn Sie künftig nicht mehr zu jedem YouTube-Video einzeln einwilligen und diese ohne diesen Blocker laden können möchten, können Sie zusätzlich „YouTube-Videos immer akzeptieren“ auswählen und damit auch für alle weiteren YouTube-Videos, welche Sie zukünftig auf unserer Website noch aufrufen werden, in die jeweils damit verbundenen Datenübermittlungen an Google einwilligen.
+                - paragraph [ref=e228]:
+                  - text: Erteilte Einwilligungen können Sie jederzeit mit Wirkung für die Zukunft widerrufen und damit die weitere Übermittlung Ihrer Daten verhindern, indem Sie den entsprechenden Dienst unter „Sonstige Dienste (optional)“ in den
+                  - link "Einstellungen" [ref=e229] [cursor=pointer]:
+                    - /url: "#"
+                  - text: abwählen (später auch aufrufbar über die „Datenschutzeinstellungen“ in der Fußzeile unserer Website ).
+                - generic [ref=e230]:
+                  - text: . Weitere Informationen erhalten Sie in unserer
+                  - link "Datenschutzerklärung" [ref=e231] [cursor=pointer]:
+                    - /url: "#"
+                  - text: sowie in der
+                  - link "Google-Datenschutzerklärung.Datenschutzerklärung von Google" [ref=e232] [cursor=pointer]:
+                    - /url: https://policies.google.com/privacy
+                  - text: .
+                - superscript [ref=e234]: "*Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland; Mutterunternehmen: Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA"
+                - superscript [ref=e236]: "** Hinweis: Die mit der Datenübermittlung an Google verbundene Datenübermittlung in die USA erfolgt auf Grundlage des Angemessenheitsbeschlusses der Europäischen Kommission vom 10. Juli 2023 (EU-U.S. Data Privacy Framework)."
+              - generic [ref=e237]:
+                - generic [ref=e242] [cursor=pointer]:
+                  - checkbox "YouTube-Videos immer akzeptieren" [ref=e243]
+                  - generic [ref=e244]: YouTube-Videos immer akzeptieren
+                - button "Akzeptieren" [disabled] [ref=e246]
+            - generic [ref=e249]:
+              - generic [ref=e250]:
+                - generic [ref=e252]:
+                  - heading [level=2] [ref=e253]:
+                    - link "Geschäftsbericht 2025" [ref=e254] [cursor=pointer]:
+                      - /url: /de-de/firmengruppe/geschäftsberichte/geschäftsbericht-2025/home-8751512
+                  - paragraph [ref=e255]: Im Geschäftsjahr 2025 erzielte Liebherr einen Gesamtumsatz von 14.772 Mio. €, was gegenüber dem Vorjahr einer Steigerung von 1,0% entspricht. Die Firmengruppe beschäftigte 55.963 Mitarbeitende und somit 2,3% mehr als im Jahr 2024. Erfahren Sie hier mehr über das vergangene Geschäftsjahr.
+                - generic [ref=e259]:
+                  - button "Geschäftsbericht - Geschäftsbericht 2025" [ref=e260] [cursor=pointer]: Geschäftsbericht
+                  - status [ref=e261]
+              - generic [ref=e262]:
+                - generic [ref=e264]:
+                  - heading [level=2] [ref=e265]:
+                    - link "Unsere Länder und Standorte" [ref=e266] [cursor=pointer]:
+                      - /url: /de-de/firmengruppe/über-liebherr/liebherr-weltweit/liebherr-weltweit-3819555
+                  - paragraph [ref=e267]: Die Firmengruppe Liebherr ist international aufgestellt. Zum Unternehmen gehören mehr als 150 Gesellschaften an Standorten auf allen Kontinenten.
+                - generic [ref=e271]:
+                  - button "Liebherr weltweit - Unsere Länder und Standorte" [ref=e272] [cursor=pointer]: Liebherr weltweit
+                  - status [ref=e273]
+              - generic [ref=e274]:
+                - generic [ref=e276]:
+                  - heading [level=2] [ref=e277]:
+                    - link "Unsere Grundwerte" [ref=e278] [cursor=pointer]:
+                      - /url: /de-de/firmengruppe/über-liebherr/grundwerte/grundwerte-3704544
+                  - paragraph [ref=e279]: Die Werte des Familienunternehmens prägen die Unternehmenskultur und bilden eine solide Grundlage für den Erfolg der Firmengruppe.
+                - generic [ref=e283]:
+                  - button "Werte des Unternehmens - Unsere Grundwerte" [ref=e284] [cursor=pointer]: Werte des Unternehmens
+                  - status [ref=e285]
+            - generic [ref=e287]:
+              - link "Mitarbeitergeschichten" [ref=e288] [cursor=pointer]:
+                - /url: /de-de/karriere/wir-als-arbeitgeber/mitarbeitergeschichten-3364266
+                - button "Mitarbeitergeschichten" [ref=e294]
+              - link "Wir als Arbeitgeber" [ref=e298] [cursor=pointer]:
+                - /url: /de-de/karriere/wir-als-arbeitgeber-3364262
+                - button "Wir als Arbeitgeber" [ref=e304]
+              - link "News" [ref=e308] [cursor=pointer]:
+                - /url: /de-de/karriere/aktuelles/news-und-pressemitteilungen/news-und-pressemitteilungen-6335388
+                - button "News" [ref=e314]
+              - link "Messen und Veranstaltungen" [ref=e318] [cursor=pointer]:
+                - /url: /de-de/karriere/aktuelles/messen-und-veranstaltungen/messen-und-veranstaltungen-6335391?filter=1988175570
+                - button "Messen und Veranstaltungen" [ref=e324]
+            - generic [ref=e328]:
+              - heading "Liebherr-Alltag hautnah erleben" [level=2] [ref=e334]
+              - generic [ref=e336]:
+                - paragraph [ref=e341]: Schauen Sie doch mal vorbei! Wir freuen uns auf Sie.
+                - generic [ref=e342]:
+                  - generic [ref=e343]: Auf unseren Social Media Kanälen erhalten Sie direkten Einblick in die Arbeitswelt unserer Mitarbeitenden.
+                  - generic [ref=e353]:
+                    - link "Zu Instagram" [ref=e357] [cursor=pointer]:
+                      - /url: https://www.instagram.com/liebherrcareers
+                    - link "Zu Facebook" [ref=e362] [cursor=pointer]:
+                      - /url: https://www.facebook.com/LiebherrKarriere/
+      - contentinfo "Fußzeile" [ref=e367]:
+        - generic [ref=e368]:
+          - generic [ref=e369]:
+            - button "Deutschland (DE)" [ref=e370] [cursor=pointer]
+            - generic [ref=e374]:
+              - link "Kontakt" [ref=e375] [cursor=pointer]:
+                - /url: /de-de/firmengruppe/disclaimer/kontakt-3704716
+              - link "Startseite Firmengruppe" [ref=e377] [cursor=pointer]:
+                - /url: /de-de/firmengruppe/startseite-3705202
+          - separator [ref=e379]
+        - generic [ref=e380]:
+          - generic [ref=e381]:
+            - generic [ref=e382]:
+              - heading "Produkte" [level=2] [ref=e383]
+              - list [ref=e386]:
+                - listitem [ref=e387]:
+                  - link "Kühlen und Gefrieren" [ref=e389] [cursor=pointer]:
+                    - /url: /de-de/gefrier-kuehlschraenke/hausgeraete-2451384
+                - listitem [ref=e391]:
+                  - link "Erdbewegung" [ref=e393] [cursor=pointer]:
+                    - /url: /de-de/erdbewegung/erdbewegung-3838958
+                - listitem [ref=e395]:
+                  - link "Spezialtiefbau" [ref=e397] [cursor=pointer]:
+                    - /url: /de-de/spezialtiefbau/spezialtiefbau-3833477
+                - listitem [ref=e399]:
+                  - link "Turmdrehkrane" [ref=e401] [cursor=pointer]:
+                    - /url: /de-de/turmdrehkrane/turmdrehkrane-3815756
+                - listitem [ref=e403]:
+                  - link "Betontechnik" [ref=e405] [cursor=pointer]:
+                    - /url: /de-de/betontechnik/betontechnik-3801605
+                - listitem [ref=e407]:
+                  - link "Mobil- und Raupenkrane" [ref=e409] [cursor=pointer]:
+                    - /url: /de-de/mobil-und-raupenkrane/mobil-und-raupenkrane-3824154
+                - listitem [ref=e411]:
+                  - link "Mining" [ref=e413] [cursor=pointer]:
+                    - /url: /de-de/mining/mining-3814236
+                - listitem [ref=e415]:
+                  - link "Aerospace und Verkehrstechnik" [ref=e417] [cursor=pointer]:
+                    - /url: /de-de/aerospace-und-verkehrstechnik/liebherr-aerospace-transportation-sas-7170717
+                - listitem [ref=e419]:
+                  - link "Materialumschlag" [ref=e421] [cursor=pointer]:
+                    - /url: /de-de/materialumschlag/materialumschlag-3834682
+                - listitem [ref=e423]:
+                  - link "Verzahntechnik und Automationssysteme" [ref=e425] [cursor=pointer]:
+                    - /url: /de-de/verzahntechnik-automation/verzahntechnik-automation-3819525
+                - listitem [ref=e427]:
+                  - link "Komponenten" [ref=e429] [cursor=pointer]:
+                    - /url: /de-de/komponenten/startseite-4689514
+                - listitem [ref=e431]:
+                  - link "Maritime Krane" [ref=e433] [cursor=pointer]:
+                    - /url: /de-de/maritime-krane/liebherr-maritime-3803640
+            - generic [ref=e435]:
+              - heading "Karriere" [level=2] [ref=e436]
+              - list [ref=e439]:
+                - listitem [ref=e440]:
+                  - link "Offene Stellen" [ref=e442] [cursor=pointer]:
+                    - /url: /de-de/karriere/offene-stellen-3364212
+                - listitem [ref=e444]:
+                  - link "Berufserfahrene" [ref=e446] [cursor=pointer]:
+                    - /url: /de-de/karriere/berufserfahrene-3364216
+                - listitem [ref=e448]:
+                  - link "Berufseinsteigende" [ref=e450] [cursor=pointer]:
+                    - /url: /de-de/karriere/berufseinsteigende-3364236
+                - listitem [ref=e452]:
+                  - link "Studierende" [ref=e454] [cursor=pointer]:
+                    - /url: /de-de/karriere/studierende-3364244
+                - listitem [ref=e456]:
+                  - link "Schüler:innen" [ref=e458] [cursor=pointer]:
+                    - /url: /de-de/karriere/schueler-9099092
+                - listitem [ref=e460]:
+                  - link "Wir als Arbeitgeber" [ref=e462] [cursor=pointer]:
+                    - /url: /de-de/karriere/wir-als-arbeitgeber-3364262
+                - listitem [ref=e464]:
+                  - link "Kontakt" [ref=e466] [cursor=pointer]:
+                    - /url: /de-de/karriere/kontakt-3364337
+            - generic [ref=e468]:
+              - heading "Unternehmen" [level=2] [ref=e469]
+              - list [ref=e472]:
+                - listitem [ref=e473]:
+                  - link "Liebherr weltweit" [ref=e475] [cursor=pointer]:
+                    - /url: /de-de/firmengruppe/über-liebherr/liebherr-weltweit/liebherr-weltweit-3819555
+                - listitem [ref=e477]:
+                  - link "Historie" [ref=e479] [cursor=pointer]:
+                    - /url: /de-de/firmengruppe/über-liebherr/historie/1949-1960-3704546
+                - listitem [ref=e481]:
+                  - link "Service und Dienstleistungen" [ref=e483] [cursor=pointer]:
+                    - /url: /de-de/firmengruppe/über-liebherr/service-und-dienstleistungen/service-und-dienstleistungen-3704668
+                - listitem [ref=e485]:
+                  - link "Vertriebs- und Servicepartner" [ref=e487] [cursor=pointer]:
+                    - /url: /de-de/firmengruppe/über-liebherr/service-und-dienstleistungen/vertriebs-und-servicepartner/vertrieb-und-service-3704670
+                - listitem [ref=e489]:
+                  - link "Liebherr-Shop" [ref=e491] [cursor=pointer]:
+                    - /url: https://liebherr-shop.liebherr.com/
+                - listitem [ref=e493]:
+                  - link "Produkt-Cybersicherheit" [ref=e495] [cursor=pointer]:
+                    - /url: /de-de/firmengruppe/über-liebherr/service-und-dienstleistungen/produktsicherheit/psirt-3704714
+            - generic [ref=e497]:
+              - heading "Aktuelles" [level=2] [ref=e498]
+              - list [ref=e501]:
+                - listitem [ref=e502]:
+                  - link "News und Pressemitteilungen" [ref=e504] [cursor=pointer]:
+                    - /url: /de-de/firmengruppe/aktuelles/news-und-pressemitteilungen/news-und-pressemitteilungen-3704915
+                - listitem [ref=e506]:
+                  - link "Messen und Veranstaltungen" [ref=e508] [cursor=pointer]:
+                    - /url: /de-de/firmengruppe/aktuelles/messen-und-veranstaltungen/messen-und-veranstaltungen-3704918
+          - generic [ref=e511]:
+            - heading [level=2] [ref=e512]:
+              - button "Besuchen Sie uns" [expanded] [ref=e513] [cursor=pointer]
+            - list [ref=e519]:
+              - listitem [ref=e520]:
+                - link "Instagram" [ref=e521] [cursor=pointer]:
+                  - /url: https://www.instagram.com/liebherrcareers/
+              - listitem [ref=e525]:
+                - link "Facebook" [ref=e526] [cursor=pointer]:
+                  - /url: https://www.facebook.com/LiebherrKarriere/
+              - listitem [ref=e530]:
+                - link "TikTok" [ref=e531] [cursor=pointer]:
+                  - /url: https://www.tiktok.com/@liebherr_group
+              - listitem [ref=e535]:
+                - link "Youtube" [ref=e536] [cursor=pointer]:
+                  - /url: https://www.youtube.com/user/liebherr
+              - listitem [ref=e540]:
+                - link "LinkedIn" [ref=e541] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/liebherr
+        - generic [ref=e545]:
+          - link "Liebherr" [ref=e546] [cursor=pointer]:
+            - /url: https://www.liebherr.com/de-de/karriere/karriere-3364204
+          - generic [ref=e548]:
+            - link "Impressum" [ref=e549] [cursor=pointer]:
+              - /url: /de-de/cross-entry-point/de-de-de/corp_imprint
+            - link "Datenschutzhinweis" [ref=e551] [cursor=pointer]:
+              - /url: /de-de/cross-entry-point/de-de-de/corp_privacy
+            - link "Kontakt" [ref=e553] [cursor=pointer]:
+              - /url: /de-de/cross-entry-point/de-de-de/corp_contact
+            - button "Privacy Settings" [ref=e555] [cursor=pointer]
+            - link "Barrierefreiheitserklärung" [ref=e557] [cursor=pointer]:
+              - /url: /de-de/cross-entry-point/de-de-de/corp_accessibility
+    - status
+  - alert [ref=e559]

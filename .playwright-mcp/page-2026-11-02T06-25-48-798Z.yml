@@ -1,0 +1,60 @@
+- generic [active] [ref=f16e1]:
+  - generic [ref=f16e2]:
+    - banner [ref=f16e3]:
+      - generic:
+        - link "Skip to main content":
+          - /url: "#content"
+      - navigation "Header" [ref=f16e4]:
+        - link [ref=f16e12] [cursor=pointer]:
+          - /url: https://www.endress.com
+          - img "Endress+Hauser Logo" [ref=f16e13]
+        - list [ref=f16e21]:
+          - listitem
+          - listitem [ref=f16e22]:
+            - link "View profile" [ref=f16e24] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f16e25]:
+            - link "Employee Login" [ref=f16e27] [cursor=pointer]:
+              - /url: javascript:;
+    - main [ref=f16e30]:
+      - generic [ref=f16e31]:
+        - navigation "Breadcrumb" [ref=f16e33]:
+          - list [ref=f16e34]:
+            - listitem [ref=f16e35]:
+              - link "Home" [ref=f16e36] [cursor=pointer]:
+                - /url: /
+            - listitem [aria-hidden] [ref=f16e37]: "|"
+            - listitem [ref=f16e38]:
+              - text: Commerce at Endress+Hauser
+              - generic [ref=f16e39]: (current page)
+        - heading "Search results for \"Commerce\"." [level=1] [ref=f16e40]
+        - generic [ref=f16e41]:
+          - generic [ref=f16e42]: There are currently no open positions matching "Commerce".
+          - generic [ref=f16e44]: The 0 most recent jobs posted by Endress+Hauser are listed below for your convenience.
+        - generic [ref=f16e46]:
+          - search [ref=f16e48]:
+            - generic [ref=f16e50]:
+              - generic [ref=f16e51]:
+                - generic [ref=f16e52]:
+                  - generic [ref=f16e53]:
+                    - generic [aria-hidden] [ref=f16e54]: Search by Keyword
+                    - textbox "Search by Keyword" [ref=f16e55]: Commerce
+                  - generic [ref=f16e56]:
+                    - generic [aria-hidden] [ref=f16e57]: Search by Location
+                    - textbox "Search by Location" [ref=f16e58]
+                - button "Show More Options" [ref=f16e61] [cursor=pointer]
+              - generic [ref=f16e64]:
+                - button "Search Jobs" [ref=f16e66] [cursor=pointer]
+                - button "Clear" [ref=f16e68] [cursor=pointer]
+          - generic [ref=f16e73]:
+            - text: 
+            - generic [ref=f16e74]:
+              - generic [aria-hidden] [ref=f16e75]: "Select how often (in days) to receive an alert:"
+              - spinbutton "Select how often (in days) to receive an alert:" [ref=f16e76]: "7"
+            - button "Create Alert" [ref=f16e78] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f16e79]: ✉
+              - text: Create Alert
+    - contentinfo [ref=f16e81]:
+      - generic [ref=f16e84]:
+        - list
+  - generic: Yes No   Yes No Yes No   Yes No

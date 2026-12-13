@@ -1,0 +1,214 @@
+- generic [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - link "Zum Inhalt springen" [ref=f2e4] [cursor=pointer]:
+      - /url: "#content"
+    - generic [ref=f2e5]:
+      - generic [ref=f2e10]:
+        - link "cbs Corporate Business Solutions GmbH logo Startseite" [ref=f2e12] [cursor=pointer]:
+          - /url: /
+          - img "cbs Corporate Business Solutions GmbH logo" [ref=f2e13]
+          - generic [ref=f2e14]: Startseite
+        - generic:
+          - navigation:
+            - list
+      - main [ref=f2e15]:
+        - generic [ref=f2e25]:
+          - link "Deutsch" [ref=f2e27] [cursor=pointer]:
+            - /url: /o/initiativbewerbung-fur-professionals/c/new?lang=de
+          - heading "Initiativbewerbung für Professionals" [level=1] [ref=f2e28]
+          - list [ref=f2e29]:
+            - listitem [ref=f2e30]: vor Ort, Hybrid
+            - listitem [ref=f2e32]:
+              - generic [ref=f2e34]:
+                - list [ref=f2e35]:
+                  - listitem [ref=f2e36]:
+                    - text: Heidelberg
+                    - generic [ref=f2e37]: ","
+                    - text: Baden-Württemberg
+                    - generic [ref=f2e38]: ","
+                    - text: Deutschland
+                - generic [ref=f2e39]:
+                  - generic [aria-hidden] [ref=f2e40]: •
+                  - generic [ref=f2e41]: +12 weitere
+            - listitem [ref=f2e43]: HCM
+        - generic [ref=f2e53]:
+          - tablist [ref=f2e56]:
+            - tab "Jobdetails" [ref=f2e57] [cursor=pointer]
+            - tab "Bewerbung" [selected] [ref=f2e58] [cursor=pointer]
+          - tabpanel "Bewerbung" [ref=f2e59]:
+            - generic [ref=f2e60]:
+              - group "Meine Daten" [ref=f2e62]:
+                - paragraph [ref=f2e64]: Bitte gib deine Kontaktdaten an
+                - generic [ref=f2e66]:
+                  - generic [ref=f2e67]:
+                    - text: Allgemeine Anrede
+                    - generic [aria-hidden] [ref=f2e68]: "*"
+                  - button "Allgemeine Anrede" [expanded] [ref=f2e69] [cursor=pointer]:
+                    - generic [ref=f2e70]: Auswählen
+                  - listbox "Allgemeine Anrede" [expanded] [active] [ref=f2e306]:
+                    - list [ref=f2e308]:
+                      - listitem [ref=f2e309]:
+                        - option "Herr" [ref=f2e310] [cursor=pointer]
+                      - listitem [ref=f2e313]:
+                        - option "Frau" [ref=f2e314] [cursor=pointer]
+                      - listitem [ref=f2e317]:
+                        - option "Kein/e" [ref=f2e318] [cursor=pointer]
+                  - alert [ref=f2e73]
+                - generic [ref=f2e75]:
+                  - generic [ref=f2e76]:
+                    - text: Vor- und Nachname
+                    - generic [aria-hidden] [ref=f2e77]: "*"
+                  - textbox "Vor- und Nachname" [ref=f2e78]
+                  - alert [ref=f2e79]
+                - generic [ref=f2e81]:
+                  - generic [ref=f2e82]:
+                    - text: E-Mail-Adresse
+                    - generic [aria-hidden] [ref=f2e83]: "*"
+                  - textbox "E-Mail-Adresse" [ref=f2e84]:
+                    - /placeholder: Ihre E-Mail-Adresse
+                  - alert [ref=f2e85]
+                - generic [ref=f2e86]:
+                  - generic [ref=f2e87]: Telefonnummer
+                  - generic [ref=f2e88]:
+                    - generic [ref=f2e89]:
+                      - 'button "Ländervorwahl auswählen: Deutschland" [ref=f2e90] [cursor=pointer]':
+                        - generic [ref=f2e91]: Deutschland
+                      - 'listbox "Ländervorwahl auswählen: Deutschland"'
+                    - textbox "Telefonnummer" [ref=f2e101]: "+49"
+                  - alert [ref=f2e102]
+              - generic [ref=f2e103]:
+                - generic [ref=f2e104]:
+                  - text: Lebenslauf
+                  - generic [aria-hidden] [ref=f2e105]: "*"
+                - paragraph [ref=f2e106]: Lebenslauf hochladen
+                - generic [ref=f2e108]:
+                  - generic [ref=f2e109] [cursor=pointer]:
+                    - button "Lebenslauf" [ref=f2e110]
+                    - generic [aria-hidden] [ref=f2e111]: Datei hochladen oder Datei hier hinziehen
+                    - generic [ref=f2e112]:
+                      - generic [ref=f2e113]: Datei hochladen oder Datei hier hinziehen
+                      - text: "Akzeptierte Dateien: PDF, DOC, DOCX, JPEG und PNG bis zu 50 MB."
+                  - alert [ref=f2e114]
+              - generic [ref=f2e115]:
+                - generic [ref=f2e116]: Anschreiben
+                - paragraph [ref=f2e117]: Lade hier dein Anschreiben hoch
+                - generic [ref=f2e118]:
+                  - generic [ref=f2e119] [cursor=pointer]:
+                    - button "Anschreiben" [ref=f2e120]
+                    - generic [aria-hidden] [ref=f2e121]: Datei hochladen oder Datei hier hinziehen
+                    - generic [ref=f2e122]:
+                      - generic [ref=f2e123]: Datei hochladen oder Datei hier hinziehen
+                      - text: "Akzeptierte Dateien: PDF, DOC, DOCX, JPEG und PNG bis zu 50 MB."
+                  - alert [ref=f2e124]
+                - button "Stattdessen hier schreiben" [ref=f2e125] [cursor=pointer]
+              - group "Fragen" [ref=f2e128]:
+                - paragraph [ref=f2e130]: Fast fertig! Wir haben ein paar weitere Fragen für dich.
+                - generic [ref=f2e131]:
+                  - generic [ref=f2e133]:
+                    - generic [ref=f2e134]: Zeugnisse
+                    - generic [ref=f2e135] [cursor=pointer]:
+                      - button "Zeugnisse" [ref=f2e136]
+                      - generic [aria-hidden] [ref=f2e137]: Datei hochladen oder Datei hier hinziehen
+                      - generic: Datei hochladen oder Datei hier hinziehen
+                    - alert [ref=f2e139]
+                  - generic [ref=f2e141]:
+                    - group "Wie wurdest du auf cbs aufmerksam?" [ref=f2e142]:
+                      - generic [ref=f2e144]:
+                        - generic [ref=f2e145]:
+                          - checkbox "Linkedin" [ref=f2e146]
+                          - generic [ref=f2e147] [cursor=pointer]: Linkedin
+                        - generic [ref=f2e148]:
+                          - checkbox "Stepstone" [ref=f2e149]
+                          - generic [ref=f2e150] [cursor=pointer]: Stepstone
+                        - generic [ref=f2e151]:
+                          - checkbox "Indeed" [ref=f2e152]
+                          - generic [ref=f2e153] [cursor=pointer]: Indeed
+                        - generic [ref=f2e154]:
+                          - checkbox "Xing" [ref=f2e155]
+                          - generic [ref=f2e156] [cursor=pointer]: Xing
+                        - generic [ref=f2e157]:
+                          - checkbox "Jobteaser" [ref=f2e158]
+                          - generic [ref=f2e159] [cursor=pointer]: Jobteaser
+                        - generic [ref=f2e160]:
+                          - checkbox "Absolventa" [ref=f2e161]
+                          - generic [ref=f2e162] [cursor=pointer]: Absolventa
+                        - generic [ref=f2e163]:
+                          - checkbox "Stellenanzeige" [ref=f2e164]
+                          - generic [ref=f2e165] [cursor=pointer]: Stellenanzeige
+                        - generic [ref=f2e166]:
+                          - checkbox "Empfehlung" [ref=f2e167]
+                          - generic [ref=f2e168] [cursor=pointer]: Empfehlung
+                        - generic [ref=f2e169]:
+                          - checkbox "Karrieremesse" [ref=f2e170]
+                          - generic [ref=f2e171] [cursor=pointer]: Karrieremesse
+                        - generic [ref=f2e172]:
+                          - checkbox "Karriereevent" [ref=f2e173]
+                          - generic [ref=f2e174] [cursor=pointer]: Karriereevent
+                        - generic [ref=f2e175]:
+                          - checkbox "cbs Homepage" [ref=f2e176]
+                          - generic [ref=f2e177] [cursor=pointer]: cbs Homepage
+                    - alert [ref=f2e178]
+                - generic [ref=f2e180]:
+                  - group "Was ist dein bevorzugter Arbeitsort?" [ref=f2e181]:
+                    - generic [ref=f2e183]:
+                      - generic [ref=f2e184]:
+                        - checkbox "Berlin (Friedrichstraße 200, Berlin, Berlin, Deutschland)" [ref=f2e185]
+                        - generic [ref=f2e186] [cursor=pointer]: Berlin (Friedrichstraße 200, Berlin, Berlin, Deutschland)
+                      - generic [ref=f2e187]:
+                        - checkbox "Dortmund (Robert-Schuman-Straße 20, Dortmund, Nordrhein-Westfalen, Deutschland)" [ref=f2e188]
+                        - generic [ref=f2e189] [cursor=pointer]: Dortmund (Robert-Schuman-Straße 20, Dortmund, Nordrhein-Westfalen, Deutschland)
+                      - generic [ref=f2e190]:
+                        - checkbox "Düsseldorf (c/o Materna Information und Communications SE, Niederkassler Lohweg 189, Düsseldorf, Nordrhein-Westfalen, Deutschland)" [ref=f2e191]
+                        - generic [ref=f2e192] [cursor=pointer]: Düsseldorf (c/o Materna Information und Communications SE, Niederkassler Lohweg 189, Düsseldorf, Nordrhein-Westfalen, Deutschland)
+                      - generic [ref=f2e193]:
+                        - checkbox "Frankfurt (Frankfurt, Hessen, Deutschland)" [ref=f2e194]
+                        - generic [ref=f2e195] [cursor=pointer]: Frankfurt (Frankfurt, Hessen, Deutschland)
+                      - generic [ref=f2e196]:
+                        - checkbox "Freiburg (Heinrich-von-Stephan-Straße 25, Freiburg im Breisgau, Baden-Württemberg, Deutschland)" [ref=f2e197]
+                        - generic [ref=f2e198] [cursor=pointer]: Freiburg (Heinrich-von-Stephan-Straße 25, Freiburg im Breisgau, Baden-Württemberg, Deutschland)
+                      - generic [ref=f2e199]:
+                        - checkbox "Hamburg (Am Sandtorkai 73, Hamburg, Hamburg, Deutschland)" [ref=f2e200]
+                        - generic [ref=f2e201] [cursor=pointer]: Hamburg (Am Sandtorkai 73, Hamburg, Hamburg, Deutschland)
+                      - generic [ref=f2e202]:
+                        - checkbox "Heidelberg (Rudolf-Diesel-Straße 9, Heidelberg, Baden-Württemberg, Deutschland)" [ref=f2e203]
+                        - generic [ref=f2e204] [cursor=pointer]: Heidelberg (Rudolf-Diesel-Straße 9, Heidelberg, Baden-Württemberg, Deutschland)
+                      - generic [ref=f2e205]:
+                        - checkbox "Köln (Pilgrimstraße 6, Köln, Nordrhein-Westfalen, Deutschland)" [ref=f2e206]
+                        - generic [ref=f2e207] [cursor=pointer]: Köln (Pilgrimstraße 6, Köln, Nordrhein-Westfalen, Deutschland)
+                      - generic [ref=f2e208]:
+                        - checkbox "Leipzig (Augustusplatz 9, Leipzig, Sachsen, Deutschland)" [ref=f2e209]
+                        - generic [ref=f2e210] [cursor=pointer]: Leipzig (Augustusplatz 9, Leipzig, Sachsen, Deutschland)
+                      - generic [ref=f2e211]:
+                        - checkbox "München (Leopoldstraße 37a, München, Bayern, Deutschland)" [ref=f2e212]
+                        - generic [ref=f2e213] [cursor=pointer]: München (Leopoldstraße 37a, München, Bayern, Deutschland)
+                      - generic [ref=f2e214]:
+                        - checkbox "Raunheim (Am Prime-Parc 17, Raunheim, Hessen, Deutschland)" [ref=f2e215]
+                        - generic [ref=f2e216] [cursor=pointer]: Raunheim (Am Prime-Parc 17, Raunheim, Hessen, Deutschland)
+                      - generic [ref=f2e217]:
+                        - checkbox "Schwerin (Wilhem-Hennemann-STraße 13, Schwerin, Mecklenburg-Vorpommern, Deutschland)" [ref=f2e218]
+                        - generic [ref=f2e219] [cursor=pointer]: Schwerin (Wilhem-Hennemann-STraße 13, Schwerin, Mecklenburg-Vorpommern, Deutschland)
+                      - generic [ref=f2e220]:
+                        - checkbox "Stuttgart (Meitnerstraße 9, Stuttgart, Baden-Württemberg, Deutschland)" [ref=f2e221]
+                        - generic [ref=f2e222] [cursor=pointer]: Stuttgart (Meitnerstraße 9, Stuttgart, Baden-Württemberg, Deutschland)
+                  - alert [ref=f2e223]
+              - group "Rechtliche Vereinbarungen" [ref=f2e225]:
+                - generic [ref=f2e229]:
+                  - checkbox "Hiermit Stimme ich dem Datenschutz zu *" [ref=f2e230]
+                  - generic [ref=f2e233] [cursor=pointer]:
+                    - paragraph [ref=f2e234]:
+                      - text: Hiermit Stimme ich dem
+                      - link "Datenschutz" [ref=f2e235]:
+                        - /url: https://www.cbs-consulting.com/datenschutz-bewerbungsverfahren/
+                      - text: zu
+                    - text: "*"
+                  - alert [ref=f2e236]
+              - alert [ref=f2e237]
+              - paragraph [ref=f2e239]: Alle mit * gekennzeichneten Felder sind Pflichtfelder.
+              - button "Senden" [ref=f2e241] [cursor=pointer]
+        - generic [ref=f2e255]:
+          - heading "Power of Orange" [level=2] [ref=f2e256]
+          - paragraph [ref=f2e260]:
+            - generic [ref=f2e261]: Wir bei cbs haben einen außergewöhnlichen Zusammenhalt. Ein kollegiales, respektvolles Miteinander ist bei uns Voraussetzung. Wir sind menschlich, wir sind persönlich, Mitarbeitende der cbs begegnen sich unabhängig von ihrer Herkunft, Position oder Aufgabenstellung auf Augenhöhe. Das macht uns stark. Wir pflegen eine besondere Unternehmenskultur – diese Power of Orange ist überall zu spüren.
+      - link "Hiring with Recruitee" [ref=f2e270] [cursor=pointer]:
+        - /url: https://recruitee.com
+  - status [ref=f2e305]

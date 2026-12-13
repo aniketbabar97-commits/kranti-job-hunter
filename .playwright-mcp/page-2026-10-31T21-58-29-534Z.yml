@@ -1,0 +1,108 @@
+- generic [active] [ref=f17e1]:
+  - region [ref=f17e2]:
+    - list:
+      - listitem:
+        - link [ref=f17e3] [cursor=pointer]:
+          - /url: "#skip-to-main-heading"
+      - listitem:
+        - button "Login" [ref=f17e4] [cursor=pointer]
+      - listitem:
+        - link [ref=f17e5] [cursor=pointer]:
+          - /url: "#skip-to-mainnav-heading"
+  - list [ref=f17e7]:
+    - listitem [ref=f17e8]:
+      - button "en - English - Language" [ref=f17e9] [cursor=pointer]:
+        - generic "English - Language" [ref=f17e11]:
+          - text: en
+          - generic [ref=f17e12]: "- English - Language"
+    - listitem [ref=f17e14]:
+      - link "markant.com" [ref=f17e15] [cursor=pointer]:
+        - /url: https://www.markant.com/en
+  - banner [ref=f17e16]:
+    - generic [ref=f17e18]:
+      - banner [ref=f17e19]:
+        - link "Markant - Go to homepage" [ref=f17e20] [cursor=pointer]:
+          - /url: index.php
+      - button "Menu" [ref=f17e23] [cursor=pointer]
+      - navigation:     
+  - main [ref=f17e31]:
+    - generic [ref=f17e32]:
+      - navigation "You are here":
+        - list [ref=f17e33]:
+          - listitem [ref=f17e34]:
+            - link "Home" [ref=f17e35] [cursor=pointer]:
+              - /url: /index.php
+          - listitem [ref=f17e36]:
+            - text: ›
+            - generic "Job offers" [ref=f17e37]
+    - heading "Search result" [level=1] [ref=f17e39]
+    - generic [ref=f17e41]:
+      - complementary [ref=f17e42]:
+        - link "Skip to the search results" [ref=f17e43] [cursor=pointer]:
+          - /url: "#skip-to-search-result-heading"
+        - generic [ref=f17e44]:
+          - heading "Search criteria" [level=2] [ref=f17e45]
+          - generic [ref=f17e51]:
+            - generic [ref=f17e52]:
+              - generic [ref=f17e53]: Keywords
+              - textbox "Keywords" [ref=f17e55]:
+                - /placeholder: Keyword, activity, job ad no.
+            - generic [ref=f17e56]:
+              - generic [ref=f17e57]: Country
+              - listbox "Country" [ref=f17e59]
+            - generic [ref=f17e60]:
+              - generic [ref=f17e61]: Division
+              - listbox "Division" [ref=f17e63]
+            - generic [ref=f17e64]:
+              - generic [ref=f17e65]: Entry level
+              - listbox "Entry level" [ref=f17e67]
+            - generic [ref=f17e68]:
+              - generic [ref=f17e69]: Function
+              - listbox "Function" [ref=f17e71]
+            - generic [ref=f17e72]:
+              - generic [ref=f17e73]: Working hour
+              - listbox "Working hour" [ref=f17e75]
+            - button "Search for jobs" [ref=f17e78] [cursor=pointer]
+            - button "Reset" [ref=f17e81] [cursor=pointer]
+      - generic [ref=f17e82]:
+        - heading "Search results" [level=2] [ref=f17e83]
+        - generic [ref=f17e85]:
+          - generic [aria-hidden] [ref=f17e86]: 
+          - generic [ref=f17e87]: Please wait...
+    - button "Create job subscription" [ref=f17e89] [cursor=pointer]
+    - text:    
+  - contentinfo [ref=f17e90]:
+    - generic [ref=f17e94]:
+      - navigation:
+        - list
+    - separator [ref=f17e95]
+    - generic [ref=f17e98]:
+      - navigation [ref=f17e100]:
+        - list [ref=f17e101]:
+          - listitem [ref=f17e102]:
+            - link "Imprint" [ref=f17e103] [cursor=pointer]:
+              - /url: index.php?ac=imprint
+            - text: "|"
+          - listitem [ref=f17e104]:
+            - link "Data privacy statement" [ref=f17e105] [cursor=pointer]:
+              - /url: index.php?ac=privacy_policy
+            - text: "|"
+          - listitem [ref=f17e106]:
+            - link "Contact" [ref=f17e107] [cursor=pointer]:
+              - /url: index.php?ac=contact
+            - text: "|"
+          - listitem [ref=f17e108]:
+            - link "Cookie Settings" [ref=f17e109] [cursor=pointer]:
+              - /url: "#"
+      - banner [ref=f17e110]
+    - region [ref=f17e112]:
+      - list:
+        - listitem:
+          - link [ref=f17e113] [cursor=pointer]:
+            - /url: "#skip-to-main-heading"
+        - listitem:
+          - button "Login" [ref=f17e114] [cursor=pointer]
+          - button "Login" [ref=f17e115] [cursor=pointer]
+        - listitem:
+          - link [ref=f17e116] [cursor=pointer]:
+            - /url: "#skip-to-mainnav-heading"

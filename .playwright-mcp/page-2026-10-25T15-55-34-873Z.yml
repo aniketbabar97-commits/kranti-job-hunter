@@ -1,0 +1,119 @@
+- generic [active] [ref=e1]:
+  - region [ref=e2]:
+    - list:
+      - listitem:
+        - link [ref=e3] [cursor=pointer]:
+          - /url: "#skip-to-main-heading"
+      - listitem:
+        - button "Login" [ref=e4] [cursor=pointer]
+      - listitem:
+        - link [ref=e5] [cursor=pointer]:
+          - /url: "#skip-to-mainnav-heading"
+  - list [ref=e7]:
+    - listitem [ref=e8]:
+      - button "en - English - Language" [ref=e9] [cursor=pointer]:
+        - generic "English - Language" [ref=e11]:
+          - text: en
+          - generic [ref=e12]: "- English - Language"
+    - listitem [ref=e14]:
+      - link "markant.com" [ref=e15] [cursor=pointer]:
+        - /url: https://www.markant.com/en
+  - banner [ref=e16]:
+    - generic [ref=e18]:
+      - banner [ref=e19]:
+        - link "Markant - Go to homepage" [ref=e20] [cursor=pointer]:
+          - /url: index.php
+      - button "Menu" [ref=e23] [cursor=pointer]
+      - navigation:     
+  - main [ref=e31]:
+    - generic [ref=e32]:
+      - navigation "You are here":
+        - list [ref=e33]:
+          - listitem [ref=e34]:
+            - link "Home" [ref=e35] [cursor=pointer]:
+              - /url: /index.php
+          - listitem [ref=e36]:
+            - text: ›
+            - generic "Job offers" [ref=e37]
+    - heading "Search result" [level=1] [ref=e39]
+    - generic [ref=e41]:
+      - complementary [ref=e42]:
+        - link "Skip to the search results" [ref=e43] [cursor=pointer]:
+          - /url: "#skip-to-search-result-heading"
+        - generic [ref=e44]:
+          - heading "Search criteria" [level=2] [ref=e45]
+          - generic [ref=e51]:
+            - generic [ref=e52]:
+              - generic [ref=e53]: Keywords
+              - textbox "Keywords" [ref=e55]:
+                - /placeholder: Keyword, activity, job ad no.
+            - generic [ref=e56]:
+              - generic [ref=e57]: Country
+              - generic [ref=e59]:
+                - listbox "Country" [ref=e60]
+                - button "All countries " [ref=e62] [cursor=pointer]
+            - generic [ref=e63]:
+              - generic [ref=e64]: Division
+              - generic [ref=e66]:
+                - listbox "Division" [ref=e67]
+                - button "All divisions " [ref=e69] [cursor=pointer]
+            - generic [ref=e70]:
+              - generic [ref=e71]: Entry level
+              - generic [ref=e73]:
+                - listbox "Entry level" [ref=e74]
+                - button "All entry levels " [ref=e76] [cursor=pointer]
+            - generic [ref=e77]:
+              - generic [ref=e78]: Function
+              - generic [ref=e80]:
+                - listbox "Function" [ref=e81]
+                - button "All functions " [ref=e83] [cursor=pointer]
+            - generic [ref=e84]:
+              - generic [ref=e85]: Working hour
+              - generic [ref=e87]:
+                - listbox "Working hour" [ref=e88]
+                - button "All working hours " [ref=e90] [cursor=pointer]
+            - button "Search for jobs" [ref=e93] [cursor=pointer]
+            - button "Reset" [ref=e96] [cursor=pointer]
+      - generic [ref=e97]:
+        - heading "Search results" [level=2] [ref=e98]
+        - generic [ref=e100]:
+          - generic [aria-hidden] [ref=e101]: 
+          - generic [ref=e102]: Please wait...
+    - button "Create job subscription" [ref=e104] [cursor=pointer]
+    - text:    
+  - contentinfo [ref=e105]:
+    - generic [ref=e109]:
+      - navigation:
+        - list
+    - separator [ref=e110]
+    - generic [ref=e113]:
+      - navigation [ref=e115]:
+        - list [ref=e116]:
+          - listitem [ref=e117]:
+            - link "Imprint" [ref=e118] [cursor=pointer]:
+              - /url: index.php?ac=imprint
+            - text: "|"
+          - listitem [ref=e119]:
+            - link "Data privacy statement" [ref=e120] [cursor=pointer]:
+              - /url: index.php?ac=privacy_policy
+            - text: "|"
+          - listitem [ref=e121]:
+            - link "Contact" [ref=e122] [cursor=pointer]:
+              - /url: index.php?ac=contact
+            - text: "|"
+          - listitem [ref=e123]:
+            - link "Cookie Settings" [ref=e124] [cursor=pointer]:
+              - /url: "#"
+      - banner [ref=e125]
+    - region [ref=e127]:
+      - list:
+        - listitem:
+          - link [ref=e128] [cursor=pointer]:
+            - /url: "#skip-to-main-heading"
+        - listitem:
+          - button "Login" [ref=e129] [cursor=pointer]
+          - button "Login" [ref=e130] [cursor=pointer]
+        - listitem:
+          - link [ref=e131] [cursor=pointer]:
+            - /url: "#skip-to-mainnav-heading"
+  - status [ref=e132]

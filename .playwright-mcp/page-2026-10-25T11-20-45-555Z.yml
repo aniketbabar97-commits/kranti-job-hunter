@@ -1,0 +1,69 @@
+- generic [active] [ref=f10e1]:
+  - generic [ref=f10e2]:
+    - region "Cookie Consent Manager" [ref=f10e3]:
+      - generic [ref=f10e4]:
+        - paragraph [ref=f10e5]: We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.
+        - button "Modify Cookie Preferences" [ref=f10e6] [cursor=pointer]
+        - button "Accept All Cookies" [ref=f10e8] [cursor=pointer]
+    - banner [ref=f10e9]:
+      - generic:
+        - link "Skip to main content":
+          - /url: "#content"
+      - text: 
+      - navigation "Header" [ref=f10e10]:
+        - generic [ref=f10e17]:
+          - link [ref=f10e20] [cursor=pointer]:
+            - /url: https://jobs.wacker.com/?locale=en_US
+          - list [ref=f10e26]:
+            - listitem [ref=f10e27]:
+              - button "Language" [ref=f10e28] [cursor=pointer]
+            - listitem [ref=f10e30]:
+              - link "View Profile" [ref=f10e32] [cursor=pointer]:
+                - /url: "#"
+        - list [ref=f10e41]:
+          - listitem [ref=f10e42]:
+            - link "All Jobs" [ref=f10e43] [cursor=pointer]:
+              - /url: /go/Global-Jobs/4151601/
+          - listitem [ref=f10e44]:
+            - button "Jobs by Experience Level" [ref=f10e45] [cursor=pointer]
+          - listitem [ref=f10e47]:
+            - button "Jobs by Functional Area" [ref=f10e48] [cursor=pointer]
+          - listitem [ref=f10e50]:
+            - link "Back to Career Page" [ref=f10e51] [cursor=pointer]:
+              - /url: https://www.wacker.com/cms/en-us/careers/overview.html
+    - main [ref=f10e58]:
+      - search [ref=f10e61]:
+        - generic [ref=f10e62]:
+          - generic [ref=f10e64]:
+            - generic "Search by Keyword" [ref=f10e65]: 
+            - searchbox "Search by Keyword" [ref=f10e66]: Initiativ
+          - button "Search Jobs" [ref=f10e68] [cursor=pointer]
+    - contentinfo [ref=f10e69]:
+      - generic [ref=f10e72]:
+        - list [ref=f10e73]:
+          - listitem [ref=f10e74]:
+            - link "Home" [ref=f10e75] [cursor=pointer]:
+              - /url: https://www.wacker.com/cms/en/home/index.jsp
+          - listitem [ref=f10e76]:
+            - link "Imprint and legal Disclaimer" [ref=f10e77] [cursor=pointer]:
+              - /url: https://www.wacker.com/cms/en/global_contents/disclaimer.jsp
+          - listitem [ref=f10e78]:
+            - link "Data Protection" [ref=f10e79] [cursor=pointer]:
+              - /url: https://www.wacker.com/cms/en/global_contents/privacy.jsp
+          - listitem [ref=f10e80]:
+            - link "Contact" [ref=f10e81] [cursor=pointer]:
+              - /url: https://www.wacker.com/cms/en/global_contents/contact-overview.jsp
+        - list [ref=f10e83]:
+          - listitem [ref=f10e84]:
+            - link "Follow us on LinkedIn" [ref=f10e85] [cursor=pointer]:
+              - /url: https://linkedin.com/company/wacker/
+              - generic [ref=f10e86]: Opens in a new tab.
+          - listitem [ref=f10e89]:
+            - link "Visit our YouTube channel" [ref=f10e90] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/WackerChemie
+              - generic [ref=f10e91]: Opens in a new tab.
+          - listitem [ref=f10e94]:
+            - link "Follow us on Instagram" [ref=f10e95] [cursor=pointer]:
+              - /url: https://www.instagram.com/wacker_global
+              - generic [ref=f10e96]: Opens in a new tab.
+  - generic: Yes No   Yes No Yes No   Yes No Yes No   Yes No

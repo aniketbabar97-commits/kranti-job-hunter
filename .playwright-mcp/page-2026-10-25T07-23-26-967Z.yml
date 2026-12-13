@@ -1,0 +1,117 @@
+- generic [ref=f11e4]:
+  - link "Zum Hauptinhalt springen" [ref=f11e5] [cursor=pointer]:
+    - /url: ""
+  - banner [ref=f11e8]:
+    - generic [ref=f11e10]:
+      - heading "Pushing the limits - für diejenigen, die mehr wagen" [level=1] [ref=f11e13]
+      - button "main menu" [ref=f11e294] [cursor=pointer]
+  - main [ref=f11e74]:
+    - generic [ref=f11e75]:
+      - generic [ref=f11e76]:
+        - link "Zurück zur Stellenausschreibung" [ref=f11e78] [cursor=pointer]
+        - heading "IT Consultant Product Owner E-Commerce (f/m/d)" [level=2] [ref=f11e83]
+      - generic "Application Progress" [ref=f11e84]:
+        - list [ref=f11e85]:
+          - listitem [ref=f11e86]:
+            - generic: current step 1 of 5
+            - generic [ref=f11e92]: Meine Daten
+          - listitem [ref=f11e93]:
+            - generic: step 2 of 5
+            - generic [ref=f11e99]: Meine Erfahrung
+          - listitem [ref=f11e100]:
+            - generic: step 3 of 5
+            - generic [ref=f11e106]: Bewerbungsfragen
+          - listitem [ref=f11e107]:
+            - generic: step 4 of 5
+            - generic [ref=f11e113]: Freiwillige Angaben
+          - listitem [ref=f11e114]:
+            - generic: step 5 of 5
+            - generic [ref=f11e120]: Prüfen
+      - generic [ref=f11e128]:
+        - generic [ref=f11e129]:
+          - heading "Meine Daten" [active] [level=3] [ref=f11e298]
+          - generic [ref=f11e299]: "* Erforderliches Feld"
+          - generic [ref=f11e300]:
+            - group [ref=f11e301]:
+              - generic [ref=f11e303]:
+                - generic [ref=f11e304]: Wie haben Sie von uns erfahren?*
+                - generic [ref=f11e311] [cursor=pointer]:
+                  - textbox "Wie haben Sie von uns erfahren?" [ref=f11e312]:
+                    - /placeholder: Suchen
+                  - generic [aria-hidden] [ref=f11e313]: 0 items selected
+            - group [ref=f11e317]:
+              - group [ref=f11e320]:
+                - generic [ref=f11e321]: Hast du schon einmal für die BERNER-Group oder ein mit der BERNER-Group verbundenes Unternehmen gearbeitet? Wenn ja, beantworte bitte die folgenden Fragen. Wenn Nein, fahre bitte auf der nächsten Seite fort.*
+                - generic "Hast du schon einmal für die BERNER-Group oder ein mit der BERNER-Group verbundenes Unternehmen gearbeitet? Wenn ja, beantworte bitte die folgenden Fragen. Wenn Nein, fahre bitte auf der nächsten Seite fort." [ref=f11e326]:
+                  - generic [ref=f11e327]:
+                    - radio "Ja" [ref=f11e329] [cursor=pointer]
+                    - generic [ref=f11e330]: Ja
+                  - generic [ref=f11e331]:
+                    - radio "Nein" [ref=f11e333] [cursor=pointer]
+                    - generic [ref=f11e334]: Nein
+            - group [ref=f11e335]:
+              - generic [ref=f11e337]:
+                - generic [ref=f11e338]: Land*
+                - button "Land Indien Erforderlich" [ref=f11e343]: Indien
+            - group [ref=f11e345]:
+              - heading "Name" [level=4] [ref=f11e346]
+              - generic [ref=f11e347]:
+                - generic [ref=f11e348]:
+                  - generic [ref=f11e349]: Vorname(n)*
+                  - textbox "Vorname(n)" [ref=f11e353]
+                - generic [ref=f11e354]:
+                  - generic [ref=f11e355]: Familienname
+                  - textbox "Familienname" [ref=f11e358]
+                - generic [ref=f11e359]:
+                  - generic [ref=f11e360]: Vorname(n) - Lokale Schriftzeichen
+                  - textbox "Vorname(n) - Lokale Schriftzeichen" [ref=f11e363]
+                - generic [ref=f11e364]:
+                  - generic [ref=f11e365]: Familienname - Lokale Schriftzeichen
+                  - textbox "Familienname - Lokale Schriftzeichen" [ref=f11e368]
+            - group [ref=f11e370]:
+              - heading "Adresse" [level=4] [ref=f11e371]
+              - generic [ref=f11e372]:
+                - generic [ref=f11e373]:
+                  - generic [ref=f11e374]: Adresszeile 1
+                  - textbox "Adresszeile 1" [ref=f11e377]
+                - generic [ref=f11e378]:
+                  - generic [ref=f11e379]: Ort
+                  - textbox "Ort" [ref=f11e382]
+                - generic [ref=f11e383]:
+                  - generic [ref=f11e384]: Postleitzahl
+                  - textbox "Postleitzahl" [ref=f11e387]
+            - group [ref=f11e389]:
+              - heading "E-Mail-Adresse" [level=4] [ref=f11e390]
+              - generic [ref=f11e391]: krantichavan198@gmail.com
+            - group [ref=f11e395]:
+              - heading "Telefon" [level=4] [ref=f11e396]
+              - generic [ref=f11e397]:
+                - generic [ref=f11e398]:
+                  - generic [ref=f11e399]: Art des Telefongeräts*
+                  - button "Art des Telefongeräts Mobiltelefon Erforderlich" [ref=f11e404]: Mobiltelefon
+                - generic [ref=f11e405]:
+                  - generic [ref=f11e406]: Ländervorwahl*
+                  - generic [ref=f11e412] [cursor=pointer]:
+                    - generic:
+                      - textbox "Ländervorwahl" [ref=f11e413]:
+                        - /placeholder: Suchen
+                      - generic [aria-hidden] [ref=f11e414]: 1 item selected, Indien (+91)
+                    - listbox "items selected" [ref=f11e416]:
+                      - option "Indien (+91), press delete to clear value." [ref=f11e417]:
+                        - paragraph [ref=f11e422]: Indien (+91)
+                - generic [ref=f11e426]:
+                  - generic [ref=f11e427]: Telefonnummer*
+                  - textbox "Telefonnummer" [ref=f11e431]
+                - generic [ref=f11e432]:
+                  - generic [ref=f11e433]: Durchwahl
+                  - textbox "Durchwahl" [ref=f11e436]
+        - button "Speichern und weiter" [ref=f11e440] [cursor=pointer]
+  - generic [ref=f11e39]:
+    - heading "Folgen Sie uns" [level=4] [ref=f11e40]
+    - list [ref=f11e41]:
+      - listitem [ref=f11e42] [cursor=pointer]:
+        - link "LinkedIn" [ref=f11e43]:
+          - /url: https://www.linkedin.com/company/berner-group/
+    - link "Berner Datenschutz" [ref=f11e48] [cursor=pointer]:
+      - /url: https://shop.berner.eu/global/career-dataprivacy
+    - generic [ref=f11e49]: © 2026 Workday, Inc. Alle Rechte vorbehalten.

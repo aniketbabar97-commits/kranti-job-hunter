@@ -1,0 +1,127 @@
+- generic [active] [ref=f26e1]:
+  - generic:
+    - alert
+    - alert
+  - generic [ref=f26e3]:
+    - generic [ref=f26e4]:
+      - banner [ref=f26e5]:
+        - generic:
+          - link "Zum Hauptinhalt":
+            - /url: "#skipContent"
+        - text: 
+        - navigation "Header" [ref=f26e6]:
+          - generic [ref=f26e8]:
+            - link [ref=f26e11] [cursor=pointer]:
+              - /url: https://www.orbis.de/
+              - img "ORBIS Group" [ref=f26e12]
+            - list [ref=f26e18]:
+              - listitem [ref=f26e19]:
+                - link "Unternehmen" [ref=f26e20] [cursor=pointer]:
+                  - /url: https://www.orbis.de/unternehmen/
+              - listitem [ref=f26e21]:
+                - link "SAP by ORBIS" [ref=f26e22] [cursor=pointer]:
+                  - /url: https://www.orbis.de/sap/
+              - listitem [ref=f26e23]:
+                - link "Microsoft by ORBIS" [ref=f26e24] [cursor=pointer]:
+                  - /url: https://www.orbis.de/microsoft/
+              - listitem [ref=f26e25]:
+                - link "Karriere" [ref=f26e26] [cursor=pointer]:
+                  - /url: https://www.orbis.de/karriere/
+          - generic [ref=f26e34]:
+            - generic:
+              - list:
+                - listitem
+      - main [ref=f26e36]:
+        - generic [ref=f26e37]:
+          - region "Zum Hauptinhalt"
+          - region "Stellenbewerbungsformular" [ref=f26e40]:
+            - list [ref=f26e41]:
+              - listitem [ref=f26e42]:
+                - link "Abmelden" [ref=f26e43] [cursor=pointer]:
+                  - /url: javascript:logoutUrl('/portalcareer?company=orbisag&site=&lang=de_DE&login_ns=logout&loginFlowRequired=true&_s.crb=bB37BcShm0RGy021itVbuh1LQzu1h1Ut1%252fNhgaOk0ok%253d&showLogOutMsg=true&brandUrl=','https://jobs.orbis.de/services/security/logoutp?callback=callback&locale=de_DE');
+              - listitem [ref=f26e44]:
+                - button "Optionen" [ref=f26e46] [cursor=pointer]:
+                  - text: Optionen
+                  - button ""
+              - listitem [ref=f26e47]:
+                - combobox "Sprache" [ref=f26e48] [cursor=pointer]:
+                  - text: Deutsch ‎(German)‎
+                  - button ""
+            - heading "Initiativbewerbung (m/w/d) (2948)" [level=1] [ref=f26e50]
+            - note
+            - generic [ref=f26e52]:
+              - button "Alle Abschnitte einblenden" [ref=f26e53] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f26e54]: +
+                - text: Alle Abschnitte einblenden
+              - button "Alle Abschnitte ausblenden" [ref=f26e55] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f26e56]: −
+                - text: Alle Abschnitte ausblenden
+            - alert
+            - generic [ref=f26e58]:
+              - heading "Meine Dokumente" [level=2]:
+                - button "Meine Dokumente" [expanded] [ref=f26e59] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f26e60]: 
+                  - text: Meine Dokumente  
+              - group "Meine Dokumente" [ref=f26e62]:
+                - generic [ref=f26e63]: "Zulässige Dateiformate: DOCX, PDF, Bild und Text (Dateiformate MSG, PPT und XLS sind für Lebensläufe oder Anschreiben nicht zulässig)"
+                - generic [ref=f26e66]:
+                  - generic [ref=f26e67]:
+                    - generic [ref=f26e69]:
+                      - generic [ref=f26e70]:
+                        - generic [aria-hidden] [ref=f26e71]: "*"
+                        - text: Lebenslauf
+                      - generic [ref=f26e75] [cursor=pointer]:
+                        - text: 
+                        - tooltip "Laden Sie das Dokument Kranti_Chavan_Lebenslauf_ORBIS_Initiativbewerbung-SAP-Commerce-Cloud-Developer.pdf herunter. ZULETZT GEÄNDERT:25.10.2026 Erforderlich" [ref=f26e157]
+                        - button "Lebenslauf Laden Sie das Dokument Kranti_Chavan_Lebenslauf_ORBIS_Initiativbewerbung-SAP-Commerce-Cloud-Developer.pdf herunter. ZULETZT GEÄNDERT:25.10.2026 Erforderlich" [ref=f26e158]:
+                          - text: Kranti_Chavan_Lebenslauf_ORBIS_Initiativbewerbung-SAP-Commerce-Cloud-Developer.pdf
+                          - generic [ref=f26e159]: (25.10.2026)
+                        - generic [ref=f26e78]:
+                          - button "Lebenslauf Dokument Kranti_Chavan_Lebenslauf_ORBIS_Initiativbewerbung-SAP-Commerce-Cloud-Developer.pdf bearbeiten" [ref=f26e194]: ✏
+                          - tooltip "Dokument Kranti_Chavan_Lebenslauf_ORBIS_Initiativbewerbung-SAP-Commerce-Cloud-Developer.pdf bearbeiten" [ref=f26e160]
+                    - generic [ref=f26e83]:
+                      - text: Weitere Dokumente (Ein Dokument, max. 10 MB)
+                      - generic [ref=f26e87] [cursor=pointer]:
+                        - alert [ref=f26e195]:
+                          - strong [ref=f26e196]: Hochladen...
+                        - text: 
+                        - tooltip "Anschreiben anhängen" [ref=f26e88]
+                        - generic [ref=f26e90]:
+                          - text: 
+                          - tooltip "Anschreiben anhängen Öffnet ein Dialogfeld" [ref=f26e92]
+                  - generic [ref=f26e95]:
+                    - text: Weitere Dokumente (Schulzeugnisse, Hochschulabschluss, Qualifizierungen, Zertifikate, Arbeitszeugnisse)
+                    - generic [ref=f26e99] [cursor=pointer]:
+                      - text: 
+                      - tooltip "Dokument hinzufügen" [ref=f26e100]
+                      - generic [ref=f26e101]: Dokument hinzufügen
+                      - generic [ref=f26e102]:
+                        - button "Weitere Dokumente (Schulzeugnisse, Hochschulabschluss, Qualifizierungen, Zertifikate, Arbeitszeugnisse) Dokument hinzufügen Öffnet ein Dialogfeld" [ref=f26e103]: 
+                        - tooltip "Dokument hinzufügen Öffnet ein Dialogfeld" [ref=f26e104]
+            - generic [ref=f26e107]:
+              - heading "Profilinformationen" [level=2]:
+                - button "Profilinformationen" [ref=f26e108] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f26e109]: 
+                  - text: Profilinformationen  
+            - generic [ref=f26e111]:
+              - heading "Sprachkenntnisse" [level=2]:
+                - button "Sprachkenntnisse" [ref=f26e112] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f26e113]: 
+                  - text: Sprachkenntnisse  
+            - generic [ref=f26e115]:
+              - heading "Stellenspezifische Informationen" [level=2]:
+                - button "Stellenspezifische Informationen" [ref=f26e116] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f26e117]: 
+                  - text: Stellenspezifische Informationen  
+            - note
+            - generic:
+              - button "Profil anzeigen" [ref=f26e119] [cursor=pointer]
+              - generic [ref=f26e120]:
+                - button "Speichern" [ref=f26e121] [cursor=pointer]
+                - button "Bewerben" [ref=f26e122] [cursor=pointer]
+    - contentinfo [ref=f26e123]:
+      - generic [ref=f26e124]:
+        - generic:
+          - generic:
+            - list
+  - alert [ref=f26e200]: Wird geladen...

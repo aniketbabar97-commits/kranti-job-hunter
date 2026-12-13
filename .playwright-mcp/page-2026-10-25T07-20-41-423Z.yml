@@ -1,0 +1,24 @@
+- generic [active] [ref=f5e1]:
+  - generic [ref=f5e2]:
+    - banner [ref=f5e3]:
+      - generic:
+        - link "Skip to main content":
+          - /url: "#content"
+      - navigation "Header" [ref=f5e4]:
+        - link [ref=f5e12] [cursor=pointer]:
+          - /url: https://www.endress.com
+          - img "Endress+Hauser Logo" [ref=f5e13]
+        - list [ref=f5e21]:
+          - listitem
+          - listitem [ref=f5e22]:
+            - link "View Profile" [ref=f5e24] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f5e25]:
+            - link "Employee Login" [ref=f5e27] [cursor=pointer]:
+              - /url: javascript:;
+    - main [ref=f5e30]:
+      - heading "E+H | Job Opportunities" [level=1] [ref=f5e32]
+    - contentinfo [ref=f5e33]:
+      - generic [ref=f5e36]:
+        - list
+  - generic: Yes No   Yes No Yes No   Yes No

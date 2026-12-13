@@ -1,0 +1,30 @@
+- generic [active] [ref=f59e1]:
+  - generic [ref=f59e3]:
+    - generic [ref=f59e4]:
+      - banner [ref=f59e5]:
+        - generic:
+          - link "Skip to main content":
+            - /url: "#skipContent"
+        - navigation "Header" [ref=f59e6]:
+          - generic [ref=f59e13]:
+            - link [ref=f59e16] [cursor=pointer]:
+              - /url: https://careers.kaercher.com/
+            - list [ref=f59e21]:
+              - listitem
+              - listitem
+      - main [ref=f59e24]:
+        - generic [ref=f59e25]:
+          - region "Skip to Main Content"
+          - generic [ref=f59e26]:
+            - generic:
+              - region "Job Application Form"
+    - contentinfo [ref=f59e27]:
+      - list [ref=f59e31]:
+        - listitem [ref=f59e32]:
+          - link "Data Privacy" [ref=f59e33] [cursor=pointer]:
+            - /url: https://careers.kaercher.com/content/Data-Privacy-EN/?locale=en_US
+        - listitem [ref=f59e34]:
+          - link "Imprint" [ref=f59e35] [cursor=pointer]:
+            - /url: https://careers.kaercher.com/content/Imprint/?locale=de_DE
+      - paragraph [ref=f59e38]: © 2026 Alfred Kärcher SE & Co. KG
+  - alert [ref=f59e42]: Loading...

@@ -1,0 +1,438 @@
+- generic [ref=f85e1]:
+  - generic:
+    - status
+    - status
+    - dialog "Verfügbare Werte" [ref=f85e408]:
+      - listbox [ref=f85e413]:
+        - option "Afghanistan" [ref=f85e414] [cursor=pointer]
+        - option "Ägypten" [ref=f85e418] [cursor=pointer]
+        - option "Åland-Inseln" [ref=f85e422] [cursor=pointer]
+        - option "Albanien" [ref=f85e426] [cursor=pointer]
+        - option "Algerien" [ref=f85e430] [cursor=pointer]
+        - option "Amerikanisch-Samoa" [ref=f85e434] [cursor=pointer]
+        - option "Andorra" [ref=f85e438] [cursor=pointer]
+        - option "Angola" [ref=f85e442] [cursor=pointer]
+        - option "Anguilla" [ref=f85e446] [cursor=pointer]
+        - option "Antarktis" [ref=f85e450] [cursor=pointer]
+        - option "Antigua und Barbuda" [ref=f85e454] [cursor=pointer]
+        - option "Äquatorialguinea" [ref=f85e458] [cursor=pointer]
+        - option "Argentinien" [ref=f85e462] [cursor=pointer]
+        - option "Armenien" [ref=f85e466] [cursor=pointer]
+        - option "Aruba" [ref=f85e470] [cursor=pointer]
+        - option "Aserbaidschan" [ref=f85e474] [cursor=pointer]
+        - option "Äthiopien" [ref=f85e478] [cursor=pointer]
+        - option "Australien" [ref=f85e482] [cursor=pointer]
+        - option "Bahamas" [ref=f85e486] [cursor=pointer]
+        - option "Bahrain" [ref=f85e490] [cursor=pointer]
+        - option "Bangladesch" [ref=f85e494] [cursor=pointer]
+        - option "Barbados" [ref=f85e498] [cursor=pointer]
+        - option "Belarus" [ref=f85e502] [cursor=pointer]
+        - option "Belgien" [ref=f85e506] [cursor=pointer]
+        - option "Belize" [ref=f85e510] [cursor=pointer]
+        - option "Benin" [ref=f85e514] [cursor=pointer]
+        - option "Bermuda" [ref=f85e518] [cursor=pointer]
+        - option "Bhutan" [ref=f85e522] [cursor=pointer]
+        - option "Bolivien, Plurinationaler Staat" [ref=f85e526] [cursor=pointer]
+        - option "Bonaire, Sint Eustatius und Saba" [ref=f85e530] [cursor=pointer]
+        - option "Bosnien und Herzegowina" [ref=f85e534] [cursor=pointer]
+        - option "Botswana" [ref=f85e538] [cursor=pointer]
+        - option "Bouvet-Insel" [ref=f85e542] [cursor=pointer]
+        - option "Brasilien" [ref=f85e546] [cursor=pointer]
+        - option "Britisches Territorium im Indischen Ozean" [ref=f85e550] [cursor=pointer]
+        - option "Brunei Darussalam" [ref=f85e554] [cursor=pointer]
+        - option "Bulgarien" [ref=f85e558] [cursor=pointer]
+        - option "Burkina Faso" [ref=f85e562] [cursor=pointer]
+        - option "Burundi" [ref=f85e566] [cursor=pointer]
+        - option "Chile" [ref=f85e570] [cursor=pointer]
+        - option "China" [ref=f85e574] [cursor=pointer]
+        - option "Cookinseln" [ref=f85e578] [cursor=pointer]
+        - option "Costa Rica" [ref=f85e582] [cursor=pointer]
+        - option "Curaçao" [ref=f85e586] [cursor=pointer]
+        - option "Dänemark" [ref=f85e590] [cursor=pointer]
+        - option "Deutschland" [ref=f85e594] [cursor=pointer]
+        - option "Dominica" [ref=f85e598] [cursor=pointer]
+        - option "Dominikanische Republik" [ref=f85e602] [cursor=pointer]
+        - option "Dschibuti" [ref=f85e606] [cursor=pointer]
+        - option "Ecuador" [ref=f85e610] [cursor=pointer]
+        - option "El Salvador" [ref=f85e614] [cursor=pointer]
+        - option "Elfenbeinküste" [ref=f85e618] [cursor=pointer]
+        - option "Eritrea" [ref=f85e622] [cursor=pointer]
+        - option "Estland" [ref=f85e626] [cursor=pointer]
+        - option "Eswatini" [ref=f85e630] [cursor=pointer]
+        - option "Falkland-Inseln (Malwinen)" [ref=f85e634] [cursor=pointer]
+        - option "Faroer-Inseln" [ref=f85e638] [cursor=pointer]
+        - option "Fidschi" [ref=f85e642] [cursor=pointer]
+        - option "Finnland" [ref=f85e646] [cursor=pointer]
+        - option "Frankreich" [ref=f85e650] [cursor=pointer]
+        - option "Französisch-Guayana" [ref=f85e654] [cursor=pointer]
+        - option "Französisch-Polynesien" [ref=f85e658] [cursor=pointer]
+        - option "Französische Süd- und Antarktisgebiete" [ref=f85e662] [cursor=pointer]
+        - option "Gabun" [ref=f85e666] [cursor=pointer]
+        - option "Gambia" [ref=f85e670] [cursor=pointer]
+        - option "Georgien" [ref=f85e674] [cursor=pointer]
+        - option "Ghana" [ref=f85e678] [cursor=pointer]
+        - option "Gibraltar" [ref=f85e682] [cursor=pointer]
+        - option "Grenada" [ref=f85e686] [cursor=pointer]
+        - option "Griechenland" [ref=f85e690] [cursor=pointer]
+        - option "Grönland" [ref=f85e694] [cursor=pointer]
+        - option "Guadeloupe" [ref=f85e698] [cursor=pointer]
+        - option "Guam" [ref=f85e702] [cursor=pointer]
+        - option "Guatemala" [ref=f85e706] [cursor=pointer]
+        - option "Guernsey" [ref=f85e710] [cursor=pointer]
+        - option "Guinea" [ref=f85e714] [cursor=pointer]
+        - option "Guinea-Bissau" [ref=f85e718] [cursor=pointer]
+        - option "Guyana" [ref=f85e722] [cursor=pointer]
+        - option "Haiti" [ref=f85e726] [cursor=pointer]
+        - option "Heard und McDonald-Inseln" [ref=f85e730] [cursor=pointer]
+        - option "Heiliger Stuhl (Vatikanstaat)" [ref=f85e734] [cursor=pointer]
+        - option "Honduras" [ref=f85e738] [cursor=pointer]
+        - option "Hongkong" [ref=f85e742] [cursor=pointer]
+        - option "Indien" [ref=f85e746] [cursor=pointer]
+        - option "Indonesien" [ref=f85e750] [cursor=pointer]
+        - option "Insel Man" [ref=f85e754] [cursor=pointer]
+        - option "Irak" [ref=f85e758] [cursor=pointer]
+        - option "Iran, Islamische Republik" [ref=f85e762] [cursor=pointer]
+        - option "Irland" [ref=f85e766] [cursor=pointer]
+        - option "Island" [ref=f85e770] [cursor=pointer]
+        - option "Israel" [ref=f85e774] [cursor=pointer]
+        - option "Italien" [ref=f85e778] [cursor=pointer]
+        - option "Jamaika" [ref=f85e782] [cursor=pointer]
+        - option "Japan" [ref=f85e786] [cursor=pointer]
+        - option "Jemen" [ref=f85e790] [cursor=pointer]
+        - option "Jersey" [ref=f85e794] [cursor=pointer]
+        - option "Jordanien" [ref=f85e798] [cursor=pointer]
+        - option "Jungferninseln, Britisch" [ref=f85e802] [cursor=pointer]
+        - option "Jungferninseln, USA" [ref=f85e806] [cursor=pointer]
+        - option "Kaimaninseln" [ref=f85e810] [cursor=pointer]
+        - option "Kambodscha" [ref=f85e814] [cursor=pointer]
+        - option "Kamerun" [ref=f85e818] [cursor=pointer]
+        - option "Kanada" [ref=f85e822] [cursor=pointer]
+        - option "Kapverden" [ref=f85e826] [cursor=pointer]
+        - option "Kasachstan" [ref=f85e830] [cursor=pointer]
+        - option "Katar" [ref=f85e834] [cursor=pointer]
+        - option "Kenia" [ref=f85e838] [cursor=pointer]
+        - option "Kirgisistan" [ref=f85e842] [cursor=pointer]
+        - option "Kiribati" [ref=f85e846] [cursor=pointer]
+        - option "Kleinere amerikanische Überseeinseln" [ref=f85e850] [cursor=pointer]
+        - option "Kokosinseln (Keelinginseln)" [ref=f85e854] [cursor=pointer]
+        - option "Kolumbien" [ref=f85e858] [cursor=pointer]
+        - option "Komoren" [ref=f85e862] [cursor=pointer]
+        - option "Kongo" [ref=f85e866] [cursor=pointer]
+        - option "Kongo, Demokratische Republik" [ref=f85e870] [cursor=pointer]
+        - option "Korea, Demokratische Volksrepublik" [ref=f85e874] [cursor=pointer]
+        - option "Korea, Republik" [ref=f85e878] [cursor=pointer]
+        - option "Kosovo" [ref=f85e882] [cursor=pointer]
+        - option "Kroatien" [ref=f85e886] [cursor=pointer]
+        - option "Kuba" [ref=f85e890] [cursor=pointer]
+        - option "Kuwait" [ref=f85e894] [cursor=pointer]
+        - option "Laos, Demokratische Volksrepublik" [ref=f85e898] [cursor=pointer]
+        - option "Lesotho" [ref=f85e902] [cursor=pointer]
+        - option "Lettland" [ref=f85e906] [cursor=pointer]
+        - option "Libanon" [ref=f85e910] [cursor=pointer]
+        - option "Liberia" [ref=f85e914] [cursor=pointer]
+        - option "Libyen" [ref=f85e918] [cursor=pointer]
+        - option "Liechtenstein" [ref=f85e922] [cursor=pointer]
+        - option "Litauen" [ref=f85e926] [cursor=pointer]
+        - option "Luxemburg" [ref=f85e930] [cursor=pointer]
+        - option "Macau" [ref=f85e934] [cursor=pointer]
+        - option "Madagaskar" [ref=f85e938] [cursor=pointer]
+        - option "Malawi" [ref=f85e942] [cursor=pointer]
+        - option "Malaysien" [ref=f85e946] [cursor=pointer]
+        - option "Malediven" [ref=f85e950] [cursor=pointer]
+        - option "Mali" [ref=f85e954] [cursor=pointer]
+        - option "Malta" [ref=f85e958] [cursor=pointer]
+        - option "Marokko" [ref=f85e962] [cursor=pointer]
+        - option "Marshallinseln" [ref=f85e966] [cursor=pointer]
+        - option "Martinique" [ref=f85e970] [cursor=pointer]
+        - option "Mauretanien" [ref=f85e974] [cursor=pointer]
+        - option "Mauritius" [ref=f85e978] [cursor=pointer]
+        - option "Mayotte" [ref=f85e982] [cursor=pointer]
+        - option "Mazedonien" [ref=f85e986] [cursor=pointer]
+        - option "Mexiko" [ref=f85e990] [cursor=pointer]
+        - option "Mikronesien, Föderierte Staaten" [ref=f85e994] [cursor=pointer]
+        - option "Moldau, Republik" [ref=f85e998] [cursor=pointer]
+        - option "Monaco" [ref=f85e1002] [cursor=pointer]
+        - option "Mongolei" [ref=f85e1006] [cursor=pointer]
+        - option "Montenegro" [ref=f85e1010] [cursor=pointer]
+        - option "Montserrat" [ref=f85e1014] [cursor=pointer]
+        - option "Mosambik" [ref=f85e1018] [cursor=pointer]
+        - option "Myanmar" [ref=f85e1022] [cursor=pointer]
+        - option "Namibia" [ref=f85e1026] [cursor=pointer]
+        - option "Nauru" [ref=f85e1030] [cursor=pointer]
+        - option "Nepal" [ref=f85e1034] [cursor=pointer]
+        - option "Neukaledonien" [ref=f85e1038] [cursor=pointer]
+        - option "Neuseeland" [ref=f85e1042] [cursor=pointer]
+        - option "Nicaragua" [ref=f85e1046] [cursor=pointer]
+        - option "Niederlande" [ref=f85e1050] [cursor=pointer]
+        - option "Niger" [ref=f85e1054] [cursor=pointer]
+        - option "Nigeria" [ref=f85e1058] [cursor=pointer]
+        - option "Niue" [ref=f85e1062] [cursor=pointer]
+        - option "Nördliche Marianen" [ref=f85e1066] [cursor=pointer]
+        - option "Norfolkinsel" [ref=f85e1070] [cursor=pointer]
+        - option "Norwegen" [ref=f85e1074] [cursor=pointer]
+        - option "Oman" [ref=f85e1078] [cursor=pointer]
+        - option "Österreich" [ref=f85e1082] [cursor=pointer]
+        - option "Osttimor" [ref=f85e1086] [cursor=pointer]
+        - option "Pakistan" [ref=f85e1090] [cursor=pointer]
+        - option "Palästina" [ref=f85e1094] [cursor=pointer]
+        - option "Palau" [ref=f85e1098] [cursor=pointer]
+        - option "Panama" [ref=f85e1102] [cursor=pointer]
+        - option "Papua Neuguinea" [ref=f85e1106] [cursor=pointer]
+        - option "Paraguay" [ref=f85e1110] [cursor=pointer]
+        - option "Peru" [ref=f85e1114] [cursor=pointer]
+        - option "Philippinen" [ref=f85e1118] [cursor=pointer]
+        - option "Pitcairn" [ref=f85e1122] [cursor=pointer]
+        - option "Polen" [ref=f85e1126] [cursor=pointer]
+        - option "Portugal" [ref=f85e1130] [cursor=pointer]
+        - option "Puerto Rico" [ref=f85e1134] [cursor=pointer]
+        - option "Réunion" [ref=f85e1138] [cursor=pointer]
+        - option "Ruanda" [ref=f85e1142] [cursor=pointer]
+        - option "Rumänien" [ref=f85e1146] [cursor=pointer]
+        - option "Russische Föderation" [ref=f85e1150] [cursor=pointer]
+        - option "Saint-Pierre und Miquelon" [ref=f85e1154] [cursor=pointer]
+        - option "Salomonen" [ref=f85e1158] [cursor=pointer]
+        - option "Sambia" [ref=f85e1162] [cursor=pointer]
+        - option "Samoa" [ref=f85e1166] [cursor=pointer]
+        - option "San Marino" [ref=f85e1170] [cursor=pointer]
+        - option "Sankt Bartholomäus" [ref=f85e1174] [cursor=pointer]
+        - option "São Tomé und Príncipe" [ref=f85e1178] [cursor=pointer]
+        - option "Saudi-Arabien" [ref=f85e1182] [cursor=pointer]
+        - option "Schweden" [ref=f85e1186] [cursor=pointer]
+        - option "Schweiz" [ref=f85e1190] [cursor=pointer]
+        - option "Senegal" [ref=f85e1194] [cursor=pointer]
+        - option "Serbien" [ref=f85e1198] [cursor=pointer]
+        - option "Seychellen" [ref=f85e1202] [cursor=pointer]
+        - option "Sierra Leone" [ref=f85e1206] [cursor=pointer]
+        - option "Singapur" [ref=f85e1210] [cursor=pointer]
+        - option "Sint Maarten" [ref=f85e1214] [cursor=pointer]
+        - option "Slowakei" [ref=f85e1218] [cursor=pointer]
+        - option "Slowenien" [ref=f85e1222] [cursor=pointer]
+        - option "Somalia" [ref=f85e1226] [cursor=pointer]
+        - option "South Sudan" [ref=f85e1230] [cursor=pointer]
+        - option "Spanien" [ref=f85e1234] [cursor=pointer]
+        - option "Sri Lanka" [ref=f85e1238] [cursor=pointer]
+        - option "St. Helena, Ascension und Tristan da Cunha" [ref=f85e1242] [cursor=pointer]
+        - option "St. Kitts und Nevis" [ref=f85e1246] [cursor=pointer]
+        - option "St. Lucia" [ref=f85e1250] [cursor=pointer]
+        - option "St. Martin (französischer Teil)" [ref=f85e1254] [cursor=pointer]
+        - option "St. Vincent und die Grenadinen" [ref=f85e1258] [cursor=pointer]
+        - option "Südafrika" [ref=f85e1262] [cursor=pointer]
+        - option "Sudan" [ref=f85e1266] [cursor=pointer]
+        - option "Südgeorgien und die Südlichen Sandwichinseln" [ref=f85e1270] [cursor=pointer]
+        - option "Surinam" [ref=f85e1274] [cursor=pointer]
+        - option "Svalbard und Jan Mayen" [ref=f85e1278] [cursor=pointer]
+        - option "Syrien" [ref=f85e1282] [cursor=pointer]
+        - option "Tadschikistan" [ref=f85e1286] [cursor=pointer]
+        - option "Taiwan (chinesische Provinz)" [ref=f85e1290] [cursor=pointer]
+        - option "Thailand" [ref=f85e1294] [cursor=pointer]
+        - option "Togo" [ref=f85e1298] [cursor=pointer]
+        - option "Tokelau" [ref=f85e1302] [cursor=pointer]
+        - option "Tonga" [ref=f85e1306] [cursor=pointer]
+        - option "Trinidad und Tobago" [ref=f85e1310] [cursor=pointer]
+        - option "Tschad" [ref=f85e1314] [cursor=pointer]
+        - option "Tschechische Republik" [ref=f85e1318] [cursor=pointer]
+        - option "Tunesien" [ref=f85e1322] [cursor=pointer]
+        - option "Türkei" [ref=f85e1326] [cursor=pointer]
+        - option "Turkmenistan" [ref=f85e1330] [cursor=pointer]
+        - option "Turks- und Caicosinseln" [ref=f85e1334] [cursor=pointer]
+        - option "Tuvalu" [ref=f85e1338] [cursor=pointer]
+        - option "Uganda" [ref=f85e1342] [cursor=pointer]
+        - option "Ukraine" [ref=f85e1346] [cursor=pointer]
+        - option "Ungarn" [ref=f85e1350] [cursor=pointer]
+        - option "Uruguay" [ref=f85e1354] [cursor=pointer]
+        - option "USA" [ref=f85e1358] [cursor=pointer]
+        - option "Usbekistan" [ref=f85e1362] [cursor=pointer]
+        - option "Vanuatu" [ref=f85e1366] [cursor=pointer]
+        - option "Venezuela, Bolivarische Republik" [ref=f85e1370] [cursor=pointer]
+        - option "Vereinigte Arabische Emirate" [ref=f85e1374] [cursor=pointer]
+        - option "Vereinigte Republik Tansania" [ref=f85e1378] [cursor=pointer]
+        - option "Vereinigtes Königreich" [ref=f85e1382] [cursor=pointer]
+        - option "Vietnam" [ref=f85e1386] [cursor=pointer]
+        - option "Wallis und Futuna" [ref=f85e1390] [cursor=pointer]
+        - option "Weihnachtsinsel" [ref=f85e1394] [cursor=pointer]
+        - option "Westsahara" [ref=f85e1398] [cursor=pointer]
+        - option "Zentralafrikanische Republik" [ref=f85e1402] [cursor=pointer]
+        - option "Zimbabwe" [ref=f85e1406] [cursor=pointer]
+        - option "Zypern" [ref=f85e1410] [cursor=pointer]
+  - generic [ref=f85e4]:
+    - banner
+    - generic [ref=f85e10]:
+      - generic [ref=f85e11]:
+        - generic [ref=f85e12]:
+          - generic [ref=f85e17]:
+            - heading "Engineering Manager - eCommerce Platform (m/w/d)" [level=1] [ref=f85e19]
+            - generic [ref=f85e20]: Burgstraße 37, 45476 Mülheim an der Ruhr
+          - generic [ref=f85e24]:
+            - form "1. Dein Profil" [ref=f85e29]:
+              - generic [ref=f85e30]:
+                - heading "1. Dein Profil" [level=2] [ref=f85e31]
+                - generic [ref=f85e32]:
+                  - generic [ref=f85e33]: "* weist auf ein erforderliches Feld hin"
+                  - generic [ref=f85e37]:
+                    - generic [ref=f85e38]: Anrede
+                    - generic [aria-hidden] [ref=f85e39]: "*"
+                  - generic [ref=f85e42]:
+                    - combobox "Anrede" [ref=f85e43]: Frau
+                    - button [ref=f85e45] [cursor=pointer]: 
+                  - generic [ref=f85e48]:
+                    - generic [ref=f85e49]: Vorname
+                    - generic [aria-hidden] [ref=f85e50]: "*"
+                  - textbox "Vorname" [ref=f85e54]:
+                    - /placeholder: Max
+                    - text: Kranti
+                  - generic [ref=f85e57]:
+                    - generic [ref=f85e58]: Nachname
+                    - generic [aria-hidden] [ref=f85e59]: "*"
+                  - textbox "Nachname" [ref=f85e63]:
+                    - /placeholder: Mustermann
+                    - text: Chavan
+                  - generic [ref=f85e66]:
+                    - generic [ref=f85e67]: E-Mail
+                    - generic [aria-hidden] [ref=f85e68]: "*"
+                  - textbox "E-Mail" [ref=f85e72]:
+                    - /placeholder: max_mustermann@web.de
+                    - text: krantichavan198@gmail.com
+                  - generic [ref=f85e75]:
+                    - generic [ref=f85e76]: Telefon
+                    - generic [aria-hidden] [ref=f85e77]: "*"
+                  - textbox "Telefon" [ref=f85e81]:
+                    - /placeholder: 015 ...
+                    - text: +49 15750174177
+                  - generic [ref=f85e84]:
+                    - generic [ref=f85e85]: Straße und Nr.
+                    - generic [aria-hidden] [ref=f85e86]: "*"
+                  - textbox "Straße und Nr." [ref=f85e90]:
+                    - /placeholder: Musterstraße 1
+                    - text: Blücherstraße 6
+                  - generic [ref=f85e93]:
+                    - generic [ref=f85e94]: Postleitzahl / Stadt
+                    - generic [aria-hidden] [ref=f85e95]: "*"
+                  - textbox "Postleitzahl / Stadt" [ref=f85e99]:
+                    - /placeholder: PLZ
+                    - text: "76185"
+                  - textbox "Postleitzahl / Stadt" [ref=f85e103]:
+                    - /placeholder: Stadt
+                    - text: Karlsruhe
+                  - generic [ref=f85e106]:
+                    - generic [ref=f85e107]: Land
+                    - generic [aria-hidden] [ref=f85e108]: "*"
+                  - generic [ref=f85e111]:
+                    - combobox "Land" [expanded] [active] [ref=f85e112]
+                    - button [ref=f85e114] [cursor=pointer]: 
+            - generic [ref=f85e118]:
+              - heading "2. Deine Dokumente" [level=2] [ref=f85e119]
+              - generic [ref=f85e120]:
+                - generic [ref=f85e122]:
+                  - generic [ref=f85e127] [cursor=pointer]:
+                    - button "Gesamt-Bewerbung oder Lebenslauf hochladen *" [ref=f85e130]
+                    - button "Gesamt-Bewerbung oder Lebenslauf hochladen *" [ref=f85e132]:
+                      - generic [ref=f85e133]:
+                        - generic [aria-hidden] [ref=f85e134]: 
+                        - generic [ref=f85e135]: Gesamt-Bewerbung oder Lebenslauf hochladen *
+                  - generic: 
+                - generic [ref=f85e137]:
+                  - generic [ref=f85e142] [cursor=pointer]:
+                    - button "Weitere Dokumente (z. B. Zeugnisse)" [ref=f85e145]
+                    - button "Weitere Dokumente (z. B. Zeugnisse)" [ref=f85e147]:
+                      - generic [ref=f85e148]:
+                        - generic [aria-hidden] [ref=f85e149]: 
+                        - generic [ref=f85e150]: Weitere Dokumente (z. B. Zeugnisse)
+                  - generic: 
+                - generic [ref=f85e151]: "Dateiformate: PDF, JPG, PNG, DOC, DOCX. Maximal 10 MB pro Datei."
+              - generic [ref=f85e157]:
+                - heading "Meine Dokumente" [level=2] [ref=f85e158]
+                - list "Meine Dokumente" [ref=f85e159]:
+                  - listitem [ref=f85e160]:
+                    - generic [ref=f85e161]: Keine Daten
+              - generic [ref=f85e163]:
+                - generic [ref=f85e165]:
+                  - heading "Lade bitte folgende Dokumente für deine Bewerbung hoch:" [level=3] [ref=f85e166]
+                  - list [ref=f85e167]:
+                    - listitem [ref=f85e168]: Lebenslauf und deine Zeugnisse (höchster Bildungsabschluss und Arbeitszeugnisse, bevorzugt in einem Dokument)
+                    - listitem [ref=f85e169]: Ein Bewerbungsfoto ist freiwillig (optional)
+                    - listitem [ref=f85e170]: Ein Anschreiben ist nicht notwendig (optional)
+                - generic [ref=f85e172]:
+                  - generic [ref=f85e173]: Hier findest du
+                  - link "weitere Informationen zu den Dokumenten." [ref=f85e176] [cursor=pointer]:
+                    - /url: "#"
+            - form "3. Fragen zur Ausgewählten stelle" [ref=f85e182]:
+              - generic [ref=f85e183]:
+                - heading "3. Fragen zur Ausgewählten stelle" [level=2] [ref=f85e184]
+                - generic [ref=f85e185]:
+                  - generic [ref=f85e188]:
+                    - generic [ref=f85e189]: Wie hoch soll Dein Bruttojahresgehalt (in €) sein?
+                    - generic [aria-hidden] [ref=f85e190]: "*"
+                  - textbox "Wie hoch soll Dein Bruttojahresgehalt (in €) sein?" [ref=f85e194]: "60000"
+                  - generic [ref=f85e197]:
+                    - generic [ref=f85e198]: Wann kannst du bei uns beginnen?
+                    - generic [aria-hidden] [ref=f85e199]: "*"
+                  - textbox "Wann kannst du bei uns beginnen?" [ref=f85e203]: 16.12.2026
+            - form "4. Weitere Angaben" [ref=f85e208]:
+              - generic [ref=f85e209]:
+                - heading "4. Weitere Angaben" [level=2] [ref=f85e210]
+                - generic [ref=f85e211]:
+                  - generic [ref=f85e212]: Was möchtest du uns noch mitteilen?
+                  - textbox "Was möchtest du uns noch mitteilen?" [ref=f85e219]:
+                    - /placeholder: Erreichbarkeit, Einsatzort, Startdatum, Motivation, Umzugsbereitschaft ...
+                  - generic [ref=f85e222]:
+                    - generic [ref=f85e223]: Wie bist du auf ALDI SÜD als Arbeitgeber aufmerksam geworden?
+                    - generic [aria-hidden] [ref=f85e224]: "*"
+                  - generic [ref=f85e227]:
+                    - combobox "Wie bist du auf ALDI SÜD als Arbeitgeber aufmerksam geworden?" [ref=f85e228]
+                    - button [ref=f85e230] [cursor=pointer]: 
+                  - generic [ref=f85e231]: Bewirbst du dich auf Empfehlung eines Mitarbeiters von ALDI SÜD?
+                  - radiogroup "Bewirbst du dich auf Empfehlung eines Mitarbeiters von ALDI SÜD?" [ref=f85e236]:
+                    - radio "Ja" [ref=f85e237]
+                    - radio "Nein" [ref=f85e244]
+                  - generic [ref=f85e251]: Welche:r ALDI SÜD Mitarbeiter:in hat dich für die Stelle empfohlen?
+                  - textbox "Welche:r ALDI SÜD Mitarbeiter:in hat dich für die Stelle empfohlen?" [ref=f85e258]:
+                    - /placeholder: Vorname Nachname
+                  - generic [ref=f85e259]: Referenzcode (falls vorhanden)
+                  - textbox "Referenzcode (falls vorhanden)" [ref=f85e266]:
+                    - /placeholder: "123456"
+                  - generic [ref=f85e267]: Ergebnis Retaility Check (falls vorhanden)
+                  - textbox "Ergebnis Retaility Check (falls vorhanden)" [ref=f85e274]:
+                    - /placeholder: Dein Ergebnis, z.B. ALDIexperte
+            - form "5. Bewerbung abschliessen" [ref=f85e279]:
+              - generic [ref=f85e280]:
+                - heading "5. Bewerbung abschliessen" [level=2] [ref=f85e281]
+                - generic [ref=f85e282]:
+                  - generic [ref=f85e283]: Wie dürfen deine Daten gespeichert und verarbeitet werden?
+                  - grid "Wie dürfen deine Daten gespeichert und verarbeitet werden?" [ref=f85e289]:
+                    - rowgroup
+                    - rowgroup [ref=f85e290]:
+                      - row [selected] [ref=f85e291]:
+                        - gridcell "Elementauswahl" [selected] [ref=f85e292]:
+                          - radio "Elementauswahl" [checked] [ref=f85e293]
+                        - gridcell "Meine Bewerberdaten dürfen gemäß der Datenschutzerklärung gespeichert und verarbeitet werden von Recruiter:innen und Vorgesetzten aller deutschen ALDI SÜD Gesellschaften, um mir weitere passende Stellen vorzuschlagen. (EMPFOHLEN)" [selected] [ref=f85e297]
+                      - row [ref=f85e299]:
+                        - gridcell "Elementauswahl" [ref=f85e300]:
+                          - radio "Elementauswahl" [ref=f85e301]
+                        - gridcell "Meine Bewerberdaten dürfen gemäß der Datenschutzerklärung gespeichert und verarbeitet werden von Recruiter:innen und Vorgesetzten, die genau die Stellen betreuen, auf die ich mich bewerbe. Mir können keine weiteren Stellen vorgeschlagen werden." [ref=f85e305]
+                  - generic [ref=f85e308]: Wir weisen darauf hin, dass wir deine übermittelten Daten speichern und verarbeiten. Wenn du mehr dazu erfahren möchtest, findest du weitere Informationen in unserer Datenschutzerklärung, z.B. zu den Zwecken und Rechtsgrundlagen. Wenn du uns ein Foto übermittelst, willigst du dadurch ein, dass wir dieses für das Bewerbungsverfahren und ein mögliches künftiges Beschäftigungsverhältnis verarbeiten. Diese Einwilligung kannst du jederzeit widerrufen.
+                  - generic [ref=f85e315]:
+                    - heading "Datenschutzhinweis" [level=3] [ref=f85e318]
+                    - generic [ref=f85e320]:
+                      - checkbox "Wir weisen darauf hin, dass wir deine übermittelten Daten speichern und verarbeiten. Wenn du mehr dazu erfahren möchtest, findest du weitere Informationen in unserer Datenschutzerklärung, z.B. zu den Zwecken und Rechtsgrundlagen. Wenn du uns ein Foto übermittelst, willigst du dadurch ein, dass wir dieses für das Bewerbungsverfahren und ein mögliches künftiges Beschäftigungsverhältnis verarbeiten. Diese Einwilligung kannst du jederzeit widerrufen." [ref=f85e322]
+                      - generic [ref=f85e327]: Die
+                      - link "Datenschutzerklärung" [ref=f85e330] [cursor=pointer]:
+                        - /url: https://www.aldi-sued.de/de/informationen/datenschutzhinweis-impressum.html#datenschutzhinweis
+                      - generic [ref=f85e332]: habe ich zur Kenntnis genommen. *
+            - generic [ref=f85e338]:
+              - link "ALDI SÜD Karriere-Website" [ref=f85e340] [cursor=pointer]:
+                - /url: "#"
+              - generic [ref=f85e342]:
+                - link "Cookie-Einstellungen" [ref=f85e344] [cursor=pointer]:
+                  - /url: "#"
+                - link "Cookie-Liste" [ref=f85e347] [cursor=pointer]:
+                  - /url: "#"
+                - link "Security Policy" [ref=f85e350] [cursor=pointer]:
+                  - /url: "#"
+                - link "Impressum" [ref=f85e353] [cursor=pointer]:
+                  - /url: "#"
+                - link "Datenschutzerklärung" [ref=f85e356] [cursor=pointer]:
+                  - /url: "#"
+        - contentinfo:
+          - button "Bewerbung abschicken" [ref=f85e360] [cursor=pointer]
+      - button "Nach oben" [ref=f85e363]:
+        - generic [ref=f85e364] [cursor=pointer]

@@ -1,0 +1,81 @@
+- generic [ref=f11e4]:
+  - link "Skip to main content" [ref=f11e5] [cursor=pointer]:
+    - /url: ""
+  - banner [ref=f11e8]:
+    - generic [ref=f11e10]:
+      - link [ref=f11e13] [cursor=pointer]:
+        - /url: https://www.accenture.com/jobsearch
+        - img "careers home" [ref=f11e14]
+      - generic [ref=f11e15]:
+        - heading [level=1]
+      - generic [ref=f11e17]:
+        - generic [ref=f11e18]:
+          - button "English" [ref=f11e20] [cursor=pointer]
+          - button "Sign In" [ref=f11e26] [cursor=pointer]
+        - navigation [ref=f11e32]:
+          - button "Search Careers" [ref=f11e33] [cursor=pointer]
+          - button "Introduce Yourself" [ref=f11e34] [cursor=pointer]
+  - main [ref=f11e92]:
+    - generic [ref=f11e93]:
+      - generic [ref=f11e94]:
+        - link "Back to Job Posting" [ref=f11e96] [cursor=pointer]
+        - heading "SAP CX / CRM Consultant (all genders)" [level=2] [ref=f11e101]
+      - generic "Application Progress" [ref=f11e102]:
+        - list [ref=f11e103]:
+          - listitem [ref=f11e104]:
+            - generic: current step 1 of 6
+            - generic [ref=f11e110]: Create Account/Sign In
+          - listitem [ref=f11e111]:
+            - generic: step 2 of 6
+            - generic [ref=f11e117]: My Information
+          - listitem [ref=f11e118]:
+            - generic: step 3 of 6
+            - generic [ref=f11e124]: My Experience
+          - listitem [ref=f11e125]:
+            - generic: step 4 of 6
+            - generic [ref=f11e131]: Application Questions
+          - listitem [ref=f11e132]:
+            - generic: step 5 of 6
+            - generic [ref=f11e138]: Voluntary Disclosures
+          - listitem [ref=f11e139]:
+            - generic: step 6 of 6
+            - generic [ref=f11e145]: Review
+      - generic [ref=f11e148]:
+        - generic [ref=f11e184]:
+          - heading "Sign In" [level=3] [ref=f11e185]
+          - generic [ref=f11e186]:
+            - generic [ref=f11e187]:
+              - generic [ref=f11e188]: Email Address*
+              - textbox "Email Address" [ref=f11e192]
+            - generic [ref=f11e194]:
+              - generic [ref=f11e195]: Password*
+              - textbox "Password" [ref=f11e199]
+            - generic [ref=f11e204]:
+              - button "Submit" [ref=f11e205] [cursor=pointer]
+              - button [aria-hidden] [ref=f11e206] [cursor=pointer]: Sign In
+          - generic [ref=f11e207]:
+            - text: Don't have an account yet?
+            - button "Create Account" [ref=f11e208] [cursor=pointer]
+          - button "Forgot your password?" [ref=f11e210] [cursor=pointer]
+        - generic:
+          - generic:
+            - generic [ref=f11e211]: Enter website. This input is for robots only, do not enter if you're human.
+            - textbox "Enter website. This input is for robots only, do not enter if you're human." [ref=f11e212]
+  - generic [ref=f11e40]:
+    - heading "Follow Us" [level=4] [ref=f11e41]
+    - list [ref=f11e42]:
+      - listitem [ref=f11e43] [cursor=pointer]:
+        - link "YouTube" [ref=f11e44]:
+          - /url: https://www.youtube.com/accenture
+      - listitem [ref=f11e50] [cursor=pointer]:
+        - link "Facebook" [ref=f11e51]:
+          - /url: https://www.facebook.com/accenture
+      - listitem [ref=f11e55] [cursor=pointer]:
+        - link "X" [ref=f11e56]:
+          - /url: https://twitter.com/Accenture
+      - listitem [ref=f11e60] [cursor=pointer]:
+        - link "LinkedIn" [ref=f11e61]:
+          - /url: https://www.linkedin.com/company/accenture/
+    - link "Accenture Privacy Policy" [ref=f11e66] [cursor=pointer]:
+      - /url: https://www.accenture.com/us-en/careers/life-at-accenture/privacy-policy
+    - generic [ref=f11e67]: © 2026 Workday, Inc. All rights reserved.

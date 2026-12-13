@@ -1,0 +1,530 @@
+- generic [ref=f4e1]:
+  - text:    
+  - button "Direkt zum Inhalt" [ref=f4e2]
+  - banner [ref=f4e3]:
+    - text:     
+    - generic [ref=f4e5]:
+      - generic [ref=f4e6]:
+        - link [ref=f4e8] [cursor=pointer]:
+          - /url: /de/
+          - img "Logo der conet-Unternehmensgruppe" [ref=f4e9]
+        - button "Menü Öffnen" [ref=f4e11]
+      - generic:
+        - generic:
+          - list:
+            - listitem:
+              - link "Digitale Verwaltung":
+                - /url: /de/leistungen/digitale-verwaltung/
+            - listitem:
+              - link "Digitale Verteidigung":
+                - /url: /de/leistungen/digitale-verteidigung/
+            - listitem:
+              - link "Business Transformation & Platforms":
+                - /url: /de/leistungen/business-transformation-platforms/
+            - listitem:
+              - link "Sovereign & Resilient Cloud":
+                - /url: /de/leistungen/sovereign-resilient-cloud/
+            - listitem:
+              - link "Trusted AI & Data":
+                - /url: /de/leistungen/trusted-ai-data/
+            - listitem:
+              - link "Cyber Security & Compliance":
+                - /url: /de/leistungen/cyber-security-compliance/
+            - listitem:
+              - link "Agentic AI":
+                - /url: /de/leistungen/agentic-ai/
+            - listitem:
+              - link "AI-Driven Enterprise Architecture":
+                - /url: /de/leistungen/ai-driven-enterprise-architecture/
+            - listitem:
+              - link "Human & Citizen Experience":
+                - /url: /de/leistungen/human-citizen-experience/
+      - generic:
+        - generic:
+          - list:
+            - listitem:
+              - link "Öffentliche Verwaltung":
+                - /url: /de/branchen/oeffentliche-verwaltung/
+            - listitem:
+              - link "Verteidigung":
+                - /url: /de/branchen/verteidigung/
+            - listitem:
+              - link "Finance & Insurance":
+                - /url: /de/branchen/finance-insurance/
+            - listitem:
+              - link "Manufacturing":
+                - /url: /de/branchen/manufacturing/
+            - listitem:
+              - link "Automotive":
+                - /url: /de/branchen/automotive/
+            - listitem:
+              - link "Energy & Utilities":
+                - /url: /de/branchen/energy-utilities/
+      - generic:
+        - generic:
+          - list:
+            - listitem:
+              - link "Über conet":
+                - /url: /de/ueber-uns/ueber-conet/
+            - listitem:
+              - link "Events":
+                - /url: /de/ueber-uns/events/
+            - listitem:
+              - link "Nachhaltigkeit & ESG":
+                - /url: /de/ueber-uns/nachhaltigkeit-esg/
+            - listitem:
+              - link "Partner":
+                - /url: /de/ueber-uns/partner/
+            - listitem:
+              - link "Pressebereich":
+                - /url: /de/ueber-uns/pressebereich/
+            - listitem:
+              - link "Standorte":
+                - /url: /de/ueber-uns/standorte/
+      - generic:
+        - generic:
+          - list:
+            - listitem:
+              - link "Karriere bei conet":
+                - /url: /de/karriere/karriere-bei-conet/
+            - listitem:
+              - link "Auszubildende & Studierende":
+                - /url: /de/karriere/auszubildende-studierende/
+            - listitem:
+              - link "Young Professionals":
+                - /url: /de/karriere/young-professionals/
+            - listitem:
+              - link "Professionals & Experts":
+                - /url: /de/karriere/professionals-experts/
+            - listitem:
+              - link "Unser Wir":
+                - /url: /de/karriere/unser-wir/
+      - text:  
+  - main [ref=f4e16]:
+    - generic [ref=f4e18]:
+      - heading "Initiativ bewerben!" [level=1] [ref=f4e20]
+      - figure [ref=f4e21]:
+        - img "Lachende Frau sitzt in einem hellen Büro an einem Schreibtisch und wirkt entspannt und motiviert." [ref=f4e23]
+    - navigation [ref=f4e26]:
+      - list [ref=f4e27]:
+        - listitem [ref=f4e28]:
+          - link "Home" [ref=f4e29] [cursor=pointer]:
+            - /url: /de/
+        - listitem [ref=f4e30]:
+          - generic [aria-hidden] [ref=f4e31]: 
+          - link "Karriere" [ref=f4e32] [cursor=pointer]:
+            - /url: /de/karriere/karriere-bei-conet/
+        - listitem [ref=f4e33]:
+          - generic [aria-hidden] [ref=f4e34]: 
+          - link "Initiativbewerbung" [ref=f4e35] [cursor=pointer]:
+            - /url: /de/karriere/initiativbewerbung/
+    - generic [ref=f4e40]:
+      - heading "Jetzt initiativ bewerben!" [level=2] [ref=f4e41]
+      - generic [ref=f4e42]:
+        - alert:
+          - list
+        - generic [ref=f4e43]:
+          - generic [ref=f4e44]:
+            - paragraph [ref=f4e45]: "* Einträge in diesem Feld sind erforderlich"
+            - generic:
+              - generic:
+                - generic: Beschreibung
+                - textbox "Beschreibung" [ref=f4e46]
+            - group "Kontaktdaten" [ref=f4e47]:
+              - generic [ref=f4e49]:
+                - generic [ref=f4e51]:
+                  - generic [ref=f4e52]: Anrede *
+                  - combobox "Anrede" [ref=f4e54] [cursor=pointer]:
+                    - option "Bitte auswählen"
+                    - option "Herr"
+                    - option "Frau" [selected]
+                    - option "Divers"
+                - generic [ref=f4e56]:
+                  - generic [ref=f4e57]: Titel
+                  - textbox "Titel" [ref=f4e58]
+              - generic [ref=f4e59]:
+                - generic [ref=f4e61]:
+                  - generic [ref=f4e62]: Vorname *
+                  - textbox "Vorname" [ref=f4e63]: Kranti
+                - generic [ref=f4e65]:
+                  - generic [ref=f4e66]: Nachname *
+                  - textbox "Nachname" [ref=f4e67]: Chavan
+              - generic [ref=f4e68]:
+                - generic [ref=f4e69]: Straße / Hausnr. *
+                - textbox "Straße / Hausnr." [ref=f4e70]: Blücherstraße 6
+              - generic [ref=f4e71]:
+                - generic [ref=f4e73]:
+                  - generic [ref=f4e74]: PLZ *
+                  - textbox "PLZ" [ref=f4e75]: "76185"
+                - generic [ref=f4e77]:
+                  - generic [ref=f4e78]: Ort *
+                  - textbox "Ort" [ref=f4e79]: Karlsruhe
+              - generic [ref=f4e80]:
+                - generic [ref=f4e81]: Land
+                - combobox "Land" [ref=f4e83] [cursor=pointer]:
+                  - option "Bitte auswählen"
+                  - option "Deutschland" [selected]
+                  - option "Albanien"
+                  - option "Algerien"
+                  - option "Andorra"
+                  - option "Armenien"
+                  - option "Aserbaidschan"
+                  - option "Australien"
+                  - option "Bahamas"
+                  - option "Bahrain"
+                  - option "Bangladesch"
+                  - option "Barbados"
+                  - option "Belgien"
+                  - option "Benin"
+                  - option "Bhutan"
+                  - option "Bosnien und Herzegowina"
+                  - option "Brasilien"
+                  - option "Bulgarien"
+                  - option "Chile"
+                  - option "China"
+                  - option "Costa Rica"
+                  - option "Dänemark"
+                  - option "Dominikanische Republik"
+                  - option "Estland"
+                  - option "Finnland"
+                  - option "Frankreich"
+                  - option "Georgien"
+                  - option "Ghana"
+                  - option "Griechenland"
+                  - option "Haiti"
+                  - option "Indien"
+                  - option "Indonesien"
+                  - option "Iran"
+                  - option "Irland"
+                  - option "Island"
+                  - option "Israel"
+                  - option "Italien"
+                  - option "Japan"
+                  - option "Jordanien"
+                  - option "Kanada"
+                  - option "Kamerun"
+                  - option "Kenia"
+                  - option "Kolumbien"
+                  - option "Kosovo"
+                  - option "Kroatien"
+                  - option "Kuba"
+                  - option "Lettland"
+                  - option "Libanon"
+                  - option "Liechtenstein"
+                  - option "Luxemburg"
+                  - option "Malta"
+                  - option "Mazedonien"
+                  - option "Marokko"
+                  - option "Mauretanien"
+                  - option "Mauritius"
+                  - option "Mexiko"
+                  - option "Monaco"
+                  - option "Nicaragua"
+                  - option "Niederlande"
+                  - option "Nigeria"
+                  - option "Norwegen"
+                  - option "Österreich"
+                  - option "Pakistan"
+                  - option "Peru"
+                  - option "Philippinen"
+                  - option "Polen"
+                  - option "Portugal"
+                  - option "Rumänien"
+                  - option "Ruanda"
+                  - option "Russland"
+                  - option "Schweden"
+                  - option "Schweiz"
+                  - option "Serbien"
+                  - option "Slowakei"
+                  - option "Slowenien"
+                  - option "Somalia"
+                  - option "Spanien"
+                  - option "Südafrika"
+                  - option "Syrien"
+                  - option "Thailand"
+                  - option "Tunesien"
+                  - option "Türkei"
+                  - option "Tschechien"
+                  - option "Ukraine"
+                  - option "Ungarn"
+                  - option "Usbekistan"
+                  - option "Vereinigte Staaten"
+                  - option "Vereinigtes Königreich"
+                  - option "Vietnam"
+                  - option "Weißrussland (Belarus)"
+                  - option "Ägypten"
+                  - option "Äqualtorialguinea"
+                  - option "Äthiopien"
+              - generic [ref=f4e84]:
+                - generic [ref=f4e85]: Telefon/Mobiltelefon *
+                - textbox "Telefon/Mobiltelefon" [ref=f4e86]: +49 15750174177
+              - generic [ref=f4e87]:
+                - generic [ref=f4e88]: E-Mail *
+                - textbox "E-Mail" [ref=f4e89]: krantichavan198@gmail.com
+              - generic [ref=f4e90]:
+                - generic [ref=f4e92]:
+                  - generic [ref=f4e93]: Geburtsdatum
+                  - textbox "Geburtsdatum" [ref=f4e94]: 1997-10-14
+                - generic [ref=f4e96]:
+                  - generic [ref=f4e97]: Staatsangehörigkeit *
+                  - combobox "Staatsangehörigkeit" [ref=f4e99] [cursor=pointer]:
+                    - option "Bitte auswählen"
+                    - option "Deutschland"
+                    - option "Albanien"
+                    - option "Algerien"
+                    - option "Andorra"
+                    - option "Armenien"
+                    - option "Aserbaidschan"
+                    - option "Australien"
+                    - option "Bahamas"
+                    - option "Bahrain"
+                    - option "Bangladesch"
+                    - option "Barbados"
+                    - option "Belgien"
+                    - option "Benin"
+                    - option "Bhutan"
+                    - option "Bosnien und Herzegowina"
+                    - option "Brasilien"
+                    - option "Bulgarien"
+                    - option "Chile"
+                    - option "China"
+                    - option "Costa Rica"
+                    - option "Dänemark"
+                    - option "Dominikanische Republik"
+                    - option "Estland"
+                    - option "Finnland"
+                    - option "Frankreich"
+                    - option "Georgien"
+                    - option "Ghana"
+                    - option "Griechenland"
+                    - option "Haiti"
+                    - option "Indien" [selected]
+                    - option "Indonesien"
+                    - option "Iran"
+                    - option "Irland"
+                    - option "Island"
+                    - option "Israel"
+                    - option "Italien"
+                    - option "Japan"
+                    - option "Jordanien"
+                    - option "Kanada"
+                    - option "Kamerun"
+                    - option "Kenia"
+                    - option "Kolumbien"
+                    - option "Kosovo"
+                    - option "Kroatien"
+                    - option "Kuba"
+                    - option "Lettland"
+                    - option "Libanon"
+                    - option "Liechtenstein"
+                    - option "Luxemburg"
+                    - option "Malta"
+                    - option "Mazedonien"
+                    - option "Marokko"
+                    - option "Mauretanien"
+                    - option "Mauritius"
+                    - option "Mexiko"
+                    - option "Monaco"
+                    - option "Nicaragua"
+                    - option "Niederlande"
+                    - option "Nigeria"
+                    - option "Norwegen"
+                    - option "Österreich"
+                    - option "Pakistan"
+                    - option "Peru"
+                    - option "Philippinen"
+                    - option "Polen"
+                    - option "Portugal"
+                    - option "Rumänien"
+                    - option "Ruanda"
+                    - option "Russland"
+                    - option "Schweden"
+                    - option "Schweiz"
+                    - option "Serbien"
+                    - option "Slowakei"
+                    - option "Slowenien"
+                    - option "Somalia"
+                    - option "Spanien"
+                    - option "Südafrika"
+                    - option "Syrien"
+                    - option "Thailand"
+                    - option "Tunesien"
+                    - option "Türkei"
+                    - option "Tschechien"
+                    - option "Ukraine"
+                    - option "Ungarn"
+                    - option "Usbekistan"
+                    - option "Vereinigte Staaten"
+                    - option "Vereinigtes Königreich"
+                    - option "Vietnam"
+                    - option "Weißrussland (Belarus)"
+                    - option "Ägypten"
+                    - option "Äqualtorialguinea"
+                    - option "Äthiopien"
+            - group "Job-Daten" [ref=f4e100]:
+              - generic [ref=f4e102]:
+                - generic [ref=f4e103]: Eintrittsdatum *
+                - textbox "Eintrittsdatum" [ref=f4e104]: 2026-12-16
+              - generic [ref=f4e105]:
+                - generic [ref=f4e106]: Gehaltswunsch EUR/Jahr *
+                - paragraph [ref=f4e107]: Bitte nur Zahlen eingeben.
+                - textbox "Gehaltswunsch EUR/Jahr" [ref=f4e108]: "60000"
+              - generic [ref=f4e109]:
+                - generic [ref=f4e110]: Wie bist du auf uns aufmerksam geworden? *
+                - combobox "Wie bist du auf uns aufmerksam geworden?" [ref=f4e112] [cursor=pointer]:
+                  - option "Bitte auswählen"
+                  - option "conet-Homepage"
+                  - option "Persönliche Empfehlung"
+                  - option "StepStone"
+                  - option "XING"
+                  - option "LinkedIn" [selected]
+                  - option "Google"
+                  - option "Indeed"
+                  - option "Facebook/Instagram"
+                  - option "TikTok"
+                  - option "Hochschule BN/Rhein-Sieg"
+                  - option "Ausbildung.de"
+                  - option "Schule/Berufskolleg"
+                  - option "IHK"
+                  - option "Bundesagentur für Arbeit"
+                  - option "BFD Jobbörse"
+                  - option "Sonstige"
+              - generic [ref=f4e113]:
+                - generic [ref=f4e114]: Bemerkungen
+                - textbox "Bemerkungen" [ref=f4e115]: "Babiel setzt auf SAP Commerce Cloud – genau dort liegt meine Stärke: über fünf Jahre Hybris 2105/2211, OCC-APIs und PIM-/ERP-Integrationen für Rockwell Automation und Shell, SAP Certified Commerce Cloud Developer. Ich möchte diese Erfahrung als Developer oder Consultant bei Ihnen einbringen, von Karlsruhe aus vor Ort, hybrid oder remote, ab dem 16.12.2026."
+          - generic [ref=f4e116]:
+            - group "Datei-Upload" [ref=f4e117]:
+              - paragraph [ref=f4e119]:
+                - text: Für Dateien sind insgesamt bis zu 10 MB möglich. Bitte ausschließlich das
+                - strong [ref=f4e120]: PDF-Format
+                - text: nutzen.
+              - generic [ref=f4e121]:
+                - generic [ref=f4e122]: Anschreiben
+                - button "Anschreiben" [active] [ref=f4e123] [cursor=pointer]
+              - generic [ref=f4e124]:
+                - generic [ref=f4e125]: Lebenslauf *
+                - button "Lebenslauf" [ref=f4e126] [cursor=pointer]
+              - generic [ref=f4e127]:
+                - generic [ref=f4e128]: Zeugnisse *
+                - button "Zeugnisse" [ref=f4e129] [cursor=pointer]
+              - generic [ref=f4e130]:
+                - generic [ref=f4e131]: Sonstiges
+                - button "Sonstiges" [ref=f4e132] [cursor=pointer]
+              - paragraph [ref=f4e133]: "Hinweis: Zum Schutz deiner Daten werden Anhänge bei einem Neu-Laden des Formulars nicht übernommen. Bitte füge also etwaige Anhänge erneut hinzu."
+              - generic [ref=f4e136] [cursor=pointer]:
+                - checkbox "Ja, ich habe die Datenschutzerklärung gelesen." [checked] [ref=f4e137]
+                - generic [ref=f4e138]:
+                  - text: Ja, ich habe die
+                  - link "Datenschutzerklärung" [ref=f4e139]:
+                    - /url: /de/datenschutz-bewerbung/
+                  - text: gelesen. *
+              - generic [ref=f4e142] [cursor=pointer]:
+                - checkbox "Hiermit willige ich ein, dass meine Bewerbung innerhalb der conet Gruppe an weitere Unternehmen der conet Gruppe übermittelt werden darf, um weitere geeignete Stellen zu meinem Bewerbungsprofil zu bestimmen. Diese Einwilligung kann jederzeit ohne Angaben von Gründen und ohne Nachteile hinsichtlich deiner Bewerbung per E-Mail an recruiting@conet.de widerrufen werden." [checked] [ref=f4e143]
+                - generic [ref=f4e144]:
+                  - text: Hiermit willige ich ein, dass meine Bewerbung innerhalb der conet Gruppe an weitere Unternehmen der conet Gruppe übermittelt werden darf, um weitere geeignete Stellen zu meinem Bewerbungsprofil zu bestimmen. Diese Einwilligung kann jederzeit ohne Angaben von Gründen und ohne Nachteile hinsichtlich deiner Bewerbung per E-Mail an
+                  - link "recruiting@conet.de" [ref=f4e145]:
+                    - /url: "#"
+                    - text: recruiting
+                    - generic [ref=f4e146]: "@"
+                    - text: conet
+                    - generic [ref=f4e147]: .
+                    - text: de
+                  - text: widerrufen werden.
+            - generic [ref=f4e149]:
+              - generic [ref=f4e154]:
+                - generic [ref=f4e155]: Anti-Roboter-Verifizierung
+                - button "Hier klicken" [ref=f4e156] [cursor=pointer]
+              - link "FriendlyCaptcha ⇗" [ref=f4e158] [cursor=pointer]:
+                - /url: https://friendlycaptcha.com/
+            - button "Absenden" [ref=f4e160] [cursor=pointer]
+    - generic [ref=f4e163]:
+      - heading "Bewerbungsprozess So läuft die Bewerbung ab" [level=2] [ref=f4e165]:
+        - generic [ref=f4e166]: Bewerbungsprozess
+        - text: So läuft die Bewerbung ab
+      - generic [ref=f4e167]:
+        - article [ref=f4e168]:
+          - generic [ref=f4e172]:
+            - heading "Du hast echtes Interesse" [level=3] [ref=f4e173]
+            - paragraph [ref=f4e175]: Das freut uns! Bewirb dich direkt auf deine Stelle über unsere Karriereseite. Wir melden uns zeitnah bei dir.
+        - article [ref=f4e176]:
+          - generic [ref=f4e180]:
+            - heading "Wir sind neugierig" [level=3] [ref=f4e181]
+            - paragraph [ref=f4e183]: Im ersten Gespräch geht’s um dich, dein Profil und gemeinsame Erwartungen. Offen und ehrlich, virtuell oder vor Ort.
+        - article [ref=f4e184]:
+          - generic [ref=f4e188]:
+            - heading "Lass uns konkret werden" [level=3] [ref=f4e189]
+            - paragraph [ref=f4e191]: Im zweiten Gespräch sprechen wir detaillierter über deine Aufgaben, dein neues Team und deine Möglichkeiten.
+        - article [ref=f4e192]:
+          - generic [ref=f4e196]:
+            - heading "Wir machen Zukunft möglich" [level=3] [ref=f4e197]
+            - paragraph [ref=f4e199]: "Wenn’s passt, starten wir gemeinsam: Mutig bodenständig, zuverlässig progressiv, echt bunt und entschlossen pragmatisch."
+  - contentinfo [ref=f4e200]:
+    - link [ref=f4e202] [cursor=pointer]:
+      - /url: /de/
+      - img "Logo der conet-Unternehmensgruppe" [ref=f4e203]
+    - generic [ref=f4e204]:
+      - generic [ref=f4e205]:
+        - paragraph [ref=f4e206]: Kontaktieren Sie uns!
+        - paragraph [ref=f4e207]:
+          - link "+49 (0) 228 9714-0" [ref=f4e208] [cursor=pointer]:
+            - /url: tel:+4922897140
+        - paragraph [ref=f4e209]:
+          - link "info@conet.de" [ref=f4e210] [cursor=pointer]:
+            - /url: "#"
+            - text: info
+            - generic [ref=f4e211]: "@"
+            - text: conet
+            - generic [ref=f4e212]: .
+            - text: de
+      - navigation [ref=f4e213]:
+        - list [ref=f4e214]:
+          - listitem [ref=f4e215]:
+            - generic [ref=f4e216]: Informationen
+            - list [ref=f4e217]:
+              - listitem [ref=f4e218]:
+                - link "Karriere" [ref=f4e219] [cursor=pointer]:
+                  - /url: /de/karriere/karriere-bei-conet/
+              - listitem [ref=f4e220]:
+                - link "Über uns" [ref=f4e221] [cursor=pointer]:
+                  - /url: /de/ueber-uns/ueber-conet/
+              - listitem [ref=f4e222]:
+                - link "Newsletter" [ref=f4e223] [cursor=pointer]:
+                  - /url: /de/newsletter/
+      - navigation "Footer Social Navigation" [ref=f4e226]:
+        - paragraph [ref=f4e227]: Social Media
+        - list [ref=f4e228]:
+          - listitem [ref=f4e229]:
+            - link "" [ref=f4e230] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/conet-group/
+          - listitem [ref=f4e232]:
+            - link "" [ref=f4e233] [cursor=pointer]:
+              - /url: https://www.kununu.com/de/conet-technologies
+          - listitem [ref=f4e235]:
+            - link "" [ref=f4e236] [cursor=pointer]:
+              - /url: https://www.instagram.com/conet.group
+          - listitem [ref=f4e238]:
+            - link "" [ref=f4e239] [cursor=pointer]:
+              - /url: https://www.facebook.com/CONET.Group
+    - generic [ref=f4e241]:
+      - separator [ref=f4e242]
+      - generic [ref=f4e243]:
+        - paragraph [ref=f4e244]: © 2026 conet
+        - navigation [ref=f4e245]:
+          - list [ref=f4e246]:
+            - listitem [ref=f4e247]:
+              - link "Kontakt" [ref=f4e248] [cursor=pointer]:
+                - /url: /de/kontakt/
+            - listitem [ref=f4e249]:
+              - link "Impressum" [ref=f4e250] [cursor=pointer]:
+                - /url: /de/impressum/
+            - listitem [ref=f4e251]:
+              - link "Datenschutz" [ref=f4e252] [cursor=pointer]:
+                - /url: /de/datenschutz/
+            - listitem [ref=f4e253]:
+              - link "AGB" [ref=f4e254] [cursor=pointer]:
+                - /url: /de/agb/
+            - listitem [ref=f4e255]:
+              - link "Hinweisgebersystem" [ref=f4e256] [cursor=pointer]:
+                - /url: https://conet.whistleblower-system.de/
+            - listitem [ref=f4e257]:
+              - button "Cookies" [ref=f4e258] [cursor=pointer]

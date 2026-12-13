@@ -1,0 +1,123 @@
+- generic [ref=f12e6]:
+  - link "Zum Hauptinhalt springen" [ref=f12e7] [cursor=pointer]:
+    - /url: ""
+  - banner [ref=f12e10]:
+    - generic [ref=f12e12]:
+      - heading "Pushing the limits - für diejenigen, die mehr wagen" [level=1] [ref=f12e15]
+      - button "main menu" [ref=f12e74] [cursor=pointer]
+  - main [ref=f12e79]:
+    - generic [ref=f12e80]:
+      - generic [ref=f12e81]:
+        - link "Zurück zur Stellenausschreibung" [ref=f12e83] [cursor=pointer]
+        - heading "IT Consultant Product Owner E-Commerce (f/m/d)" [level=2] [ref=f12e88]
+      - generic "Application Progress" [ref=f12e89]:
+        - list [ref=f12e90]:
+          - listitem [ref=f12e91]:
+            - generic: current step 1 of 5
+            - generic [ref=f12e97]: Meine Daten
+          - listitem [ref=f12e98]:
+            - generic: step 2 of 5
+            - generic [ref=f12e104]: Meine Erfahrung
+          - listitem [ref=f12e105]:
+            - generic: step 3 of 5
+            - generic [ref=f12e111]: Bewerbungsfragen
+          - listitem [ref=f12e112]:
+            - generic: step 4 of 5
+            - generic [ref=f12e118]: Freiwillige Angaben
+          - listitem [ref=f12e119]:
+            - generic: step 5 of 5
+            - generic [ref=f12e125]: Prüfen
+      - generic [ref=f12e126]:
+        - generic [ref=f12e127]:
+          - heading "Meine Daten" [level=3] [ref=f12e128]
+          - generic [ref=f12e129]: "* Erforderliches Feld"
+          - generic [ref=f12e139]:
+            - group [ref=f12e140]:
+              - generic [ref=f12e142]:
+                - generic [ref=f12e143]: Wie haben Sie von uns erfahren?*
+                - generic [ref=f12e150] [cursor=pointer]:
+                  - textbox "Wie haben Sie von uns erfahren?" [ref=f12e151]:
+                    - /placeholder: Suchen
+                  - generic [aria-hidden] [ref=f12e152]: 0 items selected
+            - group [ref=f12e156]:
+              - group [ref=f12e159]:
+                - generic [ref=f12e160]: Hast du schon einmal für die BERNER-Group oder ein mit der BERNER-Group verbundenes Unternehmen gearbeitet? Wenn ja, beantworte bitte die folgenden Fragen. Wenn Nein, fahre bitte auf der nächsten Seite fort.*
+                - generic "Hast du schon einmal für die BERNER-Group oder ein mit der BERNER-Group verbundenes Unternehmen gearbeitet? Wenn ja, beantworte bitte die folgenden Fragen. Wenn Nein, fahre bitte auf der nächsten Seite fort." [ref=f12e165]:
+                  - generic [ref=f12e166]:
+                    - radio "Ja" [ref=f12e168] [cursor=pointer]
+                    - generic [ref=f12e169]: Ja
+                  - generic [ref=f12e170]:
+                    - radio "Nein" [checked] [active] [ref=f12e172] [cursor=pointer]
+                    - generic [ref=f12e173]: Nein
+            - group [ref=f12e174]:
+              - generic [ref=f12e176]:
+                - generic [ref=f12e177]: Land*
+                - button "Land Deutschland Erforderlich" [ref=f12e779]: Deutschland
+            - group [ref=f12e184]:
+              - heading "Name" [level=4] [ref=f12e185]
+              - generic [ref=f12e186]:
+                - generic [ref=f12e187]:
+                  - generic [ref=f12e188]: Vorname*
+                  - textbox "Vorname" [ref=f12e815]: Kranti
+                - generic [ref=f12e193]:
+                  - generic [ref=f12e194]: Familienname*
+                  - textbox "Familienname" [ref=f12e816]: Chavan
+                - generic [ref=f12e782]:
+                  - generic [ref=f12e783]: Familiennamenspräfix
+                  - button "Familiennamenspräfix Wert auswählen" [ref=f12e787]: Wert auswählen
+            - group [ref=f12e209]:
+              - heading "Adresse" [level=4] [ref=f12e210]
+              - generic [ref=f12e211]:
+                - generic [ref=f12e788]:
+                  - generic [ref=f12e789]: Adresszusatz
+                  - textbox "Adresszusatz" [ref=f12e792]
+                - generic [ref=f12e212]:
+                  - generic [ref=f12e213]: Straße*
+                  - textbox "Straße" [ref=f12e817]: Blücherstraße
+                - generic [ref=f12e795]:
+                  - generic [ref=f12e796]: Hausnummer*
+                  - textbox "Hausnummer" [ref=f12e818]: "6"
+                - generic [ref=f12e222]:
+                  - generic [ref=f12e223]: Postleitzahl*
+                  - textbox "Postleitzahl" [ref=f12e819]: "76185"
+                - generic [ref=f12e217]:
+                  - generic [ref=f12e218]: Ort*
+                  - textbox "Ort" [ref=f12e820]: Karlsruhe
+                - generic [ref=f12e803]:
+                  - generic [ref=f12e804]: Bundesland
+                  - button "Bundesland Wert auswählen" [ref=f12e808]: Wert auswählen
+            - group [ref=f12e228]:
+              - heading "E-Mail-Adresse" [level=4] [ref=f12e229]
+              - generic [ref=f12e230]: krantichavan198@gmail.com
+            - group [ref=f12e234]:
+              - heading "Telefon" [level=4] [ref=f12e235]
+              - generic [ref=f12e236]:
+                - generic [ref=f12e237]:
+                  - generic [ref=f12e238]: Art des Telefongeräts*
+                  - button "Art des Telefongeräts Mobiltelefon Erforderlich" [ref=f12e243]: Mobiltelefon
+                - generic [ref=f12e244]:
+                  - generic [ref=f12e245]: Ländervorwahl*
+                  - generic [ref=f12e251] [cursor=pointer]:
+                    - generic:
+                      - textbox "Ländervorwahl" [ref=f12e252]:
+                        - /placeholder: Suchen
+                      - generic [aria-hidden] [ref=f12e253]: 1 item selected, Deutschland (+49)
+                    - listbox "items selected" [ref=f12e255]:
+                      - option "Deutschland (+49), press delete to clear value." [ref=f12e809]:
+                        - paragraph [ref=f12e814]: Deutschland (+49)
+                - generic [ref=f12e265]:
+                  - generic [ref=f12e266]: Telefonnummer*
+                  - textbox "Telefonnummer" [ref=f12e821]: "15750174177"
+                - generic [ref=f12e271]:
+                  - generic [ref=f12e272]: Durchwahl
+                  - textbox "Durchwahl" [ref=f12e275]
+        - button "Speichern und weiter" [ref=f12e138] [cursor=pointer]
+  - generic [ref=f12e39]:
+    - heading "Folgen Sie uns" [level=4] [ref=f12e40]
+    - list [ref=f12e41]:
+      - listitem [ref=f12e42] [cursor=pointer]:
+        - link "LinkedIn" [ref=f12e43]:
+          - /url: https://www.linkedin.com/company/berner-group/
+    - link "Berner Datenschutz" [ref=f12e48] [cursor=pointer]:
+      - /url: https://shop.berner.eu/global/career-dataprivacy
+    - generic [ref=f12e49]: © 2026 Workday, Inc. Alle Rechte vorbehalten.

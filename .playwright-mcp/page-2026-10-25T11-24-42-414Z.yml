@@ -1,0 +1,96 @@
+- generic [ref=f2e4]:
+  - link "Skip to main content" [ref=f2e5] [cursor=pointer]:
+    - /url: ""
+  - banner [ref=f2e8]:
+    - generic [ref=f2e10]:
+      - link [ref=f2e13] [cursor=pointer]:
+        - /url: https://www.sartorius.com/en/company/career/vacancies-job-opportunities
+        - img "careers home" [ref=f2e14]
+      - generic [ref=f2e15]:
+        - heading [level=1]
+      - generic [ref=f2e17]:
+        - generic [ref=f2e18]:
+          - button "English" [ref=f2e20] [cursor=pointer]
+          - button "Settings" [ref=f2e217] [cursor=pointer]
+          - button "krantichavan198@gmail.com" [ref=f2e225] [cursor=pointer]
+        - navigation [ref=f2e32]:
+          - button "Corporate Website" [ref=f2e33] [cursor=pointer]
+          - button "Search for Jobs" [ref=f2e34] [cursor=pointer]
+          - button "Candidate Home" [ref=f2e231] [cursor=pointer]
+          - button "Job Alerts" [ref=f2e232] [cursor=pointer]
+  - main [ref=f2e94]:
+    - generic [ref=f2e95]:
+      - generic [ref=f2e96]:
+        - link "Back to Job Posting" [ref=f2e98] [cursor=pointer]
+        - heading "Initiativbewerbung (x|w|m)" [level=2] [ref=f2e103]
+      - generic "Application Progress" [ref=f2e104]:
+        - list [ref=f2e105]:
+          - listitem [ref=f2e106]:
+            - generic: completed step 1 of 5
+            - generic [ref=f2e112]: My Information
+          - listitem [ref=f2e113]:
+            - generic: completed step 2 of 5
+            - generic [ref=f2e119]: My Experience
+          - listitem [ref=f2e120]:
+            - generic: current step 3 of 5
+            - generic [ref=f2e126]: Application Questions
+          - listitem [ref=f2e127]:
+            - generic: step 4 of 5
+            - generic [ref=f2e133]: Voluntary Disclosures
+          - listitem [ref=f2e134]:
+            - generic: step 5 of 5
+            - generic [ref=f2e140]: Review
+      - generic [ref=f2e148]:
+        - generic [ref=f2e149]:
+          - heading "Application Questions" [active] [level=3] [ref=f2e1078]
+          - generic [ref=f2e234]: "* Indicates a required field"
+          - group [ref=f2e1080]:
+            - generic [ref=f2e1081]:
+              - group [ref=f2e1083]:
+                - paragraph [ref=f2e1087]: Are you eligible to work in the country in which this position is located?*
+                - button "Select One Required" [ref=f2e1091]: Select One
+              - group [ref=f2e1093]:
+                - paragraph [ref=f2e1097]: What is the earliest date you would be available to begin employment?*
+                - generic [ref=f2e1099]:
+                  - generic [aria-hidden] [ref=f2e1100]: current value is MM/DD/YYYY
+                  - group [ref=f2e1101]:
+                    - generic [ref=f2e1102] [cursor=pointer]:
+                      - generic [ref=f2e1103]:
+                        - generic [aria-hidden] [ref=f2e1104]: MM
+                        - spinbutton "Month" [ref=f2e1105]
+                      - generic [ref=f2e1106]: /
+                      - generic [ref=f2e1107]:
+                        - generic [aria-hidden] [ref=f2e1108]: DD
+                        - spinbutton "Day" [ref=f2e1109]
+                      - generic [ref=f2e1110]: /
+                      - generic [ref=f2e1111]:
+                        - generic [aria-hidden] [ref=f2e1112]: YYYY
+                        - spinbutton "Year" [ref=f2e1113]
+                    - button "Calendar" [ref=f2e1114] [cursor=pointer]
+              - group [ref=f2e1120]:
+                - paragraph [ref=f2e1124]: Do you agree to be contacted also for other job opportunities?*
+                - button "Select One Required" [ref=f2e1128]: Select One
+              - group [ref=f2e1130]:
+                - paragraph [ref=f2e1134]: Are you sure that you have uploaded all application documents? If not, please go back to step 3 ("My Experience") to upload all application documents in the "CV" section. Please note that you will not be able to edit your application afterwards.*
+                - button "Select One Required" [ref=f2e1138]: Select One
+        - generic [ref=f2e376]:
+          - button "Back" [ref=f2e1015] [cursor=pointer]
+          - button "Save and Continue" [ref=f2e379] [cursor=pointer]
+  - generic [ref=f2e41]:
+    - heading "Follow Us" [level=4] [ref=f2e42]
+    - list [ref=f2e43]:
+      - listitem [ref=f2e44] [cursor=pointer]:
+        - link "YouTube" [ref=f2e45]:
+          - /url: https://www.youtube.com/user/SartoriusTV
+      - listitem [ref=f2e51] [cursor=pointer]:
+        - link "Glassdoor" [ref=f2e52]:
+          - /url: https://www.glassdoor.com/Overview/Working-at-Sartorius-EI_IE264283.11,20.htm
+      - listitem [ref=f2e57] [cursor=pointer]:
+        - link "X" [ref=f2e58]:
+          - /url: https://twitter.com/SartoriusGlobal
+      - listitem [ref=f2e62] [cursor=pointer]:
+        - link "LinkedIn" [ref=f2e63]:
+          - /url: https://www.linkedin.com/company/sartorius/
+    - link "Privacy Notice" [ref=f2e68] [cursor=pointer]:
+      - /url: https://www.sartorius.com/download/445504/privacy-information-careerportal-sartorius-av-data.pdf
+    - generic [ref=f2e69]: © 2026 Workday, Inc. All rights reserved.

@@ -1,0 +1,117 @@
+- generic [ref=f8e4]:
+  - link "Zum Hauptinhalt springen" [ref=f8e5] [cursor=pointer]:
+    - /url: ""
+  - banner [ref=f8e8]:
+    - generic [ref=f8e10]:
+      - link [ref=f8e13] [cursor=pointer]:
+        - /url: https://www.cgm.com/corp_en
+        - img "Karriere - Home" [ref=f8e14]
+      - heading "CGM Career" [level=1] [ref=f8e16]
+      - generic [ref=f8e18]:
+        - generic [ref=f8e19]:
+          - button "Deutsch (‏Deutschland)" [ref=f8e21] [cursor=pointer]
+          - button "Anmelden" [ref=f8e27] [cursor=pointer]
+        - navigation [ref=f8e33]:
+          - button "Homepage" [ref=f8e34] [cursor=pointer]
+          - button "Stellen suchen" [ref=f8e35] [cursor=pointer]
+          - button "Initiativbewerbung" [ref=f8e36] [cursor=pointer]
+  - main [ref=f8e71]:
+    - generic [ref=f8e72]:
+      - generic [ref=f8e73]:
+        - link "Zurück zur Stellenausschreibung" [ref=f8e75] [cursor=pointer]
+        - heading "Product Owner – SAP Commerce Cloud (m/w/d)" [level=2] [ref=f8e80]
+      - generic "Application Progress" [ref=f8e81]:
+        - list [ref=f8e82]:
+          - listitem [ref=f8e83]:
+            - generic: current step 1 of 6
+            - generic [ref=f8e89]: Meine Daten
+          - listitem [ref=f8e90]:
+            - generic: step 2 of 6
+            - generic [ref=f8e96]: Meine Erfahrung
+          - listitem [ref=f8e97]:
+            - generic: step 3 of 6
+            - generic [ref=f8e103]: Bewerbungsfragen 1 von 2
+          - listitem [ref=f8e104]:
+            - generic: step 4 of 6
+            - generic [ref=f8e110]: Bewerbungsfragen 2 von 2
+          - listitem [ref=f8e111]:
+            - generic: step 5 of 6
+            - generic [ref=f8e117]: Freiwillige Angaben
+          - listitem [ref=f8e118]:
+            - generic: step 6 of 6
+            - generic [ref=f8e124]: Prüfen
+      - generic [ref=f8e129]:
+        - generic [ref=f8e130]:
+          - heading "Meine Daten" [active] [level=3] [ref=f8e131]
+          - generic [ref=f8e132]: "* Erforderliches Feld"
+          - generic [ref=f8e133]:
+            - group [ref=f8e134]:
+              - generic [ref=f8e136]:
+                - generic [ref=f8e137]: Wie haben Sie von uns erfahren?*
+                - generic [ref=f8e144] [cursor=pointer]:
+                  - textbox "Wie haben Sie von uns erfahren?" [ref=f8e145]:
+                    - /placeholder: Suchen
+                  - generic [aria-hidden] [ref=f8e146]: 0 items selected
+            - group [ref=f8e150]:
+              - generic [ref=f8e152]:
+                - generic [ref=f8e153]: Land*
+                - button "Land Indien Erforderlich" [ref=f8e158]: Indien
+            - group "Name" [ref=f8e160]:
+              - heading "Name" [level=4] [ref=f8e161]
+              - generic [ref=f8e162]:
+                - generic [ref=f8e163]:
+                  - generic [ref=f8e164]: Vorname(n)*
+                  - textbox "Vorname(n)" [ref=f8e168]
+                - generic [ref=f8e169]:
+                  - generic [ref=f8e170]: Familienname*
+                  - textbox "Familienname" [ref=f8e174]
+                - generic [ref=f8e175]:
+                  - generic [ref=f8e176]: Vorname(n) - Lokale Schriftzeichen
+                  - textbox "Vorname(n) - Lokale Schriftzeichen" [ref=f8e179]
+                - generic [ref=f8e180]:
+                  - generic [ref=f8e181]: Familienname - Lokale Schriftzeichen
+                  - textbox "Familienname - Lokale Schriftzeichen" [ref=f8e184]
+            - group "Adresse" [ref=f8e186]:
+              - heading "Adresse" [level=4] [ref=f8e187]
+              - generic [ref=f8e188]:
+                - generic [ref=f8e189]:
+                  - generic [ref=f8e190]: Ort
+                  - textbox "Ort" [ref=f8e193]
+                - generic [ref=f8e194]:
+                  - generic [ref=f8e195]: Postleitzahl
+                  - textbox "Postleitzahl" [ref=f8e198]
+                - generic [ref=f8e199]:
+                  - generic [ref=f8e200]: Adresszeile 1
+                  - textbox "Adresszeile 1" [ref=f8e203]
+            - group "E-Mail-Adresse" [ref=f8e205]:
+              - heading "E-Mail-Adresse" [level=4] [ref=f8e206]
+              - generic [ref=f8e208]:
+                - generic [ref=f8e209]: E-Mail*
+                - textbox "E-Mail" [ref=f8e213]
+            - group "Telefon" [ref=f8e215]:
+              - heading "Telefon" [level=4] [ref=f8e216]
+              - generic [ref=f8e217]:
+                - generic [ref=f8e218]:
+                  - generic [ref=f8e219]: Art des Telefongeräts*
+                  - button "Art des Telefongeräts Mobil Erforderlich" [ref=f8e224]: Mobil
+                - generic [ref=f8e225]:
+                  - generic [ref=f8e226]: Ländervorwahl*
+                  - generic [ref=f8e232] [cursor=pointer]:
+                    - generic:
+                      - textbox "Ländervorwahl" [ref=f8e233]:
+                        - /placeholder: Suchen
+                      - generic [aria-hidden] [ref=f8e234]: 1 item selected, Indien (+91)
+                    - listbox "items selected" [ref=f8e236]:
+                      - option "Indien (+91), press delete to clear value." [ref=f8e237]:
+                        - paragraph [ref=f8e242]: Indien (+91)
+                - generic [ref=f8e246]:
+                  - generic [ref=f8e247]: Telefonnummer*
+                  - textbox "Telefonnummer" [ref=f8e251]
+                - generic [ref=f8e252]:
+                  - generic [ref=f8e253]: Durchwahl
+                  - textbox "Durchwahl" [ref=f8e256]
+        - button "Weiter" [ref=f8e260] [cursor=pointer]
+  - generic [ref=f8e40]:
+    - link "CGM Datenschutzerklärung" [ref=f8e42] [cursor=pointer]:
+      - /url: https://www.cgm.com/corp_en/career/data-protection-declaration-cgm-applicant-portal-wd.html
+    - generic [ref=f8e43]: © 2026 Workday, Inc. Alle Rechte vorbehalten.

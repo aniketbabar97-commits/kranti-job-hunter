@@ -1,0 +1,97 @@
+- generic [ref=f5e2]:
+  - generic [ref=f5e4]:
+    - link "Douglas" [ref=f5e5] [cursor=pointer]:
+      - /url: /de
+    - navigation:
+      - link "350 Jobs" [ref=f5e10] [cursor=pointer]:
+        - /url: /de/jobs/
+    - button "Change language" [ref=f5e12] [cursor=pointer]: DE
+    - button "Main menu button" [ref=f5e13] [cursor=pointer]
+    - generic:
+      - navigation:
+        - paragraph: CHOOSE YOUR PATH
+        - generic:
+          - generic: Komm näher. Hier bewegt deine Arbeit die Welt der Beauty.
+          - heading "THE PEOPLE" [level=2]
+          - heading "BEHIND BEAUTY" [level=2]
+        - generic:
+          - link "Offene Stellen entdeckenJobs":
+            - /url: /de/jobs/
+        - generic:
+          - search "Search":
+            - generic: Suche nach Keywords
+  - main [ref=f5e15]:
+    - generic [ref=f5e16]:
+      - generic [ref=f5e18]:
+        - img "Zwei ausdrucksstarke Frauen mit Wet-Look-Frisuren und auffälligem Beauty-Make-up, die zusammen lachen und flüstern." [ref=f5e20]
+        - img "DOUGLAS Beauty Advisor arrangiert Premium-Haarpflegeprodukte in beleuchteten Verkaufsregalen unter einem Olaplex-Schild." [ref=f5e22]
+        - img "Vier diverse Teammitglieder des DOUGLAS HQ lächeln und plaudern zusammen bei einem Kaffee an einem modernen Büro-Tresen." [ref=f5e24]
+        - generic [ref=f5e25]:
+          - heading "HIER" [level=1] [ref=f5e26]
+          - heading "GEHÖRST" [level=1] [ref=f5e27]
+          - heading "DU HIN." [level=1] [ref=f5e28]
+      - generic [ref=f5e29]:
+        - generic [ref=f5e31] [cursor=pointer]:
+          - link [ref=f5e33]:
+            - /url: /de/jobs/
+            - paragraph [ref=f5e34]: All positions
+          - link [ref=f5e36]:
+            - /url: /de/jobs/#Stores
+            - paragraph [ref=f5e37]: Stores / Retail
+          - link [ref=f5e39]:
+            - /url: /de/jobs/#Headquarter
+            - paragraph [ref=f5e40]: Headquarter / Office
+        - generic [ref=f5e41]:
+          - generic [ref=f5e42]:
+            - heading "Standort" [level=3] [ref=f5e43] [cursor=pointer]
+            - generic:
+              - generic:
+                - generic:
+                  - textbox "Suche nach Standort ..."
+                - generic:
+                  - button "Standort teilen"
+                  - button "reduce": "-"
+                  - spinbutton "Maximum Distance": "30"
+                  - button "increase": +
+                  - text: km
+          - generic [ref=f5e44] [cursor=pointer]: Filter
+          - heading "Sortieren" [level=3] [ref=f5e46] [cursor=pointer]
+      - generic [ref=f5e47]: 5 Jobs
+      - generic [ref=f5e48]:
+        - generic [ref=f5e49]:
+          - link "Manager E-Commerce Commercial Steering Milano, IT Vollzeit" [ref=f5e51] [cursor=pointer]:
+            - /url: /de/jobs/Milano-Manager-E-Commerce-Commercial-Steering/1371317855/
+            - generic: Manager E-Commerce Commercial Steering
+            - strong [ref=f5e53]:
+              - text: Milano, IT
+              - generic [ref=f5e54]: Vollzeit
+          - link "Junior Specialist E-commerce Online Sales Activation (f/m/x) Milan, IT Vollzeit" [ref=f5e56] [cursor=pointer]:
+            - /url: /de/jobs/Milan-Junior-Specialist-E-commerce-Online-Sales-Activation-%28fmx%29/1370785055/
+            - generic: Junior Specialist E-commerce Online Sales Activation (f/m/x)
+            - strong [ref=f5e58]:
+              - text: Milan, IT
+              - generic [ref=f5e59]: Vollzeit
+          - link "Manager Social Media | Commerce Operations & Technology (w/m/x) Düsseldorf, DE Vollzeit" [ref=f5e61] [cursor=pointer]:
+            - /url: /de/jobs/D%C3%BCsseldorf-Manager-Social-Media-Commerce-Operations-&amp;-Technology-%28wmx%29/1367739955/
+            - generic: Manager Social Media | Commerce Operations & Technology (w/m/x)
+            - strong [ref=f5e63]:
+              - text: Düsseldorf, DE
+              - generic [ref=f5e64]: Vollzeit
+          - link "Manager Social Media | Commerce Operations & Technology (f/m/x) Düsseldorf, DE Vollzeit" [ref=f5e66] [cursor=pointer]:
+            - /url: /de/jobs/D%C3%BCsseldorf-Manager-Social-Media-Commerce-Operations-&amp;-Technology-%28fmx%29/1367740055/
+            - generic: Manager Social Media | Commerce Operations & Technology (f/m/x)
+            - strong [ref=f5e68]:
+              - text: Düsseldorf, DE
+              - generic [ref=f5e69]: Vollzeit
+          - link "Assistant E-Commerce Assortment Warsaw (F/M/X) Warsaw, PL Pełny etat" [ref=f5e71] [cursor=pointer]:
+            - /url: /de/jobs/Warsaw-Assistant-E-Commerce-Assortment-Warsaw-%28FMX%29/1365031355/
+            - generic: Assistant E-Commerce Assortment Warsaw (F/M/X)
+            - strong [ref=f5e73]:
+              - text: Warsaw, PL
+              - generic [ref=f5e74]: Pełny etat
+        - link "Scroll to top":
+          - /url: "#"
+        - link "Scroll to top" [ref=f5e75] [cursor=pointer]:
+          - /url: "#"
+  - link "Candidate Login" [ref=f5e84] [cursor=pointer]:
+    - /url: https://career55.sapsf.eu/career?career_company=DOUGLAS&lang=en_US&company=DOUGLAS&site=&loginFlowRequired=true

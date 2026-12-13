@@ -1,0 +1,267 @@
+- generic [active] [ref=f1e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=f1e2] [cursor=pointer]
+      - link "Accessibility help" [ref=f1e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+  - generic [ref=f1e8]:
+    - search [ref=f1e9]:
+      - generic [ref=f1e11]:
+        - link "Go to Google Home" [ref=f1e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwi-n8yjudSXAxUgR2wGHQ-KOQcQPHoECAYQBA
+        - generic [ref=f1e22]:
+          - combobox "Search" [ref=f1e24]: Lapp Karriere Initiativbewerbung lapp.com Lapp Karriere Initiativbewerbung lapp.com
+          - generic [ref=f1e25]:
+            - button "Clear" [ref=f1e29] [cursor=pointer]
+            - generic [ref=f1e34]:
+              - button "Search by voice" [ref=f1e37] [cursor=pointer]
+              - button "Search by image" [ref=f1e42] [cursor=pointer]
+    - generic [ref=f1e45]:
+      - button "Settings" [ref=f1e47] [cursor=pointer]
+      - button "Share" [ref=f1e52] [cursor=pointer]
+      - generic [ref=f1e58]:
+        - button "Google apps" [ref=f1e60] [cursor=pointer]
+        - link "Sign in" [ref=f1e65] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3DLapp%2BKarriere%2BInitiativbewerbung%2Blapp.com&ec=futura_srp_og_si_72236_p
+  - generic [ref=f1e67]:
+    - navigation [ref=f1e73]:
+      - generic [ref=f1e79]:
+        - list [ref=f1e80]:
+          - listitem [ref=f1e81]:
+            - link "AI Mode" [ref=f1e84] [cursor=pointer]:
+              - /url: /search?q=Lapp+Karriere+Initiativbewerbung+lapp.com&sca_esv=19ec17d16c31503a&sxsrf=APpeQnvhxu6jttKgAA1g6Iw9zBbMemgcyg:1792906523520&udm=50&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0lS2mlW6hi7UPdFSHNp4UwuRXNlr8GWAkzrEtZ3y-2ascM2w_sIrx5zn273uz3zbeWWhx0gqVaVBdpScLTTx2ep7JrmPIyvcAK8b_hE9sxXZdO-crA&vsint=&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwi-n8yjudSXAxUgR2wGHQ-KOQcQ2J8OegQIExAD
+          - listitem [ref=f1e88]:
+            - link "All" [disabled] [ref=f1e89]
+          - listitem [ref=f1e92]:
+            - link "Images" [ref=f1e93] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnvhxu6jttKgAA1g6Iw9zBbMemgcyg:1792906523520&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0lS2mlW6hi7UPdFSHNp4UwuRXNlr8GWAkzrEtZ3y-2ascM2w_sIrx5zn273uz3zbeWWhx0gqVaVBdpScLTTx2ep7JrmPIyvcAK8b_hE9sxXZdO-crA&q=Lapp+Karriere+Initiativbewerbung+lapp.com&sa=X&ved=2ahUKEwi-n8yjudSXAxUgR2wGHQ-KOQcQtKgLegQIGRAB
+          - listitem [ref=f1e96]:
+            - link "Shopping" [ref=f1e97] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnvhxu6jttKgAA1g6Iw9zBbMemgcyg:1792906523520&udm=28&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0lS2mlW6hi7UPdFSHNp4UwuRXNlr8GWAkzrEtZ3y-2ascM2w_sIrx5zn273uz3zbeWWhx0gqVaVBdpScLTTx2ep7JrmPIyvcAK8b_hE9sxXZdO-crA&q=Lapp+Karriere+Initiativbewerbung+lapp.com&ved=1t:220175&ictx=111
+          - listitem [ref=f1e100]:
+            - link "Videos" [ref=f1e101] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnvhxu6jttKgAA1g6Iw9zBbMemgcyg:1792906523520&udm=vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0lS2mlW6hi7UPdFSHNp4UwuRXNlr8GWAkzrEtZ3y-2ascM2w_sIrx5zn273uz3zbeWWhx0gqVaVBdpScLTTx2ep7JrmPIyvcAK8b_hE9sxXZdO-crA&q=Lapp+Karriere+Initiativbewerbung+lapp.com&sa=X&ved=2ahUKEwi-n8yjudSXAxUgR2wGHQ-KOQcQtKgLegQIFRAB
+          - listitem [ref=f1e104]:
+            - link "Short videos" [ref=f1e105] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnvhxu6jttKgAA1g6Iw9zBbMemgcyg:1792906523520&udm=short_vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0lS2mlW6hi7UPdFSHNp4UwuRXNlr8GWAkzrEtZ3y-2ascM2w_sIrx5zn273uz3zbeWWhx0gqVaVBdpScLTTx2ep7JrmPIyvcAK8b_hE9sxXZdO-crA&q=Lapp+Karriere+Initiativbewerbung+lapp.com&sa=X&ved=2ahUKEwi-n8yjudSXAxUgR2wGHQ-KOQcQs6gLegQIGBAB
+          - listitem [ref=f1e108]:
+            - link "News" [ref=f1e109] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnvhxu6jttKgAA1g6Iw9zBbMemgcyg:1792906523520&q=Lapp+Karriere+Initiativbewerbung+lapp.com&tbm=nws&source=lnms&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYRQDtz5om-6srRFNP4UK_6edrYqFyYjVoLL0-Wmdmyc0lS2mlW6hi7UPdFSHNp4UwuRXNlr8GWAkzrEtZ3y-2ascM2w_sIrx5zn273uz3zbeWWhx0gqVaVBdpScLTTx2ep7JrmPIyvcAK8b_hE9sxXZdO-crA&sa=X&ved=2ahUKEwi-n8yjudSXAxUgR2wGHQ-KOQcQ0pQJegQIFxAB
+          - listitem [ref=f1e112]:
+            - button [ref=f1e113] [cursor=pointer]:
+              - generic "More filters" [ref=f1e114]: More
+        - button "Tools" [ref=f1e121] [cursor=pointer]
+    - heading "Search Results" [level=1] [ref=f1e128]
+    - main [ref=f1e134]:
+      - generic [ref=f1e138]:
+        - generic [ref=f1e141]:
+          - heading "Web results" [level=2] [ref=f1e142]
+          - generic [ref=f1e143]:
+            - generic [ref=f1e146]:
+              - link "Career opportunities - LAPP lapp.com https://www.lapp.com › Career opportunities | LAPP" [ref=f1e148] [cursor=pointer]:
+                - /url: /goto?url=CAESbQHrOzAVi7TCjHgkm_8iLGKjPoK-lRawEScpjk7mCYJAjcsUvtEPEgeHluJxWiE11U5Lr3cdGyNr6W_wOL-WVneBohrGOATDPhb8jHp3B8ldFHJj9E-Ld4uVw43gcw6oTb91feBpIoS2Yn4F4kI
+                - heading "Career opportunities - LAPP" [level=3] [ref=f1e149]
+                - generic [ref=f1e155]:
+                  - generic [ref=f1e156]: lapp.com
+                  - generic [ref=f1e158]: https://www.lapp.com › Career opportunities | LAPP
+              - button "About this result" [ref=f1e164] [cursor=pointer]
+            - generic [ref=f1e171]:
+              - emphasis [ref=f1e172]: Careers at LAPP
+              - text: – if you don't want to leave the future to chance. Whether you're at school, higher education or already working, we have a role for ...
+            - generic [ref=f1e174]:
+              - text: "Missing: Initiativbewerbung ‎| Show results with:"
+              - link "Initiativbewerbung" [ref=f1e175] [cursor=pointer]:
+                - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnvhxu6jttKgAA1g6Iw9zBbMemgcyg:1792906523520&q=Lapp+Karriere+%22Initiativbewerbung%22+lapp.com&sa=X&ved=2ahUKEwi-n8yjudSXAxUgR2wGHQ-KOQcQ5t4CegQIGxAB
+        - generic [ref=f1e186]:
+          - heading "Searching Thinking a little longer" [level=2] [ref=f1e190]:
+            - generic [ref=f1e191]:
+              - generic [ref=f1e192]: Searching
+              - generic [ref=f1e194]: Thinking a little longer
+          - progressbar "Generating" [ref=f1e197]
+        - generic [ref=f1e250]:
+          - heading "Webergebnisse" [level=2] [ref=f1e251]
+          - generic [ref=f1e252]:
+            - generic [ref=f1e255]:
+              - link "Stellenangebot Initiativbewerbung bei U.I. Lapp GmbH LAPP Stellenportal https://www.lappcareer.com › Initia..." [ref=f1e257] [cursor=pointer]:
+                - /url: /goto?url=CAESdAHrOzAVupYP60D0y6hRIK3bEpKPTJY-lr6c6WswZA090IbAJpCtMmxgzHRKHJeVrm_2eb9A6DdbwnfRtLgcvSd3Sedj53fAfXFAWPNXgh-aOg513crmgiloFTPpIEqx-NL0Q6S17dwwmiR4fw7ZzzanjBEN
+                - heading "Stellenangebot Initiativbewerbung bei U.I. Lapp GmbH" [level=3] [ref=f1e258]
+                - generic [ref=f1e264]:
+                  - generic [ref=f1e265]: LAPP Stellenportal
+                  - generic [ref=f1e267]: https://www.lappcareer.com › Initia...
+              - generic [ref=f1e269]:
+                - generic [ref=f1e270]: ·
+                - link "Translate this page" [ref=f1e271] [cursor=pointer]:
+                  - /url: /goto?url=CAESvgEB6zswFS1IE_3KSlO1NV7IOT8TGbO7n0m6uaNIxTXgdJZt29ak4Lw2reyE0_5lBC7rRf1vRssyMVfu4tTPRX_JBlMBlIvUz4jJ_xMFGVN70IH1LlTsYyT4GQ56bQ_uJKqyb6FnJ4l7EPtdWEpKEePsMu2c2sojINAzm6B66_IFdr0VkcxFs5Uz-erR2vB0b7n9j28qOXOy4YsnaCzf5LGQQwZp2DSSaawSARZ6V5KDaA9vuhZXM0ct4k-LfeF0
+              - button "About this result" [ref=f1e276] [cursor=pointer]
+            - generic [ref=f1e282]:
+              - generic [ref=f1e283]:
+                - emphasis [ref=f1e284]: Alle aktuell ausgeschriebenen Stellen finden Sie hier im LAPP-Karriereportal
+                - text: . Sollten Sie dort keine passende Vakanz finden, können Sie uns gerne auf diesem ...
+              - link "Read more" [ref=f1e285] [cursor=pointer]:
+                - /url: /goto?url=CAES5wEB6zswFbPuSsK3K3xrUzO3b3IbWa-r07PYhDj9_PV6_T9fDogIuMraARfyTSTKJGId3kzm27LLRD4pDV9QgBEXtlgpv0r4LO0nVbolapJdMYUP-IXdmxQHX7VNh6x9zAsAlTGtkKabhguQNo8hK9I9MFrxAY_tAulPoGbiMGXQ27r1C1c9UdmpKxoZe3BaamEy2ML6vyrz8KvMY0iM3ckPW94CKe_Hpq5Jcy2Y6EfpY6Fil1GjufgsZjtxFzQcSU8CzE3fCY5_DmSX8qdy8HH4RUY4yeev3DS3lfmyKb6EEuYB7E2oXdY
+        - generic [ref=f1e289]:
+          - generic [ref=f1e292]:
+            - link "Karrieremöglichkeiten - LAPP lapp.com https://www.lapp.com › unternehmen › karriere" [ref=f1e294] [cursor=pointer]:
+              - /url: /goto?url=CAEScwHrOzAVvEie4yASjwkjPioO-CcRCdB9JoWYzNPejDBmpkWXKs-WfPjPKd6Ab62pIAa_FGMHq_SeEvvcfmtPM0c39NZD-VINjlOo_dEZkPCIoIEe-ruWSvEOmi0gI-wXJYGFNZKu3aolTVKAhJKpEUemjII
+              - heading "Karrieremöglichkeiten - LAPP" [level=3] [ref=f1e295]
+              - generic [ref=f1e301]:
+                - generic [ref=f1e302]: lapp.com
+                - generic [ref=f1e304]: https://www.lapp.com › unternehmen › karriere
+            - button "About this result" [ref=f1e310] [cursor=pointer]
+          - generic [ref=f1e316]:
+            - generic [ref=f1e317]:
+              - text: Hier gelangen Sie direkt zur Übersicht mit den am häufigsten gestellten Fragen zur
+              - emphasis [ref=f1e318]: Bewerbung
+              - text: bzw.
+              - emphasis [ref=f1e319]: Karriere
+              - text: bei
+              - emphasis [ref=f1e320]: LAPP
+              - text: . Zu den FAQ. Top Links. Produktsortiment ...
+            - link "Read more" [ref=f1e321] [cursor=pointer]:
+              - /url: /goto?url=CAESsQEB6zswFVXgPlmiW5phjlHnQdF9fARTYSY2RPyFRp2camc77p1JdHUJQfGo5FgXiAH6e64SBOE0VbVozCSLak-93VA6nT_jyo9Gp6HkhAI3uGsrFfDt4i0gApu2RoHGDg1Q1EEs4CEyDPgtK7zl4tB07gEcr7Ldbe4BTePJwVBEFvUj6KTsiov4Lc14RlaPu8SNMrQUJ5alioZINgq5lI8PkKW8R3Xw51b3Tp2RtsFnYcI
+        - generic [ref=f1e325]:
+          - generic [ref=f1e328]:
+            - link "Careers | Students - LAPP lapp.com https://www.lapp.com › Careers | Students | LAPP" [ref=f1e330] [cursor=pointer]:
+              - /url: /goto?url=CAESdgHrOzAVQXSXtO6CFzNSM6DLyEgmLcexeKROvkv1USbN3yTIldcc6XqfxOsRVVUJvZ93vbH8b8cVHpjPdW229Gmjg4k75E0G3zXOEx8RBYJMJNNjzeurgozO4ftEUwhwo06GOLrAyEwcvm7EXOBtj08IRWXq2Mg
+              - heading "Careers | Students - LAPP" [level=3] [ref=f1e331]
+              - generic [ref=f1e337]:
+                - generic [ref=f1e338]: lapp.com
+                - generic [ref=f1e340]: https://www.lapp.com › Careers | Students | LAPP
+            - button "About this result" [ref=f1e346] [cursor=pointer]
+          - generic [ref=f1e353]:
+            - text: Internships, student apprenticeships or final assignment work – there is no substitute for gaining practical experience in day-to-day work at
+            - emphasis [ref=f1e354]: LAPP
+            - text: .
+          - generic [ref=f1e355]: "Missing: Karriere ‎Initiativbewerbung"
+        - generic [ref=f1e360]:
+          - generic [ref=f1e363]:
+            - link "Careers | Young professionals - LAPP lapp.com https://www.lapp.com › company › career › beginners" [ref=f1e365] [cursor=pointer]:
+              - /url: /goto?url=CAESdwHrOzAVWElUViBJwVuO1_3SGez0XIP-LvHl4rYa0FdtQZxD6bfev761jvLQMMftEvnXimUbK6n2Q-QwXkqCfpCgyXvDTIMe7TeqGE2YmYsl4QOt9cxAogF8CCCAdSNr7qeC3ewGRdjGsy_CSMcVflceZe9DZG56
+              - heading "Careers | Young professionals - LAPP" [level=3] [ref=f1e366]
+              - generic [ref=f1e372]:
+                - generic [ref=f1e373]: lapp.com
+                - generic [ref=f1e375]: https://www.lapp.com › company › career › beginners
+            - button "About this result" [ref=f1e381] [cursor=pointer]
+          - generic [ref=f1e388]:
+            - text: You've completed your studies or training? At LAPP, you will find
+            - emphasis [ref=f1e389]: attractive career opportunities
+            - text: and a perfect start for your professional life.
+          - generic [ref=f1e390]: "Missing: Karriere ‎Initiativbewerbung"
+        - generic [ref=f1e395]:
+          - generic [ref=f1e398]:
+            - link "Company | Career - LAPP lapp.com https://www.lapp.com › Company | Career | LAPP" [ref=f1e400] [cursor=pointer]:
+              - /url: /goto?url=CAEScQHrOzAVX3JnUgLhbJ-jus2FAN7ch3n7I2pOLdTCQ1JsXVEfCj5VKk9hd-XnL3EgC0OHXzEZL9D6Og8jJlG7IKArBWw44IryZYX2gNihDOnpjybeuhsmc6IawYxQi4ioH-3YE69mdpzEUWQ1hftO1rse
+              - heading "Company | Career - LAPP" [level=3] [ref=f1e401]
+              - generic [ref=f1e407]:
+                - generic [ref=f1e408]: lapp.com
+                - generic [ref=f1e410]: https://www.lapp.com › Company | Career | LAPP
+            - button "About this result" [ref=f1e416] [cursor=pointer]
+          - generic [ref=f1e423]:
+            - emphasis [ref=f1e424]: LAPP is a family-owned company headquartered in Stuttgart
+            - text: and a global leader in cable and connection technology. With around 5,700 employees, we are operating ...
+          - generic [ref=f1e425]: "Missing: Karriere ‎Initiativbewerbung"
+        - generic [ref=f1e430]:
+          - generic [ref=f1e433]:
+            - link "Career | Pupils | Status Application procedure - LAPP lapp.com https://www.lapp.com › company › status-application-pr..." [ref=f1e435] [cursor=pointer]:
+              - /url: /goto?url=CAESkQEB6zswFQ_qzMfPVkN7zK_8Wbe1rUhHLP57Rh90yUfk2j0jdgPWY9Q2QFyGkL1MmSgKtDmzSKr3O5VBZCf3hCZTAoms4LgjCmDf-UGTooduw0eEIrnFkkgzjGTPvimsxmnj2iJ4LTlyNBJZ0be3J3PIjDqAi15pmSsy7fVCW8E5XdYpMsO8_w5B7b7hybBkhtDC
+              - heading "Career | Pupils | Status Application procedure - LAPP" [level=3] [ref=f1e436]
+              - generic [ref=f1e442]:
+                - generic [ref=f1e443]: lapp.com
+                - generic [ref=f1e445]: https://www.lapp.com › company › status-application-pr...
+            - button "About this result" [ref=f1e451] [cursor=pointer]
+          - generic [ref=f1e458]:
+            - text: Find out about the
+            - emphasis [ref=f1e459]: current status of the trainee application process
+            - text: here. Start with us into a LAPPtastic future. Use our contact form to receive all ...
+        - generic [ref=f1e463]:
+          - generic [ref=f1e466]:
+            - link "Our Jobs LAPP Stellenportal https://www.lappcareer.com › job-offers" [ref=f1e468] [cursor=pointer]:
+              - /url: /goto?url=CAESZQHrOzAVBvrkb-ikgIumZtyWOvCbGrWW5p9N7bbO2pCWMgWs0VCml9wp05fy3l3IvAFtUWd7Vb5lH2OnHb-qUEjsxtsHEgmfeEwOo829hddDV0kh8OyCD2cwHCkgYeJ7mLA6mRkD
+              - heading "Our Jobs" [level=3] [ref=f1e469]
+              - generic [ref=f1e475]:
+                - generic [ref=f1e476]: LAPP Stellenportal
+                - generic [ref=f1e478]: https://www.lappcareer.com › job-offers
+            - button "About this result" [ref=f1e484] [cursor=pointer]
+          - generic [ref=f1e490]:
+            - generic [ref=f1e491]:
+              - text: Current Vacant Positions. This portal shows job openings at
+              - emphasis [ref=f1e492]: Lapp
+              - text: GmbH Kabelwerke in Stuttgart. All other career opportunities at
+              - emphasis [ref=f1e493]: LAPP
+              - text: can be found here.
+            - link "Read more" [ref=f1e494] [cursor=pointer]:
+              - /url: /goto?url=CAESqgEB6zswFce-50NjnVjP_Kk02H-m58rDtSl5rVndqERFhwRRMzB-x4-6sClT5Rf7YfjefaIl_LtUCvm3aHwdHRw4QpzcrO89wylCGQq_GBoorG9rr9k9mET2ePxI0JZcjUq7hSvJxv5WkBog6MijLhSlsnDTEKsinDt1liXnhIhVHQowAp4XVdwLDwOfg850svvaF1mCAbXXw2tG2a-Rlb6VNMIjbP5vSNtE_A
+          - generic [ref=f1e496]:
+            - text: "Missing: Initiativbewerbung ‎| Show results with:"
+            - link "Initiativbewerbung" [ref=f1e497] [cursor=pointer]:
+              - /url: /search?sca_esv=19ec17d16c31503a&sxsrf=APpeQnvhxu6jttKgAA1g6Iw9zBbMemgcyg:1792906523520&q=Lapp+Karriere+%22Initiativbewerbung%22+lapp.com&sa=X&ved=2ahUKEwi-n8yjudSXAxUgR2wGHQ-KOQcQ5t4CegQIRxAB
+        - generic [ref=f1e501]:
+          - generic [ref=f1e504]:
+            - link "Careers | Professionally experienced individuals - LAPP lapp.com https://www.lapp.com › company › career › professional..." [ref=f1e506] [cursor=pointer]:
+              - /url: /goto?url=CAESlAEB6zswFfGXV4zlqHIWtMkV5bbRrwtcw-RHRKr7chooG87KA01WMPRCoT1jLxTzB1r71FlGVRYyK2B6o0uACj6rcOqRUUAMBXNNtg1V2wHTF8ZcYAXCWB4tnHL-NQSRCnMjINrOhovjvMrPKbKjsKCZtZXq8zutosYVgu1etGXH5GPNfAk_hdbN0UCAiw6xlG2lj7Yh
+              - heading "Careers | Professionally experienced individuals - LAPP" [level=3] [ref=f1e507]
+              - generic [ref=f1e513]:
+                - generic [ref=f1e514]: lapp.com
+                - generic [ref=f1e516]: https://www.lapp.com › company › career › professional...
+            - button "About this result" [ref=f1e522] [cursor=pointer]
+          - generic [ref=f1e529]:
+            - text: Looking for the international working atmosphere of a global player combined with the personal touch of a family company? Then join the
+            - emphasis [ref=f1e530]: LAPP
+            - text: family.
+          - generic [ref=f1e531]: "Missing: Karriere ‎Initiativbewerbung"
+      - navigation [ref=f1e535]:
+        - heading "Page navigation" [level=1] [ref=f1e536]
+        - text: "1"
+        - link "Page 2" [ref=f1e539] [cursor=pointer]:
+          - /url: /search?q=Lapp+Karriere+Initiativbewerbung+lapp.com&sca_esv=19ec17d16c31503a&sxsrf=APpeQnvhxu6jttKgAA1g6Iw9zBbMemgcyg:1792906523520&ei=G5Xdav6lH6COseMPj5TmOQ&start=10&sa=N&sstk=AS6-VmJ4H-pCrVA3y2-nagdH4T0OzoKQS9W11vlNPUaAMdHAMmJLs9PMb855Eh4-8UgnW07cGJov8iXFe3gTYB6RZevy0Rj9R2nXxQ&ved=2ahUKEwi-n8yjudSXAxUgR2wGHQ-KOQcQ8tMDegQILhAE
+          - text: "2"
+        - link "Page 3" [ref=f1e541] [cursor=pointer]:
+          - /url: /search?q=Lapp+Karriere+Initiativbewerbung+lapp.com&sca_esv=19ec17d16c31503a&sxsrf=APpeQnvhxu6jttKgAA1g6Iw9zBbMemgcyg:1792906523520&ei=G5Xdav6lH6COseMPj5TmOQ&start=20&sa=N&sstk=AS6-VmJ4H-pCrVA3y2-nagdH4T0OzoKQS9W11vlNPUaAMdHAMmJLs9PMb855Eh4-8UgnW07cGJov8iXFe3gTYB6RZevy0Rj9R2nXxQ&ved=2ahUKEwi-n8yjudSXAxUgR2wGHQ-KOQcQ8tMDegQILhAG
+          - text: "3"
+        - link "Page 4" [ref=f1e543] [cursor=pointer]:
+          - /url: /search?q=Lapp+Karriere+Initiativbewerbung+lapp.com&sca_esv=19ec17d16c31503a&sxsrf=APpeQnvhxu6jttKgAA1g6Iw9zBbMemgcyg:1792906523520&ei=G5Xdav6lH6COseMPj5TmOQ&start=30&sa=N&sstk=AS6-VmJ4H-pCrVA3y2-nagdH4T0OzoKQS9W11vlNPUaAMdHAMmJLs9PMb855Eh4-8UgnW07cGJov8iXFe3gTYB6RZevy0Rj9R2nXxQ&ved=2ahUKEwi-n8yjudSXAxUgR2wGHQ-KOQcQ8tMDegQILhAI
+          - text: "4"
+        - link "Page 5" [ref=f1e545] [cursor=pointer]:
+          - /url: /search?q=Lapp+Karriere+Initiativbewerbung+lapp.com&sca_esv=19ec17d16c31503a&sxsrf=APpeQnvhxu6jttKgAA1g6Iw9zBbMemgcyg:1792906523520&ei=G5Xdav6lH6COseMPj5TmOQ&start=40&sa=N&sstk=AS6-VmJ4H-pCrVA3y2-nagdH4T0OzoKQS9W11vlNPUaAMdHAMmJLs9PMb855Eh4-8UgnW07cGJov8iXFe3gTYB6RZevy0Rj9R2nXxQ&ved=2ahUKEwi-n8yjudSXAxUgR2wGHQ-KOQcQ8tMDegQILhAK
+          - text: "5"
+        - link "Page 6" [ref=f1e547] [cursor=pointer]:
+          - /url: /search?q=Lapp+Karriere+Initiativbewerbung+lapp.com&sca_esv=19ec17d16c31503a&sxsrf=APpeQnvhxu6jttKgAA1g6Iw9zBbMemgcyg:1792906523520&ei=G5Xdav6lH6COseMPj5TmOQ&start=50&sa=N&sstk=AS6-VmJ4H-pCrVA3y2-nagdH4T0OzoKQS9W11vlNPUaAMdHAMmJLs9PMb855Eh4-8UgnW07cGJov8iXFe3gTYB6RZevy0Rj9R2nXxQ&ved=2ahUKEwi-n8yjudSXAxUgR2wGHQ-KOQcQ8tMDegQILhAM
+          - text: "6"
+        - link "Page 7" [ref=f1e549] [cursor=pointer]:
+          - /url: /search?q=Lapp+Karriere+Initiativbewerbung+lapp.com&sca_esv=19ec17d16c31503a&sxsrf=APpeQnvhxu6jttKgAA1g6Iw9zBbMemgcyg:1792906523520&ei=G5Xdav6lH6COseMPj5TmOQ&start=60&sa=N&sstk=AS6-VmJ4H-pCrVA3y2-nagdH4T0OzoKQS9W11vlNPUaAMdHAMmJLs9PMb855Eh4-8UgnW07cGJov8iXFe3gTYB6RZevy0Rj9R2nXxQ&ved=2ahUKEwi-n8yjudSXAxUgR2wGHQ-KOQcQ8tMDegQILhAO
+          - text: "7"
+        - link "Page 8" [ref=f1e551] [cursor=pointer]:
+          - /url: /search?q=Lapp+Karriere+Initiativbewerbung+lapp.com&sca_esv=19ec17d16c31503a&sxsrf=APpeQnvhxu6jttKgAA1g6Iw9zBbMemgcyg:1792906523520&ei=G5Xdav6lH6COseMPj5TmOQ&start=70&sa=N&sstk=AS6-VmJ4H-pCrVA3y2-nagdH4T0OzoKQS9W11vlNPUaAMdHAMmJLs9PMb855Eh4-8UgnW07cGJov8iXFe3gTYB6RZevy0Rj9R2nXxQ&ved=2ahUKEwi-n8yjudSXAxUgR2wGHQ-KOQcQ8tMDegQILhAQ
+          - text: "8"
+        - link "Page 9" [ref=f1e553] [cursor=pointer]:
+          - /url: /search?q=Lapp+Karriere+Initiativbewerbung+lapp.com&sca_esv=19ec17d16c31503a&sxsrf=APpeQnvhxu6jttKgAA1g6Iw9zBbMemgcyg:1792906523520&ei=G5Xdav6lH6COseMPj5TmOQ&start=80&sa=N&sstk=AS6-VmJ4H-pCrVA3y2-nagdH4T0OzoKQS9W11vlNPUaAMdHAMmJLs9PMb855Eh4-8UgnW07cGJov8iXFe3gTYB6RZevy0Rj9R2nXxQ&ved=2ahUKEwi-n8yjudSXAxUgR2wGHQ-KOQcQ8tMDegQILhAS
+          - text: "9"
+        - link "Page 10" [ref=f1e555] [cursor=pointer]:
+          - /url: /search?q=Lapp+Karriere+Initiativbewerbung+lapp.com&sca_esv=19ec17d16c31503a&sxsrf=APpeQnvhxu6jttKgAA1g6Iw9zBbMemgcyg:1792906523520&ei=G5Xdav6lH6COseMPj5TmOQ&start=90&sa=N&sstk=AS6-VmJ4H-pCrVA3y2-nagdH4T0OzoKQS9W11vlNPUaAMdHAMmJLs9PMb855Eh4-8UgnW07cGJov8iXFe3gTYB6RZevy0Rj9R2nXxQ&ved=2ahUKEwi-n8yjudSXAxUgR2wGHQ-KOQcQ8tMDegQILhAU
+          - text: "10"
+        - heading [level=2] [ref=f1e557]:
+          - link "Next" [ref=f1e558] [cursor=pointer]:
+            - /url: /search?q=Lapp+Karriere+Initiativbewerbung+lapp.com&sca_esv=19ec17d16c31503a&sxsrf=APpeQnvhxu6jttKgAA1g6Iw9zBbMemgcyg:1792906523520&ei=G5Xdav6lH6COseMPj5TmOQ&start=10&sa=N&sstk=AS6-VmJ4H-pCrVA3y2-nagdH4T0OzoKQS9W11vlNPUaAMdHAMmJLs9PMb855Eh4-8UgnW07cGJov8iXFe3gTYB6RZevy0Rj9R2nXxQ&ved=2ahUKEwi-n8yjudSXAxUgR2wGHQ-KOQcQ8NMDegQILhAW
+      - navigation
+    - contentinfo [ref=f1e561]:
+      - heading "Footer links" [level=1] [ref=f1e562]
+      - generic [ref=f1e566]:
+        - generic [ref=f1e568]:
+          - text: India
+          - generic [ref=f1e570]:
+            - button "Konappana Agrahara, Karnataka - From your IP address" [ref=f1e572] [cursor=pointer]:
+              - generic [ref=f1e573]: Konappana Agrahara, Karnataka
+              - generic [ref=f1e575]:
+                - text: "-"
+                - generic [ref=f1e576]: From your IP address
+            - text: "-"
+            - button "Update location" [ref=f1e578] [cursor=pointer]
+        - generic [ref=f1e581]:
+          - link "Help" [ref=f1e582] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1
+          - link "Send feedback" [ref=f1e583] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy" [ref=f1e584] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+          - link "Terms" [ref=f1e585] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en-IN&fg=1

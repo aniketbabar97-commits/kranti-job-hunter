@@ -1,0 +1,169 @@
+- generic [active] [ref=e1]:
+  - banner:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - link [ref=e3] [cursor=pointer]:
+              - /url: https://www.elbkind.de
+            - generic [ref=e4] [cursor=pointer]
+            - generic:
+              - heading [level=5]
+  - generic [ref=e9]:
+    - generic [ref=e11]:
+      - generic [ref=e13] [cursor=pointer]:
+        - heading "WE BUILD BUZZ!" [level=1] [ref=e14]
+        - heading [level=2]
+        - paragraph [ref=e15]
+      - generic:
+        - generic [ref=e20] [cursor=pointer]
+        - generic [ref=e22] [cursor=pointer]
+    - generic [ref=e25]:
+      - generic [ref=e27] [cursor=pointer]:
+        - heading "CASES" [level=1] [ref=e28]
+        - heading "BEST OF ELBKIND" [level=4] [ref=e29]
+      - generic:
+        - generic [ref=e37] [cursor=pointer]
+        - generic [ref=e39] [cursor=pointer]
+        - generic [ref=e41] [cursor=pointer]
+        - generic [ref=e43] [cursor=pointer]
+        - generic [ref=e45] [cursor=pointer]
+    - generic [ref=e50] [cursor=pointer]:
+      - heading "KONTAKT" [level=2] [ref=e51]
+      - heading "WIR MÜSSEN REDEN!" [level=4] [ref=e52]
+    - generic [ref=e55]:
+      - generic [ref=e57] [cursor=pointer]:
+        - heading "RECHTLICHES" [level=2] [ref=e58]
+        - heading [level=4] [ref=e59]:
+          - link [ref=e60]:
+            - /url: https://www.elbkind.de/rechtliches/impressum/
+            - strong [ref=e61]: IMPRESSUM
+          - text: "|"
+          - link [ref=e62]:
+            - /url: https://www.elbkind.de/rechtliches/datenschutz/
+            - strong [ref=e63]: DATENSCHUTZ
+          - text: "|"
+          - link [ref=e64]:
+            - /url: https://www.elbkind.de/rechtliches/terms-conditions/
+            - strong [ref=e65]: AGB
+          - text: "|"
+          - link [ref=e66]:
+            - /url: https://www.elbkind.de/rechtliches/allgemeine-einkaufsbedingungen/
+            - strong [ref=e67]: AEB
+      - generic:
+        - generic [ref=e72] [cursor=pointer]
+        - generic [ref=e74] [cursor=pointer]
+        - generic [ref=e76] [cursor=pointer]
+        - generic [ref=e78] [cursor=pointer]
+    - generic:
+      - img [ref=e80] [cursor=pointer]
+      - paragraph
+    - generic:
+      - img [ref=e83] [cursor=pointer]
+      - paragraph
+    - generic [ref=e86] [cursor=pointer]:
+      - paragraph
+    - generic [ref=e90] [cursor=pointer]:
+      - paragraph
+  - generic:
+    - generic:
+      - dialog "Datenschutzeinstellungen":
+        - generic [ref=e96]:
+          - generic [ref=e99]:
+            - generic [ref=e100]:
+              - generic [ref=e102]:
+                - heading "Datenschutzeinstellungen" [level=3] [ref=e103]
+                - paragraph [ref=e104]:
+                  - generic [ref=e105]: Wir nutzen Cookies auf unserer Website. Einige von ihnen sind essenziell, während andere uns helfen, diese Website und Ihre Erfahrung zu verbessern.
+                  - generic [ref=e106]: Wenn Sie unter 16 Jahre alt sind und Ihre Zustimmung zu freiwilligen Diensten geben möchten, müssen Sie Ihre Erziehungsberechtigten um Erlaubnis bitten.
+                  - text: Wir verwenden Cookies und andere Technologien auf unserer Website. Einige von ihnen sind essenziell, während andere uns helfen, diese Website und Ihre Erfahrung zu verbessern. Personenbezogene Daten können verarbeitet werden (z. B. IP-Adressen), z. B. für personalisierte Anzeigen und Inhalte oder Anzeigen- und Inhaltsmessung.
+                  - generic [ref=e107]:
+                    - text: Weitere Informationen über die Verwendung Ihrer Daten finden Sie in unserer
+                    - link "Datenschutzerklärung" [ref=e108] [cursor=pointer]:
+                      - /url: https://www.elbkind.de/rechtliches/datenschutz/
+                    - text: .
+                  - generic [ref=e109]:
+                    - text: Sie können Ihre Auswahl jederzeit unter
+                    - link "Einstellungen" [ref=e110] [cursor=pointer]:
+                      - /url: "#"
+                    - text: widerrufen oder anpassen.
+              - list [ref=e111]:
+                - listitem [ref=e112]: ● Essenziell
+                - text: ● ●
+            - generic [ref=e113]:
+              - paragraph [ref=e114]:
+                - button "Ich akzeptiere" [ref=e115] [cursor=pointer]
+              - paragraph [ref=e116]:
+                - button "Nur essenzielle Cookies akzeptieren" [ref=e117] [cursor=pointer]
+              - paragraph [ref=e118]:
+                - button "Individuelle Datenschutzeinstellungen" [ref=e119] [cursor=pointer]
+              - paragraph [ref=e120]:
+                - button "Cookie-Details" [ref=e121] [cursor=pointer]
+                - generic [ref=e122]: "|"
+                - link "Datenschutzerklärung" [ref=e123] [cursor=pointer]:
+                  - /url: https://www.elbkind.de/rechtliches/datenschutz/
+                - generic [ref=e124]: "|"
+                - link "Impressum" [ref=e125] [cursor=pointer]:
+                  - /url: https://www.elbkind.de/rechtliches/impressum/
+          - generic [ref=e127]:
+            - generic [ref=e129]:
+              - heading [level=3] [ref=e131]: Datenschutzeinstellungen
+              - paragraph [ref=e132]:
+                - generic [ref=e133]: Wenn Sie unter 16 Jahre alt sind und Ihre Zustimmung zu freiwilligen Diensten geben möchten, müssen Sie Ihre Erziehungsberechtigten um Erlaubnis bitten.
+                - text: Wir verwenden Cookies und andere Technologien auf unserer Website. Einige von ihnen sind essenziell, während andere uns helfen, diese Website und Ihre Erfahrung zu verbessern. Personenbezogene Daten können verarbeitet werden (z. B. IP-Adressen), z. B. für personalisierte Anzeigen und Inhalte oder Anzeigen- und Inhaltsmessung.
+                - generic [ref=e134]:
+                  - text: Weitere Informationen über die Verwendung Ihrer Daten finden Sie in unserer
+                  - link [ref=e135] [cursor=pointer]:
+                    - /url: https://www.elbkind.de/rechtliches/datenschutz/
+                    - text: Datenschutzerklärung
+                  - text: .
+                - generic [ref=e136]: Hier finden Sie eine Übersicht über alle verwendeten Cookies. Sie können Ihre Einwilligung zu ganzen Kategorien geben oder sich weitere Informationen anzeigen lassen und so nur bestimmte Cookies auswählen.
+              - generic [ref=e137]:
+                - paragraph [ref=e139]:
+                  - button [ref=e140] [cursor=pointer]: Alle akzeptieren
+                  - button [ref=e141] [cursor=pointer]: Speichern
+                  - button [ref=e142] [cursor=pointer]: Nur essenzielle Cookies akzeptieren
+                - paragraph [ref=e144]:
+                  - button [ref=e145] [cursor=pointer]: Zurück
+            - group [ref=e147]:
+              - generic [ref=e148]: Datenschutzeinstellungen
+              - generic [ref=e149]:
+                - heading [level=4] [ref=e152]: Essenziell (1)
+                - generic [ref=e154]:
+                  - paragraph [ref=e155]: Essenzielle Cookies ermöglichen grundlegende Funktionen und sind für die einwandfreie Funktion der Website erforderlich.
+                  - paragraph [ref=e156]:
+                    - button [ref=e157] [cursor=pointer]: Cookie-Informationen anzeigen
+              - generic [ref=e158]:
+                - generic [ref=e159]:
+                  - heading [level=4] [ref=e161]: Statistiken (2)
+                  - generic [ref=e163]:
+                    - generic [ref=e164]: Statistiken
+                    - generic [ref=e165] [cursor=pointer]
+                    - generic [ref=e166]: Aus
+                - generic [ref=e167]:
+                  - paragraph [ref=e168]: Statistik Cookies erfassen Informationen anonym. Diese Informationen helfen uns zu verstehen, wie unsere Besucher unsere Website nutzen.
+                  - paragraph [ref=e169]:
+                    - button [ref=e170] [cursor=pointer]: Cookie-Informationen anzeigen
+                - text: Aus Aus
+              - generic [ref=e171]:
+                - generic [ref=e172]:
+                  - heading [level=4] [ref=e174]: Externe Medien (7)
+                  - generic [ref=e176]:
+                    - generic [ref=e177]: Externe Medien
+                    - generic [ref=e178] [cursor=pointer]
+                    - generic [ref=e179]: Aus
+                - generic [ref=e180]:
+                  - paragraph [ref=e181]: Inhalte von Videoplattformen und Social-Media-Plattformen werden standardmäßig blockiert. Wenn Cookies von externen Medien akzeptiert werden, bedarf der Zugriff auf diese Inhalte keiner manuellen Einwilligung mehr.
+                  - paragraph [ref=e182]:
+                    - button [ref=e183] [cursor=pointer]: Cookie-Informationen anzeigen
+                - text: Aus Aus Aus Aus Aus Aus Aus
+            - generic [ref=e184]:
+              - paragraph [ref=e185]
+              - paragraph [ref=e186]:
+                - link [ref=e187] [cursor=pointer]:
+                  - /url: https://www.elbkind.de/rechtliches/datenschutz/
+                  - text: Datenschutzerklärung
+                - generic [ref=e188]: "|"
+                - link [ref=e189] [cursor=pointer]:
+                  - /url: https://www.elbkind.de/rechtliches/impressum/
+                  - text: Impressum

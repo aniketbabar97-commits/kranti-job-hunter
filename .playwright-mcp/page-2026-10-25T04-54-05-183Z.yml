@@ -1,0 +1,378 @@
+- generic [active] [ref=f49e1]:
+  - generic [ref=f49e2]:
+    - generic [ref=f49e6]:
+      - text: Willkommen bei Würth Deutschland
+      - link "Nur für Gewerbetreibende" [ref=f49e8] [cursor=pointer]:
+        - /url: "#footer"
+      - text: "Kontakt:"
+      - link "+49 7940 15-2400" [ref=f49e10] [cursor=pointer]:
+        - /url: tel:+49 7940 15-2400
+    - generic [ref=f49e13]:
+      - link [ref=f49e15] [cursor=pointer]:
+        - /url: https://www.wuerth.de/
+        - img "Adolf Würth GmbH & Co. KG" [ref=f49e16]
+      - generic [ref=f49e18]:
+        - textbox "Ihr Suchbegriff" [ref=f49e19]
+        - generic [ref=f49e20]:
+          - text: 
+          - button "Suche" [ref=f49e22] [cursor=pointer]:
+            - generic [ref=f49e23]: 
+      - generic [ref=f49e25]:
+        - button " Anmelden" [ref=f49e26] [cursor=pointer]:
+          - generic [ref=f49e27]: 
+          - generic [ref=f49e28]: Anmelden
+        - text:          
+      - link "0 Warenkorb" [ref=f49e30] [cursor=pointer]:
+        - /url: https://eshop.wuerth.de/is-bin/INTERSHOP.enfinity/WFS/1401-B1-Site/de_DE/-/EUR/ViewCurrentReq-UnregisterPageable
+        - generic [ref=f49e31]: 
+        - text: "0"
+        - generic [ref=f49e32]: Warenkorb
+    - navigation [ref=f49e34]:
+      - list [ref=f49e37]:
+        - listitem [ref=f49e38]:
+          - link "Online-Shop" [ref=f49e39] [cursor=pointer]:
+            - /url: https://eshop.wuerth.de/de/DE/EUR/
+          - text:                         
+        - listitem [ref=f49e40]:
+          - link "Niederlassungen" [ref=f49e41] [cursor=pointer]:
+            - /url: ../../../niederlassungen/nl.php
+        - listitem [ref=f49e42]:
+          - link "Services" [ref=f49e43] [cursor=pointer]:
+            - /url: ../../../services_link/services.php
+        - listitem [ref=f49e44]:
+          - link "Lösungen" [ref=f49e45] [cursor=pointer]:
+            - /url: ../../../loesungen/loesungen.php
+        - listitem [ref=f49e46]:
+          - link "Engineering" [ref=f49e47] [cursor=pointer]:
+            - /url: ../../../engineering/engineering.php
+        - listitem [ref=f49e48]:
+          - link "Unternehmen" [ref=f49e49] [cursor=pointer]:
+            - /url: ../../../unternehmen/ueber_wuerth/ueber-wuerth.php
+        - listitem [ref=f49e50]:
+          - link "Karriere" [ref=f49e51] [cursor=pointer]:
+            - /url: ../../karriere.php
+        - listitem [ref=f49e52]:
+          - link "Kontakt" [ref=f49e53] [cursor=pointer]:
+            - /url: ../../../kontakt/kontakt.php
+    - text:                                                                                                                                     
+  - list [ref=f49e56]:
+    - listitem [ref=f49e57]:
+      - link "Startseite" [ref=f49e58] [cursor=pointer]:
+        - /url: https://www.wuerth.de/
+    - listitem [ref=f49e59]:
+      - text: ">"
+      - link "Karriere" [ref=f49e60] [cursor=pointer]:
+        - /url: ../../karriere.php
+    - listitem [ref=f49e61]:
+      - text: ">"
+      - link "Jobs" [ref=f49e62] [cursor=pointer]:
+        - /url: job-finden.php
+    - listitem [ref=f49e63]:
+      - text: ">"
+      - link "Stellensuche" [ref=f49e64] [cursor=pointer]:
+        - /url: job-finden.php
+  - generic [ref=f49e65]:
+    - generic [ref=f49e67]:
+      - generic:
+        - generic:
+          - generic:
+            - main
+      - heading "Stellenanzeigen" [level=1] [ref=f49e72]
+      - generic:
+        - generic:
+          - generic:
+            - main
+      - generic [ref=f49e77]:
+        - generic [ref=f49e81]:
+          - generic [ref=f49e82]:
+            - generic [ref=f49e83]:
+              - generic [ref=f49e84]: Standort
+              - generic [ref=f49e87]:
+                - text: 
+                - button "" [ref=f49e88] [cursor=pointer]
+            - text: 
+          - generic [ref=f49e89]:
+            - generic [ref=f49e90]:
+              - generic [ref=f49e91]: Einstiegslevel
+              - generic [ref=f49e94]:
+                - text: 
+                - button "" [ref=f49e95] [cursor=pointer]
+            - text: 
+          - generic [ref=f49e96]:
+            - generic [ref=f49e97]:
+              - generic [ref=f49e98]: Bereich
+              - generic [ref=f49e101]:
+                - text: 
+                - button "" [ref=f49e102] [cursor=pointer]
+            - text: 
+          - button "Mehr Filter" [ref=f49e103] [cursor=pointer]
+        - generic [ref=f49e104]:
+          - generic [ref=f49e106]:
+            - searchbox "" [ref=f49e107]
+            - generic: 
+            - text: 
+          - button "10 Stellen pro Seite " [ref=f49e113] [cursor=pointer]
+        - table [ref=f49e116]:
+          - rowgroup [ref=f49e124]:
+            - row [ref=f49e125]:
+              - 'cell "Abschlussarbeit Big Data & AI: Industrielle digitale Zwillinge für Physical AI (m/w/d)" [ref=f49e126] [cursor=pointer]'
+              - cell "Berlin-Adlershof" [ref=f49e127]
+              - cell "Praktikum" [ref=f49e128]
+              - cell "Vertrieb" [ref=f49e129]
+              - cell "Vollzeit" [ref=f49e130]
+              - cell "Vor Ort" [ref=f49e131]
+            - row [ref=f49e132]:
+              - cell "Abschlussarbeit Konzernrevision KI-Implementierung (m/w/d)" [ref=f49e133] [cursor=pointer]
+              - cell "Künzelsau" [ref=f49e134]
+              - cell "Praktikum" [ref=f49e135]
+              - cell "Rechtliches & Compliance" [ref=f49e136]
+              - cell "Vollzeit" [ref=f49e137]
+              - cell "Vor Ort" [ref=f49e138]
+            - row [ref=f49e139]:
+              - cell "Abschlussarbeit Produktentwicklung - Anziehverfahren für Schraubverbindungen (m/w/d)" [ref=f49e140] [cursor=pointer]
+              - cell "Künzelsau" [ref=f49e141]
+              - cell "Praktikum" [ref=f49e142]
+              - cell "Technik & Wissenschaft" [ref=f49e143]
+              - cell "Vollzeit" [ref=f49e144]
+              - cell "Vor Ort" [ref=f49e145]
+            - row [ref=f49e146]:
+              - cell "Abschlussarbeit - Prozessoptimierung und Automatisierung (m/w/d)" [ref=f49e147] [cursor=pointer]
+              - cell "Künzelsau" [ref=f49e148]
+              - cell "Praktikum" [ref=f49e149]
+              - cell "Vertrieb" [ref=f49e150]
+              - cell "Vollzeit" [ref=f49e151]
+              - cell "Vor Ort" [ref=f49e152]
+            - row [ref=f49e153]:
+              - cell "Abschlussarbeit Structural Health Monitoring mit KI-basierter Datenauswertung (m/w/d)" [ref=f49e154] [cursor=pointer]
+              - cell "Künzelsau" [ref=f49e155]
+              - cell "Praktikum" [ref=f49e156]
+              - cell "Technik & Wissenschaft" [ref=f49e157]
+              - cell "Vollzeit" [ref=f49e158]
+              - cell "Vor Ort" [ref=f49e159]
+            - row [ref=f49e160]:
+              - cell "Abschlussarbeit Zukunftsmanagement - Fokus KI- und AR-Anwendungen (m/w/d)" [ref=f49e161] [cursor=pointer]
+              - cell "Künzelsau" [ref=f49e162]
+              - cell "Praktikum" [ref=f49e163]
+              - cell "Technik & Wissenschaft" [ref=f49e164]
+              - cell "Vollzeit" [ref=f49e165]
+              - cell "Vor Ort" [ref=f49e166]
+            - row [ref=f49e167]:
+              - cell "Ausbildung Elektroniker für Betriebstechnik (m/w/d)" [ref=f49e168] [cursor=pointer]
+              - cell "Künzelsau" [ref=f49e169]
+              - cell "Ausbildung" [ref=f49e170]
+              - cell "Produktion & Gewerbliches" [ref=f49e171]
+              - cell "Vollzeit" [ref=f49e172]
+              - cell "Vor Ort" [ref=f49e173]
+            - row [ref=f49e174]:
+              - cell "Ausbildung Fachkraft für Lagerlogistik (m/w/d)" [ref=f49e175] [cursor=pointer]
+              - cell "Obersulm" [ref=f49e176]
+              - cell "Ausbildung" [ref=f49e177]
+              - cell "Beschaffung & Logistik" [ref=f49e178]
+              - cell "Vollzeit" [ref=f49e179]
+              - cell "Vor Ort" [ref=f49e180]
+            - row [ref=f49e181]:
+              - cell "Ausbildung Fachkraft für Lagerlogistik (m/w/d)" [ref=f49e182] [cursor=pointer]
+              - cell "Künzelsau" [ref=f49e183]
+              - cell "Ausbildung" [ref=f49e184]
+              - cell "Beschaffung & Logistik" [ref=f49e185]
+              - cell "Vollzeit" [ref=f49e186]
+              - cell "Vor Ort" [ref=f49e187]
+            - row [ref=f49e188]:
+              - cell "Ausbildung Fachkraft für Schutz und Sicherheit (m/w/d)" [ref=f49e189] [cursor=pointer]
+              - cell "Künzelsau" [ref=f49e190]
+              - cell "Ausbildung" [ref=f49e191]
+              - cell "Unternehmensfunktionen" [ref=f49e192]
+              - cell "Vollzeit" [ref=f49e193]
+              - cell "Vor Ort" [ref=f49e194]
+          - rowgroup [ref=f49e195]:
+            - row [ref=f49e196]:
+              - 'columnheader "Stellenbezeichnung Stellenbezeichnung: Activate to invert sorting" [ref=f49e197] [cursor=pointer]':
+                - generic [ref=f49e198]:
+                  - generic [ref=f49e199]: Stellenbezeichnung
+                  - 'button "Stellenbezeichnung: Activate to invert sorting" [ref=f49e200]'
+              - 'columnheader "Standort Standort: Activate to sort" [ref=f49e201] [cursor=pointer]':
+                - generic [ref=f49e202]:
+                  - generic [ref=f49e203]: Standort
+                  - 'button "Standort: Activate to sort" [ref=f49e204]'
+              - columnheader "Einstiegslevel" [ref=f49e205]
+              - columnheader "Bereich" [ref=f49e208]
+              - columnheader "Arbeitszeit" [ref=f49e211]
+              - columnheader "Mobiles Arbeiten" [ref=f49e214]
+        - navigation "pagination" [ref=f49e221]:
+          - list [ref=f49e222]:
+            - listitem [ref=f49e223]:
+              - generic "Previous": 
+            - listitem [ref=f49e224]:
+              - link "1" [ref=f49e225] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f49e226]:
+              - link "2" [ref=f49e227] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f49e228]:
+              - link "3" [ref=f49e229] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f49e230]:
+              - link "4" [ref=f49e231] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f49e232]:
+              - link "5" [ref=f49e233] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f49e234]:
+              - link "…" [ref=f49e235] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f49e236]:
+              - link "40" [ref=f49e237] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f49e238]:
+              - link "Next" [ref=f49e239] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=f49e240]: 
+      - generic:
+        - generic:
+          - generic:
+            - main
+    - contentinfo [ref=f49e241]:
+      - link [ref=f49e246] [cursor=pointer]:
+        - /url: https://eshop.wuerth.de/is-bin/INTERSHOP.enfinity/WFS/1401-B1-Site/de_DE/-/EUR/ViewLogin-SeparateLogin?AfterLoginTargetUrlInfo=%7B%22pipeline%22%3A%22ViewUserCommunicationSettings-View%22%7D&ref=footer
+        - img "Jetzt zum WÜRTH Newsletter anmelden und Rabatt sichern!" [ref=f49e248]
+      - generic [ref=f49e252]:
+        - generic [ref=f49e253]:
+          - generic [ref=f49e254]: Entdecken
+          - list [ref=f49e257]:
+            - listitem [ref=f49e258]:
+              - link "Newsletter" [ref=f49e259] [cursor=pointer]:
+                - /url: ../../../aktionen/newsletter.php?null
+            - listitem [ref=f49e260]:
+              - link "Online-Magazin" [ref=f49e261] [cursor=pointer]:
+                - /url: ../../../unternehmen/magazin/magazin.php?null
+            - listitem [ref=f49e262]:
+              - link "Karriereportal" [ref=f49e263] [cursor=pointer]:
+                - /url: ../../karriere.php?null
+            - listitem [ref=f49e264]:
+              - link "Presseportal" [ref=f49e265] [cursor=pointer]:
+                - /url: ../../../unternehmen/presse/presse.php?null
+            - listitem [ref=f49e266]:
+              - link "Kulturelles und soziales Engagement" [ref=f49e267] [cursor=pointer]:
+                - /url: ../../../unternehmen/engagement/engagement.php?null
+            - listitem [ref=f49e268]:
+              - link "Reinhold Würth" [ref=f49e269] [cursor=pointer]:
+                - /url: ../../../unternehmen/reinhold_wuerth/reinhold_wuerth.php?null
+            - listitem [ref=f49e270]:
+              - link "Videos" [ref=f49e271] [cursor=pointer]:
+                - /url: https://video.wuerth.de/?ref=footer
+        - generic [ref=f49e272]:
+          - generic [ref=f49e273]: Einkaufen
+          - list [ref=f49e274]:
+            - listitem [ref=f49e275]:
+              - link "App für iOS/Android" [ref=f49e276] [cursor=pointer]:
+                - /url: https://www.wuerth.de/web/de/awkg/services_link/service.php?service=12224&ref=footer
+            - listitem [ref=f49e277]:
+              - link "Zahlungsarten" [ref=f49e278] [cursor=pointer]:
+                - /url: https://www.wuerth.de/web/de/awkg/services_link/service.php?service=15429&ref=footer
+            - listitem [ref=f49e279]:
+              - link "Liefern und Abholen" [ref=f49e280] [cursor=pointer]:
+                - /url: ../../../services_link/service/liefermoeglichkeiten.php?null
+            - listitem [ref=f49e281]:
+              - link "E-Procurement" [ref=f49e282] [cursor=pointer]:
+                - /url: ../../../loesungen/elektronische_beschaffung/elektronische_beschaffung.php?null
+            - listitem [ref=f49e283]:
+              - link "Rückgabe und Reklamation" [ref=f49e284] [cursor=pointer]:
+                - /url: https://www.wuerth.de/web/de/awkg/services_link/service.php?service=14784&ref=footer
+            - listitem [ref=f49e285]:
+              - link "FAQ/Hilfe-Center" [ref=f49e286] [cursor=pointer]:
+                - /url: ../../../helpcenter.php?null
+        - generic [ref=f49e287]:
+          - generic [ref=f49e288]: Folgen
+          - list [ref=f49e289]:
+            - listitem [ref=f49e290]:
+              - link " Facebook" [ref=f49e291] [cursor=pointer]:
+                - /url: https://www.facebook.com/wuerth.germany
+                - generic [ref=f49e292]: 
+                - generic [ref=f49e293]: Facebook
+            - listitem [ref=f49e294]:
+              - link " Instagram" [ref=f49e295] [cursor=pointer]:
+                - /url: https://www.instagram.com/wuerth_germany/
+                - generic [ref=f49e296]: 
+                - generic [ref=f49e297]: Instagram
+            - listitem [ref=f49e298]:
+              - link " YouTube" [ref=f49e299] [cursor=pointer]:
+                - /url: https://www.youtube.com/wuerth
+                - generic [ref=f49e300]: 
+                - generic [ref=f49e301]: YouTube
+            - listitem [ref=f49e302]:
+              - link " TikTok" [ref=f49e303] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@wuerth_germany
+                - generic [ref=f49e304]: 
+                - generic [ref=f49e305]: TikTok
+            - listitem [ref=f49e306]:
+              - link " LinkedIn" [ref=f49e307] [cursor=pointer]:
+                - /url: "https://www.linkedin.com/company/wuerth-germany "
+                - generic [ref=f49e308]: 
+                - generic [ref=f49e309]: LinkedIn
+            - listitem [ref=f49e310]:
+              - link " Xing" [ref=f49e311] [cursor=pointer]:
+                - /url: https://www.xing.com/pages/wuerth-germany
+                - generic [ref=f49e312]: 
+                - generic [ref=f49e313]: Xing
+        - generic [ref=f49e314]:
+          - generic [ref=f49e315]: Kontaktieren
+          - generic [ref=f49e318]:
+            - paragraph [ref=f49e319]: Adolf Würth GmbH & Co. KGReinhold-Würth-Straße 12-1774653 Künzelsau-GaisbachDeutschland
+            - paragraph [ref=f49e320]:
+              - link "Alle Kontaktmöglichkeiten" [ref=f49e321] [cursor=pointer]:
+                - /url: ../../../kontakt/kontakt.php?ref=footer
+          - list [ref=f49e324]:
+            - listitem [ref=f49e325]:
+              - link " +49 7940 15-2400" [ref=f49e326] [cursor=pointer]:
+                - /url: tel:+49 7940 15-2400
+                - generic [ref=f49e327]: 
+                - generic [ref=f49e328]: +49 7940 15-2400
+            - listitem [ref=f49e329]:
+              - link " info@wuerth.com" [ref=f49e330] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=f49e331]: 
+                - generic [ref=f49e332]: info@wuerth.com
+          - link [ref=f49e337] [cursor=pointer]:
+            - /url: https://www.wuerth.de/web/de/awkg/aktionen/zebra_jubilaeum.php?ref=footer
+            - img "50 Jahre ZEBRA" [ref=f49e338]
+        - paragraph [ref=f49e341]: Verkauf nur an Unternehmer, Gewerbetreibende, Freiberufler und öffentliche Institutionen, nicht jedoch an Verbraucher im Sinne des § 13 BGB. Alle Preise in Euro zzgl. gesetzl. MwSt. Angebote freibleibend
+      - generic [ref=f49e344]:
+        - paragraph [ref=f49e346]:
+          - link [ref=f49e347] [cursor=pointer]:
+            - /url: https://www.wuerth.com
+            - img "Würth-Gruppe" [ref=f49e348]
+          - text: © Adolf Würth GmbH & Co. KG
+        - generic [ref=f49e349]:
+          - link "AGB" [ref=f49e351] [cursor=pointer]:
+            - /url: ../../../agb/agb.php
+          - link "Impressum" [ref=f49e353] [cursor=pointer]:
+            - /url: ../../../impressum/impressum.php
+          - link "Datenschutz" [ref=f49e355] [cursor=pointer]:
+            - /url: ../../../datenschutz/datenschutz.php
+          - link "Cookies" [ref=f49e357] [cursor=pointer]:
+            - /url: ../../../datenschutz/cookies/cookies.php
+  - button "" [ref=f49e358] [cursor=pointer]
+  - button "Visuelle Assistenzsoftware öffnen. Mit der Tastatur erreichbar über ALT + 1" [ref=f49e361] [cursor=pointer]
+  - generic [ref=f49e363]:
+    - generic [ref=f49e364]:
+      - img "100% Datenschutz mit Würth" [ref=f49e367]
+      - generic [ref=f49e369]:
+        - heading "Für das beste WÜRTH-Erlebnis" [level=2] [ref=f49e370]
+        - paragraph [ref=f49e371]: Mit Klick auf “Ja, alle erlauben“ erlauben Sie uns, Ihnen ein optimales Webseiten-Erlebnis und einfache Einkaufsprozesse zu bieten. Dazu zählen Cookies und andere Technologien, die für den Betrieb der Seite und für die Steuerung unserer Dienstleistungen und Anwendungen notwendig sind, sowie solche, die zu Statistik- und Analysezwecken, für Komforteinstellungen, zur Anzeige personalisierter Inhalte oder zu Werbe- und Marketingzwecken genutzt werden. Mit Ihrer Einwilligung verwenden wir Cookies von Drittanbietern und personenbezogene Daten, um personalisierte Werbung auf Webseiten und Apps Dritter anzuzeigen. Sie können alternativ selbst entscheiden, welche Kategorien Sie zulassen möchten, die Einstellungen zur Datennutzung individuell anpassen und mit Klick auf „Auswahl speichern“ bestätigen. Ihre Entscheidung können Sie jederzeit über „Cookie-Einstellung ändern“ in der Cookie-Policy anpassen.
+        - paragraph [ref=f49e372]:
+          - link "Details anzeigen" [ref=f49e373] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - link "Datenschutz" [ref=f49e374] [cursor=pointer]:
+            - /url: https://www.wuerth.de/web/de/awkg/datenschutz/datenschutz.php
+          - link "Cookies" [ref=f49e375] [cursor=pointer]:
+            - /url: https://www.wuerth.de/web/de/awkg/datenschutz/cookies/cookies.php
+          - link "Impressum" [ref=f49e376] [cursor=pointer]:
+            - /url: https://www.wuerth.de/web/de/awkg/impressum/impressum.php
+          - link "AGB" [ref=f49e377] [cursor=pointer]:
+            - /url: https://www.wuerth.de/web/de/awkg/agb/agb.php
+      - generic [ref=f49e378]:
+        - button "Ja, alle erlauben" [ref=f49e379] [cursor=pointer]
+        - link "Nein, individuell entscheiden" [ref=f49e380] [cursor=pointer]:
+          - /url: javascript:void(0);
+    - text:          
+  - status [ref=f49e382]

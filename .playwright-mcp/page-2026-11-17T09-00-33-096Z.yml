@@ -1,0 +1,238 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - dialog "Datenschutz" [ref=e5]:
+        - generic [ref=e7]:
+          - generic [ref=e10]:
+            - text: Wir verwenden Cookies, um Inhalte und Anzeigen zu personalisieren, den Traffic zu analysieren sowie um unsere Dienstleistungen zu verbessern. Darüber hinaus verwenden wir notwendige Cookies, um Arbeitgeber darüber zu informieren, wie viele Klicks ihre Stellenanzeigen erhalten haben. Sie erkennen an, dass Ihre Nutzung von Indeed unseren
+            - link "Richtlinien zur Verwendung von Cookies" [ref=e11] [cursor=pointer]:
+              - /url: https://hrtechprivacy.com/de/brands/about-indeed
+            - text: unterliegt und empfehlen Ihnen, diese zu lesen.
+          - generic [ref=e13]:
+            - button "Cookie-Einstellungen, Öffnet das Einstellungscenter-Dialogfeld" [ref=e14] [cursor=pointer]: Cookie-Einstellungen
+            - button "Alle ablehnen" [ref=e15] [cursor=pointer]
+            - button "Alle Cookies akzeptieren" [ref=e16] [cursor=pointer]
+      - navigation "Primär" [ref=e17]:
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - generic [ref=e21]:
+              - button "Weiter zur Übersicht" [ref=e22] [cursor=pointer]
+              - link "Indeed-Startseite" [ref=e24] [cursor=pointer]:
+                - /url: /?from=gnav-viewjob
+              - list [ref=e28]:
+                - listitem [ref=e29]:
+                  - link "Startseite" [ref=e31] [cursor=pointer]:
+                    - /url: https://de.indeed.com/
+                - listitem [ref=e32]:
+                  - link "Unternehmensbewertungen" [ref=e34] [cursor=pointer]:
+                    - /url: https://de.indeed.com/companies
+                - listitem [ref=e35]:
+                  - link "Gehälter finden" [ref=e37] [cursor=pointer]:
+                    - /url: https://de.indeed.com/career/salaries
+            - generic [ref=e38]:
+              - list [ref=e39]:
+                - listitem [ref=e40]:
+                  - link "Anmelden" [ref=e43] [cursor=pointer]:
+                    - /url: https://secure.indeed.com/auth?hl=de_DE&co=DE&continue=https%3A%2F%2Fde.indeed.com%2Fviewjob%3Fjk%3Da46dcbca6e139647&tmpl=desktop&from=gnav-util-viewjob&jsContinue=https%3A%2F%2Fde.indeed.com%2Fonboarding%3Fhl%3Dde_DE%26co%3DDE%26from%3Dgnav-viewjob&empContinue=https%3A%2F%2Faccount.indeed.com%2Fmyaccess
+                - listitem [ref=e44]:
+                  - link "Deutschland (Deutsch)" [ref=e48] [cursor=pointer]:
+                    - /url: https://de.indeed.com/countries
+                    - generic [aria-hidden] [ref=e49]: 🇩🇪
+                    - text: Land und Sprache
+              - link "Arbeitgeber/Jobschaltung" [ref=e54] [cursor=pointer]:
+                - /url: https://de.indeed.com/hire?co=DE&hl=de
+          - generic [ref=e55]: Beginn des Hauptinhalts
+    - generic [ref=e65]:
+      - generic [ref=e69]:
+        - textbox "Was" [ref=e73]:
+          - /placeholder: Jobtitel, Keywords oder Unternehmen
+        - textbox "Wo" [ref=e78]:
+          - /placeholder: Ort, Bundesland, PLZ oder „Homeoffice“
+        - button "Suchen" [ref=e80] [cursor=pointer]
+      - generic [ref=e87]:
+        - heading "SAP Source-to-Pay & Operations Practice Lead - w/m/d" [level=5] [ref=e89]
+        - generic [ref=e91]:
+          - generic [ref=e92]:
+            - link "C&A (Wird in einem neuen Tab geöffnet)" [ref=e93] [cursor=pointer]:
+              - /url: https://de.indeed.com/cmp/C&A?campaignid=mobvjcmp&from=mobviewjob&tk=1k7kbp0r625gc000&fromjk=a46dcbca6e139647
+              - text: C&A
+            - generic [ref=e97]:
+              - generic [ref=e98]: ·
+              - generic "4.0 von 5 Sternen" [ref=e101]: "4.0"
+          - generic [ref=e105]: Düsseldorf
+        - generic [ref=e106]:
+          - button "Weiter zur Bewerbung" [ref=e110] [cursor=pointer]
+          - button "Job speichern" [ref=e115] [cursor=pointer]
+          - button "Job teilen" [ref=e118] [cursor=pointer]
+      - generic [ref=e121]:
+        - generic [ref=e122]:
+          - heading "Stellenbeschreibung" [level=4] [ref=e123]
+          - generic [ref=e124]: Keine Gehaltsinformationen angegeben
+          - generic [ref=e132]: Düsseldorf
+        - generic [ref=e142]:
+          - heading "Vollständige Stellenbeschreibung" [level=4] [ref=e143]
+          - generic [ref=e145]:
+            - generic [ref=e146]:
+              - generic [ref=e147]:
+                - heading "The future looks like you" [level=2] [ref=e149]
+                - generic [ref=e150]:
+                  - paragraph [ref=e151]: With over 1,300 stores in 17 European countries and more than 27,000 employees, C&A is one of Europe’s leading fashion retailers. Every day, C&A welcomes millions of visitors to its stores in Europe and to its online shop. C&A offers high-quality and long-lasting fashion at affordable prices for all. We are building on 184 years of experience in the fashion industry and continuously modernize the company to become an omnichannel fashion retailer.
+                  - paragraph [ref=e152]: At C&A we are driven by our values. We are united by our passion for fashion and consumers. We believe that affordable and high-quality fashion is not contradictory to caring for people & the planet. We see ourselves as an always-on learning community, always forward thinking and acting to develop our business and innovate the industry. Only when we work together as a team we can face challenges and find innovative solutions. This is your chance to join the C&A Technology team as a SAP Source-to-Pay & Operations Practice Lead!
+                  - paragraph [ref=e153]: We are seeking a SAP Source-to-Pay & Operations Practice Lead to join our SAP CoE, who understands retail processes and will work in a challenging, purposeful and dynamic SAP environment. You will lead teams that combine functional knowledge and experience (e.g., Order-to-Cash, Pricing, Inventory management, Logistics, Warehouse Management, Supply Planning, Procurement etc.) with expertise in SAP solutions (e.g., SAP S/4HANA, SD, MM, EWM, IBP, Omnichannel OSTA/OMSA, Ariba etc.) to deliver and continuously improve end-to-end fulfillment, with a focus on SAP innovations and best practices.
+                  - paragraph [ref=e154]: This role will combine solid SAP expertise across Source-to-Pay and Operations with proven people leadership to drive best-in-class capabilities (e.g., sales orders, pricing procedures, billing, material and inventory management, warehouse execution, omnichannel order fulfillment, integrated supply planning, integration with Finance, e-commerce and logistics systems, etc). You will own the solution roadmap and be responsible for the full lifecycle, from requirements and process design to delivery, production support and continuous improvement, while guiding and developing a high-performing, cross-functional team of consultants and analysts. A customer-centric mindset, strong collaboration with business stakeholders and the Tech and SAP CoE teams, and a passion for continuous learning and knowledge sharing are critical to success in this role.
+              - generic [ref=e155]:
+                - heading "Your responsibilities" [level=2] [ref=e157]
+                - list [ref=e159]:
+                  - listitem [ref=e160]: Own the solution roadmap for Source-to-Pay and integrated supply planning, in close collaboration with E-Commerce, Customer Service, Warehouse Operations, Supply Chain Planning, Finance and Tech teams.
+                  - listitem [ref=e161]: Lead requirements gathering, process design and fit-gap analysis, managing external suppliers and SAP partners where needed.
+                  - listitem [ref=e162]: Manage delivery of initiatives in your area, including scope, timelines, budget, risks and stakeholder communication, and step in with hands-on configuration, testing and troubleshooting when required.
+                  - listitem [ref=e163]: Oversee production support, incident and change management and continuous improvement, aiming to reduce incident volume and improve order cycle times, warehouse throughput and forecast accuracy.
+                  - listitem [ref=e164]: Lead, develop and mentor a team of consultants and analysts across SD, pricing, MM, EWM, SAP IBP and Omnichannel, setting priorities and fostering a culture of knowledge sharing.
+                  - listitem [ref=e165]: Establish and enforce CoE standards, governance, documentation and best practices, partnering with other CoE and Tech teams to drive standardization, controls and efficiency.
+              - generic [ref=e166]:
+                - heading "What you bring" [level=2] [ref=e168]
+                - list [ref=e170]:
+                  - listitem [ref=e171]: 7+ years of SAP experience, with at least 5 years focused on Sales & Distribution, pricing, warehouse and logistics execution and/or supply planning.
+                  - listitem [ref=e172]: Hands-on experience with SAP SD (sales orders, pricing procedures, billing, output determination, credit management) and SAP pricing configuration (condition technique, access sequences), plus working knowledge of SAP MM.
+                  - listitem [ref=e173]: Experience with demand and/or supply planning and its integration with SAP ERP, and with SAP Omnichannel solutions (OSTA and OMSA).
+                  - listitem [ref=e174]: Proven experience leading or supporting SAP implementations, rollouts or enhancements end to end, with a strong understanding of order-to-cash and its integration with FI/AR, FI/CO, e-commerce platforms and warehouse or transportation systems.
+                  - listitem [ref=e175]: Demonstrated ability to lead and develop a team, with excellent communication skills and the ability to translate between business and technical stakeholders.
+                  - listitem [ref=e176]: Bachelor’s degree in Information Systems, Supply Chain, Business, Engineering or a related field (or equivalent experience)
+                  - listitem [ref=e177]: "Nice to have: SAP EWM, SAP certification (SD, MM, IBP), S/4HANA migration or greenfield, SAP TM or Ariba, CoE and multinational experience."
+              - generic [ref=e178]:
+                - heading "What we offer" [level=2] [ref=e180]
+                - generic [ref=e181]:
+                  - paragraph [ref=e182]: "This is an opportunity for you to join us on a truly exciting transformation journey, where you’ll be able to leave footprints that last and contribute significantly to our vision. As well as knowing that you played a key part in the evolution of one of Europe’s most recognizable retail brands, you will also enjoy:"
+                  - list [ref=e183]:
+                    - listitem [ref=e184]: Countless learning and development opportunities via our C&A academy
+                    - listitem [ref=e185]: A flexible hybrid work environment
+                    - listitem [ref=e186]: An employee discount of 20% in C&A stores
+                    - listitem [ref=e187]: An exciting job in an international and inspirational working environment
+                    - listitem [ref=e188]: A positive working atmosphere and a talented team with an open feedback culture
+            - paragraph [ref=e189]: C&A fosters equal opportunity for people of all backgrounds and identities. We are led by a gender-balanced board that is committed to building a diverse and inclusive organization where everyone can become their best self. We do not discriminate based on age, disability, gender identity, sexual orientation, ethnicity, race, religion or belief, parental and family status, or any other protected characteristic. We welcome applications from women, men and non-binary candidates of all ethnicities and socio-economic backgrounds. We encourage people belonging to underrepresented groups to apply. Even if you don't check every box, but see yourself contributing, please apply and help us build an inclusive community.
+      - generic [ref=e192]:
+        - generic [ref=e194]:
+          - button [ref=e195] [cursor=pointer]:
+            - heading "Fügen Sie Gehaltsangaben hinzu" [level=3] [ref=e196]
+          - generic [ref=e202]:
+            - link [ref=e204] [cursor=pointer]:
+              - /url: /cmp/C&A/salaries
+              - text: Gehaltslink für C&A
+            - link [ref=e206] [cursor=pointer]:
+              - /url: /cmp/C&A/salaries?location=DE%2FNW%2FD%C3%BCsseldorf
+              - text: Salaries for C&A, Düsseldorf, NW
+            - link [ref=e208] [cursor=pointer]:
+              - /url: /cmp/C&A/salaries/Sap+Lead
+              - text: Salaries for Sap Lead at C&A
+            - link [ref=e210] [cursor=pointer]:
+              - /url: /cmp/C&A/salaries/Sap+Lead/D%C3%BCsseldorf%2C+NW
+              - text: Salaries for Sap Lead at C&A, Düsseldorf, NW
+            - link [ref=e212] [cursor=pointer]:
+              - /url: /career/sap-lead/salaries
+              - text: Gehaltslink für Sap Lead
+            - link [ref=e214] [cursor=pointer]:
+              - /url: /career/sap-lead/salaries/Düsseldorf--NW
+              - text: Salaries for Sap Lead, Düsseldorf, NW
+        - generic [ref=e216]:
+          - button [ref=e217] [cursor=pointer]:
+            - heading "Ähnliche Jobkategorien" [level=3] [ref=e218]
+          - generic [ref=e224]:
+            - link [ref=e226] [cursor=pointer]:
+              - /url: /karrierechancen/hohes-gehalt-marketing-düsseldorf,-nw
+              - text: Gut Bezahlte Jobs Im Marketing In Düsseldorf, NW jobs
+            - link [ref=e228] [cursor=pointer]:
+              - /url: /karrierechancen/hohes-gehalt-transport-düsseldorf,-nw
+              - text: Gut Bezahlte Jobs Im Transport In Düsseldorf, NW jobs
+        - generic [ref=e230]:
+          - button [ref=e231] [cursor=pointer]:
+            - heading "Karriere-Guide-Artikel" [level=3] [ref=e232]
+          - generic [ref=e238]:
+            - link [ref=e240] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/projektassistenz-aufgaben?from=viewjob
+              - text: "Aufgaben als Projektassistenz: Was erwartet Sie?"
+            - link [ref=e242] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/bwl-berufe-mit-zukunft?from=viewjob
+              - text: "BWL-Berufe mit Zukunft: Aussichten und Jobs"
+            - link [ref=e244] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/ohne-bewerbung-zu-neuen-karrierechancen?from=viewjob
+              - text: "Gefunden werden, statt zu suchen: Ohne Bewerbung zu neuen Karrierechancen"
+            - link [ref=e246] [cursor=pointer]:
+              - /url: /career-advice/gehalt/head-of-communications-gehalt?from=viewjob
+              - text: "Gehalt als Head of Communications (m/w/d): Einflussfaktoren"
+            - link [ref=e248] [cursor=pointer]:
+              - /url: /career-advice/gehalt/head-finance-gehalt?from=viewjob
+              - text: "Gehalt als Head of Finance (m/w/d): Einflussfaktoren und Perspektiven"
+            - link [ref=e250] [cursor=pointer]:
+              - /url: /career-advice/vorstellungsgespraech/vorstellungsgespraech-controller?from=viewjob
+              - text: "Vorstellungsgespräch als Controller (m/w/d): Fragen und Antworten"
+            - link [ref=e252] [cursor=pointer]:
+              - /url: /career-advice/vorstellungsgespraech/vorstellungsgespraech-einkaeufer?from=viewjob
+              - text: "Vorstellungsgespräch als Einkäufer (m/w/d): Fragen und Antworten"
+            - link [ref=e254] [cursor=pointer]:
+              - /url: /career-advice/vorstellungsgespraech/vorstellungsgespraech-einkauf?from=viewjob
+              - text: "Vorstellungsgespräch im Einkauf: Vorbereitung und Tipps"
+            - link [ref=e256] [cursor=pointer]:
+              - /url: /career-advice/jobsuche/was-ist-indeed-career-scout?from=viewjob
+              - text: Was ist Indeed Career Scout?
+            - link [ref=e258] [cursor=pointer]:
+              - /url: /career-advice/bewerbung/lebenslauf-fuer-bewerbermanagementsysteme?from=viewjob
+              - text: Wie Sie Ihren Lebenslauf für Bewerbermanagementsysteme (ATS) optimieren
+      - button "Diesen Job melden" [ref=e263] [cursor=pointer]
+  - contentinfo [ref=e271]:
+    - generic [ref=e272]:
+      - list [ref=e273]:
+        - listitem [ref=e274]:
+          - link "Hiring Lab" [ref=e276] [cursor=pointer]:
+            - /url: https://www.hiringlab.org/de/
+        - listitem [ref=e277]:
+          - link "Karriere-Guide" [ref=e279] [cursor=pointer]:
+            - /url: https://de.indeed.com/karriere-guide
+        - listitem [ref=e280]:
+          - link "Jobs finden" [ref=e282] [cursor=pointer]:
+            - /url: https://de.indeed.com/browsejobs
+        - listitem [ref=e283]:
+          - link "Unternehmen suchen" [ref=e285] [cursor=pointer]:
+            - /url: https://de.indeed.com/companies/browse-companies
+        - listitem [ref=e286]:
+          - link "Gehalt" [ref=e288] [cursor=pointer]:
+            - /url: https://de.indeed.com/career/salaries
+        - listitem [ref=e289]:
+          - link "Indeed Events" [ref=e291] [cursor=pointer]:
+            - /url: https://www.indeedevents.com/de-de/
+        - listitem [ref=e292]:
+          - link "Karriere bei Indeed" [ref=e294] [cursor=pointer]:
+            - /url: https://de.indeed.com/cmp/Indeed/about
+        - listitem [ref=e295]:
+          - link "Länder" [ref=e297] [cursor=pointer]:
+            - /url: https://de.indeed.com/countries
+        - listitem [ref=e298]:
+          - link "Über uns" [ref=e300] [cursor=pointer]:
+            - /url: https://de.indeed.com/about
+        - listitem [ref=e301]:
+          - link "Hilfe" [ref=e303] [cursor=pointer]:
+            - /url: https://de.indeed.com/help/job-seekers?hl=de&co=de
+      - list [ref=e304]:
+        - listitem [ref=e305]: © 2026 Indeed
+        - listitem [ref=e306]:
+          - link "Impressum" [ref=e308] [cursor=pointer]:
+            - /url: https://de.indeed.com/about/our-company
+        - listitem [ref=e309]:
+          - link "Barrierefreiheit bei Indeed" [ref=e311] [cursor=pointer]:
+            - /url: https://de.indeed.com/esg/accessibility?hl=de
+        - listitem [ref=e312]:
+          - link "Datenschutzzentrum und Ad Choices" [ref=e314] [cursor=pointer]:
+            - /url: https://hrtechprivacy.com/de/brands/about-indeed#privacypolicy
+        - listitem [ref=e315]:
+          - link "Meldung gemäß dem Gesetz über digitale Dienste" [ref=e317] [cursor=pointer]:
+            - /url: https://dsa-reporting-and-appeals.indeed.com/
+        - listitem [ref=e318]:
+          - link "Seite zur Online-Sicherheit" [ref=e320] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal/online-safety-page
+        - listitem [ref=e321]:
+          - link "Cookies" [ref=e323] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal/cookies?hl=de&showOneTrustModal=true
+        - listitem [ref=e324]:
+          - link "Nutzungsbedingungen" [ref=e326] [cursor=pointer]:
+            - /url: https://de.indeed.com/legal?hl=de
+      - list:
+        - listitem
