@@ -61,7 +61,7 @@ TRUTH RULES (never break — selling is not inventing):
 
 MASTER CV (YAML):
 {master}
-
+{metrics}
 JOB:
 Title: {title}
 Company: {company}
@@ -92,6 +92,18 @@ Return ONLY a JSON object:
  "email_subject": "subject for an email application",
  "email_body": "70-110 words in the posting language: who she is (1 sentence), why this company (specific), what she offers, the insight if any, says CV and cover letter are attached. Short, no essay"
 }}"""
+
+
+def metrics_block():
+    """Real numbers supplied by Kranti (profile/metrics.yaml): the strongest thing a hiring manager looks for."""
+    f = ROOT / "profile" / "metrics.yaml"
+    if not f.exists():
+        return ""
+    data = {k: v for k, v in (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).items() if v}
+    if not data:
+        return ""
+    return ("\nVERIFIED METRICS supplied by Kranti (true facts: weave the relevant ones into bullets and summary, "
+            "exactly as given, never round up or extend):\n" + yaml.safe_dump(data, allow_unicode=True, sort_keys=False))
 
 
 def _call(prompt):
@@ -131,7 +143,7 @@ Return the SAME JSON structure with every key kept, plus "review_score" (your sc
 
 MASTER CV (YAML):
 {master}
-
+{metrics}
 JOB: {title} at {company} ({location})
 POSTING:
 {description}
@@ -145,7 +157,7 @@ def critique(t, job, master):
     try:
         better = _call(CRITIC.format(
             lang="German" if job.get("lang") == "de" else "English",
-            master=yaml.safe_dump(master, allow_unicode=True, sort_keys=False), title=job["title"],
+            master=yaml.safe_dump(master, allow_unicode=True, sort_keys=False), metrics=metrics_block(), title=job["title"],
             company=job["company"], location=job.get("location", ""), description=(job.get("description") or "")[:3000],
             draft=json.dumps(t, ensure_ascii=False)))
         if better and all(k in better for k in ("headline", "summary", "cover_en")):
@@ -343,7 +355,7 @@ def _make_one(job, master, today, force, made):
         return 0
     german = job.get("lang") == "de"
     t = _call(PROMPT.format(
-        master=yaml.safe_dump(master, allow_unicode=True, sort_keys=False), title=job["title"],
+        master=yaml.safe_dump(master, allow_unicode=True, sort_keys=False), metrics=metrics_block(), title=job["title"],
         company=job["company"], location=job["location"], lang="German" if german else "English",
         description=(job.get("description") or "")[:3000],
         de_rule=('the same structure as cover_en, written in professional German (Sie-Form), subject "Bewerbung als <Titel>", '
