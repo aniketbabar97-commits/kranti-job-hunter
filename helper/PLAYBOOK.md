@@ -837,6 +837,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 - Job page 'Jetzt bewerben' (jobs.buschvacuum.com) -> career2 login; 'Konto anlegen' shows a visible reCAPTCHA ('Ich bin kein Roboter') -> park with the register URL.
 
 ## Maify GmbH
+- Job on arbeitsagentur.de hides the employer contact; the employer's own site maify.io/karriere/<slug> has the posting and /kontakt form (Contact-04-* fields, no upload); success 'Thank you! Your submission has been received!'.
 - Careers page maify.io/karriere; the posting has no form, only career@maify.io -> email route.
 
 ## Indeed viewjob
