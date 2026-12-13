@@ -1,13 +1,13 @@
-# Job record — every job sent (3852)
+# Job record — every job sent (3853)
 
 _Updated 2026-12-13. Grouped like the email: language → fit score; newest first inside each group. Use Ctrl+F / ⌘F to search, or open [the raw CSV](data/jobs_log.csv) in Excel. Mark applications in [APPLIED.md](APPLIED.md)._
 
-- [🇬🇧 English-speaking jobs (2041)](#english)
+- [🇬🇧 English-speaking jobs (2042)](#english)
 - [🇩🇪 German-speaking jobs (1811)](#german)
 
 <a id="english"></a>
 
-## 🇬🇧 English-speaking jobs (2041)
+## 🇬🇧 English-speaking jobs (2042)
 
 ### 🎯 Strong match (70)
 
@@ -368,7 +368,7 @@ _Updated 2026-12-13. Grouped like the email: language → fit score; newest firs
 
 | Score | Age | Job | Company | Location | Remote | Source | Found | Status | Why |
 |---:|---|---|---|---|---|---|---|---|---|
-| 50 | 🆕 ≤1 day | [SAP Senior CPI Developer - Pertemps ERP (Prague)](https://www.google.com/goto?url=CAEShAEBxCJF129b57YCq49WnxW5hZRXrJhvF_3HR9PpJQnx4yB80NSfi0-PTx2tnfhqx7Q03HFV0nE72pK21m0GOAA6nZDY4hO8-RhdqAzR5Rs2AGmbr0smruSeI4eAjyZS7ME5Cai6RFFNpvcLdcY0XLvgdl2FqrgqinPzgjEOMQUotOHglsw&gsessionid=lpTXGtqbKp5vZHcU0CIhShqnlzLUwiVIvaRaxI9D2kUSaK2R582ZYA) | see posting |  |  | Career site (company site) | 2026-12-13 |  | Focuses primarily on SAP CPI integration rather than core SAP Commerce Cloud development, and is located in Prague. |
+| 50 | 🆕 ≤1 day | [SAP Senior CPI Developer - Pertemps ERP (Prague)](https://www.google.com/goto?url=CAEShAEBxCJF129b57YCq49WnxW5hZRXrJhvF_3HR9PpJQnx4yB80NSfi0-PTx2tnfhqx7Q03HFV0nE72pK21m0GOAA6nZDY4hO8-RhdqAzR5Rs2AGmbr0smruSeI4eAjyZS7ME5Cai6RFFNpvcLdcY0XLvgdl2FqrgqinPzgjEOMQUotOHglsw&gsessionid=lpTXGtqbKp5vZHcU0CIhShqnlzLUwiVIvaRaxI9D2kUSaK2R582ZYA) | see posting |  | 🏠 | Career site (company site) | 2026-12-13 |  | Focuses primarily on SAP CPI integration rather than core SAP Commerce Cloud development, and is located in Prague. |
 | 45 | 🆕 ≤1 day | [[Post] SAP Professionals Excited to share that we're looking for talented ... SAP Hybris Overview…](https://www.linkedin.com/posts/dimpalg_were-hiring-sap-professionals-excited-activity-7536372332747964416-4Dbb) | Dimpal G. |  |  | LinkedIn post | 2026-12-12 |  | Generic years-old LinkedIn post without a clearly defined concrete open vacancy. |
 | 45 | 🆕 ≤1 day | [[Post] WE'RE HIRING / SFCC BACKEND DEVELOPER / Contract Codinglimits is looking for experienced S…](https://www.linkedin.com/posts/karishma-syed-805343285_hiring-sfccdeveloper-salesforcecommercecloud-activity-7536348968121823232-VZue) | Karishma syed |  |  | LinkedIn post | 2026-12-12 |  | Contract post for Salesforce Commerce Cloud backend developer lacking concrete location or permanent details. |
 | 45 | 🆕 ≤1 day | [[Post] looking for experienced Commerce Cloud Developers for an exciting eCommerce development op…](https://www.linkedin.com/posts/vitim-cloud-technologies_hiring-commercecloud-salesforcecommercecloud-activity-7535976796622716928-dTFd) | LinkedIn recruiter post |  |  | LinkedIn post | 2026-12-12 |  | Social media post for Salesforce Commerce Cloud without location or clear permanent employment details. |
@@ -1465,7 +1465,7 @@ _Updated 2026-12-13. Grouped like the email: language → fit score; newest firs
 | 35 | ⏳ open 122 days | [SENIOR SAP COMMERCE CLOUD (HYBRIS) DEVELOPER - L3 CONSULTANT](https://jobs.smartrecruiters.com/BoschGroup/744000143404389) | Bosch | San Francisco, cr |  | Bosch careers | 2026-10-17 |  | Senior SAP Commerce Cloud developer role, but located in Costa Rica / San Francisco rather than Germany or remote. [capped: on-site outside Germany] |
 | 30 | ⏳ open 1524 days | [Stage E-commerce](https://jobs.smartrecruiters.com/coolblue/743999856780571) | Coolblue | Rotterdam, nl |  | Coolblue careers | 2026-10-25 |  | General e‑commerce internship, lacks technical depth matching candidate. |
 
-### 🗂 Low match (titles only) (600)
+### 🗂 Low match (titles only) (601)
 
 | Score | Age | Job | Company | Location | Remote | Source | Found | Status | Why |
 |---:|---|---|---|---|---|---|---|---|---|
@@ -1474,6 +1474,7 @@ _Updated 2026-12-13. Grouped like the email: language → fit score; newest firs
 | 25 | 2–3 days | [Head of Ecommerce](https://www.linkedin.com/jobs/view/4501392007) | Honeybalm | Eindhoven, North Brabant, Netherlands |  | Linkedin | 2026-12-11 |  | Non-technical commercial e-commerce leadership role rather than backend development. |
 | 25 | 2–3 days | [[Post] We Are Hiring / Salesforce Commerce Cloud (SFCC) B2C Developer Experience: 5+ Years ⏳ Noti…](https://www.linkedin.com/posts/macronix-services-private-limited_hiring-sfcc-salesforcecommercecloud-activity-7535585712792924160-e_hM) | MACRONIX |  |  | LinkedIn post | 2026-12-11 |  | This is a LinkedIn post for a Bangalore-based SFCC developer requiring an immediate notice period. [capped: outside Europe] |
 | 20 | 2–3 days | [Coördinator eCommerce](https://www.linkedin.com/jobs/view/4501344937) | Dixon & Company | Antwerp, Flemish Region, Belgium |  | Linkedin | 2026-12-12 |  | Non-technical eCommerce coordinator role located outside Germany in Belgium. |
+| 20 | 2–3 days | [Responsable e-commerce](https://www.linkedin.com/jobs/view/4500127293) | JOB-STAGING | Vannes, Brittany, France |  | Linkedin | 2026-12-13 |  | Non-technical e-commerce management role located on-site in France, unrelated to SAP Commerce development. |
 | 10 | 2–3 days | [Arkatare Administrative — Viva Fresh Store](https://www.talenta.jobs/jobs/arkatare-administrative-J508ZCXt) | see posting |  |  | Career site (company site) | 2026-12-11 |  | The position is located on-site in Albania with no option for remote employment in Germany. |
 | 10 | 2–3 days | [[Post] SAP Commerce Cloud Hiring Trends and 2027 Readiness](https://www.linkedin.com/posts/gaurangkotecha_i-spent-an-hour-this-morning-reading-sap-activity-7536093616918695936-gLld) | LinkedIn recruiter post |  |  | LinkedIn post | 2026-12-11 |  | This is an informational industry post discussing hiring trends rather than a concrete job vacancy. |
 | 10 | 2–3 days | [Alternance Webmaster e-commerce -](https://www.linkedin.com/jobs/view/4501502165) | OpenClassrooms | Ploeren, Brittany, France |  | Linkedin | 2026-12-12 |  | Apprenticeship webmaster position in France, not relevant to an experienced SAP backend engineer. |
@@ -2078,7 +2079,7 @@ _Updated 2026-12-13. Grouped like the email: language → fit score; newest firs
 
 | Score | Age | Job | Company | Location | Remote | Source | Found | Status | Why |
 |---:|---|---|---|---|---|---|---|---|---|
-| 85 | 🆕 ≤1 day | [Senior SAP Commerce Cloud/Hybris Developer (all genders)](https://www.google.com/goto?url=CAESfwHEIkXXxzM2txmAki9iYwOEatUcYwlmsWuQK6f-Z4gjKdoRGWVikXxLsjs-DgCyLMEQ2dzbUbroo4nBiJre5FV1ZyXIdMEzg9Idjf_SGp556rQVSx2pIGCrqNWUoWQQdYmadQXEpt_5TnRQ8qpUNIoLFx1gyLUJRcQFM-lQ5pQ&gsessionid=gPdFBCy15TlTI_3XTQ9uB1jLdI1IUfyO9pm1VWphk0F1vVriRU60LA) | see posting |  |  | Career site (company site) | 2026-12-13 |  | Strong match for a Senior SAP Commerce Cloud developer offering 100% remote work in Germany, with German-language requirements. |
+| 85 | 🆕 ≤1 day | [Senior SAP Commerce Cloud/Hybris Developer (all genders)](https://www.google.com/goto?url=CAESfwHEIkXXxzM2txmAki9iYwOEatUcYwlmsWuQK6f-Z4gjKdoRGWVikXxLsjs-DgCyLMEQ2dzbUbroo4nBiJre5FV1ZyXIdMEzg9Idjf_SGp556rQVSx2pIGCrqNWUoWQQdYmadQXEpt_5TnRQ8qpUNIoLFx1gyLUJRcQFM-lQ5pQ&gsessionid=gPdFBCy15TlTI_3XTQ9uB1jLdI1IUfyO9pm1VWphk0F1vVriRU60LA) | see posting |  | 🏠 | Career site (company site) | 2026-12-13 |  | Strong match for a Senior SAP Commerce Cloud developer offering 100% remote work in Germany, with German-language requirements. |
 | 85 | 4–7 days | [Jobs Spring Ostwestfalen-Lippe - job.nw.de](https://job.nw.de/jobs/spring-in-ostwestfalen-lippe) | see posting |  |  | Career site (company site) | 2026-12-07 |  | SAP Commerce Cloud developer position in Germany, German language required. |
 | 85 | 7+ days | [302 Jobs für E-Commerce in Baden-Württemberg (Bundesland)](https://www.arbeitsagentur.de/jobsuche/suche?suchbereich=jobs&was=E-Commerce&wo=Baden-W%C3%BCrttemberg%20(Bundesland)) | see posting |  |  | Career site (company site) | 2026-12-05 |  | Senior SAP Commerce Cloud/Hybris developer role in Baden‑Württemberg, but German language is required. |
 | 95 | 7+ days | [3097+ Ai First Tech Lead Mwd Plattform Engineering Karlsruhe ...](https://karlsruhe.de.expertini.com/jobs/in/ai-first-tech-lead-mwd-plattform-engineering-karlsruhe-jacob-elektronik-gmbh/) | see posting |  |  | Career site (company site) | 2026-12-03 |  | Hybris developer role in Karlsruhe directly matches the candidate’s location and skill set. |
