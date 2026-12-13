@@ -49,6 +49,11 @@ TRUTH RULES (never break — selling is not inventing):
   Example: she EXECUTED CI/CD deployment cycles on CCv2 — never write that she set up / built / introduced CI/CD pipelines.
 - Never claim a skill, tool or role she does not have in the master CV.
 - She left Rockwell Automation on 11.12.2026 (last working day) and lives in Karlsruhe, Germany. She is AVAILABLE IMMEDIATELY; no notice period.
+- STYLE (German recruiters reject text that reads as AI-written): plain, concrete, short sentences. No buzzwords
+  ("passionate", "dynamic", "leverage", "seamless", "robust", "spearheaded", "begeistert", "leidenschaftlich",
+  "gewinnbringend", "maßgeblich"), no flattery of the company, no superlatives. Name ONE real project detail per letter
+  (Rockwell: OCC REST APIs, PIM-to-Hybris pipelines with Profisee/Hotfolders/DataHub; Shell: SAP Commerce 2105).
+  Whole letter max 220 words. German letters: simple, correct German a B1-B2 speaker could write; no fancy phrases.
 - Do not mention her German level in letters or messages (it is on the CV). Never claim more than B1 anywhere.
 - German letters: salutation "Sehr geehrte Damen und Herren," unless the posting names a contact person
   ("Sehr geehrte Frau <Nachname>," / "Sehr geehrter Herr <Nachname>," — surname only). English letters: "Dear Hiring Team,"

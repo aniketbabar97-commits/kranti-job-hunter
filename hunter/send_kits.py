@@ -52,7 +52,10 @@ def run(limit=60):
     master = yaml.safe_load((ROOT / "profile" / "master.yaml").read_text(encoding="utf-8"))
     data = applied.load()
     jobs = []
+    from hunter import fit
     for k in sorted(kits(), key=lambda k: -int(k["job"].get("score") or 0)):
+        if not fit.ok(k["job"].get("title", "")):
+            continue  # strict: only real-fit roles
         j = dict(k["job"])
         if not outreach.pick_email(j) or not applied.website_done(j, data):
             continue
