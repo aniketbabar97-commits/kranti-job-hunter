@@ -2122,3 +2122,11 @@ No jobs applied: `python -m helper.claude_jobs next 1` returned an empty list (`
 I read `helper/CLAUDE_CODE_APPLY.md` and `helper/PLAYBOOK.md` and loaded Kranti's facts. The playbook is 908 lines, and I only read the first 483, which was enough since there was no job to work on. I did not open a browser or submit anything, and I did not log any `done`, `answer`, or `learn` entries.
 
 The queue is empty, so a new batch of jobs needs to be queued before this can run again.
+[Sun 12/13/2026  6:43:14.76] batch 4 exit 0 
+I applied to 0 jobs. `python -m helper.claude_jobs next 1` returned an empty list (`[]`) on the first call, which is the stop condition you set.
+
+I read `helper/CLAUDE_CODE_APPLY.md` and `helper/PLAYBOOK.md` in full and loaded the applicant facts. The Playwright tools are loaded, but no browser work was needed. I didn't open any postings, submit anything, or change any files.
+
+The likely reason is that the queue has no pending jobs. The two modified application files in `git status` (`applications/2026-12-10-â€¦` and `applications/2026-12-12-â€¦`) were already in the working tree before this run. I didn't check whether they're related.
+
+To get jobs queued, the usual step is to run the job-collection or nightly step that populates the queue, then re-run this. I can do that if you tell me which command you use.
