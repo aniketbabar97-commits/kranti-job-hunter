@@ -35,13 +35,13 @@ def body(entry, kit, lang):
         lines = ["Guten Tag,", "",
                  f"ich wollte kurz nachfragen, ob meine Bewerbung vom {'.'.join(reversed(entry['sent'].split('-')))} ({entry['subject']}) bei Ihnen "
                  "angekommen ist.", "", OFFER["de"], "",
-                 "Ich stehe ab dem 16.12.2026 zur Verfügung und freue mich über ein kurzes Gespräch – "
+                 "Ich bin ab sofort verfügbar und freue mich über ein kurzes Gespräch – "
                  "gern auch telefonisch, 15 Minuten genügen.", ""]
     else:
         lines = ["Hello,", "",
                  f"I wanted to briefly follow up on my application from {entry['sent']} ({entry['subject']}).", "",
                  OFFER["en"] + (" " + insight if insight else ""), "",
-                 "I am available from 16 December 2026 and would welcome a short 15-minute call.", ""]
+                 "I am available immediately and would welcome a short 15-minute call.", ""]
     return "\n".join(lines + [outreach.SIGNATURE[lang].format(**c)]) + "\n"
 
 

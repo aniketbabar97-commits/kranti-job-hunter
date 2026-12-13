@@ -186,8 +186,8 @@ def compose_body(job, letter, lang):
                  "Ich bringe über fünf Jahre Erfahrung mit SAP Commerce Cloud (Hybris), Java und Spring bei Rockwell "
                  "Automation und Shell mit und bin SAP Certified Commerce Cloud Developer. Meinen Lebenslauf und mein "
                  "Anschreiben finden Sie im Anhang.", "",
-                 "Ich lebe in Karlsruhe und habe eine gültige Arbeitserlaubnis für Deutschland. Aktuell befinde ich mich "
-                 "in der Kündigungsfrist, mein letzter Arbeitstag ist der 15.12.2026. Über eine Einladung zu einem "
+                 "Ich lebe in Karlsruhe und habe eine gültige Arbeitserlaubnis für Deutschland. Ich bin ab sofort "
+                 "verfügbar. Über eine Einladung zu einem "
                  "persönlichen Gespräch freue ich mich sehr.", ""]
     else:
         lines = [letter["salutation"], "",
@@ -195,8 +195,8 @@ def compose_body(job, letter, lang):
                  "I bring 5+ years of hands-on experience with SAP Commerce Cloud (Hybris), Java and Spring at Rockwell "
                  "Automation and Shell, and I am an SAP Certified Commerce Cloud Developer. My CV and cover letter are "
                  "attached.", "",
-                 "I live in Karlsruhe and hold a valid German residence and work permit. I am serving my notice period; "
-                 "my last working day is 15 December 2026. I would welcome the opportunity to discuss the role with you.", ""]
+                 "I live in Karlsruhe and hold a valid German residence and work permit. I am "
+                 "available to start immediately. I would welcome the opportunity to discuss the role with you.", ""]
     return "\n".join(lines + [SIGNATURE[lang].format(**c)]) + "\n"
 
 

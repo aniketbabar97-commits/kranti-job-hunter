@@ -21,7 +21,7 @@ Read `helper/PLAYBOOK.md` once. It holds what worked on each application system 
    then log in with it.
 4. Fill the whole form in the posting's language:
    - every field from facts; salutation Frau; German **B1** (never higher); driving licence no; disability no;
-     travel up to 50 %; earliest start 16.12.2026; location preference **Karlsruhe**, else nearest, else remote.
+     travel up to 50 %; available immediately (left Rockwell on 11.12.2026, no notice period; date fields = today's date); location preference **Karlsruhe**, else nearest, else remote.
    - motivation / message / "why us" box → `why_us`, then `offer` and `insight` when present (what she brings + one
      specific observation about the company; translate to the form's language). Other free-text questions → 2–4 selling sentences from her CV
      facts. Dropdowns → strongest true option.
@@ -36,7 +36,7 @@ Read `helper/PLAYBOOK.md` once. It holds what worked on each application system 
    - tick every checkbox (privacy, terms, talent pool, keep data, newsletter). Cookie banners: **accept all** (her explicit preference).
    - date of birth → `contact.birthdate` from facts.
    - date fields / date pickers: type in the format the field shows (TT.MM.JJJJ, MM/DD/YYYY, …), then **read the
-     value back** before submit; wrong → clear and retype or use the picker (earlier run sent 04/12/2027 instead of 16.12.2026).
+     value back** before submit; wrong → clear and retype or use the picker (earlier run sent 04/12/2027 instead of the intended date).
    - language level demanded higher than B1 (C1, fluent): never answer "Nein"/"no" — select B1 and write
      "German B1, actively improving; working language English" in any free-text box.
    - never answer "no experience" — say "familiar with it from related work, ramp up fast" (Odoo, Python, …).
@@ -60,7 +60,7 @@ Read `helper/PLAYBOOK.md` once. It holds what worked on each application system 
 ## Initiativbewerbung (job title starts with "Initiativbewerbung")
 No specific posting: open the company's careers site (`link`), look for "Initiativbewerbung", "Initiativ bewerben",
 "Speculative/Unsolicited application", "Open application" or a general talent-pool form, and apply there with the CV
-and cover letter (desired role: SAP Commerce Cloud (Hybris) Developer / Consultant, Karlsruhe or remote, start 16.12.2026).
+and cover letter (desired role: SAP Commerce Cloud (Hybris) Developer / Consultant, Karlsruhe or remote, start immediately).
 If the site only lists postings: apply to an open SAP Commerce / Hybris / SAP CX / e-commerce posting there instead
 (that is even better). No initiative option and no fitting posting → `parked` with any jobs/HR email you find
 (e.g. "no initiative option; email: karriere@company.de") — it then goes out by email. Log it like any other job.

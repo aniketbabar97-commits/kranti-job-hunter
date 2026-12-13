@@ -83,7 +83,7 @@ class Site:
             "email": os.environ.get("CANDIDATE_EMAIL", ""), "phone": os.environ.get("CANDIDATE_PHONE", ""),
             "linkedin": f["linkedin"], "city": f["location"]["city"], "postal": f["location"]["postal_code"],
             "country": "Deutschland" if lang == "de" else f["location"]["country"],
-            "salary": str(f["salary"]["default_eur"]), "start": answers.de_date(f["notice"]["earliest_start"]),
+            "salary": str(f["salary"]["default_eur"]), "start": answers.start_date(),
             "letter_text": text or "", "cv": cv, "letter": letter,
         }
 

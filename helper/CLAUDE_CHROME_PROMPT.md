@@ -14,7 +14,7 @@ Apply for Kranti Chavan to JOBS 2-21 of https://github.com/aniketbabar97-commits
 Work alone: NEVER wait for me. Anything needing me → park it (tab open), go on. Max 4 min per job. No explanations, no screenshots unless stuck.
 
 CANDIDATE: Frau Kranti Chavan · <EMAIL> · <PHONE> · Karlsruhe, Germany · LinkedIn https://www.linkedin.com/in/kranti-chavan-84a155191
-Work permit: valid German residence + work permit, no sponsorship · Notice: last day 15.12.2026, start 16.12.2026
+Work permit: valid German residence + work permit, no sponsorship · Notice: none, left Rockwell 11.12.2026, available immediately
 Languages: English C2, German B1 (never higher), Hindi + Marathi native · Education: B.E. Computer Engineering/IT, Savitribai Phule Pune University, 2020
 Experience: 5+ years SAP Commerce Cloud/Hybris, Java, Spring, OCC/REST, PIM/ERP integrations, techno-functional/BA, AI tools
 Driving licence: no · Travel: yes, up to 50 % · Hybrid/remote/relocation in Germany: yes · Salary + "Why us": from the job block
