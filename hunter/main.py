@@ -70,7 +70,7 @@ def collect(cfg):
             run("StepStone", sources.stepstone, q, "Deutschland", days)
         if extra.get("xing"):
             run("XING", sources.xing, q, max(days, 7))
-    for name, fn in (("Arbeitnow", sources.arbeitnow), ("Remotive", sources.remotive), ("Jobicy", sources.jobicy)):
+    for name, fn in (("Arbeitnow", sources.arbeitnow), ("Remotive", sources.remotive), ("Jobicy", sources.jobicy), ("GermanTechJobs", sources.germantechjobs)):
         run(name, fn)  # English-speaking / remote boards
     entries = list(cfg.get("companies", []))
     if extra.get("companies_bw"):
