@@ -1385,3 +1385,19 @@ def jobicy():
                 out.append(_job("Jobicy", d.get("jobTitle"), d.get("companyName"), d.get("jobGeo") or "Remote", d.get("url"),
                                 (d.get("pubDate") or "")[:10], True, _strip_html(d.get("jobDescription", ""))))
     return out
+
+
+def germantechjobs():
+    """germantechjobs.de: one public JSON file with ~1,700 tech jobs (tested 13.12.2026); keep SAP Commerce/Java ones."""
+    out = []
+    for d in _get("https://germantechjobs.de/api/JobsLight", timeout=60).json():
+        title = d.get("name") or ""
+        blob = " ".join([title, " ".join(d.get("technologies") or []), " ".join(d.get("filterTags") or [])])
+        if d.get("isPaused") or not (re.search(r"hybris|sap commerce|commerce cloud|spartacus|sap cx", blob, re.I) or
+                                     (re.search(r"\bjava\b", blob, re.I) and re.search(r"develop|entwickl|engineer", title, re.I))):
+            continue
+        city = d.get("actualCity") or d.get("cityCategory") or ""
+        out.append(_job("GermanTechJobs", title, d.get("company"), f"{city} ({d.get('workplace', '')}, {d.get('language', '')})",
+                        "https://germantechjobs.de/job/" + d["jobUrl"], (d.get("activeFrom") or "")[:10],
+                        d.get("workplace") == "remote", " ".join(d.get("technologies") or [])))
+    return out
