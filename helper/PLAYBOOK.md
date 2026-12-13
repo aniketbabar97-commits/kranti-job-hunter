@@ -241,7 +241,10 @@ Never put personal data (email, phone, address, birth date, passwords) in here ‚
 ## Cegeka (jobs.cegeka.de, JobCenter iframe)
 - LinkedIn link has no apply URL: jobs.cegeka.de/vacancy/?search=<kw> lists jobs; accept cookies, form is inline iframe #JobCenter (Anrede, DOB, name, email, phone, note, CV browse, 'Weiteres Dokument' type Sonstiges = cover letter, consent). Datepicker popup clears DOB if you click a day: type TT.MM.JJJJ then Tab. Success 'Vielen Dank f√ºr Ihre Bewerbung!'.
 
-## LinkedIn recruiter posts
+## LinkedIn recruiter post
+- Alexia Bovy-style multi-role posts: Guidewire/insurance BA roles in the text, no application email; skip when the post is not SAP Commerce.
+- Check the location line before sending: India-only remote roles are not a fit for a Karlsruhe applicant; park without an email so nothing is sent.
+- Post text lists the application email; read it via regex on document.body.innerText and park with 'email: <addr>'. Post URL may redirect to a feed share URL; the content is the same.s
 - Maitsys post run 7: skipped re-check per playbook; still US-only, no email.
 - Vantage post run 7: skipped re-check per playbook; still no email.
 - Maitsys post run 6: skipped re-check per playbook; still US-only, no email.

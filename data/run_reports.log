@@ -1209,3 +1209,12 @@ Ran the apply loop for 10 jobs; it stopped at 10 without hitting an empty `next 
 **Repair:** `data/claude_runs.json` was all NUL bytes, which crashed `next`. The HEAD copy parsed fine, so I restored the working file from HEAD. That copy lacks any state changes made after its last commit, but the file was unreadable, so nothing readable was lost. The git index still holds the corrupted version (it's staged as `M`), so run `git add data/claude_runs.json` before committing or it will commit the bad copy. I haven't committed anything.
 
 I did not spawn any agents and did not switch the nightly model; CLAUDE.md still says `--model haiku`.
+The queue ran dry after 4 jobs, so the run stopped early (`next 1` returned an empty list). None were confirmed as applied. All 4 were LinkedIn recruiter posts and were logged as `parked`.
+
+- **Mansi Tripathi (Altezza), SAP Hybris Business Analyst:** The post lists `mansi.tripathi@altezzasys.com` as the application address, so the note includes it and the job goes out by email automatically. The role is 100% remote with 6+ years required, which is a stretch for her 5 years. Check this one before the email goes out.
+- **Nangamuthu M. Naveen (Maricisolutions), SAP Hybris Consultant:** Remote India only. Not a fit, so I parked it without an email address and sent nothing.
+- **Alexia Bovy, Guidewire BA:** Insurance-sector Guidewire BA roles (10+ years, French). Not a fit, no email, nothing sent.
+- **Pankaj Khirwar (Verazinc), SAP IS-U functional analyst:** Sacramento, CA. Not a fit, no email, nothing sent.
+- **AAVIL Inc, SAP Business Analyst:** Also India-remote. Not a fit, nothing sent. This was the fourth job, and the queue was empty after it.
+
+I also added a playbook lesson for each job (`learn`). Several posts in the queue are not a fit for a Karlsruhe applicant, so the queue needs better filtering on location. I didn't work through the rest of `PLAYBOOK.md`, which was truncated after line 484, because the systems I needed were LinkedIn posts, which I read in full.
