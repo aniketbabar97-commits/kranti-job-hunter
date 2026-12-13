@@ -1306,3 +1306,17 @@ I ran the apply loop, but the queue was empty on the first request, so I applied
 - I did not open a browser or submit anything. The Playwright tools are loaded in case a job shows up later.
 
 No jobs were logged, so there is nothing to report as confirmed, pending, parked or closed. I also didn't read `helper/PLAYBOOK.md`, per the instructions.
+Stopped after 6 jobs because `next 1` returned an empty list. None were submitted: all 6 are logged as `parked`, so nothing was confirmed or sent.
+
+- ADVERGY GmbH (XING, Bremen remote SAP Commerce role) — parked — "xing-only". The posting lists a contact, Mandy El-Hebeche at mandy.elhebeche@advergy.de, but the playbook says to park this type as xing-only, so I didn't send anything there.
+- Sapitbusinesssysteme (SmartRecruiters, Machine Learning Engineering Expert) — parked — "location Montreal, Canada". The job is onsite in Montreal, and her facts only cover relocation within Germany, so I didn't apply.
+- pathway solutions gmbh (Indeed, Senior Java Developer, Berlin) — parked — "indeed-only". The only apply route is Indeed's own "Mit Indeed bewerben".
+- Alexia Bovy (LinkedIn post) — parked — "not SAP Commerce; no email". It's a recruiter post for Guidewire insurance roles in Belgium, with no application route.
+- Pankaj Khirwar (LinkedIn post) — parked — "Sacramento CA, US hybrid; email not used". The post includes pankaj.khirwar@verazinc.com, but the role is in the US and I didn't send anything there.
+- Igor Woloszyn (LinkedIn post) — parked — "not a job". It's a recommendation for another candidate, not an opening.
+
+Two decisions for you:
+- Montreal: if she is open to relocating outside Germany, the playbook answers can be used for that role. Her facts don't cover it, so I didn't assume it.
+- ADVERGY: the Mandy El-Hebeche contact address might be worth a manual application email, since the playbook's rule is to park it as xing-only.
+
+I didn't log any `answer` or `learn` entries, since no form was filled. The browser tabs are still open.
