@@ -41,7 +41,11 @@ def build(kit, master):
         f.write_text(documents.render_cover(master, cl, j, lang, t.get("headline") or master["headlines"][0]),
                      encoding="utf-8")
         htmls.append(f)
-    return documents.to_pdf(htmls)
+    pdfs = documents.to_pdf(htmls)
+    from . import pdfcheck
+    for f in pdfs:
+        pdfcheck.check(f, lang=cv_lang)  # ATS parse-back test (warns in the log)
+    return pdfs
 
 
 def run(limit=60):
