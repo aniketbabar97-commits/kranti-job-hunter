@@ -1339,3 +1339,11 @@ The queue is empty, so I stopped after 5 jobs. None were submitted, because each
 - Igor Woloszyn LinkedIn post: closed. It's a recommendation for another candidate, not a job.
 
 The 10-job target wasn't reached because `next 1` returned an empty list. The LinkedIn tabs and the Indeed tab are still open in the browser. No CAPTCHAs came up.
+I didn't submit any applications. The queue ran out after four jobs, so `next 1` returned an empty list and I stopped there, short of the 10 you asked for. All four were parked, each with the reason logged.
+
+- Sapitbusinesssysteme — parked — Montreal, Canada hybrid role. Her facts only show a German work permit, so I didn't apply.
+- pathway solutions gmbh — parked — indeed-only. The page offers only Indeed's own apply flow, which needs an Indeed login the instructions don't cover.
+- Alexia Bovy (LinkedIn post) — parked — not a job posting. It's a recruiter's Guidewire Business Analyst search in Belgium, which needs French and 10+ years of BA experience, and doesn't match the queued SAP/Hybris title.
+- Pankaj Khirwar / Rocco (LinkedIn post) — parked — Sacramento, CA role requiring 5+ years of SAP IS-U CR&B. I left the recruiter's email out of the note so the email route doesn't send an application she can't truthfully make.
+
+The queue is mostly LinkedIn recruiter posts that don't match the queued titles, so the job feed is worth checking before the next run. I left the SmartRecruiters, Indeed and two LinkedIn tabs open, as the instructions say never to close the browser.

@@ -88,7 +88,8 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 - Google '<title> deichmann-karriere.de' finds /jobs/<year>-<id>/; a 404 there means the posting is closed (this CRM Business Analyst was a 2024 ad).
 - Accept cookies, go to /jobs/<id>/application-form/. 4-step wizard (files, personal, more, preview). Required: CV, cover letter, Zeugnisse (= cover letter again). File inputs index order is unreliable: use the dropzone button + file chooser per slot. Invisible reCAPTCHA passes without challenge. Submit shows a spinner ~10s then /success page; do not click twice.
 
-## SmartRecruiters (Bertelsmann/Arvato oneclick-ui)
+## SmartRecruiters
+- Check posting location first: non-German roles (e.g. Montreal) need work authorization for that country; park instead of applying (Bertelsmann/Arvato oneclick-ui)
 - createyourowncareer.com 'Jetzt bewerben' goes to jobs.smartrecruiters.com. Page 1: name/email x2/postcode combobox (type '76185 Karlsruhe', pick option)/phone/CV via file chooser. Page 2 screening: cover letter in 'ZusÃ¤tzliche AnhÃ¤nge', comboboxes via click+role=option; nationality list is only citizenship groups -> 'Keine der genannten'; start date TT.MM.JJJJ; salary '60000 EUR' + 'JÃ¤hrlich'; 'Alles auswÃ¤hlen' ticks consents. Confirmation 'Bewerbung eingereicht!'.
 
 ## VI-ARISE (vi-arise.com)
@@ -847,6 +848,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 - Careers page maify.io/karriere; the posting has no form, only career@maify.io -> email route.
 
 ## Indeed viewjob
+- Indeed 'Mit Indeed bewerben' needs Indeed login; no company form on page -> park as indeed-only
 - Indeed and Lightspeed careers both Cloudflare 403 in automated browser
 - Cloudflare 403 again in the automated browser; if the same role has an employer site, use that instead.
 
@@ -907,3 +909,6 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 
 ## SuccessFactors career5 (C&A, CAProduction)
 - Indeed -> C&A /karrierejobs/tech -> careers/jobs/<slug> 'Jetzt bewerben' -> career5 guest form (creates account; password rule 8-18 chars, mixed case, digit/punct). Country/C&A/source are custom comboboxes: click, Ctrl+A, type, ArrowDown, Enter. Terms button opens privacy dialog: Accept. After Apply it redirects to portalcareer; verify via View Profile > 'Jobs Applied'.
+
+## LinkedIn post
+- Recruiter feed posts are not always the queued job; check post content matches title before applying
