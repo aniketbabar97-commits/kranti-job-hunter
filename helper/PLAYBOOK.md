@@ -39,7 +39,8 @@ Never put personal data (email, phone, address, birth date, passwords) in here �
 - Apply wizard: fill step 1 with ISO date (type=date) via locators; Weiter link is covered by an error overlay - click via JS .dm-apply-page__btn-next. Existing profile for the email -> send magic link, 'code dm-jobs', open link immediately; profile prefill has wrong birth year/address, re-fill them. Old CV and 'Weitere Dokumente' carry over: Datei entfernen, then Dokument hochladen > tab 'Von meinem Gerät' (scope #cv / #coverLetter) > file chooser. Success text only shown after scrolling to bottom: 'Deine Bewerbung ist erfolgreich bei uns eingegangen'.
 - Login mail comes from dm-jobs and contains a LINK that expires in ~5 min → call `code dm-jobs` and open the link at once.
 
-## XING / LinkedIn Easy Apply
+## XING
+- XING ads with a contact email on the posting: park with that email, no login / LinkedIn Easy Apply
 - ADVERGY-type XING ads: company site advergy.de has no matching posting and no email; park xing-only per playbook (no login).
 - Never log in. Park as xing-only / linkedin-only (they go out by email).
 
