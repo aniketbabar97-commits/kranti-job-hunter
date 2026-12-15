@@ -2478,3 +2478,31 @@ I stopped after 3 jobs because `next 1` returned an empty list. None were submit
 - Alexia Bovy LinkedIn post â€” parked â€” a Guidewire Business Analyst role in Belgium, not SAP Commerce, and the post has no application email. Logged.
 
 I also added one `learn` entry per job to the helper. The browser tabs for these three pages are still open; none hold a CAPTCHA.
+[Tue 12/15/2026 10:41:10.01] autorun: 0 jobs waiting 
+[Tue 12/15/2026 11:11:09.56] autorun: 0 jobs waiting 
+[Tue 12/15/2026 11:41:09.61] autorun: 0 jobs waiting 
+[Tue 12/15/2026 12:11:09.60] autorun: 0 jobs waiting 
+[Tue 12/15/2026 12:41:10.06] autorun: 0 jobs waiting 
+[Tue 12/15/2026 13:11:09.58] autorun: 0 jobs waiting 
+[Tue 12/15/2026 13:41:09.60] autorun: 3 jobs waiting 
+[Tue 12/15/2026 13:41:09.98] start, user Aniket, dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter 
+C:\Users\Aniket\AppData\Roaming\npm\claude
+C:\Users\Aniket\AppData\Roaming\npm\claude.cmd
+C:\Python314\python.exe
+C:\Users\Aniket\AppData\Local\Microsoft\WindowsApps\python.exe
+C:\Users\Aniket\AppData\Local\Python\bin\python.exe
+C:\Program Files\Git\cmd\git.exe
+C:\Program Files\nodejs\npx
+C:\Program Files\nodejs\npx.cmd
+INFO: Could not find files for the given pattern(s).
+2.1.347 (Claude Code)
+Added stdio MCP server playwright with command: npx @playwright/mcp@latest --browser chrome --user-data-dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter\out\pw-profile to local config
+File modified: C:\Users\Aniket\.claude.json [project: C:/Users/Aniket/Downloads/Github_job_hunter/kranti-job-hunter]
+[Tue 12/15/2026 13:42:48.74] batch 1 exit 0 
+Stopped early: `next 1` returned an empty list after 3 jobs, so the queue is empty. I did not reach the 10 you asked for.
+
+- Altraize â€” parked â€” Bangalore-only SAP Sales Cloud role, not a fit; no email routed
+- Yassine RHANAMI â€” parked â€” PFE student internship (4â€“6 months), not a fit; no email routed
+- Freny Shah / PwC India â€” parked â€” SAP C4C/CPQ/SPM roles, not Commerce; no email routed
+
+Nothing was submitted. All three were parked, and I logged each with `done` and `learn`. I did not commit anything. The four `applications/*.json` files that were already modified at the start of the session are untouched by this run.

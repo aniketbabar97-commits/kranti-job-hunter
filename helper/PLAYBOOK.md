@@ -924,3 +924,9 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 
 ## LinkedIn post
 - Recruiter feed posts are not always the queued job; check post content matches title before applying
+
+## LinkedIn recruiter post (Altraize)
+- Bangalore-only SAP Sales Cloud post: park without email
+
+## LinkedIn recruiter post (PwC India)
+- PwC India SAP CX post lists C4C/CPQ/SPM roles, not Commerce: park without email
