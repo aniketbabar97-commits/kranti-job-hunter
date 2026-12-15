@@ -89,6 +89,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here ‚
 - Accept cookies, go to /jobs/<id>/application-form/. 4-step wizard (files, personal, more, preview). Required: CV, cover letter, Zeugnisse (= cover letter again). File inputs index order is unreliable: use the dropzone button + file chooser per slot. Invisible reCAPTCHA passes without challenge. Submit shows a spinner ~10s then /success page; do not click twice.
 
 ## SmartRecruiters
+- Montreal/non-German location postings: park, no CA work authorization
 - Check posting location first; non-German roles need work authorization for that country - park
 - Check posting location first: non-German roles (e.g. Montreal) need work authorization for that country; park instead of applying (Bertelsmann/Arvato oneclick-ui)
 - createyourowncareer.com 'Jetzt bewerben' goes to jobs.smartrecruiters.com. Page 1: name/email x2/postcode combobox (type '76185 Karlsruhe', pick option)/phone/CV via file chooser. Page 2 screening: cover letter in 'Zus√§tzliche Anh√§nge', comboboxes via click+role=option; nationality list is only citizenship groups -> 'Keine der genannten'; start date TT.MM.JJJJ; salary '60000 EUR' + 'J√§hrlich'; 'Alles ausw√§hlen' ticks consents. Confirmation 'Bewerbung eingereicht!'.
@@ -246,6 +247,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here ‚
 - LinkedIn link has no apply URL: jobs.cegeka.de/vacancy/?search=<kw> lists jobs; accept cookies, form is inline iframe #JobCenter (Anrede, DOB, name, email, phone, note, CV browse, 'Weiteres Dokument' type Sonstiges = cover letter, consent). Datepicker popup clears DOB if you click a day: type TT.MM.JJJJ then Tab. Success 'Vielen Dank f√ºr Ihre Bewerbung!'.
 
 ## LinkedIn recruiter post
+- Alexia Bovy Guidewire BA Belgium post: park without email
 - PwC India SAP CX post: C4C/CPQ/SPM, not Commerce; park without email
 - PFE internship posts: park without email
 - Altraize posts: location line says Bangalore; park without email
@@ -856,6 +858,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here ‚
 - Careers page maify.io/karriere; the posting has no form, only career@maify.io -> email route.
 
 ## Indeed viewjob
+- Pathway Solutions Berlin: only Mit Indeed bewerben, park indeed-only
 - Mit Indeed bewerben only, no company form - park as indeed-only
 - Indeed 'Mit Indeed bewerben' needs Indeed login; no company form on page -> park as indeed-only
 - Indeed and Lightspeed careers both Cloudflare 403 in automated browser
