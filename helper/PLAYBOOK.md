@@ -923,10 +923,13 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 - Indeed -> C&A /karrierejobs/tech -> careers/jobs/<slug> 'Jetzt bewerben' -> career5 guest form (creates account; password rule 8-18 chars, mixed case, digit/punct). Country/C&A/source are custom comboboxes: click, Ctrl+A, type, ArrowDown, Enter. Terms button opens privacy dialog: Accept. After Apply it redirects to portalcareer; verify via View Profile > 'Jobs Applied'.
 
 ## LinkedIn post
+- PFE/internship posts: park without email (title shows PFE Intern)
 - Recruiter feed posts are not always the queued job; check post content matches title before applying
 
 ## LinkedIn recruiter post (Altraize)
+- Bangalore-only role; confirmed on post, parked without email
 - Bangalore-only SAP Sales Cloud post: park without email
 
 ## LinkedIn recruiter post (PwC India)
+- PwC India SAP CX posts are C4C/CPQ/SPM India roles: park without email
 - PwC India SAP CX post lists C4C/CPQ/SPM roles, not Commerce: park without email
