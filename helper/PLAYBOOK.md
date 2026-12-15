@@ -246,6 +246,9 @@ Never put personal data (email, phone, address, birth date, passwords) in here ‚
 - LinkedIn link has no apply URL: jobs.cegeka.de/vacancy/?search=<kw> lists jobs; accept cookies, form is inline iframe #JobCenter (Anrede, DOB, name, email, phone, note, CV browse, 'Weiteres Dokument' type Sonstiges = cover letter, consent). Datepicker popup clears DOB if you click a day: type TT.MM.JJJJ then Tab. Success 'Vielen Dank f√ºr Ihre Bewerbung!'.
 
 ## LinkedIn recruiter post
+- PwC India SAP CX post: C4C/CPQ/SPM, not Commerce; park without email
+- PFE internship posts: park without email
+- Altraize posts: location line says Bangalore; park without email
 - Recruiter posts for non-SAP-Commerce roles (Guidewire BA, Belgium) - park without email
 - PwC India post lists SAP C4C/CPQ/SPM roles, India-based: park without email
 - PFE/student internship posts: park without email (not a fit for experienced applicant)
