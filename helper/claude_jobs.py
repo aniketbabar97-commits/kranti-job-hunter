@@ -106,7 +106,10 @@ def next_jobs(n=1, peek=False):
         if state.get(_id(kit), {}).get("status") == "confirmed":
             applied_keys.add(_dup_key(kit))
     # Claude handles every channel, so best fit first (score), not the old helper's channel order
-    for kit in sorted(queue(), key=lambda k: (k["job"]["title"].startswith("[Post]"), -int(k["job"].get("score") or 0))):
+    yesterday = time.strftime("%Y-%m-%d", time.localtime(time.time() - 86400))
+    # freshest first (kits made today/yesterday): being among the first applicants matters most; then best fit
+    for kit in sorted(queue(), key=lambda k: (k["job"]["title"].startswith("[Post]"), k.get("created", "") < yesterday,
+                                              -int(k["job"].get("score") or 0))):
         if _dup_key(kit) in applied_keys:
             continue
         j = kit["job"]

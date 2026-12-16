@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from . import applied, digest, inbox, kit, outreach, report, rules, score, sources, weekly
+from . import applied, digest, fit, inbox, kit, outreach, report, rules, score, sources, weekly
 
 ROOT = Path(__file__).resolve().parent.parent
 SEEN = ROOT / "data" / "seen.json"
@@ -35,7 +35,54 @@ def legacy_key(job):
     return f"{norm(job['title'])}|{norm(job['company'])}"
 
 
+FAST = bool(os.getenv("FAST"))  # fresh-jobs lane: only quick, API-based sources, run every 15-30 min
+FAST_ATS = ("personio", "greenhouse", "lever", "smartrecruiters", "join", "recruitee", "workable", "softgarden", "teamtailor", "ashby")
+
+
+def collect_fast(cfg):
+    """Fresh-jobs lane: only postings from the last day(s), from sources that answer in seconds and are not rate-limited.
+    Goal: be among the first applicants. The full run (twice a day) still covers everything else."""
+    jobs, health = [], {}
+    import threading
+    lock = threading.Lock()
+
+    def run(name, fn, *args):
+        try:
+            found, err = fn(*args), None
+        except Exception as e:
+            log.warning("%s %r failed: %s", name, args[:1], e)
+            found, err = [], str(e)[:150]
+        with lock:
+            n, old = health.get(name, (0, ""))
+            jobs.extend(found)
+            health[name] = (n + len(found), err or old)
+
+    from concurrent.futures import ThreadPoolExecutor
+    fq = cfg.get("fast_queries") or cfg["queries"][:12]
+    with ThreadPoolExecutor(4) as pool:
+        futs = [pool.submit(run, "Arbeitsagentur", sources.arbeitsagentur, q, 1) for q in fq]
+        for name, fn in (("Arbeitnow", sources.arbeitnow), ("Remotive", sources.remotive), ("Jobicy", sources.jobicy),
+                         ("GermanTechJobs", sources.germantechjobs)):
+            futs.append(pool.submit(run, name, fn))
+        for f in futs:
+            f.result()
+    # LinkedIn/Indeed, last 3 hours, a few core queries only (rate-limited: errors are tolerated, the full run still covers it)
+    for q in cfg.get("fast_linkedin_queries") or fq[:4]:
+        run("JobSpy (Germany)", sources.jobspy, q, cfg["locations"][0], 3, 15, False, ["linkedin", "indeed"])
+        run("LinkedIn/Indeed (remote EU)", sources.jobspy, q, cfg["remote_location"], 3, 15, True, ["linkedin", "indeed"])
+    entries = list(cfg.get("companies", []))
+    names = {e["name"].lower() for e in entries}
+    for k in ("companies_bw", "companies_de"):
+        entries += [e for e in cfg.get(k, []) if e["name"].lower() not in names and not names.add(e["name"].lower())]
+    entries = [e for e in entries if e.get("ats") in FAST_ATS and (e.get("slug") or e.get("url"))]
+    with ThreadPoolExecutor(8) as pool:
+        list(pool.map(lambda e: run("Company career sites (direct)", sources.company_feed, e), entries))
+    return jobs, health
+
+
 def collect(cfg):
+    if FAST:
+        return collect_fast(cfg)
     jobs, health = [], {}
 
     import threading
@@ -132,6 +179,8 @@ def main():
     seen = json.loads(SEEN.read_text(encoding="utf-8")) if SEEN.exists() else {}
 
     raw, health = collect(cfg)
+    if FAST:
+        log.info("FAST lane: %d raw postings", len(raw))
     new = {}
     for j in raw:
         k = key(j)
@@ -160,8 +209,8 @@ def main():
             except Exception as ex:
                 log.warning("resolve %s failed: %s", j["title"], ex)
     digest.assign_sections(jobs)
-    ledger = outreach.sync() if not os.getenv("DRY_RUN") else outreach.load()  # sent drafts -> APPLIED.md
-    replies = inbox.scan() if not os.getenv("DRY_RUN") else []  # interviews / rejections in her Gmail
+    ledger = outreach.sync() if not (os.getenv("DRY_RUN") or FAST) else outreach.load()  # sent drafts -> APPLIED.md
+    replies = inbox.scan() if not (os.getenv("DRY_RUN") or FAST) else []  # interviews / rejections in her Gmail
     applied_data = applied.load()
     for j in jobs:
         j["applied"] = applied.status(j, applied_data)
@@ -169,7 +218,7 @@ def main():
         kit.make_kits(jobs, cv)
 
     made = outreach.prepare(jobs, cfg) if not os.getenv("DRY_RUN") else []
-    if not os.getenv("DRY_RUN"):
+    if not os.getenv("DRY_RUN") and not FAST:
         try:  # one polite follow-up for emails without a reply after 5 days
             from . import followup
             followup.run()
@@ -180,7 +229,7 @@ def main():
             recruiters.run()
         except (Exception, SystemExit) as ex:
             log.warning("recruiter emails skipped: %s", ex)
-    if not os.getenv("DRY_RUN"):  # strong jobs from earlier digests that still have no application
+    if not os.getenv("DRY_RUN") and not FAST:  # strong jobs from earlier digests that still have no application
         made += outreach.backfill(cfg)[0]
         try:  # a few more form-based jobs for the Windows helper each run
             from . import formkits
@@ -199,6 +248,16 @@ def main():
     PREVIEW.write_text(body, encoding="utf-8")
     if os.getenv("DRY_RUN"):
         log.info("DRY_RUN: not emailing, not updating seen list")
+        return
+    if FAST:  # no "no new jobs" mail every 15 min; seen list is saved, one short alert only when something fits
+        for k in new:
+            seen[k] = date.today().isoformat()
+        SEEN.write_text(json.dumps(seen, indent=0, sort_keys=True))
+        report.append_log(jobs, date.today().isoformat())
+        fit_jobs = [j for j in jobs if j["score"] >= 60 or fit.core(j["title"])]
+        log.info("FAST lane done: %d new relevant, %d fitting", len(jobs), len(fit_jobs))
+        if fit_jobs:
+            digest.send(f"⚡ {len(fit_jobs)} fresh job(s) — {label}", body)
         return
     strong, good, _ = digest.summary(jobs)
     subject = (f"🎯 {strong} strong · 👍 {good} good · {len(jobs)} new jobs — {label}" if jobs

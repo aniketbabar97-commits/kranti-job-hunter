@@ -1139,6 +1139,11 @@ exclude_title_terms:
 locations:
   - "Germany"
 remote_location: "European Union"   # extra remote-only pass
+# Fresh-jobs lane (FAST=1, .github/workflows/fresh_jobs.yml): only the last day, core roles, quick sources.
+fast_queries: ["SAP Commerce Cloud", "SAP Commerce", "Hybris", "SAP CX", "Spartacus", "Composable Storefront",
+  "SAP Commerce Developer", "Hybris Developer", "SAP Hybris Entwickler", "Java Developer SAP Commerce",
+  "SAP Commerce Consultant", "SAP Commerce remote", "SAP Commerce Architect", "E-Commerce Java Entwickler"]
+fast_linkedin_queries: ["SAP Commerce Cloud", "Hybris", "SAP Commerce Developer", "SAP CX Developer"]
 hours_old: 168         # how far back each run looks (7 days); jobs are still never sent twice
 results_per_query: 30
 min_score_in_digest: 0  # 0 = show everything, ranked
