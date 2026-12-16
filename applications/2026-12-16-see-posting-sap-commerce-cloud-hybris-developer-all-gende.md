@@ -1,12 +1,12 @@
-# Application kit — SAP Commerce Cloud (Hybris) Developer (all genders) bei adesso SE
+# Application kit — SAP Commerce Cloud (Hybris) Developer (all genders) | Bonn
 
-**see posting** · location n/a · score 85 · [open the job posting](https://de.linkedin.com/jobs/view/sap-commerce-cloud-hybris-developer-all-genders-at-adesso-se-3801196108?position=37&pageNum=0&refId=7ARDlrrZB%2F5rHPNkpJCM7Q%3D%3D&trackingId=r2tKq7O8c6lc%2FHRRutc5kQ%3D%3D)
+**see posting** · location n/a · score 95 · [open the job posting](https://www.jobleads.com/registrierung/job?campaignId=74&jobId=e9e1eaa89660f5c0ab36478ac6a371be0&jmId=1107&utm_source=alleskralle%7Cr-jb%7Cc-de&utm_medium=job-external&utm_campaign=jobs&utm_content=jobmarket-id%3D1107%7Clandingpage-id%3Dn%2Fa%7Cjob-id%3D9e1eaa89660f5c0ab36478ac6a371be0%7Cjob-workarea%3D08-11%7Cjob-hierarchy%3D4%7Cjob-salary-benchmark%3D7%7Cjob-industry%3D%7Cjob-location%3Dbonn%7Cjobtitle%3Dsap-commerce-cloud-%28hybris%29-developer-%28all-genders%29)
 
 > The tailored **CV and cover letter PDFs are attached to the digest email** (they contain your phone/photo, so they are not stored in this public repository). Read them once before sending.
 
 ## ATS keyword match
 
-- ✅ Covered: SAP Commerce Cloud, Hybris, Java, Spring, REST, OCC, API integration, PIM, ERP, MDM, CI/CD, Docker, Kubernetes, Agile, Microservices
+- ✅ Covered: SAP Commerce Cloud, Hybris, Java, Spring, REST, OCC APIs, CI/CD, CCv2, PIM, ERP
 - ⚠️ Missing (don't claim; mention willingness to learn): —
 
 ## Copy-paste answers for the application form
@@ -29,19 +29,19 @@
 **Why do you want to work for us?**
 
 ```
-adesso ist ein führender Partner für SAP-digitale Transformation. Ihr Fokus auf skalierbare SAP Commerce Cloud Lösungen deckt sich mit meiner Erfahrung im Aufbau robuster Hybris-Plattformen und PIM-Integrationen.
+I want to apply my 5+ years of enterprise SAP Commerce Cloud experience gained at Rockwell Automation and Shell to build robust, scalable e-commerce solutions for your company using Java, Spring, and OCC REST APIs.
 ```
 
 **Short motivation**
 
 ```
-I seek to apply my SAP Commerce expertise to drive robust e-commerce solutions at adesso, leveraging my proven integration and API skills.
+Bringing 5+ years of SAP Commerce Cloud experience, Java/Spring expertise, and hands-on CCv2 and integration skills to your team immediately.
 ```
 
 ## LinkedIn message to the recruiter / team lead
 
 ```
-Hi, I’m Kranti Chavan, a SAP Commerce Cloud developer with 5+ years delivering global e-commerce platforms at Rockwell Automation and Shell. I’m interested in the SAP Commerce Cloud Developer role at adesso. Open to discuss how I can add value.
+Hello, I have 5+ years of experience as an SAP Commerce Cloud Developer at Rockwell Automation and Shell, specializing in Java, Spring, OCC REST APIs, and PIM/ERP integrations. I am based in Karlsruhe, hold a valid work permit, and am available immediately. Let's talk!
 ```
 
 ## Files in the email
