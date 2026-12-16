@@ -1,13 +1,13 @@
-# Job record — every job sent (3977)
+# Job record — every job sent (3981)
 
 _Updated 2026-12-16. Grouped like the email: language → fit score; newest first inside each group. Use Ctrl+F / ⌘F to search, or open [the raw CSV](data/jobs_log.csv) in Excel. Mark applications in [APPLIED.md](APPLIED.md)._
 
-- [🇬🇧 English-speaking jobs (2093)](#english)
-- [🇩🇪 German-speaking jobs (1884)](#german)
+- [🇬🇧 English-speaking jobs (2094)](#english)
+- [🇩🇪 German-speaking jobs (1887)](#german)
 
 <a id="english"></a>
 
-## 🇬🇧 English-speaking jobs (2093)
+## 🇬🇧 English-speaking jobs (2094)
 
 ### 🎯 Strong match (72)
 
@@ -372,16 +372,17 @@ _Updated 2026-12-16. Grouped like the email: language → fit score; newest firs
 | 60 | ⏳ open 67 days | [E-Commerce Webdeveloper Shopify](https://www.linkedin.com/jobs/view/4468994031) | Kijimea (SYNformulas GmbH) | Munich, Bavaria, Germany |  | Linkedin | 2026-10-10 |  | Shopify web development role on an adjacent e-commerce platform, though she specializes in Java/SAP Commerce. |
 | 60 | ⏳ open 67 days | [Product Owner:in Digitale Kundenlösungen (m/w/d)](https://de.indeed.com/viewjob?jk=5c1d1f0fe80eebb0) | HÖRMANN | Steinhagen, NW, Germany |  | Indeed | 2026-10-10 | ✅ Applied | Product Owner role for digital customer solutions matching her adjacent interests, but requires fluent German. |
 
-### 👀 Worth a look (1113)
+### 👀 Worth a look (1114)
 
 | Score | Age | Job | Company | Location | Remote | Source | Found | Status | Why |
 |---:|---|---|---|---|---|---|---|---|---|
-| 45 | 🆕 ≤1 day | [Contentstack / Headless CMS Architects - 100% remote, ASAP, 12+ months](https://de.indeed.com/viewjob?jk=2c3de3f647a7d9bd) | wynwood tech LLC | Berlin, BE, Germany |  | Indeed | 2026-12-16 |  | Contract CMS role focused on Contentstack on US Eastern Standard Time, not her primary e-commerce focus. |
+| 45 | 🆕 ≤1 day | [Contentstack / Headless CMS Architects - 100% remote, ASAP, 12+ months](https://de.indeed.com/viewjob?jk=2c3de3f647a7d9bd) | wynwood tech LLC | Berlin, BE, Germany | 🏠 | Indeed | 2026-12-16 |  | Contract CMS role focused on Contentstack on US Eastern Standard Time, not her primary e-commerce focus. |
 | 35 | 🆕 ≤1 day | [Profesionales Adobe Commerce Barcelona, Madrid, Zaragoza y Valladolid (She/He/They)](https://www.linkedin.com/jobs/view/4501445965) | NTT DATA Europe & Latam | Madrid, Community of Madrid, Spain |  | Linkedin | 2026-12-15 |  | Adobe Commerce (Magento) development aligns with experience on other e‑commerce platforms. [capped: on-site outside Germany] |
 | 35 | 🆕 ≤1 day | [Product Manager Senior / Retail e-commerce](https://www.linkedin.com/jobs/view/4501409862) | Kanbios | Paris, Île-de-France, France |  | Linkedin | 2026-12-15 |  | Senior product‑manager role is a business‑oriented position, not a pure developer role. [capped: on-site outside Germany] |
 | 35 | 🆕 ≤1 day | [Senior SAP Commerce Cloud (CCv2) Backend Engineer](https://www.linkedin.com/jobs/view/4500730264) | ALTEX Romania | Voluntari, Ilfov, Romania |  | Linkedin | 2026-12-16 |  | Senior SAP Commerce Cloud backend role but located in Romania, not matching candidate's location preference [capped: on-site outside Germany] |
 | 35 | 🆕 ≤1 day | [Salesforce B2B Commerce Cloud](https://www.linkedin.com/jobs/view/4501461492) | BMW TechWorks Romania | Cluj-Napoca, Cluj, Romania |  | Linkedin | 2026-12-16 |  | Salesforce B2B Commerce Cloud developer role aligns with adjacent platform interest but is outside Germany [capped: on-site outside Germany] |
 | 35 | 🆕 ≤1 day | [Senior Enterprise Architect (E-commerce)](https://www.linkedin.com/jobs/view/4502722731) | Kramp | Utrecht, Utrecht, Netherlands |  | Linkedin | 2026-12-16 |  | E-commerce enterprise architecture role outside Germany that requires higher-level strategic architecture experience. [capped: on-site outside Germany] |
+| 30 | 🆕 ≤1 day | [E-commerce Manager](https://www.linkedin.com/jobs/view/4501492738) | SPH Engineering | Baloži, Riga, Latvia |  | Linkedin | 2026-12-16 |  | The role is a managerial e‑commerce position with little to no technical development focus. |
 | 55 | 2–3 days | [IT SOLUTION CONSULTANT – MARKETING APPLICATIONS (M/F/D)](https://de.indeed.com/viewjob?jk=28c6c92787e3f326) | HENKELL FREIXENET | Wiesbaden, HE, Germany |  | Indeed | 2026-12-14 |  | IT solution consulting role for marketing applications rather than core e-commerce engineering. |
 | 50 | 2–3 days | [Professional Shopware Full Stack Backend Developer (m/w/d) - 100% Remote](https://www.linkedin.com/jobs/view/4499958210) | textilwerk.com | Germany | 🏠 | Linkedin | 2026-12-14 |  | Shopware backend development uses PHP and differs from the candidate's Java/SAP Commerce expertise. |
 | 45 | 2–3 days | [Product Engineer (Full-Stack, TypeScript)](https://de.indeed.com/viewjob?jk=e593ab2868716461) | Wilmina | Berlin, BE, Germany |  | Indeed | 2026-12-14 |  | Full-stack TypeScript engineering role for hospitality tech rather than enterprise e-commerce platforms. |
@@ -2124,7 +2125,7 @@ _Updated 2026-12-16. Grouped like the email: language → fit score; newest firs
 
 <a id="german"></a>
 
-## 🇩🇪 German-speaking jobs (1884)
+## 🇩🇪 German-speaking jobs (1887)
 
 ### 🎯 Strong match (108)
 
@@ -2340,10 +2341,11 @@ _Updated 2026-12-16. Grouped like the email: language → fit score; newest firs
 | 60 | ⏳ open 73 days | [Shopware Developer (m/w/d)](https://www.stepstone.de/stellenangebote--Shopware-Developer-m-w-d-Cologne-Webmatch-GmbH--11993092-inline.html) | Webmatch GmbH | Cologne |  | StepStone | 2026-10-18 |  | Shopware development is an adjacent e-commerce technology she could learn, though it centers on PHP rather than Java. |
 | 60 | ⏳ open 293 days | [Digital Business Consultant eCommerce (m/w/d)](https://brandung.jobs.personio.de/job/2546562) | brandung | Berlin |  | brandung careers | 2026-10-17 | ✅ Applied | Digital e‑commerce consultant role fits her expertise, yet German fluency is required. |
 
-### 👀 Worth a look (678)
+### 👀 Worth a look (679)
 
 | Score | Age | Job | Company | Location | Remote | Source | Found | Status | Why |
 |---:|---|---|---|---|---|---|---|---|---|
+| 55 | 🆕 ≤1 day | [Senior Commerce Operations Specialist](https://de.indeed.com/viewjob?jk=04794ff4aca0b5d2) | Siemens | Erlangen, BY, Germany |  | Indeed | 2026-12-16 |  | The position is an operations specialist role, not a developer or architect position. |
 | 55 | 🆕 ≤1 day | [Product Owner (w/m/d) - eCommerce Product Experience](https://de.indeed.com/viewjob?jk=e0be43f2261ab7ae) | freenet | Hamburg, HH, Germany |  | Indeed | 2026-12-16 |  | Product Owner eCommerce role, not SAP Commerce and needs German |
 | 55 | 🆕 ≤1 day | [Technical Consultant (m/w/d)](https://de.indeed.com/viewjob?jk=b73278125fad4c62) | AGIQON GmbH | Mannheim, BW, Germany |  | Indeed | 2026-12-16 |  | Technical consultant for Shopware, not SAP Commerce and German fluency needed |
 | 55 | 🆕 ≤1 day | [Inhouse-Berater Master Data Management/PIM/DAM (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13319-906231/1_8374CS-S) | Hays AG | Frankfurt am Main, Hessen |  | Arbeitsagentur | 2026-12-16 |  | Inhouse PIM/MDM/DAM consulting role in Frankfurt, but German language is required (-10 penalty from 65). |
@@ -3023,7 +3025,7 @@ _Updated 2026-12-16. Grouped like the email: language → fit score; newest firs
 | 35 | ⏳ open 2046 days | [PHP Developer Magento (w/m/d)](https://germantechjobs.de/job/brandung-GmbH--Co-KG-PHP-Developer-Magento-wmd) | brandung GmbH & Co. KG | Köln (office, German) |  | GermanTechJobs | 2026-12-13 |  | PHP/Magento developer role requiring German, whereas her core expertise is in Java/SAP Commerce. |
 | 35 | date unknown | [Senior SAP CX Consultant (all genders)](https://jobs.adesso-group.com/job-invite/7845/?locale=de_DE) | adesso | 51.2741473, 6.7683316 |  | adesso careers | 2026-11-17 |  | Senior SAP CX consulting role; technical but more advisory than pure development and likely needs fluent German. [capped: on-site outside Germany] |
 
-### 🗂 Low match (titles only) (1002)
+### 🗂 Low match (titles only) (1004)
 
 | Score | Age | Job | Company | Location | Remote | Source | Found | Status | Why |
 |---:|---|---|---|---|---|---|---|---|---|
@@ -3033,8 +3035,10 @@ _Updated 2026-12-16. Grouped like the email: language → fit score; newest firs
 | 20 | 🆕 ≤1 day | [Account Manager / Key Account Manager (m/w/d)](https://de.indeed.com/viewjob?jk=94027efc902c012d) | Birdsview GmbH | Düsseldorf, NW, Germany |  | Indeed | 2026-12-16 |  | Account manager role, sales‑focused, not technical and German required |
 | 20 | 🆕 ≤1 day | [Projektmanager Digitale Kommunikation & Content Marketing (m/w/d)](https://de.indeed.com/viewjob?jk=b223e51fd8b0ad19) | AGRAVIS Raiffeisen AG | Münster, NW, Germany |  | Indeed | 2026-12-16 |  | Project manager for digital communication, not technical eCommerce and German required |
 | 20 | 🆕 ≤1 day | [BUSINESS PROCESS & PROJEKTMANAGER (m/w/d)](https://de.indeed.com/viewjob?jk=e76fd8fe3647010d) | Alfred Schellenberg GmbH | Siegen, NW, Germany |  | Indeed | 2026-12-16 |  | Business process/project manager, non‑technical and German required |
-| 20 | 🆕 ≤1 day | [Manager (m/w/d) Digital Sales Development](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004163102-S) | IBC SOLAR AG | Bad Staffelstein, Bayern |  | Arbeitsagentur | 2026-12-16 |  | Non-technical digital sales and customer journey management role conducted in German. |
+| 20 | 🆕 ≤1 day | [Manager (m/w/d) Digital Sales Development](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004163102-S) | IBC SOLAR AG | Bad Staffelstein, Bayern | 🏠 | Arbeitsagentur | 2026-12-16 |  | Non-technical digital sales and customer journey management role conducted in German. |
 | 20 | 🆕 ≤1 day | [Online Manager App & Website (m/w/d) in Voll- oder Teilzeit](https://de.indeed.com/viewjob?jk=a02a66743b39c977) | mister*lady | Schwabach, BY, Germany |  | Indeed | 2026-12-16 |  | Marketing and website/app management role requiring German. |
+| 20 | 🆕 ≤1 day | [E-Commerce & Marketplace Brand Manager (m/w/d)](https://www.linkedin.com/jobs/view/4500396712) | Werner & Mertz GmbH | Mainz, Rhineland-Palatinate, Germany |  | Linkedin | 2026-12-16 |  | It's a brand‑manager role centered on marketing, not on SAP Commerce development. |
+| 20 | 🆕 ≤1 day | [E-Commerce & Performance Marketing Manager (m/w/d)](https://www.linkedin.com/jobs/view/4500796078) | ASSMANN France | Melle, Lower Saxony, Germany |  | Linkedin | 2026-12-16 |  | Focuses on performance marketing rather than technical e‑commerce development. |
 | 15 | 🆕 ≤1 day | [Teamleiter Debitorenmanagement E-Commerce (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12608-1476292-13024-1-S) | REWE Markt GmbH ZwNL Mitte | Rosbach vor der Höhe, Hessen |  | Arbeitsagentur | 2026-12-15 |  | Teamlead in Debitorenmanagement is a finance/leadership role, not a technical commerce position. |
 | 15 | 🆕 ≤1 day | [E-Commerce & Marketplace Brand Manager (m/w/d)](https://de.indeed.com/viewjob?jk=a92ee872a6b64aaf) | BnS International | Mainz, RP, Germany |  | Indeed | 2026-12-16 |  | Brand manager position, non‑technical eCommerce role with German requirement |
 | 5 | 🆕 ≤1 day | [Mitarbeiter Logistik (m/w/d)](https://de.indeed.com/viewjob?jk=b31c11d06f26df1d) | Cyberport SE | Großschirma, SN, Germany |  | Indeed | 2026-12-16 |  | Logistics warehouse position unrelated to IT |
