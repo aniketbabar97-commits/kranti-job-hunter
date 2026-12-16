@@ -936,3 +936,6 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 ## LinkedIn recruiter post (PwC India)
 - PwC India SAP CX posts are C4C/CPQ/SPM India roles: park without email
 - PwC India SAP CX post lists C4C/CPQ/SPM roles, not Commerce: park without email
+
+## JobLeads
+- aggregator pages have no apply link, only a CV builder button; search the employer's own careers page
