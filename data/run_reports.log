@@ -1475,3 +1475,9 @@ Things you should know:
 - **Your decision is needed on item 10**, the recruiter DevOps post. It was logged without an email, so it will not go out automatically.
 - **Indeed** needs a login for Apply. If you want Indeed applications, I need you to authorize an Indeed account for this run.
 - I did not touch `helper/nightly.bat` or its `--model haiku` setting.
+The queue ran out after one job, so I stopped at 1 of the 10 requested.
+
+- **Alexia Bovy — parked — Guidewire BA Belgium post, not SAP Commerce; no email.** The post is a recruiter ad for a Senior Guidewire Business Analyst (PolicyCenter/BillingCenter) in Belgium. It has no application email, and the playbook says to park these. I logged it as `parked` and added a `learn` line noting this post type.
+- **Next job:** `next 1` returned an empty list, so the loop ended.
+
+I did not submit any applications. The Playwright tools loaded, but I only used the browser to read the post.

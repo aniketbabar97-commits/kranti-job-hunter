@@ -249,6 +249,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here ‚
 - LinkedIn link has no apply URL: jobs.cegeka.de/vacancy/?search=<kw> lists jobs; accept cookies, form is inline iframe #JobCenter (Anrede, DOB, name, email, phone, note, CV browse, 'Weiteres Dokument' type Sonstiges = cover letter, consent). Datepicker popup clears DOB if you click a day: type TT.MM.JJJJ then Tab. Success 'Vielen Dank f√ºr Ihre Bewerbung!'.
 
 ## LinkedIn recruiter post
+- Alexia Bovy Guidewire BA Belgium post again: park without email
 - Romania on-site roles (Voluntari, Romanian-language posts) are not a fit for a Karlsruhe applicant: park without applying
 - Alexia Bovy Guidewire BA Belgium post: park without email
 - PwC India SAP CX post: C4C/CPQ/SPM, not Commerce; park without email
