@@ -163,7 +163,7 @@ def critique(t, job, master):
         better = _call(CRITIC.format(
             lang="German" if job.get("lang") == "de" else "English",
             master=yaml.safe_dump(master, allow_unicode=True, sort_keys=False), metrics=metrics_block(), title=job["title"],
-            company=job["company"], location=job.get("location", ""), description=(job.get("description") or "")[:3000],
+            company=__import__("hunter.fit", fromlist=["x"]).prompt_company(job["company"]), location=job.get("location", ""), description=(job.get("description") or "")[:3000],
             draft=json.dumps(t, ensure_ascii=False) + hint))
         if better and all(k in better for k in ("headline", "summary", "cover_en")):
             log.info("critic %s: %s/10 %s", job["title"][:40], better.get("review_score"), better.get("review_notes"))
@@ -383,7 +383,7 @@ def _make_one(job, master, today, force, made):
     german = job.get("lang") == "de"
     t = _call(PROMPT.format(
         master=yaml.safe_dump(master, allow_unicode=True, sort_keys=False), metrics=metrics_block(), title=job["title"],
-        company=job["company"], location=job["location"], lang="German" if german else "English",
+        company=__import__("hunter.fit", fromlist=["x"]).prompt_company(job["company"]), location=job["location"], lang="German" if german else "English",
         description=(job.get("description") or "")[:3000],
         de_rule=('the same structure as cover_en, written in professional German (Sie-Form), subject "Bewerbung als <Titel>", '
                  'logistics mentions "ab sofort verfügbar"' if german else '{}')))

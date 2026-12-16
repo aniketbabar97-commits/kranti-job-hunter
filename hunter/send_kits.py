@@ -58,7 +58,7 @@ def run(limit=60):
     jobs = []
     from hunter import fit
     for k in sorted(kits(), key=lambda k: -int(k["job"].get("score") or 0)):
-        if not fit.ok(k["job"].get("title", "")) or not fit.company_ok(k["job"].get("company")):
+        if not fit.ok(k["job"].get("title", "")) or not fit.company_ok(k["job"].get("company")) or not fit.kit_ok(k):
             continue  # strict: only real-fit roles at real companies
         j = dict(k["job"])
         if not outreach.pick_email(j) or not applied.website_done(j, data):

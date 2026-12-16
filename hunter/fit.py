@@ -46,10 +46,37 @@ def _rejected():
     return {v["company"].lower() for v in r.values() if v.get("category") == "rejection" and v.get("company")}
 
 
+AGGREGATOR = re.compile(r"^\d+ jobs? ", re.I)
+
+
+def placeholder(name):
+    """Company not named in the posting ('see posting', LinkedIn poster name ...): letters must not name any company."""
+    return bool(BAD_COMPANY.search((name or "").strip())) and not AGGREGATOR.search((name or "").strip())
+
+
+def prompt_company(name):
+    """What the kit writer sees as the company: the real name, or an instruction not to invent one."""
+    return ("the hiring company (its name is NOT given in the posting: never name a company; write 'your company' / "
+            "'Ihr Unternehmen' and keep company remarks generic)") if placeholder(name) else name
+
+
 def company_ok(name):
-    """False for placeholder / poster-name / aggregator 'companies' and for companies that already rejected her."""
+    """False for aggregator pages and for companies that already rejected her. Unnamed companies are allowed:
+    the letter then stays generic (see prompt_company)."""
     name = (name or "").strip()
-    if BAD_COMPANY.search(name):
+    if AGGREGATOR.search(name):
         return False
     low = name.lower()
+    if placeholder(name):
+        return True
     return not any(low == r or (len(r) >= 5 and (r in low or low in r)) for r in _rejected())
+
+
+WRONG_NAME = re.compile(r"see posting|maify|he/him|she/her|recruiter post", re.I)
+
+
+def kit_ok(kit):
+    """False when a finished kit's texts still name a placeholder or a company that is not the target."""
+    import json
+    blob = (kit.get("tailoring", {}).get("why_company", "") + json.dumps(kit.get("letters", {}), ensure_ascii=False))
+    return not (placeholder(kit.get("job", {}).get("company")) and WRONG_NAME.search(blob))
