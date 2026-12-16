@@ -916,7 +916,8 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 ## Facebook group posts
 - Facebook group posts sit behind a login wall and give no application route; park them without logging in.
 
-## LinkedIn recruiter posts (Hivaa)
+## LinkedIn recruiter posts
+- post apply = send CV by email to the address in the post; check the role location first (some are India-remote) (Hivaa)
 - Promoted LinkedIn posts can be US on-site roles even when the job record has no location; check the page location first.
 
 ## GWS (gws-karriereportal.mein-check-in.de)
@@ -939,3 +940,6 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 
 ## JobLeads
 - aggregator pages have no apply link, only a CV builder button; search the employer's own careers page
+
+## dynamicsats portal
+- LinkedIn Apply on company website opens a dynamicsats form; file input sits under an overlay, attach via setInputFiles; Resume radio must be selected before submit
