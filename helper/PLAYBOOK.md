@@ -89,6 +89,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 - Accept cookies, go to /jobs/<id>/application-form/. 4-step wizard (files, personal, more, preview). Required: CV, cover letter, Zeugnisse (= cover letter again). File inputs index order is unreliable: use the dropzone button + file chooser per slot. Invisible reCAPTCHA passes without challenge. Submit shows a spinner ~10s then /success page; do not click twice.
 
 ## SmartRecruiters
+- Non-German location (Montreal, Canada) postings: park, no work authorization for CA
 - Non-German location postings (e.g. Montreal, Canada) need local work authorization: park without applying
 - Montreal/non-German location postings: park, no CA work authorization
 - Check posting location first; non-German roles need work authorization for that country - park
