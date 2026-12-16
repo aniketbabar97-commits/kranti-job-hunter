@@ -2722,3 +2722,28 @@ The queue is empty, so I'm stopping after 3 jobs instead of the 10 you asked for
 - Alexia Bovy (LinkedIn post) â€” parked â€” Guidewire Business Analyst in Belgium, not SAP Commerce, no application email.
 
 The first two tabs are still open in the browser, since no CAPTCHA was involved and nothing needs solving there. I did not touch the Playwright browser beyond opening those three pages.
+[Wed 12/16/2026 12:41:09.66] autorun: 0 jobs waiting 
+[Wed 12/16/2026 13:11:09.49] autorun: 0 jobs waiting 
+[Thu 12/17/2026  0:33:59.96] autorun: 11 jobs waiting 
+[Thu 12/17/2026  0:34:00.65] start, user Aniket, dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter 
+C:\Users\Aniket\AppData\Roaming\npm\claude
+C:\Users\Aniket\AppData\Roaming\npm\claude.cmd
+C:\Python314\python.exe
+C:\Users\Aniket\AppData\Local\Microsoft\WindowsApps\python.exe
+C:\Users\Aniket\AppData\Local\Python\bin\python.exe
+C:\Program Files\Git\cmd\git.exe
+C:\Program Files\nodejs\npx
+C:\Program Files\nodejs\npx.cmd
+INFO: Could not find files for the given pattern(s).
+2.1.348 (Claude Code)
+Added stdio MCP server playwright with command: npx @playwright/mcp@latest --browser chrome --user-data-dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter\out\pw-profile to local config
+File modified: C:\Users\Aniket\.claude.json [project: C:/Users/Aniket/Downloads/Github_job_hunter/kranti-job-hunter]
+[Thu 12/17/2026  0:40:20.89] batch 1 exit 0 
+10. **3i Infotech recruiter post, DevOps Engineer (remote, night shift)**: parked, with no email attached. This is a DevOps role, not an SAP Commerce one, so I did not route her CV to the recruiter. Please decide whether to send it.
+
+Things you should know:
+- **No job reached `confirmed`.** Most of these were aggregator pages without an employer apply route.
+- **Two entries were logged as `closed`/`parked` even though the posting itself is still live** (items 6, 7). If you want them retried, they need a different source.
+- **Your decision is needed on item 10**, the recruiter DevOps post. It was logged without an email, so it will not go out automatically.
+- **Indeed** needs a login for Apply. If you want Indeed applications, I need you to authorize an Indeed account for this run.
+- I did not touch `helper/nightly.bat` or its `--model haiku` setting.

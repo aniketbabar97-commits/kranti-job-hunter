@@ -1454,3 +1454,24 @@ The queue is empty, so I'm stopping after 3 jobs instead of the 10 you asked for
 - Alexia Bovy (LinkedIn post) — parked — Guidewire Business Analyst in Belgium, not SAP Commerce, no application email.
 
 The first two tabs are still open in the browser, since no CAPTCHA was involved and nothing needs solving there. I did not touch the Playwright browser beyond opening those three pages.
+I worked through 10 queue items and submitted **zero** applications. Nine were parked or closed, and one of those (the SmartRecruiters Montreal role) was picked up twice, so the queue has a duplicate. I did not reach an empty `next 1`, so the queue still has work.
+
+Per-job results, one line each:
+
+1. **adesso SE, SAP Commerce Developer (Bonn)**: parked. The JobLeads page has no apply link. I searched adesso's portal (jobs.adesso-group.com) by keyword and by location, and the posting did not appear.
+2. **MARICI Solutions, SAP Commerce Architect (New York)**: closed. LinkedIn says "not currently accepting applications". It is a US on-site contract, so it is not a fit.
+3. **SAP42, "Hire SAP Commerce developers"**: closed. This is a staffing vendor's sales page for employers, not an open role.
+4. **Rocken, Java Developer (St. Gallen)**: parked. Jooble returned a Cloudflare 403 bot check, and the rocken.ch career pages return 404.
+5. **SAP IT Business Systeme, ML Engineering Expert (Montreal)**: parked. I opened the Easy Apply form and filled in the personal fields, then stopped. The role is in Montreal and asks for LLM/PyTorch depth that her profile does not show. Nothing was sent.
+6. **JobLeads (St. Gallen), Java SAP Commerce Developer**: parked. It is an aggregator page with no employer named and no apply link.
+7. **JobLeads (US listing), Senior Hybris Java Dev**: parked. Aggregator page, no apply link.
+8. **SmartRecruiters ML Engineering Expert (duplicate of #5)**: parked again with the same reason. Logging it again may have left a duplicate entry in the log.
+9. **Pathway Solutions, Senior Java Developer (Berlin)**: parked. Indeed Apply needs an Indeed login, and no Indeed credentials are authorized for this run.
+10. **3i Infotech recruiter post, DevOps Engineer (remote, night shift)**: parked, with no email attached. This is a DevOps role, not an SAP Commerce one, so I did not route her CV to the recruiter. Please decide whether to send it.
+
+Things you should know:
+- **No job reached `confirmed`.** Most of these were aggregator pages without an employer apply route.
+- **Two entries were logged as `closed`/`parked` even though the posting itself is still live** (items 6, 7). If you want them retried, they need a different source.
+- **Your decision is needed on item 10**, the recruiter DevOps post. It was logged without an email, so it will not go out automatically.
+- **Indeed** needs a login for Apply. If you want Indeed applications, I need you to authorize an Indeed account for this run.
+- I did not touch `helper/nightly.bat` or its `--model haiku` setting.

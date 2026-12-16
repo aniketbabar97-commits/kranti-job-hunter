@@ -917,6 +917,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 - Facebook group posts sit behind a login wall and give no application route; park them without logging in.
 
 ## LinkedIn recruiter posts
+- Some queue items are recruiter posts with a mailto, not job pages; park without email unless she confirms the role
 - post apply = send CV by email to the address in the post; check the role location first (some are India-remote) (Hivaa)
 - Promoted LinkedIn posts can be US on-site roles even when the job record has no location; check the page location first.
 
@@ -939,7 +940,11 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 - PwC India SAP CX post lists C4C/CPQ/SPM roles, not Commerce: park without email
 
 ## JobLeads
+- aggregator page has no apply link; employer portal is jobs.adesso-group.com (search by keyword does not filter reliably)
 - aggregator pages have no apply link, only a CV builder button; search the employer's own careers page
 
 ## dynamicsats portal
 - LinkedIn Apply on company website opens a dynamicsats form; file input sits under an overlay, attach via setInputFiles; Resume radio must be selected before submit
+
+## SmartRecruiters (SAP IT Business Systeme)
+- Easy Apply form: phone country code defaults to +1; fill number without leading 0 after selecting +49
