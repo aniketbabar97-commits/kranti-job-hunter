@@ -963,3 +963,6 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 
 ## jobleads us
 - jobleads us pages list remote-Germany roles from Hmmh AG; employer careers page needs a web search to locate.
+
+## BAUHAUS
+- Form sits in an iframe (SAP Aim): use the iframe contentFrame; Lebenslauf upload is the first Durchsuchen button; Anschreiben optional; Land and Arbeitserlaubnis are SAP comboboxes

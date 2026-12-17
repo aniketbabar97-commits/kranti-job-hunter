@@ -1505,3 +1505,14 @@ Decisions for you to check:
 - **Salary on the adesso form: 120.000 € brutto.** I took the upper part of the 85–125k range shown on JobLeads, because the rule says "upper part of a posted range". The facts' default is 60.000 €. Tell me if you want 60.000 instead.
 - **Other dropdown choices I made:** Karlsruhe as preferred location, 25–50% travel, 3–5 years' experience, Bachelor's degree, and LinkedIn as the source. All were logged with `answer`.
 - **Playbook gap:** I added the adesso learnings to the playbook log. The two Montreal/Swiss roles are only parked, so they need your call on whether to pursue them.
+The queue is empty (`next 1` returned `[]`), so I stopped after 5 jobs, not 10. Every job was logged with `done`.
+
+- **adesso SE, SAP Commerce Cloud (Hybris) Developer (LinkedIn → adesso careers):** confirmed. The portal said she had already applied to this position, so no new submission went through. Before that, the prefilled portal profile had wrong data (birthdate, address, Anrede, nationality, location, education, experience, source). I corrected those to match her facts, and the portal's email-login step was completed via the magic link.
+- **Jooble, Application Developer Java SAP Commerce (80–100%):** parked. Jooble returned a Cloudflare 403 and the employer isn't named in the record.
+- **Jooble, Java Engineer mit Hochschulabschluss:** parked, same Cloudflare 403 and missing employer.
+- **BAUHAUS Deutschland, SAP CX Inhouse Consultant (Mannheim, via LinkedIn → company form):** confirmed ("Vielen Dank für Ihre Bewerbung!"). CV and cover letter uploaded. I logged the three free-text answers I wrote: notice/start date, weekly hours (40), and the closing note.
+- **LinkedIn recruiter post (Shubham Nimbalkar, SAP Commerce Cloud Solution Architect):** parked without sending anything. The role is in Pune, India, and asks for 10+ years, so it isn't a fit. Per the playbook I didn't put the post's contact address in the note.
+
+Choices I made:
+- For adesso I replaced the old CV and cover letter already on her portal profile with the job-specific PDFs from `out\helper\`.
+- For BAUHAUS I picked "25 – 50 %" for travel (matching "up to 50 %") and "3–5 Jahre" for experience.
