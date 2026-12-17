@@ -1543,3 +1543,12 @@ I stopped after three jobs because `next 1` returned an empty list. None were su
 3. **LinkedIn post by Shubham Nimbalkar, "SAP Commerce Cloud Solution Architect"**: parked with the application email `shubhamn@usil.tech`, so it goes out by email. The post asks for 10+ years of experience (6–7+ in SAP Commerce), and Kranti has 5, so this one is a stretch. You may want to drop it before the email goes out.
 
 I also logged a learning for each system. The two Jooble tabs are still open at their Cloudflare pages; I left them there as parked.
+The job queue ran empty after 5 jobs, so the run stopped before the 10 you asked for. Nothing was submitted: all 5 jobs were logged as `parked`.
+
+- **Jooble / Rocken (Java Software Developer, St. Gallen)**: Jooble returned a Cloudflare 403 and the Rocken search page 404'd. Parked, no employer email.
+- **SmartRecruiters (ML Engineering Expert, Montreal)**: Not applied. Canada-based ML/LLM role, poor fit for a Karlsruhe applicant. Logged twice (the queue returned it under two IDs).
+- **JobLeads (Java SAP Commerce Developer, St. Gallen)**: Aggregator with no apply link; Swiss on-site role, left for your decision.
+- **Indeed (Senior Java Developer, Pathway Solutions, Berlin)**: Indeed-only apply ("Mit Indeed bewerben"), no company form. Parked.
+- **LinkedIn post (Alexia Bovy)**: Guidewire BA roles for insurance, not SAP Commerce, and no application email. Parked.
+
+No CAPTCHA tabs are open, and no answers were written to `answer`, so nothing needs review. The browser tabs are still open. The queue now holds no jobs, so the next run will need fresh job-board results.
