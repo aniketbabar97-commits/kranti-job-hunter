@@ -1489,3 +1489,19 @@ I didn't apply to any jobs. The browser tool the instructions depend on is not c
 - **Other unavailable servers:** `browser-use` and `gitkraken` also failed to connect. Zoom and Definite failed too, but they aren't needed here.
 
 To continue, reconnect the Playwright MCP server (`/mcp` in an interactive session, or check its config so it starts properly), then ask me to run the apply loop again for 10 jobs. Nothing needs to be cleaned up on the job queue.
+Stopped after 9 jobs because `next 1` returned an empty list on the 10th fetch. Only one application was submitted. The other eight are parked for you to decide.
+
+- **adesso SE — SAP Commerce Cloud (Hybris) Developer (job 8055) — pending.** Submitted through the adesso portal. The page showed "Deine Bewerbung wird gesendet" but no thank-you, so it's logged as pending. The account already existed, so I logged in through the magic-link email. The saved profile had stale data (birthdate, street, postcode, phone, an old CV and cover letter). I overwrote the personal fields with the facts and replaced both files with this job's CV and cover letter.
+- **Rocken / Jooble — Java Software Developer, St. Gallen — parked.** Jooble returns Cloudflare 403. The rocken.jobs listings I found don't match this posting.
+- **SAP IT Business Systeme — ML Engineering Expert — parked.** Location is Montreal, Canada. Facts only cover relocation within Germany, so I didn't apply.
+- **myitjob GmbH — Java SAP Commerce, Oberbüren (CH) — parked.** On-site in Switzerland, outside the facts.
+- **Hmmh AG — Senior SAP Commerce, remote Germany — parked.** Only a JobLeads aggregator page, with no apply link. WebSearch was denied, so I couldn't find the employer's careers page.
+- **SAP IT Business Systeme — duplicate of the Montreal role — parked.**
+- **Pathway Solutions (Indeed, Berlin) — parked.** Indeed-only apply, which needs an Indeed login.
+- **3i Infotech recruiter post — DevOps Engineer — parked.** Remote night-shift DevOps role where SAP Commerce is only a preferred skill. No email sent.
+- **Alexia Bovy LinkedIn post — parked.** A third-party "open to work" post about another candidate, with no employer or apply route.
+
+Decisions for you to check:
+- **Salary on the adesso form: 120.000 € brutto.** I took the upper part of the 85–125k range shown on JobLeads, because the rule says "upper part of a posted range". The facts' default is 60.000 €. Tell me if you want 60.000 instead.
+- **Other dropdown choices I made:** Karlsruhe as preferred location, 25–50% travel, 3–5 years' experience, Bachelor's degree, and LinkedIn as the source. All were logged with `answer`.
+- **Playbook gap:** I added the adesso learnings to the playbook log. The two Montreal/Swiss roles are only parked, so they need your call on whether to pursue them.

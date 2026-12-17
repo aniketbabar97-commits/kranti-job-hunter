@@ -871,7 +871,8 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 ## Jooble (aggregator)
 - Jooble pages are Cloudflare 403 in the automated browser (in. and de. domains); find the employer's own portal via the employer's homepage instead
 
-## adesso (adesso.de)
+## adesso
+- Existing account triggers 'Email existiert bereits' popup: use Anmelden per E-Mail -> magic link. Prefilled form data and old CV/cover letter may be stale: overwrite and replace files. Birthdate is an ISO date field (YYYY-MM-DD). (adesso.de)
 - adesso.de has no job list; /de/jobs-karriere/top-employer -> 'Zum Stellenportal' = jobs.adesso-group.com (ask there). /karriere and /de/karriere/stellenangebote are 404
 
 ## Busch Vacuum (jobs.buschvacuum.com)
@@ -949,3 +950,15 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 
 ## SmartRecruiters (SAP IT Business Systeme)
 - Easy Apply form: phone country code defaults to +1; fill number without leading 0 after selecting +49
+
+## jooble
+- ch.jooble.org job pages are Cloudflare 403; Rocken (recruiter) jobs are on rocken.jobs; no email found, park.
+
+## SAP SmartRecruiters
+- SmartRecruiters Easy Apply page: Resume upload + Next steps; check location before applying (role was Montreal, Canada).
+
+## jobleads ch
+- ch.jobleads.com postings are Swiss on-site roles; facts only cover German relocation, so park them for her decision.
+
+## jobleads us
+- jobleads us pages list remote-Germany roles from Hmmh AG; employer careers page needs a web search to locate.
