@@ -1481,3 +1481,11 @@ The queue ran out after one job, so I stopped at 1 of the 10 requested.
 - **Next job:** `next 1` returned an empty list, so the loop ended.
 
 I did not submit any applications. The Playwright tools loaded, but I only used the browser to read the post.
+I didn't apply to any jobs. The browser tool the instructions depend on is not connected, so I stopped before taking a job.
+
+- **What failed:** the `playwright` MCP server timed out after 30 seconds (`CONNECT_TIMEOUT`). I searched for it twice and it did not come back.
+- **Why I stopped:** `CLAUDE_CODE_APPLY.md` requires Playwright MCP for every step. Calling `python -m helper.claude_jobs next 1` would pull a job and possibly mark it as taken, and I can't finish it without a browser. I didn't want to leave jobs stranded.
+- **What I did run:** `python -m helper.claude_jobs facts`, which loaded her details. I didn't read `helper/PLAYBOOK.md`, as the instructions say.
+- **Other unavailable servers:** `browser-use` and `gitkraken` also failed to connect. Zoom and Definite failed too, but they aren't needed here.
+
+To continue, reconnect the Playwright MCP server (`/mcp` in an interactive session, or check its config so it starts properly), then ask me to run the apply loop again for 10 jobs. Nothing needs to be cleaned up on the job queue.
