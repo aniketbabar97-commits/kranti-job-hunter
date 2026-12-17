@@ -166,3 +166,4 @@ applied to are marked **↺ Applied at this company before**. Lines starting wit
 - 2026-12-13 https://www.google.com/goto?url=CAESfwHEIkXXxzM2txmAki9iYwOEatUcYwlmsWuQK6f-Z4gjKdoRGWVikXxLsjs-DgCyLMEQ2dzbUbroo4nBiJre5FV1ZyXIdMEzg9Idjf_SGp556rQVSx2pIGCrqNWUoWQQdYmadQXEpt_5TnRQ8qpUNIoLFx1gyLUJRcQFM-lQ5pQ&gsessionid=gPdFBCy15TlTI_3XTQ9uB1jLdI1IUfyO9pm1VWphk0F1vVriRU60LA (see posting, website via helper – confirmed)
 - 2026-12-16 https://www.linkedin.com/jobs/view/4500730264 (ALTEX Romania, website via helper – confirmed)
 - 2026-12-17 https://de.linkedin.com/jobs/view/sap-commerce-cloud-hybris-developer-all-genders-at-adesso-se-3801196108?position=37&pageNum=0&refId=7ARDlrrZB%2F5rHPNkpJCM7Q%3D%3D&trackingId=r2tKq7O8c6lc%2FHRRutc5kQ%3D%3D (see posting, website via helper – confirmed)
+- 2026-12-17 https://www.linkedin.com/jobs/view/4502351895 (BAUHAUS Deutschland, website via helper – confirmed)

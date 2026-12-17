@@ -872,6 +872,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 - Jooble pages are Cloudflare 403 in the automated browser (in. and de. domains); find the employer's own portal via the employer's homepage instead
 
 ## adesso
+- Career site: existing portal profile had wrong data; if 'Email existiert bereits' appears, log in via Anmelden > Anmelden per E-Mail, magic link via code adesso jobs.adesso-group.com; then fix prefilled fields (Geburtsdatum, Anrede, Nationalitaet, Standort, Erfahrung)
 - Existing account triggers 'Email existiert bereits' popup: use Anmelden per E-Mail -> magic link. Prefilled form data and old CV/cover letter may be stale: overwrite and replace files. Birthdate is an ISO date field (YYYY-MM-DD). (adesso.de)
 - adesso.de has no job list; /de/jobs-karriere/top-employer -> 'Zum Stellenportal' = jobs.adesso-group.com (ask there). /karriere and /de/karriere/stellenangebote are 404
 
