@@ -1516,3 +1516,17 @@ The queue is empty (`next 1` returned `[]`), so I stopped after 5 jobs, not 10. 
 Choices I made:
 - For adesso I replaced the old CV and cover letter already on her portal profile with the job-specific PDFs from `out\helper\`.
 - For BAUHAUS I picked "25 – 50 %" for travel (matching "up to 50 %") and "3–5 Jahre" for experience.
+The queue is empty, so I stopped after 8 jobs. None of them were submitted: every one was parked or closed, so nothing was confirmed.
+
+- **Jooble / Rocken (Java Software Developer, St. Gallen)**: parked. Jooble returns 403 to the automated browser, and the Rocken recruiter route requires creating a candidate profile. No email found.
+- **SAP SmartRecruiters (Machine Learning Engineering Expert, Commerce Cloud)**: parked. The role is in Montreal, Canada, and she has no Canadian work authorization.
+- **JobLeads / myitjob GmbH (Java SAP Commerce Cloud Developer, Oberbüren)**: parked. JobLeads' apply button only leads to a paid CV upsell. I found no employer application route on myitjob.ch.
+- **JobLeads / Hmmh AG (Senior SAP Commerce Cloud Java Dev, remote)**: closed. The role isn't on karriere.hmmh.de or the Hmmh Personio board. Hmmh does list an open Initiativbewerbung (speculative application) at hmmh.jobs.personio.de, which she could use.
+- **SAP SmartRecruiters (same Montreal role, second queue entry)**: parked again as a duplicate.
+- **Indeed / Pathway Solutions (Senior Java Developer, Berlin)**: parked. The only apply route is Indeed Apply, which needs an Indeed login she hasn't authorized, and no company form or email was found.
+- **LinkedIn post / 3i Infotech (DevOps Engineer)**: parked with the application email `abinaya.venkatakrishnan@3i-infotech.com` in the note, so it goes out by email.
+- **LinkedIn post / Alexia Bovy**: parked. The post reads like a candidate's job-search update, and I found no application route.
+
+Other notes:
+- The web search tool was denied permission in this session, so I couldn't search for employer sites beyond the direct domain checks above.
+- The Jooble/Rocken, JobLeads and Indeed learnings were logged with `learn` for future runs.

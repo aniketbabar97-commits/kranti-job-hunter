@@ -953,12 +953,14 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 - Easy Apply form: phone country code defaults to +1; fill number without leading 0 after selecting +49
 
 ## jooble
+- ch.jooble.org job pages 403 for automated browser; Rocken recruiter postings need candidate profile login, no email, park
 - ch.jooble.org job pages are Cloudflare 403; Rocken (recruiter) jobs are on rocken.jobs; no email found, park.
 
 ## SAP SmartRecruiters
 - SmartRecruiters Easy Apply page: Resume upload + Next steps; check location before applying (role was Montreal, Canada).
 
-## jobleads ch
+## jobleads
+- jobleads.com job pages are aggregators: 'Ich bin interessiert' only leads to paid CV upsell; find employer (here myitjob GmbH) instead or park ch
 - ch.jobleads.com postings are Swiss on-site roles; facts only cover German relocation, so park them for her decision.
 
 ## jobleads us
