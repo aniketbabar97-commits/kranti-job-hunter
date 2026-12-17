@@ -2867,3 +2867,25 @@ The queue ran out after two jobs, so I stopped before the 10 you asked for. `nex
 - **Marcus Murray (LinkedIn post)**: parked. The queued item is a security post about a CVE, not a job. It has no hiring call, apply route, or email.
 
 I used the Haiku model setting from the project's CLAUDE.md, left the browser tabs open, and logged each answer, result, and learning through `helper.claude_jobs`. No CAPTCHAs blocked a submission.
+[Thu 12/17/2026 19:41:09.38] autorun: 3 jobs waiting 
+[Thu 12/17/2026 19:41:09.40] start, user Aniket, dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter 
+C:\Users\Aniket\AppData\Roaming\npm\claude
+C:\Users\Aniket\AppData\Roaming\npm\claude.cmd
+C:\Python314\python.exe
+C:\Users\Aniket\AppData\Local\Microsoft\WindowsApps\python.exe
+C:\Users\Aniket\AppData\Local\Python\bin\python.exe
+C:\Program Files\Git\cmd\git.exe
+C:\Program Files\nodejs\npx
+C:\Program Files\nodejs\npx.cmd
+INFO: Could not find files for the given pattern(s).
+2.1.348 (Claude Code)
+Added stdio MCP server playwright with command: npx @playwright/mcp@latest --browser chrome --user-data-dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter\out\pw-profile to local config
+File modified: C:\Users\Aniket\.claude.json [project: C:/Users/Aniket/Downloads/Github_job_hunter/kranti-job-hunter]
+[Thu 12/17/2026 19:42:10.69] batch 1 exit 0 
+I stopped after three jobs because `next 1` returned an empty list. None were submitted: all three are parked, so none are confirmed.
+
+1. **Jooble, "Application Developer Java SAP Commerce (m/w) 80-100%"** (`ch.jooble.org/jdp/3091640731265430352`): parked. Jooble returned a Cloudflare 403 and the job record doesn't name the employer, so I couldn't find another route.
+2. **Jooble, "Java Engineer mit Hochschulabschluss (m/w/d)"** (`ch.jooble.org/rjdp/-6759949679794126984`): parked for the same Cloudflare 403 and missing employer.
+3. **LinkedIn post by Shubham Nimbalkar, "SAP Commerce Cloud Solution Architect"**: parked with the application email `shubhamn@usil.tech`, so it goes out by email. The post asks for 10+ years of experience (6â€“7+ in SAP Commerce), and Kranti has 5, so this one is a stretch. You may want to drop it before the email goes out.
+
+I also logged a learning for each system. The two Jooble tabs are still open at their Cloudflare pages; I left them there as parked.

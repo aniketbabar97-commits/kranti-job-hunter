@@ -955,6 +955,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 - Easy Apply form: phone country code defaults to +1; fill number without leading 0 after selecting +49
 
 ## jooble
+- ch.jooble.org job pages return Cloudflare 'Just a moment' 403 in automated browser; employer name missing, park
 - ch.jooble.org job pages 403 for automated browser; Rocken recruiter postings need candidate profile login, no email, park
 - ch.jooble.org job pages are Cloudflare 403; Rocken (recruiter) jobs are on rocken.jobs; no email found, park.
 
@@ -970,3 +971,6 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 
 ## BAUHAUS
 - Form sits in an iframe (SAP Aim): use the iframe contentFrame; Lebenslauf upload is the first Durchsuchen button; Anschreiben optional; Land and Arbeitserlaubnis are SAP comboboxes
+
+## linkedin post
+- recruiter posts with 'Share your resume at <email>' â†’ park with that email address
