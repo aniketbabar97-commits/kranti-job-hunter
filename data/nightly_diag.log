@@ -2843,3 +2843,27 @@ File modified: C:\Users\Aniket\.claude.json [project: C:/Users/Aniket/Downloads/
 Other notes:
 - The web search tool was denied permission in this session, so I couldn't search for employer sites beyond the direct domain checks above.
 - The Jooble/Rocken, JobLeads and Indeed learnings were logged with `learn` for future runs.
+[Thu 12/17/2026 17:41:09.73] autorun: 0 jobs waiting 
+[Thu 12/17/2026 18:11:09.28] autorun: 0 jobs waiting 
+[Thu 12/17/2026 18:41:10.36] autorun: 0 jobs waiting 
+[Thu 12/17/2026 19:11:10.45] autorun: 2 jobs waiting 
+[Thu 12/17/2026 19:11:10.82] start, user Aniket, dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter 
+C:\Users\Aniket\AppData\Roaming\npm\claude
+C:\Users\Aniket\AppData\Roaming\npm\claude.cmd
+C:\Python314\python.exe
+C:\Users\Aniket\AppData\Local\Microsoft\WindowsApps\python.exe
+C:\Users\Aniket\AppData\Local\Python\bin\python.exe
+C:\Program Files\Git\cmd\git.exe
+C:\Program Files\nodejs\npx
+C:\Program Files\nodejs\npx.cmd
+INFO: Could not find files for the given pattern(s).
+2.1.348 (Claude Code)
+Added stdio MCP server playwright with command: npx @playwright/mcp@latest --browser chrome --user-data-dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter\out\pw-profile to local config
+File modified: C:\Users\Aniket\.claude.json [project: C:/Users/Aniket/Downloads/Github_job_hunter/kranti-job-hunter]
+[Thu 12/17/2026 19:12:37.71] batch 1 exit 0 
+The queue ran out after two jobs, so I stopped before the 10 you asked for. `next 1` returned an empty list.
+
+- **Maify GmbH (Senior SAP Commerce Cloud/Hybris Developer)**: confirmed. The arbeitsagentur.de listing hides the employer contact behind a captcha, so I found the posting on maify.io/karriere. That page has no upload field, only a contact form, so I sent a German message with the LinkedIn link and said the CV and cover letter would follow by email. **Follow-up needed:** send the CV and cover letter to career@maify.io, since they were not attached.
+- **Marcus Murray (LinkedIn post)**: parked. The queued item is a security post about a CVE, not a job. It has no hiring call, apply route, or email.
+
+I used the Haiku model setting from the project's CLAUDE.md, left the browser tabs open, and logged each answer, result, and learning through `helper.claude_jobs`. No CAPTCHAs blocked a submission.

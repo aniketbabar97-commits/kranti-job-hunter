@@ -1530,3 +1530,9 @@ The queue is empty, so I stopped after 8 jobs. None of them were submitted: ever
 Other notes:
 - The web search tool was denied permission in this session, so I couldn't search for employer sites beyond the direct domain checks above.
 - The Jooble/Rocken, JobLeads and Indeed learnings were logged with `learn` for future runs.
+The queue ran out after two jobs, so I stopped before the 10 you asked for. `next 1` returned an empty list.
+
+- **Maify GmbH (Senior SAP Commerce Cloud/Hybris Developer)**: confirmed. The arbeitsagentur.de listing hides the employer contact behind a captcha, so I found the posting on maify.io/karriere. That page has no upload field, only a contact form, so I sent a German message with the LinkedIn link and said the CV and cover letter would follow by email. **Follow-up needed:** send the CV and cover letter to career@maify.io, since they were not attached.
+- **Marcus Murray (LinkedIn post)**: parked. The queued item is a security post about a CVE, not a job. It has no hiring call, apply route, or email.
+
+I used the Haiku model setting from the project's CLAUDE.md, left the browser tabs open, and logged each answer, result, and learning through `helper.claude_jobs`. No CAPTCHAs blocked a submission.

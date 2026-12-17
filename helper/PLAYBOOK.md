@@ -249,6 +249,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 - LinkedIn link has no apply URL: jobs.cegeka.de/vacancy/?search=<kw> lists jobs; accept cookies, form is inline iframe #JobCenter (Anrede, DOB, name, email, phone, note, CV browse, 'Weiteres Dokument' type Sonstiges = cover letter, consent). Datepicker popup clears DOB if you click a day: type TT.MM.JJJJ then Tab. Success 'Vielen Dank fÃ¼r Ihre Bewerbung!'.
 
 ## LinkedIn recruiter post
+- Queue item can be a third-party security news post (no job, no email); park without applying
 - Alexia Bovy Guidewire BA Belgium post again: park without email
 - Romania on-site roles (Voluntari, Romanian-language posts) are not a fit for a Karlsruhe applicant: park without applying
 - Alexia Bovy Guidewire BA Belgium post: park without email
@@ -858,6 +859,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 - Job page 'Jetzt bewerben' (jobs.buschvacuum.com) -> career2 login; 'Konto anlegen' shows a visible reCAPTCHA ('Ich bin kein Roboter') -> park with the register URL.
 
 ## Maify GmbH
+- Job on arbeitsagentur.de hides employer behind captcha; employer's own site maify.io/karriere has the posting, contact form only (no upload)
 - Job on arbeitsagentur.de hides the employer contact; the employer's own site maify.io/karriere/<slug> has the posting and /kontakt form (Contact-04-* fields, no upload); success 'Thank you! Your submission has been received!'.
 - Careers page maify.io/karriere; the posting has no form, only career@maify.io -> email route.
 
