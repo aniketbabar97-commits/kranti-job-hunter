@@ -865,6 +865,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 - Careers page maify.io/karriere; the posting has no form, only career@maify.io -> email route.
 
 ## Indeed viewjob
+- Pathway Solutions Berlin: Indeed-only apply; de.indeed viewjob may redirect to bot-detection sign-in
 - de.indeed.com viewjob can redirect to bot-detection sign-in; Pathway Solutions Berlin is Indeed-only
 - Pathway Solutions Berlin: only Mit Indeed bewerben, park indeed-only
 - Mit Indeed bewerben only, no company form - park as indeed-only

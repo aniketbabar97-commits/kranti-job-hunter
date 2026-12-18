@@ -1613,3 +1613,21 @@ The queue ran out after one job, so the run stopped early as you asked. I applie
 I opened the post and it is for a Pune, Maharashtra role. The playbook says to park India-based posts without sending the email in the post, so nothing was sent. The job is logged, and I added a line to the learnings file so similar Pune/India posts get parked without an email.
 
 The browser tab for that post is still open. I didn't close it, per the instructions.
+I stopped after 10 jobs. None were submitted: 1 closed, 9 parked, 0 confirmed.
+
+- MARICI Solutions, SAP Commerce Architect (LinkedIn) — closed — LinkedIn says "Not currently accepting applications"; New York onsite, no apply route.
+- Jooble (ch), "Application Developer Java SAP Commerce" — parked — Cloudflare 403; employer unknown.
+- Jooble/Rocken, "Java Engineer mit Hochschulabschluss" — parked — Cloudflare 403; Rocken recruiter login, no email.
+- Talenta, SAP Commerce (Hybris) Developer, Service Factory Solutions — parked — Tirana, Albania; Italian required; not applied.
+- Undelucram.ro, Technical Lead SAP Commerce (LinkedIn) — parked — Bucharest onsite; outside Germany; not applied.
+- Rocken, "Java Software Developer" (Jooble ch) — parked — Sankt Gallen, Switzerland; Cloudflare 403; not opened.
+- SmartRecruiters, ML Engineering Expert — Commerce Cloud — parked — CAD salary (Canada); no apply button; not a fit. This job came back a second time under its canonical URL, so I logged it under both IDs.
+- Pathway Solutions, Senior Java Developer (Indeed, Berlin) — parked — Indeed-only apply behind a sign-in; no company form.
+- JobLeads, Java SAP Commerce Cloud Developer — parked — Sankt Gallen, Switzerland; not applied.
+- Shanthi recruiter post, SAP Commerce BA — parked — India-based role; no email sent, per the playbook.
+
+Points to check:
+- **Queue gap:** the last `next 1` call returned an 11th job, "Shubham Nimbalkar, SAP Commerce Cloud Solution Architect" (LinkedIn post). I did not process it, so it may be claimed in the queue without a log entry.
+- **Queue quality:** most jobs were outside Germany or aggregator-blocked, so 10 applications submitted wasn't realistic from this batch.
+- **Learning logged:** one note recorded under "Indeed viewjob" for the Pathway Solutions Indeed-only apply.
+- **Browser:** tabs are still open; nothing needs solving, so no CAPTCHA tabs to hand over.

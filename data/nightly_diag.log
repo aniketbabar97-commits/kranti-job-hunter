@@ -3060,3 +3060,48 @@ The queue ran out after one job, so the run stopped early as you asked. I applie
 I opened the post and it is for a Pune, Maharashtra role. The playbook says to park India-based posts without sending the email in the post, so nothing was sent. The job is logged, and I added a line to the learnings file so similar Pune/India posts get parked without an email.
 
 The browser tab for that post is still open. I didn't close it, per the instructions.
+[Fri 12/18/2026  8:41:11.17] autorun: 0 jobs waiting 
+[Fri 12/18/2026  9:11:09.50] autorun: 0 jobs waiting 
+[Fri 12/18/2026  9:41:12.42] autorun: 0 jobs waiting 
+[Fri 12/18/2026 10:11:11.16] autorun: 0 jobs waiting 
+[Fri 12/18/2026 10:41:22.70] autorun: 0 jobs waiting 
+[Fri 12/18/2026 11:11:12.94] autorun: 0 jobs waiting 
+[Fri 12/18/2026 11:41:11.50] autorun: 0 jobs waiting 
+[Fri 12/18/2026 12:11:12.56] autorun: 0 jobs waiting 
+[Fri 12/18/2026 12:41:11.91] autorun: 5 jobs waiting 
+[Fri 12/18/2026 12:41:12.93] start, user Aniket, dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter 
+C:\Users\Aniket\AppData\Roaming\npm\claude
+C:\Users\Aniket\AppData\Roaming\npm\claude.cmd
+C:\Python314\python.exe
+C:\Users\Aniket\AppData\Local\Microsoft\WindowsApps\python.exe
+C:\Users\Aniket\AppData\Local\Python\bin\python.exe
+C:\Program Files\Git\cmd\git.exe
+C:\Program Files\nodejs\npx
+C:\Program Files\nodejs\npx.cmd
+INFO: Could not find files for the given pattern(s).
+2.1.348 (Claude Code)
+Added stdio MCP server playwright with command: npx @playwright/mcp@latest --browser chrome --user-data-dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter\out\pw-profile to local config
+File modified: C:\Users\Aniket\.claude.json [project: C:/Users/Aniket/Downloads/Github_job_hunter/kranti-job-hunter]
+[Fri 12/18/2026 19:11:21.35] autorun: 14 jobs waiting 
+[Fri 12/18/2026 19:11:22.10] start, user Aniket, dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter 
+C:\Users\Aniket\AppData\Roaming\npm\claude
+C:\Users\Aniket\AppData\Roaming\npm\claude.cmd
+C:\Python314\python.exe
+C:\Users\Aniket\AppData\Local\Microsoft\WindowsApps\python.exe
+C:\Users\Aniket\AppData\Local\Python\bin\python.exe
+C:\Program Files\Git\cmd\git.exe
+C:\Program Files\nodejs\npx
+C:\Program Files\nodejs\npx.cmd
+INFO: Could not find files for the given pattern(s).
+2.1.348 (Claude Code)
+Added stdio MCP server playwright with command: npx @playwright/mcp@latest --browser chrome --user-data-dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter\out\pw-profile to local config
+File modified: C:\Users\Aniket\.claude.json [project: C:/Users/Aniket/Downloads/Github_job_hunter/kranti-job-hunter]
+[Fri 12/18/2026 19:14:52.24] batch 1 exit 0 
+- JobLeads, Java SAP Commerce Cloud Developer â€” parked â€” Sankt Gallen, Switzerland; not applied.
+- Shanthi recruiter post, SAP Commerce BA â€” parked â€” India-based role; no email sent, per the playbook.
+
+Points to check:
+- **Queue gap:** the last `next 1` call returned an 11th job, "Shubham Nimbalkar, SAP Commerce Cloud Solution Architect" (LinkedIn post). I did not process it, so it may be claimed in the queue without a log entry.
+- **Queue quality:** most jobs were outside Germany or aggregator-blocked, so 10 applications submitted wasn't realistic from this batch.
+- **Learning logged:** one note recorded under "Indeed viewjob" for the Pathway Solutions Indeed-only apply.
+- **Browser:** tabs are still open; nothing needs solving, so no CAPTCHA tabs to hand over.
