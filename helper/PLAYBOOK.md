@@ -249,6 +249,8 @@ Never put personal data (email, phone, address, birth date, passwords) in here ‚
 - LinkedIn link has no apply URL: jobs.cegeka.de/vacancy/?search=<kw> lists jobs; accept cookies, form is inline iframe #JobCenter (Anrede, DOB, name, email, phone, note, CV browse, 'Weiteres Dokument' type Sonstiges = cover letter, consent). Datepicker popup clears DOB if you click a day: type TT.MM.JJJJ then Tab. Success 'Vielen Dank f√ºr Ihre Bewerbung!'.
 
 ## LinkedIn recruiter post
+- Alexia Bovy queue items can be Guidewire BA Belgium posts even when title says SAP Hybris; check post body, park without email
+- FI/CO consultant reposts (8+ yrs) are not Commerce; park without email
 - Pune/India SAP Commerce posts: park without email
 - Queue item can be a third-party security news post (no job, no email); park without applying
 - Alexia Bovy Guidewire BA Belgium post again: park without email

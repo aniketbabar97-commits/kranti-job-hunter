@@ -1631,3 +1631,9 @@ Points to check:
 - **Queue quality:** most jobs were outside Germany or aggregator-blocked, so 10 applications submitted wasn't realistic from this batch.
 - **Learning logged:** one note recorded under "Indeed viewjob" for the Pathway Solutions Indeed-only apply.
 - **Browser:** tabs are still open; nothing needs solving, so no CAPTCHA tabs to hand over.
+Stopped early: `next 1` returned an empty list after two jobs, so the 10-job target was not reached. Both jobs were parked, not submitted, so nothing was sent to any employer.
+
+- Dimpal G. (LinkedIn post, SAP FI/CO consultant, 8+ yrs, remote): parked. The role is FI/CO, not SAP Commerce, and the post is a recruiter repost with the contact `grace.p@kanmalaitech.com`. I did not park with that email, following the playbook's rule for non-Commerce recruiter posts.
+- Alexia Bovy (LinkedIn post, titled SAP BI/Hybris): parked. The post text is a Guidewire Business Analyst role in Belgium (10+ yrs insurance, French and English), with no application email.
+
+Both were logged with `done ... parked` and a `learn` note. The two LinkedIn post tabs are still open in the browser. No CAPTCHA tabs needed a follow-up.
