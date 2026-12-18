@@ -3112,3 +3112,27 @@ Stopped early: `next 1` returned an empty list after two jobs, so the 10-job tar
 - Alexia Bovy (LinkedIn post, titled SAP BI/Hybris): parked. The post text is a Guidewire Business Analyst role in Belgium (10+ yrs insurance, French and English), with no application email.
 
 Both were logged with `done ... parked` and a `learn` note. The two LinkedIn post tabs are still open in the browser. No CAPTCHA tabs needed a follow-up.
+[Fri 12/18/2026 19:41:08.91] autorun: 0 jobs waiting 
+[Fri 12/18/2026 20:11:09.05] autorun: 1 jobs waiting 
+[Fri 12/18/2026 20:11:09.14] start, user Aniket, dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter 
+C:\Users\Aniket\AppData\Roaming\npm\claude
+C:\Users\Aniket\AppData\Roaming\npm\claude.cmd
+C:\Python314\python.exe
+C:\Users\Aniket\AppData\Local\Microsoft\WindowsApps\python.exe
+C:\Users\Aniket\AppData\Local\Python\bin\python.exe
+C:\Program Files\Git\cmd\git.exe
+C:\Program Files\nodejs\npx
+C:\Program Files\nodejs\npx.cmd
+INFO: Could not find files for the given pattern(s).
+2.1.348 (Claude Code)
+Added stdio MCP server playwright with command: npx @playwright/mcp@latest --browser chrome --user-data-dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter\out\pw-profile to local config
+File modified: C:\Users\Aniket\.claude.json [project: C:/Users/Aniket/Downloads/Github_job_hunter/kranti-job-hunter]
+[Fri 12/18/2026 20:12:07.88] batch 1 exit 0 
+
+**Result**
+
+- Shubham Nimbalkar â€” parked â€” India role (Pune, hybrid/remote); not a fit, no email sent
+
+The post contains an application email (shubhamn@usil.tech), but the playbook says to park Pune/India SAP Commerce posts without sending it, so I did not send it. I logged the job as `parked` and added a line to the learnings file. The browser tab for the post is still open.
+
+The Playwright MCP tools loaded and worked. I did not read `helper/PLAYBOOK.md`, as instructed.
