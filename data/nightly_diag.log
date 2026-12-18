@@ -2919,3 +2919,29 @@ File modified: C:\Users\Aniket\.claude.json [project: C:/Users/Aniket/Downloads/
 - **LinkedIn post (Alexia Bovy)**: Guidewire BA roles for insurance, not SAP Commerce, and no application email. Parked.
 
 No CAPTCHA tabs are open, and no answers were written to `answer`, so nothing needs review. The browser tabs are still open. The queue now holds no jobs, so the next run will need fresh job-board results.
+[Fri 12/18/2026  0:11:09.52] autorun: 0 jobs waiting 
+[Fri 12/18/2026  0:41:09.44] autorun: 0 jobs waiting 
+[Fri 12/18/2026  1:11:09.41] autorun: 0 jobs waiting 
+[Fri 12/18/2026  1:41:09.43] autorun: 1 jobs waiting 
+[Fri 12/18/2026  1:41:09.89] start, user Aniket, dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter 
+C:\Users\Aniket\AppData\Roaming\npm\claude
+C:\Users\Aniket\AppData\Roaming\npm\claude.cmd
+C:\Python314\python.exe
+C:\Users\Aniket\AppData\Local\Microsoft\WindowsApps\python.exe
+C:\Users\Aniket\AppData\Local\Python\bin\python.exe
+C:\Program Files\Git\cmd\git.exe
+C:\Program Files\nodejs\npx
+C:\Program Files\nodejs\npx.cmd
+INFO: Could not find files for the given pattern(s).
+2.1.348 (Claude Code)
+Added stdio MCP server playwright with command: npx @playwright/mcp@latest --browser chrome --user-data-dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter\out\pw-profile to local config
+File modified: C:\Users\Aniket\.claude.json [project: C:/Users/Aniket/Downloads/Github_job_hunter/kranti-job-hunter]
+[Fri 12/18/2026  1:41:54.96] batch 1 exit 0 
+  - The "job" is a security consultant's LinkedIn post about a CVE. It isn't a hiring post and has no application form or apply option, so I didn't fill anything in.
+  - I logged it with `python -m helper.claude_jobs done ... closed "not a job: LinkedIn security post (CVE advisory), no apply option"`.
+
+**Things to check:**
+- The job queue likely has bad entries. This one came from a post scraped as a job, so the feed may need filtering before the next run.
+- The Playwright snapshot was saved to `.playwright-mcp/` in the repo. It's an untracked artifact and can be deleted.
+- One browser tab is still open on the LinkedIn post. Nothing was submitted in it.
+- No code changed, so no security scan was triggered.

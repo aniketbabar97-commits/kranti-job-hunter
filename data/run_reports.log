@@ -1552,3 +1552,15 @@ The job queue ran empty after 5 jobs, so the run stopped before the 10 you asked
 - **LinkedIn post (Alexia Bovy)**: Guidewire BA roles for insurance, not SAP Commerce, and no application email. Parked.
 
 No CAPTCHA tabs are open, and no answers were written to `answer`, so nothing needs review. The browser tabs are still open. The queue now holds no jobs, so the next run will need fresh job-board results.
+I ran the loop once, then stopped because `next 1` returned an empty list. Only one job came through, so nothing was applied to.
+
+**Result:**
+- **Marcus Murray — LinkedIn post (CVE-2026-58231 / SAP Commerce advisory)** — `closed`
+  - The "job" is a security consultant's LinkedIn post about a CVE. It isn't a hiring post and has no application form or apply option, so I didn't fill anything in.
+  - I logged it with `python -m helper.claude_jobs done ... closed "not a job: LinkedIn security post (CVE advisory), no apply option"`.
+
+**Things to check:**
+- The job queue likely has bad entries. This one came from a post scraped as a job, so the feed may need filtering before the next run.
+- The Playwright snapshot was saved to `.playwright-mcp/` in the repo. It's an untracked artifact and can be deleted.
+- One browser tab is still open on the LinkedIn post. Nothing was submitted in it.
+- No code changed, so no security scan was triggered.
