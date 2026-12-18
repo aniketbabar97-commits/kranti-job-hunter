@@ -975,3 +975,6 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 
 ## linkedin post
 - recruiter posts with 'Share your resume at <email>' â†’ park with that email address
+
+## linkedin recruiter post
+- Pune/India-based SAP Commerce posts: park without email
