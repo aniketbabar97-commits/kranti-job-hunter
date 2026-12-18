@@ -864,6 +864,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 - Careers page maify.io/karriere; the posting has no form, only career@maify.io -> email route.
 
 ## Indeed viewjob
+- de.indeed.com viewjob can redirect to bot-detection sign-in; Pathway Solutions Berlin is Indeed-only
 - Pathway Solutions Berlin: only Mit Indeed bewerben, park indeed-only
 - Mit Indeed bewerben only, no company form - park as indeed-only
 - Indeed 'Mit Indeed bewerben' needs Indeed login; no company form on page -> park as indeed-only
@@ -955,6 +956,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 - Easy Apply form: phone country code defaults to +1; fill number without leading 0 after selecting +49
 
 ## jooble
+- ch.jooble.org job pages stay Cloudflare 403; Rocken (recruiter) postings give no direct email; park
 - ch.jooble.org job pages return Cloudflare 403 'Just a moment' again; employer name is 'see posting', so park
 - ch.jooble.org job pages return Cloudflare 'Just a moment' 403 in automated browser; employer name missing, park
 - ch.jooble.org job pages 403 for automated browser; Rocken recruiter postings need candidate profile login, no email, park
@@ -964,6 +966,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 - SmartRecruiters Easy Apply page: Resume upload + Next steps; check location before applying (role was Montreal, Canada).
 
 ## jobleads
+- jobleads.com CH postings: Ich bin interessiert only leads to paid CV upsell; park
 - jobleads.com job pages are aggregators: 'Ich bin interessiert' only leads to paid CV upsell; find employer (here myitjob GmbH) instead or park ch
 - ch.jobleads.com postings are Swiss on-site roles; facts only cover German relocation, so park them for her decision.
 
@@ -978,3 +981,6 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 
 ## linkedin recruiter post
 - Pune/India-based SAP Commerce posts: park without email
+
+## smartrecruiters
+- SAP IT Business Systeme postings on SmartRecruiters list non-German locations (e.g. Montreal); check location before applying

@@ -1579,3 +1579,16 @@ Stopped after one job: the second `next 1` call returned an empty list, so the q
 I also logged a learning for the LinkedIn recruiter-post system: Pune/India SAP Commerce posts are parked without email. The LinkedIn post tab is still open in the browser; I did not navigate or close anything else.
 
 No applications were submitted in this run, and no CAPTCHAs were encountered.
+The queue is empty, so I stopped after 5 jobs. None were submitted: all 5 were parked, so nothing went out.
+
+- **Java Software Developer, Rocken (Sankt Gallen), Jooble:** parked. Jooble's job page returns a Cloudflare 403 in the automated browser, and the Rocken recruiter posting has no employer name or email I could find.
+- **Machine Learning Engineering Expert, SAP IT Business Systeme:** parked. The role is hybrid in Montreal, Canada, and Kranti is in Karlsruhe with a German work permit. The queue returned the same job twice under different URLs, so I parked both entries.
+- **Senior Java Developer, Pathway Solutions (Berlin), Indeed:** parked. Indeed redirected to a bot-detection sign-in, and the playbook says this employer only accepts applications through Indeed.
+- **Java SAP Commerce Cloud Developer, myitjob GmbH (Sankt Gallen), JobLeads:** parked. The aggregator page only offers "Ich bin interessiert", which leads to a paid CV upsell, and the role is on-site in Switzerland.
+- **Alexia Bovy LinkedIn post (Guidewire Business Analyst, insurance):** parked. It isn't an SAP Commerce role and includes no application email.
+
+I logged each status with `helper.claude_jobs done` and added a note for the parked ones. I also added a learning note for Jooble, SmartRecruiters, Indeed and JobLeads.
+
+Decision for you: I parked the Montreal role rather than applying, because her location preference is Karlsruhe or remote and the role is hybrid in Canada. If you want her to apply anyway, tell me and I'll do it.
+
+The browser tabs for the parked jobs are still open.

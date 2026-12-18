@@ -2976,3 +2976,33 @@ Stopped after one job: the second `next 1` call returned an empty list, so the q
 I also logged a learning for the LinkedIn recruiter-post system: Pune/India SAP Commerce posts are parked without email. The LinkedIn post tab is still open in the browser; I did not navigate or close anything else.
 
 No applications were submitted in this run, and no CAPTCHAs were encountered.
+[Fri 12/18/2026  2:41:09.88] autorun: 0 jobs waiting 
+[Fri 12/18/2026  3:11:10.88] autorun: 0 jobs waiting 
+[Fri 12/18/2026  3:41:09.39] autorun: 0 jobs waiting 
+[Fri 12/18/2026  4:11:09.51] autorun: 0 jobs waiting 
+[Fri 12/18/2026  4:41:09.42] autorun: 0 jobs waiting 
+[Fri 12/18/2026  5:11:09.42] autorun: 0 jobs waiting 
+[Fri 12/18/2026  5:41:09.47] autorun: 0 jobs waiting 
+[Fri 12/18/2026  6:11:09.83] autorun: 6 jobs waiting 
+[Fri 12/18/2026  6:11:09.93] start, user Aniket, dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter 
+C:\Users\Aniket\AppData\Roaming\npm\claude
+C:\Users\Aniket\AppData\Roaming\npm\claude.cmd
+C:\Python314\python.exe
+C:\Users\Aniket\AppData\Local\Microsoft\WindowsApps\python.exe
+C:\Users\Aniket\AppData\Local\Python\bin\python.exe
+C:\Program Files\Git\cmd\git.exe
+C:\Program Files\nodejs\npx
+C:\Program Files\nodejs\npx.cmd
+INFO: Could not find files for the given pattern(s).
+2.1.348 (Claude Code)
+Added stdio MCP server playwright with command: npx @playwright/mcp@latest --browser chrome --user-data-dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter\out\pw-profile to local config
+File modified: C:\Users\Aniket\.claude.json [project: C:/Users/Aniket/Downloads/Github_job_hunter/kranti-job-hunter]
+[Fri 12/18/2026  6:13:06.50] batch 1 exit 0 
+- **Java SAP Commerce Cloud Developer, myitjob GmbH (Sankt Gallen), JobLeads:** parked. The aggregator page only offers "Ich bin interessiert", which leads to a paid CV upsell, and the role is on-site in Switzerland.
+- **Alexia Bovy LinkedIn post (Guidewire Business Analyst, insurance):** parked. It isn't an SAP Commerce role and includes no application email.
+
+I logged each status with `helper.claude_jobs done` and added a note for the parked ones. I also added a learning note for Jooble, SmartRecruiters, Indeed and JobLeads.
+
+Decision for you: I parked the Montreal role rather than applying, because her location preference is Karlsruhe or remote and the role is hybrid in Canada. If you want her to apply anyway, tell me and I'll do it.
+
+The browser tabs for the parked jobs are still open.
