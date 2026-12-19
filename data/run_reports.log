@@ -1691,3 +1691,9 @@ I did not process the 11th item the queue returned (Alexia Bovy's multi-role SAP
 The "parked" logs carry no application email, so nothing was emailed automatically. I also logged one queue lesson with `learn`: `next 1` often returns non-German, non-remote jobs, so the location filter should be checked before applying.
 
 For the next run, the queue needs a Germany/remote filter, or a fresh source, before `next 1` will yield jobs she can actually apply to.
+I stopped after 2 jobs because `next 1` returned an empty list. Both were parked, and no applications were submitted.
+
+- **shubham Nimbalkar — parked — India-based role (Pune, hybrid/remote); not a fit for a Karlsruhe applicant; no email sent.** The post lists an email, but the playbook says to park India-based SAP Commerce posts without sending. I logged a `learn` note for this rule.
+- **Alexia Bovy — parked — Guidewire BA, Belgium (recruiter post, not SAP Commerce); no email sent.** The queue entry said "SAP BI, Hybris, Netweaver, SCM", but the post itself is a Guidewire Business Analyst role in Belgium.
+
+One rule slip: for the second job I navigated the tab that held the first parked job instead of opening a new one. The first job had no CAPTCHA, so nothing was lost, but the instructions say not to reuse such a tab.

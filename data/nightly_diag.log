@@ -3223,3 +3223,25 @@ File modified: C:\Users\Aniket\.claude.json [project: C:/Users/Aniket/Downloads/
 The "parked" logs carry no application email, so nothing was emailed automatically. I also logged one queue lesson with `learn`: `next 1` often returns non-German, non-remote jobs, so the location filter should be checked before applying.
 
 For the next run, the queue needs a Germany/remote filter, or a fresh source, before `next 1` will yield jobs she can actually apply to.
+[Sat 12/19/2026  8:41:09.98] autorun: 0 jobs waiting 
+[Sat 12/19/2026  9:11:09.70] autorun: 2 jobs waiting 
+[Sat 12/19/2026  9:11:09.80] start, user Aniket, dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter 
+C:\Users\Aniket\AppData\Roaming\npm\claude
+C:\Users\Aniket\AppData\Roaming\npm\claude.cmd
+C:\Python314\python.exe
+C:\Users\Aniket\AppData\Local\Microsoft\WindowsApps\python.exe
+C:\Users\Aniket\AppData\Local\Python\bin\python.exe
+C:\Program Files\Git\cmd\git.exe
+C:\Program Files\nodejs\npx
+C:\Program Files\nodejs\npx.cmd
+INFO: Could not find files for the given pattern(s).
+2.1.348 (Claude Code)
+Added stdio MCP server playwright with command: npx @playwright/mcp@latest --browser chrome --user-data-dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter\out\pw-profile to local config
+File modified: C:\Users\Aniket\.claude.json [project: C:/Users/Aniket/Downloads/Github_job_hunter/kranti-job-hunter]
+[Sat 12/19/2026  9:12:39.11] batch 1 exit 0 
+I stopped after 2 jobs because `next 1` returned an empty list. Both were parked, and no applications were submitted.
+
+- **shubham Nimbalkar â€” parked â€” India-based role (Pune, hybrid/remote); not a fit for a Karlsruhe applicant; no email sent.** The post lists an email, but the playbook says to park India-based SAP Commerce posts without sending. I logged a `learn` note for this rule.
+- **Alexia Bovy â€” parked â€” Guidewire BA, Belgium (recruiter post, not SAP Commerce); no email sent.** The queue entry said "SAP BI, Hybris, Netweaver, SCM", but the post itself is a Guidewire Business Analyst role in Belgium.
+
+One rule slip: for the second job I navigated the tab that held the first parked job instead of opening a new one. The first job had no CAPTCHA, so nothing was lost, but the instructions say not to reuse such a tab.
