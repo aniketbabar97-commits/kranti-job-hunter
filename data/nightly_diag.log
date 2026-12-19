@@ -3190,3 +3190,36 @@ Stopped after one job because `next 1` returned an empty list.
 - Shubham Nimbalkar (LinkedIn post, SAP Commerce Cloud Solution Architect) â€” parked â€” Pune, India role requiring 10+ years; not a fit, no email. Logged as `parked`.
 
 Only one job was in the queue, so 9 of the requested 10 were not applied for. The LinkedIn tab is still open. I didn't run `learn` because nothing new came up beyond the existing playbook rules.
+[Sat 12/19/2026  3:11:08.95] autorun: 0 jobs waiting 
+[Sat 12/19/2026  3:41:09.51] autorun: 0 jobs waiting 
+[Sat 12/19/2026  4:11:09.55] autorun: 0 jobs waiting 
+[Sat 12/19/2026  4:41:09.64] autorun: 0 jobs waiting 
+[Sat 12/19/2026  5:11:09.61] autorun: 0 jobs waiting 
+[Sat 12/19/2026  5:41:09.45] autorun: 0 jobs waiting 
+[Sat 12/19/2026  6:11:09.79] autorun: 0 jobs waiting 
+[Sat 12/19/2026  6:41:09.72] autorun: 0 jobs waiting 
+[Sat 12/19/2026  7:11:09.36] autorun: 0 jobs waiting 
+[Sat 12/19/2026  7:41:09.67] autorun: 0 jobs waiting 
+[Sat 12/19/2026  8:11:13.92] autorun: 11 jobs waiting 
+[Sat 12/19/2026  8:11:14.02] start, user Aniket, dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter 
+C:\Users\Aniket\AppData\Roaming\npm\claude
+C:\Users\Aniket\AppData\Roaming\npm\claude.cmd
+C:\Python314\python.exe
+C:\Users\Aniket\AppData\Local\Microsoft\WindowsApps\python.exe
+C:\Users\Aniket\AppData\Local\Python\bin\python.exe
+C:\Program Files\Git\cmd\git.exe
+C:\Program Files\nodejs\npx
+C:\Program Files\nodejs\npx.cmd
+INFO: Could not find files for the given pattern(s).
+2.1.348 (Claude Code)
+Added stdio MCP server playwright with command: npx @playwright/mcp@latest --browser chrome --user-data-dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter\out\pw-profile to local config
+File modified: C:\Users\Aniket\.claude.json [project: C:/Users/Aniket/Downloads/Github_job_hunter/kranti-job-hunter]
+[Sat 12/19/2026  8:14:58.66] batch 1 exit 0 
+| 7 | Same ML job, second queue entry | parked | Duplicate of #6 |
+| 8 | Jobleads, Java SAP Commerce Developer | parked | St. Gallen (Switzerland) on-site |
+| 9 | Shanthi (recruiter post), SAP Commerce BA | parked | India-based agency, no location, BA role; I did not send the CV to the email in the post |
+| 10 | Dimpal G., SAP FI/CO consultant repost | parked | Not a Commerce role per playbook |
+
+The "parked" logs carry no application email, so nothing was emailed automatically. I also logged one queue lesson with `learn`: `next 1` often returns non-German, non-remote jobs, so the location filter should be checked before applying.
+
+For the next run, the queue needs a Germany/remote filter, or a fresh source, before `next 1` will yield jobs she can actually apply to.

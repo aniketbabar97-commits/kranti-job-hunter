@@ -1671,3 +1671,23 @@ Stopped after one job because `next 1` returned an empty list.
 - Shubham Nimbalkar (LinkedIn post, SAP Commerce Cloud Solution Architect) — parked — Pune, India role requiring 10+ years; not a fit, no email. Logged as `parked`.
 
 Only one job was in the queue, so 9 of the requested 10 were not applied for. The LinkedIn tab is still open. I didn't run `learn` because nothing new came up beyond the existing playbook rules.
+I applied to none of the jobs. I worked through 10 queue items and parked all of them, because the queue was mostly outside Germany or remote and the rules say not to apply in those cases.
+
+I did not process the 11th item the queue returned (Alexia Bovy's multi-role SAP BI/Netweaver/SCM post). I stopped at the 10-job limit, so it is still unlogged in the queue.
+
+| # | Company / role | Status | Reason |
+|---|---|---|---|
+| 1 | Service Factory Solutions, SAP Commerce Developer (Talenta) | parked | Tiränë (Albania) on-site, Italian required |
+| 2 | Undelucram.ro, Technical Lead SAP Commerce | parked | Bucharest on-site; playbook says Romania on-site is not a fit |
+| 3 | Rocken, Java Software Developer (Jooble, St. Gallen) | parked | Switzerland on-site; her work permit is German only |
+| 4 | Jooble CH, Application Developer Java SAP Commerce | parked | Cloudflare 403 bot challenge, location unverified |
+| 5 | Jooble CH, Java Engineer mit Hochschulabschluss | parked | Same Cloudflare 403 challenge |
+| 6 | SAP IT Business Systeme, ML Engineering Expert | parked | Montreal (Canada) hybrid role |
+| 7 | Same ML job, second queue entry | parked | Duplicate of #6 |
+| 8 | Jobleads, Java SAP Commerce Developer | parked | St. Gallen (Switzerland) on-site |
+| 9 | Shanthi (recruiter post), SAP Commerce BA | parked | India-based agency, no location, BA role; I did not send the CV to the email in the post |
+| 10 | Dimpal G., SAP FI/CO consultant repost | parked | Not a Commerce role per playbook |
+
+The "parked" logs carry no application email, so nothing was emailed automatically. I also logged one queue lesson with `learn`: `next 1` often returns non-German, non-remote jobs, so the location filter should be checked before applying.
+
+For the next run, the queue needs a Germany/remote filter, or a fresh source, before `next 1` will yield jobs she can actually apply to.

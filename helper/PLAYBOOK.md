@@ -989,3 +989,6 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 
 ## smartrecruiters
 - SAP IT Business Systeme postings on SmartRecruiters list non-German locations (e.g. Montreal); check location before applying
+
+## job queue
+- next 1 returns many non-German/non-remote jobs (CH, RO, CA, India); check location filter before applying; jooble.org ch pages show a Cloudflare 403 bot challenge
