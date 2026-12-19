@@ -3136,3 +3136,36 @@ File modified: C:\Users\Aniket\.claude.json [project: C:/Users/Aniket/Downloads/
 The post contains an application email (shubhamn@usil.tech), but the playbook says to park Pune/India SAP Commerce posts without sending it, so I did not send it. I logged the job as `parked` and added a line to the learnings file. The browser tab for the post is still open.
 
 The Playwright MCP tools loaded and worked. I did not read `helper/PLAYBOOK.md`, as instructed.
+[Fri 12/18/2026 20:41:09.35] autorun: 0 jobs waiting 
+[Fri 12/18/2026 21:11:18.38] autorun: 0 jobs waiting 
+[Fri 12/18/2026 21:41:08.73] autorun: 0 jobs waiting 
+[Fri 12/18/2026 22:11:10.36] autorun: 0 jobs waiting 
+[Fri 12/18/2026 22:41:09.96] autorun: 0 jobs waiting 
+[Fri 12/18/2026 23:11:08.82] autorun: 0 jobs waiting 
+[Fri 12/18/2026 23:41:08.95] autorun: 0 jobs waiting 
+[Sat 12/19/2026  0:11:08.89] autorun: 0 jobs waiting 
+[Sat 12/19/2026  0:41:09.16] autorun: 0 jobs waiting 
+[Sat 12/19/2026  1:11:08.96] autorun: 0 jobs waiting 
+[Sat 12/19/2026  1:41:08.78] autorun: 11 jobs waiting 
+[Sat 12/19/2026  1:41:09.76] start, user Aniket, dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter 
+C:\Users\Aniket\AppData\Roaming\npm\claude
+C:\Users\Aniket\AppData\Roaming\npm\claude.cmd
+C:\Python314\python.exe
+C:\Users\Aniket\AppData\Local\Microsoft\WindowsApps\python.exe
+C:\Users\Aniket\AppData\Local\Python\bin\python.exe
+C:\Program Files\Git\cmd\git.exe
+C:\Program Files\nodejs\npx
+C:\Program Files\nodejs\npx.cmd
+INFO: Could not find files for the given pattern(s).
+2.1.348 (Claude Code)
+Added stdio MCP server playwright with command: npx @playwright/mcp@latest --browser chrome --user-data-dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter\out\pw-profile to local config
+File modified: C:\Users\Aniket\.claude.json [project: C:/Users/Aniket/Downloads/Github_job_hunter/kranti-job-hunter]
+[Sat 12/19/2026  1:44:14.13] batch 1 exit 0 
+9. LinkedIn post, SAP FI/CO consultant (Dimpal G.): parked. Needs hands-on FI/CO, which isn't in her facts.
+10. LinkedIn post (Alexia Bovy): parked. Looks like a candidate-availability post, not a clear open role.
+
+Things to know:
+- Most of the queue is outside Germany (Switzerland, Albania, Romania, Canada). A location filter upstream would save these cycles.
+- Two Jooble tabs are stuck on the Cloudflare challenge page. I didn't try to get past it.
+- The browser is still open. I didn't close it.
+- I didn't call `learn` for any system. The Cloudflare block on ch.jooble.org and the Swiss-only routing might be worth a note there.

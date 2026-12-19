@@ -1646,3 +1646,23 @@ Stopped after one job: `next 1` returned an empty list, so the queue is exhauste
 The post contains an application email (shubhamn@usil.tech), but the playbook says to park Pune/India SAP Commerce posts without sending it, so I did not send it. I logged the job as `parked` and added a line to the learnings file. The browser tab for the post is still open.
 
 The Playwright MCP tools loaded and worked. I did not read `helper/PLAYBOOK.md`, as instructed.
+The queue is empty, so I stopped after 10 jobs. **None were applied to.** Every job was parked with a logged reason, because each one failed a fit check or was blocked.
+
+Per job:
+
+1. Talenta, SAP Commerce Developer (Service Factory Solutions): parked. Tiranë, Albania; requires Italian; not remote.
+2. Undelucram.ro, Technical Lead SAP Commerce Cloud: parked. Bucharest, Romania; not remote.
+3. Rocken via Jooble (Java Software Developer, St. Gallen): parked. Switzerland; her work permit is German-only.
+4. Jooble, Application Developer Java SAP Commerce: parked. Cloudflare bot check (403), Swiss domain.
+5. Jooble, Java Engineer mit Hochschulabschluss: parked. Same Cloudflare bot check, Swiss domain.
+6. SAP IT Business Systeme, ML Engineering Expert: parked. Montreal, Canada; requires deep ML/LLM expertise. It came through the queue twice under two URLs, and I logged both.
+7. JobLeads, Java SAP Commerce Cloud Developer (St. Gallen): parked. Switzerland.
+8. LinkedIn recruiter post, SAP Commerce Business Analyst: parked. Five to eight years of BA experience, location not stated, personal Gmail route. I left the email out of the note so it isn't auto-sent. Kranti should decide on this one.
+9. LinkedIn post, SAP FI/CO consultant (Dimpal G.): parked. Needs hands-on FI/CO, which isn't in her facts.
+10. LinkedIn post (Alexia Bovy): parked. Looks like a candidate-availability post, not a clear open role.
+
+Things to know:
+- Most of the queue is outside Germany (Switzerland, Albania, Romania, Canada). A location filter upstream would save these cycles.
+- Two Jooble tabs are stuck on the Cloudflare challenge page. I didn't try to get past it.
+- The browser is still open. I didn't close it.
+- I didn't call `learn` for any system. The Cloudflare block on ch.jooble.org and the Swiss-only routing might be worth a note there.
