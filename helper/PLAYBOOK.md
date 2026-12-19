@@ -250,6 +250,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here ‚
 - LinkedIn link has no apply URL: jobs.cegeka.de/vacancy/?search=<kw> lists jobs; accept cookies, form is inline iframe #JobCenter (Anrede, DOB, name, email, phone, note, CV browse, 'Weiteres Dokument' type Sonstiges = cover letter, consent). Datepicker popup clears DOB if you click a day: type TT.MM.JJJJ then Tab. Success 'Vielen Dank f√ºr Ihre Bewerbung!'.
 
 ## LinkedIn
+- CodersBrain [Post] marketing posts list many SAP roles with no job or apply route: park without email
 - Spanish-language Catalonia hybrid roles are outside Karlsruhe/remote; park without applying recruiter post
 - Pune/India SAP Commerce posts: park without email (checked job location line)
 - Pune/India SAP Commerce post: park without email (same as other India posts)
