@@ -168,3 +168,4 @@ applied to are marked **↺ Applied at this company before**. Lines starting wit
 - 2026-12-17 https://de.linkedin.com/jobs/view/sap-commerce-cloud-hybris-developer-all-genders-at-adesso-se-3801196108?position=37&pageNum=0&refId=7ARDlrrZB%2F5rHPNkpJCM7Q%3D%3D&trackingId=r2tKq7O8c6lc%2FHRRutc5kQ%3D%3D (see posting, website via helper – confirmed)
 - 2026-12-17 https://www.linkedin.com/jobs/view/4502351895 (BAUHAUS Deutschland, website via helper – confirmed)
 - 2026-12-17 https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004091266-S (see posting, website via helper – confirmed)
+- 2026-12-19 https://eurojobs.ai/jobs/companies/bertelsmann-jobs/team-lead-sap-cx-lead-to-cash-m-w-d-koln-de-bertelsmann-jobs-744000163643 (Bertelsmann-Jobs, website via helper – confirmed)
