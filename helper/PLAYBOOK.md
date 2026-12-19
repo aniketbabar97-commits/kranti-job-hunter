@@ -932,6 +932,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here â
 - Facebook group posts sit behind a login wall and give no application route; park them without logging in.
 
 ## LinkedIn recruiter posts
+- Pan India hybrid SAP Commerce architect posts (INR budget) are India-based: park without email
 - Some queue items are recruiter posts with a mailto, not job pages; park without email unless she confirms the role
 - post apply = send CV by email to the address in the post; check the role location first (some are India-remote) (Hivaa)
 - Promoted LinkedIn posts can be US on-site roles even when the job record has no location; check the page location first.
