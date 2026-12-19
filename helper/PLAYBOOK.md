@@ -996,3 +996,9 @@ Never put personal data (email, phone, address, birth date, passwords) in here �
 
 ## job queue
 - next 1 returns many non-German/non-remote jobs (CH, RO, CA, India); check location filter before applying; jooble.org ch pages show a Cloudflare 403 bot challenge
+
+## talenta
+- Talenta /apply/<id>: simple form (CV upload, name, email, phone with country dropdown, extra docs, Dërgo aplikimin); confirmation 'Aplikimi u dërgua me sukses'
+
+## linkedin recruiter posts
+- Recruiter posts for India-based roles (Hyderabad/Bengaluru, Pune) keep reaching the queue; park without email
