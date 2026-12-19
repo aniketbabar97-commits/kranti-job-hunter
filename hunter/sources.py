@@ -1364,6 +1364,33 @@ def arbeitnow(pages=5):
     return out
 
 
+def eurojobs(queries=("SAP Commerce", "Hybris", "SAP CX", "Spartacus", "Composable Storefront")):
+    """eurojobs.ai public API (no key): IT jobs across Europe with an English-speaking and live flag.
+    Found via github.com/DaKheera47/job-ops. Germany first, then English-speaking / remote roles elsewhere."""
+    out, seen_ids = [], set()
+    for q in queries:
+        for country in ("de", None):
+            params = {"q": q, "limit": 100}
+            if country:
+                params["country"] = country
+            data = _get("https://eurojobs.ai/api/v1/jobs?" + "&".join(f"{k}={requests.utils.quote(str(v))}" for k, v in params.items())).json().get("data", [])
+            for d in data:
+                if d["id"] in seen_ids or d.get("live") is False:
+                    continue
+                seen_ids.add(d["id"])
+                de = d.get("country") == "DE"
+                if not de and not (d.get("remote") and (d.get("english_speaking") or d.get("country") in (None, "DE"))):
+                    continue  # elsewhere in Europe only when remote and English-speaking
+                desc = " ".join([d.get("description_snippet") or "", " ".join(d.get("skills") or []), " ".join(d.get("tags") or [])])
+                if (d.get("posted_at") or "")[:10] < (date.today() - timedelta(days=90)).isoformat():
+                    continue  # stale listing
+                if _fit(d.get("title"), desc):
+                    out.append(_job("EuroJobs", d.get("title"), d.get("company_name"), d.get("location"), d.get("url"),
+                                    (d.get("posted_at") or "")[:10], d.get("remote"), desc, d.get("salary") or ""))
+        time.sleep(0.5)
+    return out
+
+
 def remotive():
     """remotive.com: remote jobs (filter: Europe/Germany/worldwide)."""
     out = []
