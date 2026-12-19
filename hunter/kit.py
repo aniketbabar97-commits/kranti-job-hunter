@@ -134,7 +134,9 @@ def _call(prompt):
 CRITIC = """You are a strict German hiring manager for SAP Commerce Cloud teams AND an ATS keyword screener.
 Below is a DRAFT application (JSON) for the job. Score it 1-10 for: keyword match with the posting, concrete
 evidence (real projects, real tools), relevance of the first sentence, plain human tone (no AI buzzwords, no flattery),
-length, correct {lang}. Then REWRITE it so it would score 9-10: mirror the posting's exact keywords she truly has,
+length, correct {lang}. Self-check every sentence: could it appear unchanged in a letter to ANY other company? If yes,
+rewrite it with a concrete project, tool or number from the master CV. Never open with "I am writing to" / "Hiermit bewerbe ich
+mich"; start with the strongest match to the posting. No em dashes. Then REWRITE it so it would score 9-10: mirror the posting's exact keywords she truly has,
 open with the strongest match to the posting's main requirement, one concrete project detail per bullet, cut filler.
 TRUTH RULES stay absolute: use ONLY facts in the master CV; never add tools, numbers, employers or certificates;
 keep her own verbs; she is available immediately, lives in Karlsruhe, valid work permit; never mention her German level.
@@ -263,7 +265,11 @@ WEAK = re.compile(r"[^.!?]*\b(keen to learn|eager to learn|not yet|no experience
 
 
 BUZZ = re.compile(r"excited to apply|with great enthusiasm|mit großer begeisterung|robust|seamless|passionate|leverag\w+|spearhead\w*|"
-                  r"dynamic team|begeistert|leidenschaftlich|gewinnbringend|maßgeblich|ideal(e|er|es)? (kandidat|fit)|perfect fit", re.I)
+                  r"dynamic team|begeistert|leidenschaftlich|gewinnbringend|maßgeblich|ideal(e|er|es)? (kandidat|fit)|perfect fit|"
+                  # more clichés that read as machine-written (from GitHub resume/cover-letter guides: ResumeSkills, career-ops)
+                  r"holistic|orchestrat\w+|stakeholder alignment|data-driven|actionable insights|move the needle|north star|"
+                  r"unique opportunity|strong track record|i am pleased to|i am writing to|i am thrilled|i am excited|"
+                  r"hiermit bewerbe ich mich|mit großem interesse habe ich|ich freue mich sehr|einzigartige gelegenheit", re.I)
 
 
 NUMCLAIM = re.compile(r"\b\d+(?:[.,]\d+)?\s?(?:%|prozent|percent|x\b|-fach|times|mal\b|million\w*|mio\b|k\b|users|nutzer|kunden|customers|"
@@ -275,7 +281,7 @@ def review(master, cl):
     cv = yaml.safe_dump(master).lower()
 
     def clean(text):
-        text = WEAK.sub("", text or "")
+        text = WEAK.sub("", text or "").replace(" \u2014 ", ", ").replace("\u2014", ", ")  # em dashes read as AI-written
         for bad in [m.group(0) for m in BUZZ.finditer(text)]:  # AI-sounding filler: cut the whole sentence
             text = re.sub(r"[^.!?]*" + re.escape(bad) + r"[^.!?]*[.!?]\s*", "", text, flags=re.I)
         mt = Path(__file__).resolve().parent.parent / "profile" / "metrics.yaml"
