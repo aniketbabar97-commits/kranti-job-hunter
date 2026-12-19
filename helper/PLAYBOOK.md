@@ -89,6 +89,7 @@ Never put personal data (email, phone, address, birth date, passwords) in here ‚
 - Accept cookies, go to /jobs/<id>/application-form/. 4-step wizard (files, personal, more, preview). Required: CV, cover letter, Zeugnisse (= cover letter again). File inputs index order is unreliable: use the dropzone button + file chooser per slot. Invisible reCAPTCHA passes without challenge. Submit shows a spinner ~10s then /success page; do not click twice.
 
 ## SmartRecruiters
+- oneclick-ui: CV autofill overwrote name fields with employer name from CV; re-check Vorname/Nachname before Absenden. Postcode combobox needs typing then ArrowDown+click option.
 - Non-German location (Montreal, Canada) postings: park, no work authorization for CA
 - Non-German location postings (e.g. Montreal, Canada) need local work authorization: park without applying
 - Montreal/non-German location postings: park, no CA work authorization
@@ -248,7 +249,8 @@ Never put personal data (email, phone, address, birth date, passwords) in here ‚
 ## Cegeka (jobs.cegeka.de, JobCenter iframe)
 - LinkedIn link has no apply URL: jobs.cegeka.de/vacancy/?search=<kw> lists jobs; accept cookies, form is inline iframe #JobCenter (Anrede, DOB, name, email, phone, note, CV browse, 'Weiteres Dokument' type Sonstiges = cover letter, consent). Datepicker popup clears DOB if you click a day: type TT.MM.JJJJ then Tab. Success 'Vielen Dank f√ºr Ihre Bewerbung!'.
 
-## LinkedIn recruiter post
+## LinkedIn
+- Spanish-language Catalonia hybrid roles are outside Karlsruhe/remote; park without applying recruiter post
 - Pune/India SAP Commerce posts: park without email (checked job location line)
 - Pune/India SAP Commerce post: park without email (same as other India posts)
 - Alexia Bovy queue items can be Guidewire BA Belgium posts even when title says SAP Hybris; check post body, park without email
