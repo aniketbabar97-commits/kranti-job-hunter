@@ -93,6 +93,8 @@ def is_gone(kit):
 def next_jobs(n=1, peek=False):
     """peek=True: only count what is waiting (no claim, no PDFs, no network) - used by autorun.bat."""
     from hunter.kit import salary_answer
+    if (Path(__file__).resolve().parent.parent / "PAUSE.txt").exists():
+        return []  # kill switch: delete PAUSE.txt to let the PC apply again
     state = _state()
     out = []
     from hunter import fit
