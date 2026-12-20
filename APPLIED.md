@@ -170,3 +170,4 @@ applied to are marked **↺ Applied at this company before**. Lines starting wit
 - 2026-12-17 https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004091266-S (see posting, website via helper – confirmed)
 - 2026-12-19 https://eurojobs.ai/jobs/companies/bertelsmann-jobs/team-lead-sap-cx-lead-to-cash-m-w-d-koln-de-bertelsmann-jobs-744000163643 (Bertelsmann-Jobs, website via helper – confirmed)
 - 2026-12-19 https://www.talenta.jobs/jobs/sap-commerce-hybris-developer-vJYC7XH3?q=Meetcraft (see posting, website via helper – confirmed)
+- 2026-12-20 https://www.linkedin.com/jobs/view/4503929309 (Undelucram.ro, website via helper – confirmed)
