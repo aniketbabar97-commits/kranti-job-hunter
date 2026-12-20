@@ -3856,3 +3856,26 @@ API Error: Can't reach the API server â€” check your internet or DNS (ENOTF
 API Error: Can't reach the API server â€” check your internet or DNS (ENOTFOUND)
 [Sun 12/20/2026 10:27:14.35] batch 5 exit 1 
 API Error: Can't reach the API server â€” check your internet or DNS (ENOTFOUND)
+[Sun 12/20/2026 20:38:14.23] autorun: 13 jobs waiting 
+[Sun 12/20/2026 20:38:14.45] start, user Aniket, dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter 
+C:\Users\Aniket\AppData\Roaming\npm\claude
+C:\Users\Aniket\AppData\Roaming\npm\claude.cmd
+C:\Python314\python.exe
+C:\Users\Aniket\AppData\Local\Microsoft\WindowsApps\python.exe
+C:\Users\Aniket\AppData\Local\Python\bin\python.exe
+C:\Program Files\Git\cmd\git.exe
+C:\Program Files\nodejs\npx
+C:\Program Files\nodejs\npx.cmd
+INFO: Could not find files for the given pattern(s).
+2.1.348 (Claude Code)
+Added stdio MCP server playwright with command: npx @playwright/mcp@latest --browser chrome --user-data-dir C:\Users\Aniket\Downloads\Github_job_hunter\kranti-job-hunter\out\pw-profile to local config
+File modified: C:\Users\Aniket\.claude.json [project: C:/Users/Aniket/Downloads/Github_job_hunter/kranti-job-hunter]
+[Sun 12/20/2026 20:39:53.54] batch 1 exit 0 
+**What happened:**
+- `facts` loaded fine.
+- `next 1` returned one job: "Java Developer - Gestalte die Zukunft der ..." (company listed as "see posting", German, link is a Google redirect). Its CV and cover letter are already generated under `out\helper\see-posting-java-developer-gestalte-die-zukunft-der-\`.
+- `ToolSearch` for `playwright` timed out twice (`CONNECT_TIMEOUT` after 30s), so the browser tools are unavailable.
+
+**Side effect you should know about:** `next` claims the job. The code (`helper/claude_jobs.py` around line 139â€“144) sets its state to `"working"` with note "claimed". I didn't log it as parked or confirmed, because a browser-unavailable reason shouldn't be recorded as a job outcome. The job is now stuck in `working` and I don't see a CLI command to release it. You may need to reset that entry in the state file, or run `done "<id>" parked "browser unavailable"` yourself once you've checked it. I haven't changed the state file.
+
+**To continue:** reconnect the Playwright MCP server (`/mcp` in an interactive session, or restart Claude Code), then re-run this instruction. I'd also release or reset the claimed job first so it isn't skipped.

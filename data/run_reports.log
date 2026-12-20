@@ -1864,3 +1864,13 @@ API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
 API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
 API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
 API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+I didn't apply to any jobs. The browser tool (Playwright MCP) never connected, so I couldn't open the posting.
+
+**What happened:**
+- `facts` loaded fine.
+- `next 1` returned one job: "Java Developer - Gestalte die Zukunft der ..." (company listed as "see posting", German, link is a Google redirect). Its CV and cover letter are already generated under `out\helper\see-posting-java-developer-gestalte-die-zukunft-der-\`.
+- `ToolSearch` for `playwright` timed out twice (`CONNECT_TIMEOUT` after 30s), so the browser tools are unavailable.
+
+**Side effect you should know about:** `next` claims the job. The code (`helper/claude_jobs.py` around line 139–144) sets its state to `"working"` with note "claimed". I didn't log it as parked or confirmed, because a browser-unavailable reason shouldn't be recorded as a job outcome. The job is now stuck in `working` and I don't see a CLI command to release it. You may need to reset that entry in the state file, or run `done "<id>" parked "browser unavailable"` yourself once you've checked it. I haven't changed the state file.
+
+**To continue:** reconnect the Playwright MCP server (`/mcp` in an interactive session, or restart Claude Code), then re-run this instruction. I'd also release or reset the claimed job first so it isn't skipped.
