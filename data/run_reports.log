@@ -1874,3 +1874,23 @@ I didn't apply to any jobs. The browser tool (Playwright MCP) never connected, s
 **Side effect you should know about:** `next` claims the job. The code (`helper/claude_jobs.py` around line 139–144) sets its state to `"working"` with note "claimed". I didn't log it as parked or confirmed, because a browser-unavailable reason shouldn't be recorded as a job outcome. The job is now stuck in `working` and I don't see a CLI command to release it. You may need to reset that entry in the state file, or run `done "<id>" parked "browser unavailable"` yourself once you've checked it. I haven't changed the state file.
 
 **To continue:** reconnect the Playwright MCP server (`/mcp` in an interactive session, or restart Claude Code), then re-run this instruction. I'd also release or reset the claimed job first so it isn't skipped.
+I stopped at 10 jobs, as you asked. One confirmed, nine parked. Per the instructions, here's one line per job:
+
+1. Job 1 (`google.com/goto` → ch.jooble.org, "Application Developer Java 80-100%") — **parked**: Cloudflare bot check (403). Tab is open at the Jooble page for her to finish.
+2. Job 2 (Senior Java Engineer, Oberbüren / St. Gallen) — **parked**: redirect landed on a closed-job search page; posting not found.
+3. Job 3 (AVA, Desarrollador Senior SAP Commerce, Catalonia) — **parked**: LinkedIn Easy Apply is open (page 3 of 4). A knock-out question asks if she can commute to Catalonia; her facts only cover Germany, so I left it for her. The form also prefilled "6 years" where her facts say 5. Tab open.
+4. Job 4 (Rocken, Java Software Developer, St. Gallen) — **parked**: Jooble link redirects to a search page; company not in results.
+5. Job 5 (Application Developer Java SAP Commerce, St. Gallen) — **parked**: same dead Jooble redirect.
+6. Job 6 (Java Engineer mit Hochschulabschluss, Schweiz) — **parked**: same dead Jooble redirect.
+7. Job 7 (SAP ML Engineering Expert, SmartRecruiters) — **parked**: Easy Apply form partly filled. The City autocomplete wouldn't accept a selection. Tab open.
+8. Job 8 — duplicate of job 7 (same SAP posting, different URL). I logged it as parked and did not apply twice. Note that this logged a second "parked" entry, so the note will appear twice.
+9. Job 9 (JobLeads, Java SAP Commerce Developer, St. Gallen) — **parked**: JobLeads says applying isn't possible there, and no company link is shown.
+10. Job 10 (Undelucram.ro → Evolve Today, Technical Lead SAP Commerce Cloud, Bucharest) — **confirmed**: "Thanks for applying" page seen. I logged the two free-text answers I wrote (salary, cover letter).
+
+Things for you to act on:
+- **Jooble is the main problem.** Four of the eight jobs came through Jooble, and every `ch.jooble.org/jdp/…` link redirected to a closed-job search page. The queue source likely has stale links.
+- **Most of the queue is in Switzerland**, and her work permit is for Germany only. The AVA role is in Spain. Worth checking whether she wants those at all.
+- **Job 11 was pulled from the queue by my last `next 1` call and not applied.** It's a LinkedIn recruiter post (Manish Nayak, C2H, Hybris/BRIM). It may need to be re-queued.
+- Browser tabs still open: the Cloudflare job (1), AVA (3), and SAP SmartRecruiters (7).
+
+Nothing was sent that wasn't a completed application. No code was changed, so no security scan was needed.

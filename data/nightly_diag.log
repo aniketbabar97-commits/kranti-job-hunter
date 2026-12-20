@@ -3879,3 +3879,12 @@ File modified: C:\Users\Aniket\.claude.json [project: C:/Users/Aniket/Downloads/
 **Side effect you should know about:** `next` claims the job. The code (`helper/claude_jobs.py` around line 139â€“144) sets its state to `"working"` with note "claimed". I didn't log it as parked or confirmed, because a browser-unavailable reason shouldn't be recorded as a job outcome. The job is now stuck in `working` and I don't see a CLI command to release it. You may need to reset that entry in the state file, or run `done "<id>" parked "browser unavailable"` yourself once you've checked it. I haven't changed the state file.
 
 **To continue:** reconnect the Playwright MCP server (`/mcp` in an interactive session, or restart Claude Code), then re-run this instruction. I'd also release or reset the claimed job first so it isn't skipped.
+[Sun 12/20/2026 20:46:41.14] batch 2 exit 0 
+
+Things for you to act on:
+- **Jooble is the main problem.** Four of the eight jobs came through Jooble, and every `ch.jooble.org/jdp/â€¦` link redirected to a closed-job search page. The queue source likely has stale links.
+- **Most of the queue is in Switzerland**, and her work permit is for Germany only. The AVA role is in Spain. Worth checking whether she wants those at all.
+- **Job 11 was pulled from the queue by my last `next 1` call and not applied.** It's a LinkedIn recruiter post (Manish Nayak, C2H, Hybris/BRIM). It may need to be re-queued.
+- Browser tabs still open: the Cloudflare job (1), AVA (3), and SAP SmartRecruiters (7).
+
+Nothing was sent that wasn't a completed application. No code was changed, so no security scan was needed.
