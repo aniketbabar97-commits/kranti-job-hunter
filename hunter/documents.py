@@ -24,7 +24,7 @@ FONT_CSS = "".join(
 BASE_CSS = FONT_CSS + """
 @page { size: A4 portrait; margin: 13mm 15mm 12mm 15mm; }
 * { box-sizing: border-box; }
-body { font-family: 'CV Sans', Calibri, Carlito, Arial, sans-serif; color: #1f2937; line-height: 1.32; font-size: 10.5pt;
+body { font-family: 'CV Sans', Calibri, Carlito, Arial, sans-serif; color: #1f2937; line-height: 1.28; font-size: 10pt;
        margin: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 h1 { font-size: 23pt; font-weight: 700; color: #0f172a; margin: 0 0 1px 0; letter-spacing: 0.2px; }
 h2 { font-size: 11.5pt; font-weight: 700; color: #0b4f8a; text-transform: uppercase; letter-spacing: 0.8px;
@@ -107,7 +107,7 @@ def german(p, t):
             continue
         en_items, de_items = p["skills"][label], de["skills"][labels_de[labels_en.index(label)]]
         skills[labels_de[labels_en.index(label)]] = [de_items[en_items.index(i)] for i in items if i in en_items]
-    jobs = [{**job_en, **{k: job_de[k] for k in ("place", "dates", "bullets")}}
+    jobs = [{**job_en, **{k: job_de[k] for k in ("place", "dates", "bullets", "company") if k in job_de}}
             for job_en, job_de in zip(p["jobs"], de["jobs"])]
     p2 = {**p, **{k: de[k] for k in ("location", "work_mode", "certifications", "education", "languages")}, "jobs": jobs}
     return p2, {**t, "skills": skills}
