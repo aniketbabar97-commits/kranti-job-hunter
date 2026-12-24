@@ -6,53 +6,57 @@ earliest_start: sofort
 work_mode: Remote, hybrid oder vor Ort in ganz Deutschland
 
 skills:
-  Plattform & E-Commerce: [SAP Commerce Cloud (CCv2), SAP Hybris (1905 – 2211), B2B- & B2C-Commerce, Headless Commerce, Order Management (OMS), Promotions Engine, Backoffice / Product Cockpit, Hybris Administration Console (hAC)]
-  Backend & Frameworks: [Java (17/21), Spring Framework (Core, MVC, Security), Spring Boot, Groovy, JUnit, Mockito]
-  Datenmodellierung & Kern: [Datenmodellierung (items.xml), Katalog- & Klassifizierungssysteme, Service Layer, ImpEx, CronJobs]
-  APIs & PIM/MDM-Integration: [PIM- / MDM-Integration (Profisee), SAP Data Hub, Hot Folders, Integrations-APIs (OData), OCC REST APIs, REST-/SOAP-Webservices, OAuth2, dateibasierte Datenpipelines]
-  Suche & Performance: [Apache Solr, FlexibleSearch, SQL, Abfrageoptimierung & Performance-Tuning, Dynatrace, Kibana]
-  Cloud, DevOps & Web: [SAP Cloud Portal (CCv2), Docker, Kubernetes, CI/CD-Pipelines, Git, JavaScript, PWA- / Storefront-Integration]
-  Techno-Funktional & Agile: [Requirements Engineering, Solution Design, Gap-Analyse, Prozessmodellierung, User Stories & UAT, Stakeholder-Management, Agile / Scrum, PI Planning, Jira, Confluence, KI-gestützte Entwicklung]
+  Plattform & E-Commerce: [SAP Commerce Cloud (CCv2), SAP Hybris (1905 – 2211), Versions-Upgrades, B2B- & B2C-Commerce, Headless Commerce, Promotions Engine, Backoffice, Hybris Admin Console (hAC)]
+  Backend & Frameworks: [Java (17/21), Spring Framework (Core, MVC, Security), Spring Boot, Groovy, JNI, JUnit, Mockito]
+  Hybris-Kern & Datenmodellierung: [Datenmodellierung (items.xml), Katalog- & Klassifizierungssysteme, Service Layer, Interceptors, Converters & Populators, ImpEx, CronJobs]
+  APIs & PIM/MDM-Integration: [PIM- / MDM-Integration (Profisee), SAP Data Hub, Hot Folders, Integration von Drittsystem-APIs, OCC REST-Webservices (Headless), REST-/SOAP-APIs, OAuth2]
+  Suche, Datenbanken & Performance: [Apache Solr, FlexibleSearch, SQL, Performance-Optimierung & Latenz-Tuning, Dynatrace, Kibana]
+  Cloud, DevOps & Web: [SAP Commerce Cloud Portal (CCv2), CI/CD-Pipelines, Git, Docker, Kubernetes, Integration von Progressive Web Apps (PWA), JavaScript]
+  Techno-Funktional & Führung: [Requirements Engineering, Fachkonzepte, Solution Design, User Stories & UAT, internationales Stakeholder-Management, Agile / Scrum, PI Planning, Team-Engagement & Mentoring, KI-gestützte Entwicklung]
 
 jobs:
   - key: rockwell
-    title: SAP Hybris Developer (Senior Level)
-    place: Pune, Indien
+    title: "SAP Hybris Developer (Senior Level)"
+    place: "Pune, Indien"
     dates: 10/2024 – 12/2026
     bullets:
-      - Konzeption und Umsetzung von Backend- und Frontend-Funktionen auf SAP Commerce Cloud (Hybris 2211) mit Java und Spring für Produkt-, Katalog-, Preis- und Kundendaten nach Plattform-Best-Practices und Design Patterns.
-      - Entwicklung und Bereitstellung von OCC-REST-Webservices (Headless-APIs) für Storefront und Drittsysteme sowie Anpassung von Interceptors, Populators und Converters für eigene Datenflüsse.
-      - Konzeption, Aufbau und Optimierung von PIM-zu-Hybris-Datenpipelines mit Profisee, Hotfolders und DataHub zur Synchronisierung der Produktkataloge über globale E-Commerce-Kanäle.
-      - Analyse und Behebung von Integrationsengpässen zwischen SAP ERP, MDM und Profisee in direkter Zusammenarbeit mit internationalen technischen Teams.
-      - Umsetzung von API-Migrationen für Kundenkontostrukturen zur Verbesserung von Systemstabilität und Datenkonsistenz.
-      - Code-Reviews, Unterstützung bei Produktionsvorfällen und technische Anleitung von Junior-Entwicklern.
-      - "Techno-funktionale Rolle im Austausch mit Fachbereichen: Anforderungen analysiert, User Stories und Fachkonzepte erstellt und in SAP-Commerce-Lösungen umgesetzt."
-      - Intensiver Einsatz von KI-Tools (generative KI / LLMs) zur Beschleunigung von Analyse, Entwicklung, Test und Dokumentation.
+      - "End-to-End-Entwicklung von Backend- und Storefront-Lösungen auf SAP Commerce Cloud (Hybris 2211) mit Java und Spring für Produkt-, Katalog-, Preis- und Kundendomänen."
+      - "Leitung und Durchführung von SAP-Hybris-Versions-Upgrades mit Abwärtskompatibilität, reibungsloser Migration der Extensions und ohne Unterbrechung des Geschäftsbetriebs."
+      - "Optimierung von Anwendungs- und Datenbank-Performance: Tuning von FlexibleSearch-Abfragen, Caching und API-Antwortzeiten für mehr Stabilität und Durchsatz der Plattform."
+      - "Alleinige Verantwortung von Anfang bis Ende für die PIM-zu-Hybris-Datenpipelines mit Profisee, Hot Folders und SAP Data Hub zur korrekten Synchronisierung der globalen Produktkataloge über alle E-Commerce-Kanäle."
+      - "Umsetzung des Refactorings des SAP-Data-Hub-Datenmodells (Migration Account-zu-Customer) samt API-Anpassungen; deutlich bessere Datenkonsistenz und Plattformstabilität."
+      - "Konzeption, Bereitstellung und Integration von OCC-REST-Webservices (Headless-APIs) und REST-/SOAP-APIs von Drittsystemen; Anpassung von Interceptors, Populators und Converters für komplexe Datenflüsse."
+      - "Konfiguration und Optimierung der Apache-Solr-Indizierung und Suchrelevanz für eine schnelle, treffsichere Katalogsuche."
+      - "Analyse und Behebung von Integrationsengpässen zwischen MDM- und Profisee-Plattformen in Zusammenarbeit mit internationalen Engineering-Teams in Europa und Nordamerika."
+      - "Techno-funktionale Schnittstelle zu den Fachbereichen: Übersetzung von Geschäftsanforderungen in User Stories, Fachkonzepte und skalierbare SAP-Commerce-Lösungen."
+      - "Code-Reviews, Mentoring von Junior-Entwicklern, Unterstützung bei Produktionsvorfällen sowie Leitung von Team-Engagement-Initiativen und Komitee-Aktivitäten zur Stärkung der teamübergreifenden Zusammenarbeit."
+      - "Einsatz von generativer KI / LLM-Tools zur Beschleunigung von Anforderungsanalyse, Entwicklung, Tests und technischer Dokumentation."
   - key: shell
-    title: Software Engineer
-    place: Bangalore, Indien
+    title: "Software Engineer (SAP Hybris)"
+    place: "Bangalore, Indien"
     dates: 05/2022 – 10/2024
     bullets:
-      - "Entwicklung und Wartung zentraler SAP-Hybris-Module: Promotions Engine, Hotfolders, FlexibleSearch-Abfragen, Cronjobs, Impex-Skripte und Order Management (OMS)."
-      - Entwicklung von RESTful APIs und OCC-Webservices für Headless-Commerce-Integrationen und Progressive-Web-App-Frontends (PWA).
-      - Nutzung und Bereitstellung von REST- und SOAP-Webservices sowie Integration externer Services über das SAP Commerce Cloud Portal (CCv2).
-      - Anpassung von Backoffice-Komponenten, Erstellung von Groovy-Administrationsskripten und Plattformverwaltung über die Hybris Admin Console (HAC).
-      - Durchführung von CI/CD-Deployment-Zyklen und Release-Builds auf SAP Commerce Cloud (CCv2) in agilen DevOps-Workflows.
-      - Leitung der Refaktorierung von Datenbankabfragen mit kürzeren Antwortzeiten und schnelleren Transaktionen; Unterstützung bei Fehleranalyse und Wartung im Produktivbetrieb.
-      - Erhebung und Analyse von Geschäftsanforderungen mit Product Ownern und Fachbereichen, Prozessmodellierung und Unterstützung bei User Acceptance Tests (UAT).
+      - "Entwicklung und Wartung zentraler SAP-Commerce-Module, darunter Promotions Engine, Hot Folders, CronJobs und ImpEx-Datenimporte."
+      - "Entwicklung von OCC-Webservices und RESTful APIs für Headless-Commerce- und Progressive-Web-Application-Storefronts (PWA)."
+      - "Anbindung von Drittsystemen über REST/SOAP sowie Verwaltung von Deployments, Release-Builds und Umgebungskonfigurationen über das SAP Commerce Cloud Portal (CCv2) und CI/CD-Pipelines."
+      - "Anpassung von Backoffice-Workflows, Erstellung von Groovy-Administrationsskripten und Systemverwaltung über die Hybris Admin Console (hAC)."
+      - "Refactoring von FlexibleSearch- und SQL-Abfragen mit deutlich kürzeren API-Antwortzeiten und höherem Transaktionsdurchsatz bei Lastspitzen."
+      - "Zusammenarbeit mit Product Ownern zur Prozessmodellierung, Anforderungsdefinition und Durchführung von User Acceptance Tests (UAT)."
   - key: cognizant
-    title: Programmer Analyst
-    place: Pune, Indien
+    title: "Programmer Analyst"
+    company: "Cognizant Technology Solutions (Kunde: Honeywell)"
+    place: "Pune, Indien"
     dates: 11/2020 – 05/2022
     bullets:
-      - Aufbau automatisierter Unit- und Integrationstests mit JUnit zur Sicherung von Codequalität und Testabdeckung.
-      - Entwicklung von Java-Native-Interface-Komponenten (JNI) und Backend-Middleware-Services.
-      - Konfiguration der Apache-Solr-Suchindizierung, automatisierter E-Mail-Benachrichtigungen und Hotfolder-Dateiverarbeitung.
-      - Mitarbeit in agiler Lieferung; Beförderung vom Programmer Analyst Trainee aufgrund starker Leistungen in Java Enterprise, SQL und SAP Hybris.
+      - "Umsetzung und Anpassung von SAP-Hybris-E-Mail-Abläufen (Events, Business Processes, E-Mail-Kontexte und Velocity-Templates) mit automatisierten Benachrichtigungen."
+      - "Konfiguration der Apache-Solr-Indizierung und von Hot-Folder-Dateiverarbeitungspipelines für Enterprise-E-Commerce-Kunden."
+      - "Entwicklung von Java-Native-Interface-Komponenten (JNI) und Backend-Middleware-Services mit Java Enterprise und SQL."
+      - "Aufbau automatisierter Unit- und Integrationstests mit JUnit für Codequalität und Release-Stabilität."
+      - "Beförderung vom Programmer Analyst Trainee aufgrund starker Leistungen in Java, SQL und SAP Hybris."
 
 certifications:
   - SAP Certified Professional – SAP Commerce Cloud Developer
   - SAP Certified Associate – SAP Commerce Cloud Business User
 
 education: Bachelor of Engineering (B.E.) in Computer Engineering / IT — Savitribai Phule Pune University, Pune, Indien (06/2016 – 06/2020)
-languages: Englisch (verhandlungssicher, C2) | Deutsch (gute Kenntnisse, B1) | Hindi und Marathi (Muttersprache)
+languages: Englisch (verhandlungssicher, C2) | Deutsch (A2) | Hindi und Marathi (Muttersprache)
