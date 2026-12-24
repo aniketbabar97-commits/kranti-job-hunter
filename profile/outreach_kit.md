@@ -8,7 +8,7 @@ Fill `[Name]` from the company's team page, LinkedIn (search: company + "SAP Com
 ## One-page recruiter profile (all facts from her CV)
 
 **Kranti Chavan** — SAP Commerce Cloud (Hybris) Developer · Karlsruhe · valid German work permit · available immediately · remote / hybrid / on-site in Germany
-- 5+ years SAP Commerce Cloud (Hybris 2105 / 2211), Java, Spring / Spring Boot, OCC REST APIs, microservices
+- 6+ years SAP Commerce Cloud (Hybris 2105 / 2211), Java, Spring / Spring Boot, OCC REST APIs, microservices
 - Rockwell Automation (10/2024 – 12/2026): OCC headless APIs, PIM-to-Hybris pipelines (Profisee, Hotfolders, DataHub), SAP ERP / MDM integration bottlenecks, API migrations, code reviews, production support
 - Shell (05/2022 – 10/2024): Promotions Engine, OMS, FlexibleSearch, Cronjobs, Impex, Backoffice, Groovy, CCv2 CI/CD releases, query tuning
 - Cognizant (11/2020 – 05/2022): JUnit test suites, Solr indexing, Hotfolders
@@ -24,7 +24,7 @@ Fill `[Name]` from the company's team page, LinkedIn (search: company + "SAP Com
 > Hi [Name], I'm a SAP Commerce Cloud backend developer (5+ yrs, Java/Spring, OCC, PIM/ERP integrations, SAP certified), available immediately with a valid German work permit. Your Backend Engineer role fits my background — could I send you a one-page profile?
 
 **3. Syntegon (SAP Commerce Cloud Developer)**
-> Hi [Name], I'm applying for the SAP Commerce Cloud (Hybris) developer role at Syntegon. 5+ years on Hybris 2105/2211 (OCC APIs, Impex, FlexibleSearch, CCv2), Karlsruhe-based, available now. Would you be the right person to talk to about it?
+> Hi [Name], I'm applying for the SAP Commerce Cloud (Hybris) developer role at Syntegon. 6+ years on Hybris 2105/2211 (OCC APIs, Impex, FlexibleSearch, CCv2), Karlsruhe-based, available now. Would you be the right person to talk to about it?
 
 **4. Advergy (SAP Commerce Cloud developer, remote Germany)**
 > Hi [Name], I'm a SAP Commerce Cloud developer (5+ yrs, Java/Spring, OCC, Solr, CCv2) looking for a remote role in Germany, available immediately. Your remote Hybris opening matches. Can I send you my profile?
@@ -36,16 +36,16 @@ Fill `[Name]` from the company's team page, LinkedIn (search: company + "SAP Com
 > Hi [Name], I'm a Java/Spring and SAP Commerce Cloud developer (5+ yrs) in Karlsruhe, available immediately. I saw adesso's SAP Commerce openings and would like to be considered. May I send you a short profile?
 
 **7. Sybit (SAP Commerce partner, Radolfzell/Konstanz)**
-> Hi [Name], I follow Sybit's SAP Commerce work. I'm a developer with 5+ years on Hybris 2105/2211 (OCC APIs, integrations, CCv2), SAP certified, available now, valid German work permit. Is there a team I should contact?
+> Hi [Name], I follow Sybit's SAP Commerce work. I'm a developer with 6+ years on Hybris 2105/2211 (OCC APIs, integrations, CCv2), SAP certified, available now, valid German work permit. Is there a team I should contact?
 
 **8. arineo (Senior Developer SAP Commerce)**
-> Hi [Name], I'm interested in your Senior Developer SAP Commerce position. 5+ years Hybris (Java, Spring, OCC, Solr, Impex), SAP certified, Karlsruhe, available immediately. Could I send my CV directly to you?
+> Hi [Name], I'm interested in your Senior Developer SAP Commerce position. 6+ years Hybris (Java, Spring, OCC, Solr, Impex), SAP certified, Karlsruhe, available immediately. Could I send my CV directly to you?
 
 **9. Dürenhoff (Finn Stumpp — role: SAP Commerce in-house, Mannheim/Heidelberg; email with CV sent 13.12.)**
-> Hallo Herr Stumpp, ich habe Ihnen heute meine Unterlagen zur SAP-Commerce-Stelle im Raum Mannheim geschickt. Kurz: 5+ Jahre Hybris, Java/Spring, OCC, SAP zertifiziert, Karlsruhe, ab sofort verfügbar, Deutsch B1 / Englisch fließend. Ich freue mich über ein kurzes Gespräch.
+> Hallo Herr Stumpp, ich habe Ihnen heute meine Unterlagen zur SAP-Commerce-Stelle im Raum Mannheim geschickt. Kurz: 6+ Jahre Hybris, Java/Spring, OCC, SAP zertifiziert, Karlsruhe, ab sofort verfügbar, Deutsch B1 / Englisch fließend. Ich freue mich über ein kurzes Gespräch.
 
 **10. Generic recruiter note (DE)**
-> Guten Tag [Name], ich bin SAP-Commerce-Entwicklerin (5+ Jahre, Java/Spring, OCC, CCv2, zertifiziert), wohnhaft in Karlsruhe, ab sofort verfügbar, gültige Arbeitserlaubnis. Haben Sie aktuell passende Projekte oder Stellen? Gern sende ich mein Profil.
+> Guten Tag [Name], ich bin SAP-Commerce-Entwicklerin (6+ Jahre, Java/Spring, OCC, CCv2, zertifiziert), wohnhaft in Karlsruhe, ab sofort verfügbar, gültige Arbeitserlaubnis. Haben Sie aktuell passende Projekte oder Stellen? Gern sende ich mein Profil.
 
 ## After they reply
 - Send the CV (PDF) and the one-page profile above. Offer a 15-minute call.

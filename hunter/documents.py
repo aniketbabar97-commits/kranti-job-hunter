@@ -128,7 +128,7 @@ def render_cv(p, t, lang="en"):
            "<div class='contact'>"
            f"{e(p['location'])} &nbsp;·&nbsp; {e(c['phone'])} &nbsp;·&nbsp; {e(c['email'])}<br>"
            f"{e(p['linkedin'])} &nbsp;·&nbsp; {L['permit']}<br>"
-           f"{L['start'].format(d=e(str(p['earliest_start']).replace('/', '.')))} &nbsp;·&nbsp; {e(p['work_mode'])}"
+           f"{L['start'].format(d=e(str(p['earliest_start']).replace('/', '.').replace('immediately', 'ab sofort' if lang == 'de' else 'immediately')))} &nbsp;·&nbsp; {e(p['work_mode'])}"
            "</div></div>",
            f"<h2>{L['summary']}</h2>", f"<p>{e(t.get('summary') or p['summary'])}</p>",
            f"<h2>{L['skills']}</h2>"]

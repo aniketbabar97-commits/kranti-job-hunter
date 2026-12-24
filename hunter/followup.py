@@ -19,10 +19,10 @@ log = logging.getLogger(__name__)
 DAYS = 5
 MAX_PER_RUN = 15
 OFFER = {
-    "en": "Briefly, what I would bring: 5+ years of SAP Commerce Cloud (Hybris 2105/2211) at Rockwell Automation and "
+    "en": "Briefly, what I would bring: 6+ years of SAP Commerce Cloud (Hybris 2105/2211) at Rockwell Automation and "
           "Shell, CCv2 upgrades and deployments, OCC APIs, PIM/ERP integrations and production support, as an SAP "
           "Certified Commerce Cloud Developer who can contribute from week one.",
-    "de": "Kurz, was ich mitbringe: über fünf Jahre SAP Commerce Cloud (Hybris 2105/2211) bei Rockwell Automation und "
+    "de": "Kurz, was ich mitbringe: über sechs Jahre SAP Commerce Cloud (Hybris 2105/2211) bei Rockwell Automation und "
           "Shell, CCv2-Upgrades und -Deployments, OCC-APIs, PIM-/ERP-Integrationen und Produktionssupport – als SAP "
           "Certified Commerce Cloud Developer kann ich ab der ersten Woche produktiv beitragen.",
 }

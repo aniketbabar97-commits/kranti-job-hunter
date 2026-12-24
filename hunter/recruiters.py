@@ -37,7 +37,7 @@ BODY = """Sehr geehrte Damen und Herren,
 ich suche eine Festanstellung oder ein Projekt als SAP Commerce Cloud (Hybris) Developer und freue mich, wenn Sie mich für passende Positionen bei Ihren Kunden berücksichtigen.
 
 Kurz zu mir:
-- 5+ Jahre SAP Commerce Cloud (Hybris 2105/2211), Java, Spring, OCC REST APIs
+- 6+ Jahre SAP Commerce Cloud (Hybris 2105/2211), Java, Spring, OCC REST APIs
 - Rockwell Automation: OCC-APIs für Headless-Storefronts, PIM-zu-Hybris-Datenpipelines (Profisee, Hotfolders, DataHub), Integrationen mit SAP ERP und MDM
 - Shell: Entwicklung und Support auf SAP Commerce Cloud, CCv2-Deployments
 - SAP Certified Commerce Cloud Developer
@@ -47,7 +47,7 @@ Kurz zu mir:
 
 Meinen Lebenslauf finden Sie im Anhang. Ich freue mich über einen kurzen Anruf.
 
-(English: SAP Commerce Cloud developer, 5+ years, Karlsruhe, valid work permit, available immediately – happy to talk in English.)
+(English: SAP Commerce Cloud developer, 6+ years, Karlsruhe, valid work permit, available immediately – happy to talk in English.)
 
 Mit freundlichen Grüßen
 Kranti Chavan"""
