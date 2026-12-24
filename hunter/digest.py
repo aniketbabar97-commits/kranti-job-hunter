@@ -194,7 +194,7 @@ def standard_answers():
             ("LinkedIn", "https://linkedin.com/in/kranti-chavan-84a155191"),
             ("Work permit", "Valid German residence & work permit, no sponsorship required"),
             ("Earliest start", "Immediately (left Rockwell on 11.12.2026)"),
-            ("Experience", "5+ years SAP Commerce Cloud (Hybris), Java, Spring"),
+            ("Experience", "6+ years SAP Commerce Cloud (Hybris), Java, Spring"),
             ("Languages", "English C2, German B1, Hindi & Marathi native"),
             ("Work mode", "Remote, hybrid or on-site anywhere in Germany"),
             ("Salary expectation", "€60.000 gross/year, negotiable (each kit adapts it to the posted range)")]

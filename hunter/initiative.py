@@ -37,7 +37,7 @@ def letter(tpl, company):
     cl = copy.deepcopy(tpl)
     cl["subject"] = f"Initiativbewerbung: SAP Commerce Cloud (Hybris) Developer / Consultant – Kranti Chavan"
     cl["salutation"] = "Sehr geehrte Damen und Herren,"
-    cl["hook"] = (f"{company} setzt auf SAP Commerce Cloud – und genau dort bringe ich über fünf Jahre Praxis mit. "
+    cl["hook"] = (f"{company} setzt auf SAP Commerce Cloud – und genau dort bringe ich über sechs Jahre Praxis mit. "
                   "Bei Rockwell Automation und Shell entwickle und erweitere ich B2B- und B2C-Plattformen auf "
                   "SAP Commerce Cloud (Hybris 2105 und 2211) mit Java und Spring – als SAP Certified Commerce Cloud "
                   "Developer. Deshalb bewerbe ich mich initiativ als SAP Commerce Developer oder Consultant.")
@@ -52,11 +52,11 @@ def letter(tpl, company):
 def tailoring(tpl, company):
     """Template tailoring with the company-specific texts rewritten (the template names another company)."""
     t = copy.deepcopy(tpl)
-    t["why_company"] = (f"{company} setzt auf SAP Commerce Cloud – genau dort liegt meine Stärke: über fünf Jahre Hybris "
+    t["why_company"] = (f"{company} setzt auf SAP Commerce Cloud – genau dort liegt meine Stärke: über sechs Jahre Hybris "
                         "2105/2211, OCC-APIs und PIM-/ERP-Integrationen für Rockwell Automation und Shell, SAP Certified "
                         "Commerce Cloud Developer. Ich möchte diese Erfahrung als Developer oder Consultant bei Ihnen einbringen, "
                         "von Karlsruhe aus vor Ort, hybrid oder remote, ab sofort.")
-    t["linkedin_message"] = (f"Guten Tag, {company} setzt auf SAP Commerce Cloud – ich bringe 5+ Jahre Hybris 2105/2211 "
+    t["linkedin_message"] = (f"Guten Tag, {company} setzt auf SAP Commerce Cloud – ich bringe 6+ Jahre Hybris 2105/2211 "
                              "(Rockwell Automation, Shell), OCC-APIs und PIM-/ERP-Integrationen mit, SAP-zertifiziert. "
                              "Start ab sofort, Karlsruhe. Gern kurz sprechen?")
     return t

@@ -196,7 +196,7 @@ def compose_body(job, letter, lang):
     if lang == "de":
         lines = [letter["salutation"], "",
                  f"anbei sende ich Ihnen meine Bewerbung als {clean_title(job['title'])}. {hook}".strip(), "",
-                 "Ich bringe über fünf Jahre Erfahrung mit SAP Commerce Cloud (Hybris), Java und Spring bei Rockwell "
+                 "Ich bringe über sechs Jahre Erfahrung mit SAP Commerce Cloud (Hybris), Java und Spring bei Rockwell "
                  "Automation und Shell mit und bin SAP Certified Commerce Cloud Developer. Meinen Lebenslauf und mein "
                  "Anschreiben finden Sie im Anhang.", "",
                  "Ich lebe in Karlsruhe und habe eine gültige Arbeitserlaubnis für Deutschland. Ich bin ab sofort "
@@ -205,7 +205,7 @@ def compose_body(job, letter, lang):
     else:
         lines = [letter["salutation"], "",
                  f"Please find attached my application for the {clean_title(job['title'])} position. {hook}".strip(), "",
-                 "I bring 5+ years of hands-on experience with SAP Commerce Cloud (Hybris), Java and Spring at Rockwell "
+                 "I bring 6+ years of hands-on experience with SAP Commerce Cloud (Hybris), Java and Spring at Rockwell "
                  "Automation and Shell, and I am an SAP Certified Commerce Cloud Developer. My CV and cover letter are "
                  "attached.", "",
                  "I live in Karlsruhe and hold a valid German residence and work permit. I am "
